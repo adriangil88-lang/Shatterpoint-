@@ -1,0 +1,36 @@
+{
+ "name": "HK-87 Assassin Droids",
+ "stamina": 7,
+ "durability": 2,
+ "tags": [
+  "Droid",
+  "Mercenary",
+  "Trooper"
+ ],
+ "abilities": [
+  {
+   "name": "On the Trail",
+   "kind": "T",
+   "force": false,
+   "text": "At the start of this Unit's activation, each character in this Unit may [DASH] Toward an enemy character."
+  },
+  {
+   "name": "Avoidance Protocols",
+   "kind": "R",
+   "force": false,
+   "text": "After an attack targeting a character in this Unit is resolved, this Unit may use this ability. This Unit removes all its [STATUS?]. Then, if one or more [STATUS?] were removed, each character in this Unit may [DASH]."
+  },
+  {
+   "name": "Target Priority Protocols",
+   "kind": "I",
+   "force": false,
+   "text": "When a character in this Unit makes an attack targeting a Primary character, add 2 dice to the attack roll."
+  },
+  {
+   "name": "Unstoppable Machine",
+   "kind": "I",
+   "force": false,
+   "text": "While a character in this Unit is Engaged with one or more enemy Primary characters, it has Protection and Steadfast."
+  }
+ ]
+}

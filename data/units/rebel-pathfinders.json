@@ -1,0 +1,37 @@
+{
+ "name": "Rebel Pathfinders",
+ "stamina": 8,
+ "durability": 2,
+ "tags": [
+  "Rebel Alliance",
+  "Scout",
+  "Spy",
+  "Trooper"
+ ],
+ "abilities": [
+  {
+   "name": "Defensive Maneuver",
+   "kind": "A",
+   "force": 1,
+   "text": "Each character in this Unit may [DASH]. If any characters [DASH], this Unit gains [FOCUS]."
+  },
+  {
+   "name": "Cloak and Dagger",
+   "kind": "R",
+   "force": 1,
+   "text": "When this Unit makes a combat action, before any attacks are made, this Unit may use this ability. During the first attack of the combat action, add 3 dice to the attack roll. Before the Modify Dice Rolls step, if the target of the attack is a Primary character, add [DAMAGE]1 to the Damage Pool for each [CRIT] result in the roll. After the attack is resolved, the combat action ends."
+  },
+  {
+   "name": "Camouflage",
+   "kind": "I",
+   "force": 0,
+   "text": "At the end of Setup, this Unit may gain [FOCUS]."
+  },
+  {
+   "name": "Pathfinders",
+   "kind": "I",
+   "force": 0,
+   "text": "Characters in this Unit have Immunity [PIN] and Scale. Additionally, when a character in this Unit would [DASH], if this Unit has one or more [FOCUS], that character may instead [ADVANCE]."
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "name": "Count Dooku, Separatist Leader",
+ "stamina": 10,
+ "durability": 3,
+ "tags": [
+  "Force User",
+  "Separatist Alliance",
+  "Sith"
+ ],
+ "abilities": [
+  {
+   "name": "Leader of the Separatist Army",
+   "kind": "T",
+   "force": false,
+   "text": "At the start of this Unit's activation, choose another allied Separatist Alliance character within [RANGE]3. Each character in this Unit and the chosen character may [DASH]."
+  },
+  {
+   "name": "Surely You Can Do Better",
+   "kind": "R",
+   "force": false,
+   "text": "When a character in this Unit is targeted with an attack, this Unit may spend 1-3 [FORCE] to use this ability. While modifying the attack roll, change one [STRIKE?] result to a [BLOCK?] for each [FORCE] spent."
+  },
+  {
+   "name": "Twice the Pride, Double the Fall",
+   "kind": "R",
+   "force": true,
+   "text": "After a [MELEE?] attack targeting an allied character within [RANGE]2 is resolved, this Unit may use this ability. If the attack roll contained no [STRIKE?] results, one character in this Unit may [DASH] and then may make a 5 dice [MELEE?] attack targeting the attacking character."
+  },
+  {
+   "name": "Brave, but Foolish",
+   "kind": "U",
+   "force": false,
+   "text": "Once per turn, when an allied Primary Unit or allied Secondary Unit is Wounded by an enemy effect, after the effect is resolved, refresh [FORCE][FORCE]. Then, choose an allied Separatist Alliance Supporting Unit. One character in the chosen Unit may [DASH] or make a 5 dice attack."
+  }
+ ]
+}

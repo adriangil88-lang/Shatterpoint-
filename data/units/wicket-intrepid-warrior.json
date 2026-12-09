@@ -1,0 +1,30 @@
+{
+ "name": "Wicket, Intrepid Warrior",
+ "stamina": 9,
+ "durability": 2,
+ "tags": [
+  "Endor",
+  "Ewok",
+  "Warrior"
+ ],
+ "abilities": [
+  {
+   "name": "Lead The Charge",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, choose an enemy character in LOS and an allied Ewok Supporting Unit within [RANGE]3. Each character in this Unit and each character in the chosen allied Unit may [DASH] Toward the chosen enemy character."
+  },
+  {
+   "name": "Hunting Horn",
+   "kind": "A",
+   "force": 1,
+   "text": "Action: Each enemy unit within [RANGE]3 that is not Engaged gains [PIN]. Each enemy unit within [RANGE]3 that is Engaged gains [EXPOSE]."
+  },
+  {
+   "name": "Stealthy Approach",
+   "kind": "A",
+   "force": 1,
+   "text": "Each character in this Unit may [DASH]. Then this Unit may gain [FOCUS] or immediately make a focus action."
+  }
+ ]
+}

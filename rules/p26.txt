@@ -1,0 +1,32 @@
+Solapamientos
+
+Los «solapamientos» se producen cuando dos objetos o elementos
+de terreno ocupan todo o parte del mismo espacio. Si un efecto va a
+hacer que las peanas de dos o más personajes queden solapadas en
+el mismo nivel de altura, el personaje que se está moviendo no puede
+terminar un movimiento en ese sitio. Los elementos de terreno pueden solaparse entre ellos.
+Los personajes que se encuentran en niveles de
+alturas distintos nunca se consideran solapados
+entre sí.
+
+Asajj Ventress, asesina sith usa Empujar con la Fuerza contra
+CC-7567, capitán Rex. El jugador coloca la plantilla de alcance
+3 de manera que esté en contacto con la peana de CC-7567,
+capitán Rex y mueve el personaje a lo largo de la plantilla, alejándolo de Asajj Ventress, asesina sith.
+
+Gar Saxon, comandante despiadado está avanzando (x) para
+atacar al General Anakin Skywalker. Tras medir su movimiento,
+su peana sobresale del borde de la pasarela. Debido a que su
+peana no queda solapada en su totalidad con el elemento de
+terreno, Gar Saxon, comandante despiadado no puede terminar su movimiento en esa posición.
+
+Un objeto nunca puede moverse fuera del campo de batalla. Si un
+empujón va a hacer que un objeto salga del campo de batalla, el movimiento del objeto se detiene en el último punto dentro del campo de
+batalla permitido por las reglas del movimiento.
+Cuando un personaje avanza (x), trepa (U), corre (H) o salta (T),
+emplea la plantilla de avance o la de carrera, según el tipo de movimiento que esté siendo utilizado. Los movimientos de empujar, atraer
+y colocar utilizan las plantillas de alcance.
+
+26
+
+

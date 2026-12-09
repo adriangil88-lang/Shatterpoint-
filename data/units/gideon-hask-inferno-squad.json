@@ -1,0 +1,35 @@
+{
+ "name": "Gideon Hask, Inferno Squad",
+ "stamina": 8,
+ "durability": 2,
+ "tags": [
+  "Galactic Empire",
+  "Scout"
+ ],
+ "abilities": [
+  {
+   "name": "Covert Operations",
+   "kind": "A",
+   "force": 1,
+   "text": "Each character in this Unit may [DASH]. If one or more characters end this movement within [RANGE]4 of an enemy character, this Unit immediately makes a focus action and characters in this Unit have Sharpshooter [1] until the end of the Turn."
+  },
+  {
+   "name": "Long Live the Empire",
+   "kind": "A",
+   "force": 1,
+   "text": "Choose an Active objective and an allied Galactic Empire Supporting Unit. One character in the chosen Unit may [REPOSITION] Toward that objective. Then the chosen Unit suffers [DAMAGE]2. If this effect Wounds the chosen Unit, that Unit may remove one Wounded token, all [DAMAGE], and one condition from itself. If it does, that Unit gains an Injured token."
+  },
+  {
+   "name": "Defiance Will be the Death of You",
+   "kind": "I",
+   "force": 0,
+   "text": "When an allied Galactic Empire Supporting character makes an attack as part of a combat action, if the target is within [RANGE]5 of a character in this Unit, the attacking character may change one [BLOCK?] result in the attack roll to a [IMPACT?] result."
+  },
+  {
+   "name": "May We Live Up to Our Name",
+   "kind": "I",
+   "force": 0,
+   "text": "When this Unit is Wounded by an attack, after the effect is resolved, one character in this Unit may immediately [DASH] and make a 5 dice attack targeting the character that Wounded it."
+  }
+ ]
+}

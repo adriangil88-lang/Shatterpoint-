@@ -1,0 +1,42 @@
+{
+ "name": "Chief Chirpa",
+ "stamina": 10,
+ "durability": 2,
+ "tags": [
+  "Endor",
+  "Ewok",
+  "Chief"
+ ],
+ "abilities": [
+  {
+   "name": "Bola Toss",
+   "kind": "A",
+   "force": 1,
+   "text": "Choose an enemy Unit within [RANGE]3. The chosen Unit gains [PIN] or [EXPOSE]."
+  },
+  {
+   "name": "Stealthy Approach",
+   "kind": "A",
+   "force": 1,
+   "text": "Each character in this Unit may [DASH]. Then this Unit may gain [FOCUS] or immediately make a focus action."
+  },
+  {
+   "name": "Mobilize the Village",
+   "kind": "I",
+   "force": 0,
+   "text": "While this Unit is not Wounded, characters in other allied Ewok Units add 1 die to their attack rolls."
+  },
+  {
+   "name": "Sharp Stick",
+   "kind": "I",
+   "force": 0,
+   "text": "Characters in this Unit have Impact [2]. When a character in this Unit makes a [MELEE] attack, the target does not benefit from Protection."
+  },
+  {
+   "name": "Bright Tree Defender",
+   "kind": "U",
+   "force": 0,
+   "text": "When another allied Ewok Unit becomes Wounded by an attack, after the effect is resolved, roll an attack die. On a [CRIT?] or [IMPACT?] result, each character in this Unit may [REPOSITION] and make a 5 dice attack. On a [BLOCK?] or [?] result, each character in this Unit may [DASH] and [HEAL2?]."
+  }
+ ]
+}

@@ -1,0 +1,182 @@
+[
+ {
+  "page": 1,
+  "col": 0,
+  "raw": "Convincing Cover ISB Agent - Tier 1 L Convincing Cover While this Unit’s Order Card is in the Order Deck or in reserve, characters in this Unit cannot be targeted with n attacks."
+ },
+ {
+  "page": 1,
+  "col": 1,
+  "raw": "Reset the Clock ISB Agent - Tier 1 L Reset the Clock At the end of the Aggressor’s first Turn, remove a Momentum from the Struggle Tracker."
+ },
+ {
+  "page": 1,
+  "col": 2,
+  "raw": "Unexpected Attack ISB Agent - Tier 1 L Unexpected Attack When a character in this Unit makes an attack, if the defending character’s Unit Order Card is in its controlling player’s Order Deck or in reserve, add 2 dice to the attack roll."
+ },
+ {
+  "page": 2,
+  "col": 0,
+  "raw": "Silver Tongued ISB Agent - Tier 2 j Silver Tongued Choose an enemy Supporting character within G3 or an enemy Secondary character within G3. Roll 1 Attack Die. On a A or a B result, the chosen character H. You resolve this move. On a C or a D, choose 4 or 9. The chosen character gains that condition."
+ },
+ {
+  "page": 2,
+  "col": 1,
+  "raw": "Driven ISB Agent - Tier 2 L Driven When a character in this Unit targets an enemy character that is contesting an Active objective, add 1 die to the attack roll. When a character in this Unit defends, if the attacker is contesting an Active objective, add 1 die to the defense roll. Additionally, at the start of each stage after the first, choose another allied character. The chosen character may x."
+ },
+ {
+  "page": 2,
+  "col": 2,
+  "raw": "Provide Intel ISB Agent - Tier 2 L Provide Intel At the end of each of your Turns, if one or more characters in this Unit are contesting one or more Active objectives, place a Force token on this Unit’s Stat Card. Then, if there are 3 or more Force tokens on this Unit’s Stat Card, remove those tokens and add or remove one Momentum from the Struggle Tracker."
+ },
+ {
+  "page": 3,
+  "col": 0,
+  "raw": "Skulk ISB Agent - Tier 3 L Skulk During this Unit’s activation, it may make one additional action. If it does, that action must be a Take Cover action."
+ },
+ {
+  "page": 3,
+  "col": 1,
+  "raw": "Operator ISB Agent - Tier 3 L Operator When you would reveal one or more Operation tokens from the Operation Pool, secretly look at those Operation tokens plus one additional Operation token instead. Return one of those tokens to the Order Pool and reveal the remaining tokens. Then randomize the Operation Pool."
+ },
+ {
+  "page": 3,
+  "col": 2,
+  "raw": "Sleeper Agent ISB Agent - Tier 3 L Sleeper Agent At the end of Setup, you may search your Order Deck for this Unit’s Order Card and place it in reserve. If you do, shuffle your Order Deck. Then one character in this Unit may S."
+ },
+ {
+  "page": 4,
+  "col": 0,
+  "raw": "Fortified Position Imperial Garrison Officer - Tier 1 L Fortified Position After Deployment, put an Advantage token on the battlefield not within G5 of an allied character. That Advantage token is the allied Fortified Position. Once per Turn, when an allied character within G1 and at the same elevation of the allied Fortified Position would make an attack as part of a combat action, it may instead choose to make a 7 dice n attack with G5 using the Expertise Chart below. n Emplaced Weapon 1–2 a, a 3 b 4+ b, a"
+ },
+ {
+  "page": 4,
+  "col": 1,
+  "raw": "Imperial Authority Imperial Garrison Officer - Tier 1 L Imperial Authority When determining control of an Active objective that a character in this Unit is contesting, if there is a tie, this Unit’s controlling player takes control of the objective."
+ },
+ {
+  "page": 4,
+  "col": 2,
+  "raw": "Superior Equipment Imperial Garrison Officer - Tier 1 L Superior Equipment Characters in this Unit add c to their attack rolls. Characters in this Unit add f to their defense rolls."
+ },
+ {
+  "page": 5,
+  "col": 0,
+  "raw": "Ruthless Imperial Garrison Officer - Tier 2 L Ruthless When a character in this Unit makes an attack as part of a combat action, if the defender is Engaged with one or more other allied characters in Units that are not Wounded, it may add 3 dice to its attack roll. If it does, choose one of those other Engaged Allied characters. The chosen character suffers QQ."
+ },
+ {
+  "page": 5,
+  "col": 1,
+  "raw": "Well-Funded Imperial Garrison Officer - Tier 2 L Well-Funded When this becomes your Active Advantage, your strike team gains 1 additional SP. Then choose and resolve one of the following effects: • Choose another Secondary Unit in one of your squads. Replace the chosen Unit with another Secondary Unit from the same Era and that meets all other squad building criteria. • Choose a Supporting Unit in one of your Squads. Replace the chosen Unit with another Supporting Unit from the same Era and that meets all other squad building criteria."
+ },
+ {
+  "page": 5,
+  "col": 2,
+  "raw": "Driven Imperial Garrison Officer - Tier 2 L Driven When a character in this Unit targets an enemy character that is contesting an Active objective, add 1 die to the attack roll. When a character in this Unit defends, if the attacker is contesting an Active objective, add 1 die to the defense roll. At the start of each Stage after the first, each character in this Unit may x."
+ },
+ {
+  "page": 6,
+  "col": 0,
+  "raw": "Remorseless Imperial Garrison Officer - Tier 3 L Remorseless When a character in this Unit Wounds an enemy Unit, after the effect is resolved, refresh V and choose an Active objective a character in this Unit is contesting. Remove an opposing player’s Control token from the chosen objective, if able, and then put your own Control token on the chosen objective."
+ },
+ {
+  "page": 6,
+  "col": 1,
+  "raw": "Run Out the Clock Imperial Garrison Officer - Tier 3 L Run Out the Clock The first time an allied Unit Wounds an enemy Unit add one additional Momentum to the Struggle Tracker."
+ },
+ {
+  "page": 6,
+  "col": 2,
+  "raw": "Operator Imperial Garrison Officer - Tier 3 L Operator When you would reveal one or more Operation tokens from the Operation Pool, secretly look at those Operation tokens plus one additional Operation token instead. Return one of those tokens to the Operation Pool and reveal the remaining tokens. Then randomize the Operation Pool."
+ },
+ {
+  "page": 7,
+  "col": 0,
+  "raw": "Fortified Position Rebel Freedom Fighter - Tier 1 L Fortified Position After Deployment, put an Advantage token on the battlefield not within G5 of an allied character. That Advantage token is the allied Fortified Position. Once per Turn, when an allied character within G1 and at the same elevation of the allied Fortified Position would make an attack as part of a combat action, it may instead choose to make a 7 dice n attack with G5 using the Expertise Chart below. n Emplaced Weapon 1–2 a, a 3 b 4+ b, a"
+ },
+ {
+  "page": 7,
+  "col": 1,
+  "raw": "Stalwart Rebel Freedom Fighter - Tier 1 L Stalwart When an allied Unit within G5 would gain a condition, this Unit may suffer Q. If it does, the allied Unit does not gain that condition."
+ },
+ {
+  "page": 7,
+  "col": 2,
+  "raw": "Convincing Cover Rebel Freedom Fighter - Tier 1 L Convincing Cover While this Unit’s Order Card is in the Order Deck or in reserve, characters in this Unit cannot be targeted with n attacks."
+ },
+ {
+  "page": 8,
+  "col": 0,
+  "raw": "Lie in Wait Rebel Freedom Fighter - Tier 2 L Lie in Wait During Setup, before shuffling your Order Deck, put this Unit’s Order Card in reserve. When deploying the first Primary character in the squad that contains this Unit, it may be put within G3 of their battlefield edge instead of the normal G2."
+ },
+ {
+  "page": 8,
+  "col": 1,
+  "raw": "Down But Not Out Rebel Freedom Fighter - Tier 2 L Down But Not Out While another allied character is within G2, characters in this Unit contest Active objectives, even while wounded. Additionally, for each Wounded or Injured token on their Unit Stat Card. Characters in this Unit add 2 dice to their attack and defense rolls."
+ },
+ {
+  "page": 8,
+  "col": 2,
+  "raw": "Inspiring Leader Rebel Freedom Fighter - Tier 2 L Inspiring Leader Allied Supporting characters within G3 add 1 die to their attack and defense rolls."
+ },
+ {
+  "page": 9,
+  "col": 0,
+  "raw": "Fight to the Last Rebel Freedom Fighter - Tier 3 L Fight to the Last If this Unit is not Wounded, when another allied Unit within G5 becomes Wounded, that Unit may gain an Injured token after the effect is resolved. If it does, it removes one Wounded token, all Q, and one condition from itself. Then, if it removed one or more Wounded tokens, this Unit suffers QQ."
+ },
+ {
+  "page": 9,
+  "col": 1,
+  "raw": "Friends in High Places Rebel Freedom Fighter - Tier 3 L Friends in High Places At the end of Setup, put an Advantage token on the battlefield not within G5 of any character. That Advantage token is the allied Target Zone. At the end of this Unit’s activation, choose an allied Target Zone within G4 and an enemy Unit within G3 of that Target Zone. Roll 4 Attack Dice. For each b and a result in the roll, the chosen enemy Unit suffers Q."
+ },
+ {
+  "page": 9,
+  "col": 2,
+  "raw": "Strong with the Force Rebel Freedom Fighter - Tier 3 L Strong with the Force Increase this Unit’s V Stat by 1."
+ },
+ {
+  "page": 10,
+  "col": 0,
+  "raw": "Covert Operations Rebel Saboteur - Tier 1 L Covert Operations When deploying non-Primary characters in this squad, characters may be deployed within G3 of characters in that squad’s Primary Unit, instead of the normal G1."
+ },
+ {
+  "page": 10,
+  "col": 1,
+  "raw": "Special Surprise Rebel Saboteur - Tier 1 L Special Surprise After resolving End of Stage, if the End of Stage requirements have been met, choose an Active objective. Roll 5 Attack Dice. For each A or B result in the roll, each enemy unit contesting that objective suffers Q."
+ },
+ {
+  "page": 10,
+  "col": 2,
+  "raw": "Reckless Rebel Saboteur - Tier 1 L Reckless When this Unit would spend one or more V to use an ability, it may add one Momentum to the Struggle Tracker instead."
+ },
+ {
+  "page": 11,
+  "col": 0,
+  "raw": "Hidden Cache Rebel Saboteur - Tier 2 L Hidden Cache At the start of Deployment, put one Advantage token on the battlefield, not within G2 of any objective. This Advantage token is an allied Cache. While a character in this Unit is within G2 of an allied Cache, add 1 die to its attack and defense rolls. Additionally, at the start of this Unit’s activation, if one or more of the characters in this Unit are within G2 of an allied Cache, one character in that Unit may RR."
+ },
+ {
+  "page": 11,
+  "col": 1,
+  "raw": "Nothing to Lose Rebel Saboteur - Tier 2 L Nothing to Lose When a character in this Unit makes a o attack as part of a combat action, after choosing a target, this Unit may suffer QQ. If it does, add 3 Attack Dice to the attack roll. Additionally, this Unit does not increase the cost of their J or I abilities due to having Wounded and Injured tokens."
+ },
+ {
+  "page": 11,
+  "col": 2,
+  "raw": "Inspiring Leader Rebel Saboteur - Tier 2 L Inspiring Leader Allied Supporting characters within G3 of a character in this Unit add 1 die to their attack and defense rolls."
+ },
+ {
+  "page": 12,
+  "col": 0,
+  "raw": "Skulk Rebel Saboteur - Tier 3 L Skulk During this Unit’s activation, it may make one additional action. If it does, that action must be a Take Cover action."
+ },
+ {
+  "page": 12,
+  "col": 1,
+  "raw": "Scrappy Rebel Saboteur - Tier 3 L Scrappy Characters in this Unit have Steadfast. Additionally, when this Unit becomes Wounded, after the effect is resolved, one character in this Unit may H and then may make a 5 dice attack."
+ },
+ {
+  "page": 12,
+  "col": 2,
+  "raw": "Remorseless Rebel Saboteur - Tier 3 L Remorseless When a character in this Unit Wounds an enemy Unit, after the effect is resolved, refresh V and choose an Active objective that one or more characters in this Unit are contesting. Remove an opposing player’s Control token from the chosen objective, if able. Then put your own Control token on the chosen objective."
+ }
+]

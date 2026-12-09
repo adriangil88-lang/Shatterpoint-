@@ -1,0 +1,31 @@
+{
+ "name": "Bounty Hunters",
+ "stamina": 8,
+ "durability": 2,
+ "tags": [
+  "Bounty Hunter",
+  "Mercenary",
+  "Scoundrel",
+  "Trooper"
+ ],
+ "abilities": [
+  {
+   "name": "On the Trail",
+   "kind": "T",
+   "force": false,
+   "text": "At the start of this Unit's activation, each character in this Unit may [DASH] Toward an enemy character."
+  },
+  {
+   "name": "Tools of the Trade",
+   "kind": "A",
+   "force": true,
+   "text": "Choose one of the following effects: • Choose an enemy Unit within [RANGE]3. The chosen Unit gains [STATUS?]. • Characters in this Unit have Sharpshooter [2] and Impact [2] until the end of the Turn."
+  },
+  {
+   "name": "Payday",
+   "kind": "R",
+   "force": true,
+   "text": "After you reveal an Order Card, this Unit may use this ability. If it does, this Unit gains one Tag of your choice until the end of the Turn."
+  }
+ ]
+}

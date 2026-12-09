@@ -1,0 +1,35 @@
+{
+ "name": "Ahsoka Tano, Fulcrum",
+ "stamina": 9,
+ "durability": 3,
+ "tags": [
+  "Force User",
+  "Rebel Alliance"
+ ],
+ "abilities": [
+  {
+   "name": "She is Fearless",
+   "kind": "A",
+   "force": 1,
+   "text": "Each character in this Unit may [JUMP]. This Unit may use this ability two times during its activation instead of the normal one."
+  },
+  {
+   "name": "Riposte",
+   "kind": "R",
+   "force": 0,
+   "text": "After a [MELEE] attack targeting a character in this Unit is resolved, this Unit may use this ability. If the attack roll contains one or more [BLOCK?] results, the attacking Unit suffers [DAMAGE]2."
+  },
+  {
+   "name": "Then I will Avenge His Death",
+   "kind": "R",
+   "force": 2,
+   "text": "After this Unit makes a combat action, it may use this ability. One character in this Unit may make an attack targeting one of the same enemy characters within range and LOS."
+  },
+  {
+   "name": "I am No Jedi",
+   "kind": "U",
+   "force": 0,
+   "text": "Once per Turn, when a character in this Unit Wounds an enemy Unit, after the effect is resolved, refresh [FORCE]1 and one character in this Unit may [JUMP]. Then if the enemy Unit was a Primary Unit or Secondary Unit you may refresh [FORCE]1 or one character in this Unit may make a 5 dice [MELEE] attack."
+  }
+ ]
+}

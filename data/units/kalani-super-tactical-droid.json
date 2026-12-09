@@ -1,0 +1,36 @@
+{
+ "name": "Kalani, Super Tactical Droid",
+ "stamina": 10,
+ "durability": 2,
+ "tags": [
+  "Battle Droid",
+  "Droid",
+  "Separatist Alliance"
+ ],
+ "abilities": [
+  {
+   "name": "Roger, Roger",
+   "kind": "T",
+   "force": false,
+   "text": "At the start of this Unit's activation, each allied Battle Droid Supporting character within [RANGE]4 of a character in this Unit may [DASH]."
+  },
+  {
+   "name": "Tactical Network",
+   "kind": "A",
+   "force": true,
+   "text": "Choose another allied Battle Droid character within [RANGE]4. The chosen character may [DASH], then may gain [STATUS?], remove one condition from itself, or make a 5 dice attack."
+  },
+  {
+   "name": "Target, Concentrate All Firepower",
+   "kind": "I",
+   "force": false,
+   "text": "When an allied Battle Droid character makes an attack, if the targeted character is within [RANGE]4 of one or more other allied Battle Droid characters, the attacking character adds 1 die to its attack roll."
+  },
+  {
+   "name": "Complete Analysis",
+   "kind": "I",
+   "force": false,
+   "text": "When you spend [FORCE] to place this Unit's Order Card in reserve, spend 1 less [FORCE]."
+  }
+ ]
+}

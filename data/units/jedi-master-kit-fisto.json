@@ -1,0 +1,37 @@
+{
+ "name": "Jedi Master Kit Fisto",
+ "stamina": 10,
+ "durability": 3,
+ "tags": [
+  "Aquatic",
+  "Force User",
+  "Galactic Republic",
+  "Jedi"
+ ],
+ "abilities": [
+  {
+   "name": "Force Speed",
+   "kind": "A",
+   "force": 1,
+   "text": "Each character in this Unit may [ADVANCE]."
+  },
+  {
+   "name": "Riposte",
+   "kind": "R",
+   "force": 0,
+   "text": "After a [MELEE] attack targeting a character in this Unit is resolved, this Unit may use this ability. If the attack roll contained one or more [BLOCK?] results, the attacking Unit suffers [DAMAGE]2."
+  },
+  {
+   "name": "Supporting Fire: [DASH]",
+   "kind": "R",
+   "force": 0,
+   "text": "When a character in another allied Galactic Republic Unit makes an attack as part of a combat action, after the effect is resolved, this Unit may use this ability. If the attacking character is within [RANGE]5, that character may [DASH]."
+  },
+  {
+   "name": "I'm Afraid I Must Request Your Surrender",
+   "kind": "U",
+   "force": 0,
+   "text": "While this Unit's Active Stance is Form I Shii-Cho, characters in this Unit have Steadfast and add [DEFENSE-DIE-RESULT?] to their defense rolls. While this Unit's Active Stance is Form IV Ataru, characters in this Unit have Protection and Immunity: [PUSH?]. Additionally, when a character in this Unit would [ADVANCE], it may instead [REPOSITION]."
+  }
+ ]
+}

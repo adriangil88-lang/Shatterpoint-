@@ -1,0 +1,42 @@
+{
+ "name": "Dengar, the Demolisher",
+ "stamina": 9,
+ "durability": 2,
+ "tags": [
+  "Bounty Hunter",
+  "Mercenary",
+  "Scoundrel"
+ ],
+ "abilities": [
+  {
+   "name": "On the Trail",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, each character in this Unit may [DASH] Toward an enemy character."
+  },
+  {
+   "name": "Payday",
+   "kind": "R",
+   "force": 1,
+   "text": "After you reveal an Order Card, this Unit may use this ability. If it does, this Unit gains one Tag of your choice until the end of the Turn."
+  },
+  {
+   "name": "Explosive Regards",
+   "kind": "R",
+   "force": 0,
+   "text": "When this Unit is Wounded by a [MELEE] attack, after the effect is resolved, this Unit may use this ability. Roll 5 attack dice. The Unit that Wounded this Unit suffers [DAMAGE]1 for each [IMPACT?] and [CRIT?] result in the roll."
+  },
+  {
+   "name": "Being Underestimated Has its Values",
+   "kind": "I",
+   "force": 0,
+   "text": "When you spend [FORCE]1 to put an allied Bounty Hunter Unit's Order Card in reserve, spend 1 less [FORCE]."
+  },
+  {
+   "name": "Not Just a Pretty Face",
+   "kind": "I",
+   "force": 0,
+   "text": "Characters in this Unit have Steadfast, and Immunity [PUSH?]."
+  }
+ ]
+}

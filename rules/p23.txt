@@ -1,0 +1,54 @@
+Las unidades sólo pueden realizar cada acción una sola vez por activación. Cuando una unidad ha llevado a cabo todas sus acciones y utilizado todas las reglas especiales, capacidades y efectos que el jugador
+que la controla deseaba usar, la activación de la unidad se da por concluida y el jugador finaliza su turno.
+Algunas reglas especiales o capacidades otorgan acciones. Si una
+acción es otorgada por un efecto, no cuenta como una de las dos acciones de la unidad.
+Cuando una carta de Orden es revelada o elegida de la reserva, la unidad correspondiente se activa y puede llevar a cabo un máximo de
+dos acciones. La carta de Orden se pone en la pila de descartes de cartas de Orden y la activación se resuelve siguiendo estos pasos:
+1. Activar la unidad correspondiente a la carta de Orden de unidad
+revelada, la carta de Orden de unidad elegida de la reserva, o la
+unidad elegida por la carta de Punto de fractura.
+2. Resolver los efectos que ocurren al principio de la activación.
+A. Si la unidad está herida:
+I. Se le da la vuelta a la ficha de Herida para que muestre
+su cara de Lesión.
+II. Se le retiran todas las fichas de Daño.
+III. Se le retira un estado.
+
+Una unidad de Mandalorianos del clan Kryze realiza una
+acción de movimiento. El primer personaje avanza (x) hasta
+una esquina del edificio para trazar una línea de visión hasta
+Asajj Ventress, asesina sith. El jugador decide que el segundo
+personaje no se moverá de su sitio. Se considera que ambos
+personajes han llevado a cabo una acción de movimiento,
+aunque la posición del segundo personaje no haya cambiado.
+
+B. Retirar todas las fichas de Resguardo (3).
+C. Resolver todas las capacidades tácticas (k).
+D. Resolver todos los efectos de jugador empezando por el jugador activo.
+E. Resolver todos los efectos que no son de ningún jugador en
+el orden elegido por el jugador activo.
+3. La unidad lleva a cabo sus acciones y utiliza cualesquiera de sus
+capacidades o reglas especiales.
+4. Resolver los efectos que ocurren al final de la activación.
+A. Resolver todos los efectos de jugador empezando por el jugador activo.
+B. Resolver todos los efectos que no son de ningún jugador en
+el orden elegido por el jugador activo.
+
+Unidades de varios personajes
+
+Algunas unidades están compuestas por más de un personaje. Cuando
+una unidad de varios personajes realiza una acción, todos los personajes que forman parte de ella pueden realizar la misma acción, en un
+orden determinador por el jugador que controla la unidad. Cada uno
+de los personajes debe resolver por completo su acción antes de que
+el siguiente personaje de la unidad pueda resolver esa misma acción.
+Una acción se considerará resuelta cuando todos los personajes de la
+unidad la hayan llevado a cabo.
+Cuando una unidad con varios personajes realiza
+una acción, se considera que todos los personajes
+de esa unidad han llevado a cabo dicha acción,
+incluso si el jugador decide no resolverla con todos
+los personajes que forman parte de la unidad.
+
+23
+
+

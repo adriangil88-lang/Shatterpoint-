@@ -1,0 +1,37 @@
+{
+ "name": "RC-1138 \"Boss\"",
+ "stamina": 10,
+ "durability": 3,
+ "tags": [
+  "Clone Commando",
+  "Clone Trooper",
+  "Delta Squad",
+  "Galactic Republic"
+ ],
+ "abilities": [
+  {
+   "name": "Hang Tight Trooper, Delta Squad on Our Way",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, each allied Unit Delta Squad character within [RANGE]4 may [DASH]."
+  },
+  {
+   "name": "Delta, Give Me An Explosive Solution",
+   "kind": "A",
+   "force": 2,
+   "text": "Choose an objective within [RANGE]3 of an allied Clone Trooper character. Each allied character within [RANGE]2 of that objective may [DASH] and gain [FOCUS]. Then each Unit within [RANGE]2 of that objective suffers [DAMAGE]2 and removes any [FOCUS] it has."
+  },
+  {
+   "name": "Let's Get in There and Start Breaking Things",
+   "kind": "I",
+   "force": 0,
+   "text": "When a character in this Unit would [DASH], it may suffer [DAMAGE]1. If it does, it may instead [ADVANCE]. Additionally, when a character in this Unit would [ADVANCE], it may suffer [DAMAGE]2. If it does, it may instead [REPOSITION]."
+  },
+  {
+   "name": "You Need To Learn I'm A Lot Scarier Than You Are",
+   "kind": "U",
+   "force": 0,
+   "text": "For every 3 [DAMAGE] this Unit has, characters in this Unit add 1 die to their attack rolls. For each Injured token this Unit has, characters in this Unit add 3 dice to their attack rolls. Additionally, when a character in this Unit Wounds an enemy Unit, after the effect is resolved, refresh [FORCE]2."
+  }
+ ]
+}

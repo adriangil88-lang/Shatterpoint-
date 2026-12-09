@@ -1,0 +1,36 @@
+{
+ "name": "Baylan Skoll",
+ "stamina": 10,
+ "durability": 3,
+ "tags": [
+  "Force User",
+  "Mercenary",
+  "Scoundrel"
+ ],
+ "abilities": [
+  {
+   "name": "Power. Such as You've Never Dreamed",
+   "kind": "A",
+   "force": 2,
+   "text": "Choose a character in this Unit and an enemy character within [RANGE]3 of that character. Pull the chosen enemy character [RANGE]2 Toward the chosen allied character. Then this Unit gains [FOCUS]."
+  },
+  {
+   "name": "Force-Enhanced Dexterity",
+   "kind": "A",
+   "force": 1,
+   "text": "Each character in this Unit may [DASH]. If any characters [DASH], this Unit gains [FOCUS]. This Unit may use this ability two times during its activation instead of the normal one."
+  },
+  {
+   "name": "Impatience for Victory Will Guarantee Defeat",
+   "kind": "I",
+   "force": 0,
+   "text": "At the start of another allied Unit's activation, when it would remove its [FOCUS], it may choose not to. If it chooses not to remove its [FOCUS], at the end of that Unit's activation, it removes all its [FOCUS]. Additionally, after Setup and each time an opposing player claims a Struggle Card, each allied Unit gains [FOCUS]."
+  },
+  {
+   "name": "One Must Destroy in Order to Create",
+   "kind": "U",
+   "force": 0,
+   "text": "Allied Units do not lose their [FOCUS] when characters in them become Engaged and can gain and have [FOCUS] while they have Engaged characters. When a character in an allied Unit makes an attack, during the Modify Dice Step, it may remove one or more of its [FOCUS]. If it does, add [CRIT?]1 to the attack roll for each [FOCUS] it removed."
+  }
+ ]
+}

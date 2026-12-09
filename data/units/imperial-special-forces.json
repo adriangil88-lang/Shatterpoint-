@@ -1,0 +1,30 @@
+{
+ "name": "Imperial Special Forces",
+ "stamina": 8,
+ "durability": 2,
+ "tags": [
+  "Galactic Empire",
+  "Scout",
+  "Trooper"
+ ],
+ "abilities": [
+  {
+   "name": "Special Forces Conditioning",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, it may remove [DAMAGE]1 and one condition from itself."
+  },
+  {
+   "name": "Covert Operations",
+   "kind": "A",
+   "force": 1,
+   "text": "Each character in this Unit may [DASH]. If one or more characters end this movement within [RANGE]4 of an enemy character, this Unit immediately makes a focus action and characters in this Unit have Sharpshooter [1] until the end of the Turn."
+  },
+  {
+   "name": "Infiltration",
+   "kind": "I",
+   "force": 0,
+   "text": "When deploying characters in this Unit, characters may be placed within [RANGE]3 of the first placed character from that squad's Primary Unit, instead of the normal [RANGE]1."
+  }
+ ]
+}

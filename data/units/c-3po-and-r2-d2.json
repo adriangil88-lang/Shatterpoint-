@@ -1,0 +1,35 @@
+{
+ "name": "C-3PO and R2-D2",
+ "stamina": 8,
+ "durability": 2,
+ "tags": [
+  "Droid",
+  "Rebel Alliance"
+ ],
+ "abilities": [
+  {
+   "name": "Brilliant Oration",
+   "kind": "A",
+   "force": 0,
+   "text": "Choose an allied Ewok Supporting character within [RANGE]4. The chosen character may [DASH], [HEAL2?], gain [FOCUS], or make a 5 dice attack. Then one character in this Unit may [DASH], [HEAL2?], gain [FOCUS], or make a 5 dice attack."
+  },
+  {
+   "name": "R2, I'm Not Sure That's Such a Good Idea",
+   "kind": "R",
+   "force": 0,
+   "text": "When an allied Rebel Alliance Unit within [RANGE]4 or an Allied Ewok Unit within [RANGE]4 starts its activation, this Unit may use this ability. The activating Unit may remove one condition from itself."
+  },
+  {
+   "name": "\"Divine Influence\"",
+   "kind": "I",
+   "force": 0,
+   "text": "While this Unit's Active Stance is Against My Programming, allied Ewok Units within [RANGE]5 have Scale and allied Ewok characters within [RANGE]5 can [CLIMB] even while they are Engaged. While this Unit's Active Stance is Angry Trilling, allied Ewok characters within [RANGE]5 have Steadfast."
+  },
+  {
+   "name": "Goodness Gracious Me",
+   "kind": "I",
+   "force": 0,
+   "text": "While one or more allied Ewok Units that are not Wounded are within [RANGE]3, characters in this Unit cannot be targeted with [RANGED] attacks."
+  }
+ ]
+}

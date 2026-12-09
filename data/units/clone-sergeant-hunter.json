@@ -1,0 +1,43 @@
+{
+ "name": "Clone Sergeant Hunter",
+ "stamina": 9,
+ "durability": 3,
+ "tags": [
+  "Bad Batch",
+  "Clone Trooper",
+  "Galactic Republic",
+  "Scoundrel"
+ ],
+ "abilities": [
+  {
+   "name": "We Prefer Going to Them",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, choose another allied Clone Trooper Unit. One character in the chosen Unit may [DASH]. If the chosen Unit is Bad Batch, that character may instead [ADVANCE]."
+  },
+  {
+   "name": "Striking Distance",
+   "kind": "A",
+   "force": 1,
+   "text": "One character in this Unit may [DASH] and then may make a 5 dice [MELEE] attack."
+  },
+  {
+   "name": "Enhanced Tracker",
+   "kind": "R",
+   "force": 0,
+   "text": "When an enemy Primary Unit makes a move action, after all moves have been resolved, this Unit may use this ability. One character in this Unit may [DASH] Toward a character in that enemy Unit."
+  },
+  {
+   "name": "It's Hard to Compete with a Jedi",
+   "kind": "I",
+   "force": 0,
+   "text": "When a character in this Unit defends against an attack, it may reroll up to two of its [BLOCK?] results. If this Unit has [EXPOSE], it may instead reroll all its [BLOCK?] results."
+  },
+  {
+   "name": "The Leader of the Batch",
+   "kind": "U",
+   "force": 0,
+   "text": "When an allied Clone Trooper character makes an attack as part of a combat action, it may change one [BLOCK?] result to a [IMPACT?]. If the character is Bad Batch, it may instead change one [BLOCK?] result to a [IMPACT?] or [CRIT?]."
+  }
+ ]
+}

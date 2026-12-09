@@ -1,0 +1,36 @@
+{
+ "name": "Paz Vizsla",
+ "stamina": 8,
+ "durability": 3,
+ "tags": [
+  "Mandalorian",
+  "Mercenary",
+  "Scoundrel"
+ ],
+ "abilities": [
+  {
+   "name": "We Are Mandalorians!",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, each allied Mandalorian Unit within [RANGE]4 may remove [DAMAGE]1 or one condition from itself. Then each allied Mandalorian Supporting character within [RANGE]4 may [JUMP]."
+  },
+  {
+   "name": "I'll Cover the Rear",
+   "kind": "R",
+   "force": 1,
+   "text": "When an enemy character makes an attack targeting an allied character, after the effect is resolved, this Unit may use this ability. If the targeted character is within [RANGE]2 and if this Unit's Active Stance is Heavy Firepower, one character in this Unit may [JUMP] and then may make a 5 dice [RANGED] attack targeting the attacking character."
+  },
+  {
+   "name": "Go. There Are Too Many. This Is The Way",
+   "kind": "R",
+   "force": 0,
+   "text": "When this Unit becomes Wounded by an enemy attack, after the effect is resolved, this Unit may use this ability. This Unit gains two Injured tokens. Then it removes one Wounded token, all [DAMAGE], and one condition from itself and may make a 5 dice attack targeting the character that Wounded it."
+  },
+  {
+   "name": "Descendent of the Great House Vizsla",
+   "kind": "I",
+   "force": 0,
+   "text": "While this Unit's Active Stance is Fearless, characters in this Unit have Steadfast. Additionally, while this Unit has one or more Injured tokens, its Order Card cannot be put in reserve."
+  }
+ ]
+}

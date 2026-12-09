@@ -1,0 +1,37 @@
+{
+ "name": "Darth Vader, Fallen Master",
+ "stamina": 9,
+ "durability": 2,
+ "tags": [
+  "Force User",
+  "Galactic Empire",
+  "Inquisitorius",
+  "Sith"
+ ],
+ "abilities": [
+  {
+   "name": "Anakin Skywalker Was Weak",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, if this Unit does not have [STRAIN], refresh [FORCE]1. After this effect is resolved, this Unit removes [DAMAGE]1 and one condition from itself and one character in this Unit may [DASH]."
+  },
+  {
+   "name": "Then You Will Die Braver Than Most",
+   "kind": "A",
+   "force": 2,
+   "text": "Choose a character in this Unit and an enemy character within [RANGE]3 of that character. Pull the chosen enemy character [RANGE]2 Toward the chosen allied character. Then the chosen enemy character gains [EXPOSE]."
+  },
+  {
+   "name": "The Power Within Will Soon Serve the Emperor",
+   "kind": "R",
+   "force": 1,
+   "text": "At the end of this Unit's activation, it may use this ability. This Unit gains [STRAIN]. Then choose a character in this Unit and an Active objective within [RANGE]3 of that character. The chosen character contests the chosen objective until the end of this Turn."
+  },
+  {
+   "name": "More Machine Now Than Man",
+   "kind": "I",
+   "force": 0,
+   "text": "Characters in this Unit have Protection, Steadfast, and Impact [1]."
+  }
+ ]
+}

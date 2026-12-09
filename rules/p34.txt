@@ -1,0 +1,69 @@
+Después de que el daño (Q) haya sido aplicado, Verónica utiliza los
+efectos personales que aparecían en las entradas de la tabla de pericia
+en defensa de Lord Maul. Verónica utiliza el efecto de curación (R) para
+retirar el estado Extenuado (5) de Lord Maul, y luego utiliza el efecto de
+saltar (T) para situar a Lord Maul más cerca del objetivo activo.
+Con el ataque resuelto, ambos jugadores comprueban si les interesa
+usar alguna capacidad reactiva (I) en respuesta, empezando por el
+atacante. Ninguno de ellos lo hace, y prosiguen con la partida.
+
+DAÑO A UNIDADES
+
+Existen muchas formas de dañar (Q) a personajes y a unidades; las capacidades, los ataques e incluso las misiones pueden infligir daño (Q).
+Cuando un personaje o una unidad sufre daño (Q), se añaden tantas
+fichas de daño a su carta de Perfil como la cantidad de daño (Q) sufrido.
+
+UNIDADES HERIDAS
+
+Cuando una unidad tiene asignadas tantas o más fichas de Daño
+como su Vigor (R), esa unidad resulta herida inmediatamente y
+recibe una ficha de Herida. Cuando una unidad es herida, el jugador
+adversario añade 1 ficha de Predominio al medidor de Confrontación
+en la siguiente casilla disponible en su lado del medidor en dirección al centro. Las unidades heridas no pueden disputar objetivos, no
+pueden sufrir daño (Q) ni se puede retirar daño (Q) de ellas. Si una
+unidad queda herida durante su activación, dicha activación finaliza
+inmediatamente.
+
+Al principio de la activación de Bo-Katan Kryze, ésta tiene
+ocho fichas de Daño (Q), los estados Inmovilizado (1) y
+Expuesto (4), y una ficha de Herida. El jugador le da la vuelta a la
+ficha de Herida para que muestre la cara de Lesión, retira todas
+las fichas de Daño (Q) y uno de los estados. Decide retirar el
+estado Inmovilizado (1), pero el estado Expuesto (4) seguirá
+todavía sobre Bo-Katan Kryze.
+
+Una unidad que tenga cualquier cantidad de fichas de Herida debe
+gastar 1 de Fuerza (V) por cada una de sus fichas de Herida como
+un coste adicional para usar una capacidad activa (J) o reactiva (I).
+
+UNIDADES LESIONADAS
+
+Al principio de la activación de una unidad herida, ésta le da la vuelta
+a sus fichas de Herida para que muestren la cara de Lesión, retira todo
+el daño (Q) y retira un estado.
+Una unidad que tenga cualquier cantidad de fichas de Lesión debe
+gastar 1 de Fuerza (V) por cada una de sus fichas de Lesión como
+un coste adicional para usar una capacidad activa (J) o reactiva (I).
+
+Recuerda que las unidades deben gastar 1 de
+Fuerza (V) por cada una de sus fichas de Herida y
+de Lesión como un coste adicional para usar una
+capacidad activa (J) o reactiva (I).
+
+UNIDADES DERROTADAS
+
+Después de la activación de una unidad, si ésta tiene asignadas tantas
+o más fichas de Lesión como su Resistencia (6), la unidad es derrotada. Todos los personajes de una unidad derrotada se retiran del
+campo de batalla.
+Si la carta de Orden de la unidad derrotada está fuera del mazo de
+Orden (por ejemplo, en la pila de descartes, en reserva o actualmente
+revelada), se retira de la partida. De lo contrario, cuando la carta de
+Orden de la unidad derrotada sea revelada del mazo de Orden, se
+retira de la partida y en vez de ella se revela la siguiente carta.
+Si un jugador revela una carta de Orden que
+corresponde a una unidad derrotada, retira esa carta
+de la partida y revela una nueva carta de Orden.
+
+34
+
+

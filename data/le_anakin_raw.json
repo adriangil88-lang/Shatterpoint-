@@ -1,0 +1,17 @@
+{"legend":"Anakin Skywalker",
+ "sides":{
+  "general":{"name":"Anakin Skywalker, General of the Republic","tags":["Encounter","Force User","Galactic Republic","Jedi"],"force":7,"durability":20,"stamina":3,
+   "abilities":[
+    {"n":"You Underestimate My Power","cost":2,"t":"active","text":"Choose one character in this Unit. The chosen character Dashes and then may Advance. Then that character may make a 5 dice melee attack."},
+    {"n":"This Is Where the Fun Begins","cost":1,"t":"active","text":"One character in this Unit may Jump. Then that character may gain Strained(!). If it does, choose an enemy character Engaged with it. The chosen character gains Strained."},
+    {"n":"Impatient and Unorthodox","t":"innate","text":"Starts face up. Each time a Unit is Wounded or Defeated this Unit gains an Anger token. At the start of the Galactic Legend Turn, if this Unit has 4 or more Anger tokens, flip its Unit Stat Card over."},
+    {"n":"Hero of the Republic","t":"passive","text":"Once per Turn, when another allied character is Wounded by an attack, after the effect is resolved, choose a character in this Unit. It may Advance toward the attacking character. Additionally allied Minion characters within G4 have Protection."}]},
+  "tempted":{"name":"Anakin Skywalker, Tempted by the Dark Side","force":7,"durability":20,"stamina":3,
+   "abilities":[
+    {"n":"Force Grasp","cost":2,"t":"active","text":"Choose a character in this Unit and an enemy character within G5 of it. Pull the chosen enemy G3 toward the chosen allied character. Roll 5 Attack Dice. The chosen Unit suffers 1 damage for each Crit and Strike(?) result. Finally if it did not suffer damage, this Unit gains an Anger token."},
+    {"n":"You Underestimate My Power","cost":2,"t":"active","text":"same as General side"},
+    {"n":"Force Jump","cost":1,"t":"active","text":"One character in this Unit may Jump."},
+    {"n":"I Promise I Won't Fail Again","t":"passive","text":"When an enemy character within G5 makes an attack, after the effect is resolved, this Unit gains 1 Anger (+1 if that attack Defeated an allied Unit). When a character in this Unit targets with an attack it may spend any number of Anger tokens; each adds 1 die to the attack roll."}]}},
+ "minion_501st_veteran":{"name":"501st Clone Veteran","durability":7,"stamina":"-","tags":["Clone Trooper","Galactic Republic","Encounter"],"back":{"role":"Minion Unit","sp":"N/A","force":0},
+   "abilities":[{"n":"Tactical Maneuvers","t":"tactic","text":"Each character in this Unit may Advance."},{"n":"Suppressing Fire","t":"tactic","text":"When a char targets an enemy contesting Active objectives, choose one the defender contests; after the attack, if no enemy contests it, spend 1 Force to remove an opponent's control token."},{"n":"Teams of Two","t":"innate","text":"While another allied Minion Unit is within G3, characters add 1 die to attack rolls."}]},
+ "status":"STAT CARDS transcritas; FALTAN stance cards (arbol de combate) y cartas de Orden (7+1) por vision"}

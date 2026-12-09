@@ -1,0 +1,36 @@
+{
+ "name": "Cad Bane, Notorious Hunter",
+ "stamina": 9,
+ "durability": 3,
+ "tags": [
+  "Bounty Hunter",
+  "Mercenary",
+  "Scoundrel"
+ ],
+ "abilities": [
+  {
+   "name": "How About You Step Aside?",
+   "kind": "A",
+   "force": true,
+   "text": "Choose an enemy character within [RANGE]3 and an Active objective it is contesting. The chosen character may [DISPLACE] Away from that objective. Then, after any moves are resolved, if the chosen character is no longer contesting the chosen objective, it gains [STATUS?]. If the chosen character is still contesting the chosen objective, it gains [EXPOSE] and [STATUS?]."
+  },
+  {
+   "name": "Rocket Boots",
+   "kind": "A",
+   "force": true,
+   "text": "Each character in this Unit may [JUMP]."
+  },
+  {
+   "name": "No One Gets Between Me and My Job",
+   "kind": "R",
+   "force": true,
+   "text": "After another allied Unit makes a combat action, if this Unit is not Engaged, it may use this ability. Choose one of the targeted characters within [RANGE]4. One character in this Unit deals [DAMAGE][DAMAGE] to the chosen character. If none of the targeted characters are within [RANGE]4, each character in this Unit may [JUMP] Toward one of the targeted characters."
+  },
+  {
+   "name": "I'll Take On Any Job....For the Right Price",
+   "kind": "U",
+   "force": false,
+   "text": "When an allied character Wounds an enemy Unit, after the effect is resolved, refresh [FORCE] and one character in this Unit may [HEAL?]. Then, if the allied character is a Bounty Hunter, refresh [FORCE]."
+  }
+ ]
+}

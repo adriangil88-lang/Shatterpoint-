@@ -1,0 +1,36 @@
+{
+ "name": "Ewok Hunters",
+ "stamina": 8,
+ "durability": 2,
+ "tags": [
+  "Endor",
+  "Ewok",
+  "Warrior"
+ ],
+ "abilities": [
+  {
+   "name": "Stealthy Approach",
+   "kind": "A",
+   "force": 1,
+   "text": "Each character in this Unit may [DASH]. Then this Unit may gain [FOCUS] or immediately make a focus action."
+  },
+  {
+   "name": "Coordinated Fire: [PIN]",
+   "kind": "R",
+   "force": 0,
+   "text": "When a character in another allied Ewok Unit makes an attack as part of a combat action, before dice are rolled, this Unit may use this ability. If the targeted character is within [RANGE]5 of a character in this Unit, the target Unit gains [PIN]."
+  },
+  {
+   "name": "Camouflage",
+   "kind": "I",
+   "force": 0,
+   "text": "At the end of Setup, this Unit may gain [FOCUS]."
+  },
+  {
+   "name": "Strength In Numbers",
+   "kind": "I",
+   "force": 0,
+   "text": "When a character in this Unit makes an attack as part of a combat action, for each other allied Ewok character Engaged with the target that is not Wounded, add 1 die to the attack roll."
+  }
+ ]
+}

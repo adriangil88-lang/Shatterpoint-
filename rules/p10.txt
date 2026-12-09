@@ -1,0 +1,85 @@
+Cartas de Orden de unidad y
+cartas de Punto de fractura
+
+En la terrible confusión de una batalla, coordinar las acciones de soldados y personajes que están luchando desesperadamente por completar sus objetivos antes de que se les agote el tiempo puede ser una
+tarea casi imposible. Es en estos momentos cruciales cuando los grandes comandantes saben adaptarse rápidamente al caos del combate y
+sacar el máximo provecho de los azares del destino.
+Las cartas de Orden determinan qué unidades podrá activar un jugador durante su turno. Cada una de las unidades en el equipo de asalto
+de un jugador viene con su correspondiente carta de Orden de unidad.
+Las cartas de Punto de fractura son cartas de Orden especiales que ejercen la función de «comodines», permitiendo al jugador activar la unidad
+que desee.
+Cada unidad en el equipo de asalto de un jugador posee una carta
+de Orden de unidad asociada. Cada jugador tiene un mazo de Orden
+compuesto por esas cartas de Orden de unidad y una carta de Punto
+de fractura. Los jugadores crean sus respectivos mazos de Orden iniciales barajando todas sus cartas de Orden de unidad junto con su
+carta de Punto de fractura y dejando el mazo recién creado boca abajo
+cerca del campo de batalla. Los jugadores no pueden mirar las cartas
+de los mazos de Orden a menos que alguna regla se lo permita.
+
+Un icono de Táctica (k) en una carta de Orden
+de unidad sirve como recordatorio de que esa
+unidad tiene una capacidad táctica (k) que se
+resolverá al principio de su activación.
+
+Capacidades
+
+Ya sea debido a su entrenamiento, talento innato o dominio de la
+Fuerza, todas las unidades de Shatterpoint son capaces de llevar a
+cabo proezas increíbles que, si se utilizan en el momento apropiado,
+pueden ayudar a cambiar el curso de la batalla.
+Las capacidades de las unidades se indican en sus cartas de Perfil de
+unidad. Los distintos tipos de capacidades se describen a continuación; cada una de ellas posee un icono asociado para distinguir de
+qué tipo de capacidad se trata.
+Activa ─ Las capacidades activas (J) pueden usarse en
+
+J cualquier momento durante la activación de una unidad. Si
+
+su texto empieza con «Acción:», la unidad debe gastar una acción
+para usar la capacidad. Las capacidades activas (J) siempre tienen
+un coste en Fuerza (V).
+Reactiva ─ Las capacidades reactivas (I) sólo pueden
+
+I usarse en respuesta a un evento iniciador concreto. En el
+
+texto de reglas de las capacidades reactivas (I) se indica cuándo
+pueden utilizarse y siempre tienen un coste en Fuerza (V). Cada
+jugador sólo puede utilizar una sola capacidad reactiva (I) en
+respuesta a un mismo evento iniciador.
+Innata ─ Las capacidades innatas (L) siempre están en
+
+© LFL © AMG
+
+Cartas de Orden de unidad
+
+ors
+
+las capacidades innatas (L) normales, algunas unidades tienen
+capacidades innatas (L) especiales conocidas como capacidades
+innatas (L) tácticas (k) y de identidad (M).
+Chris
+Bj
+
+Chris Bjors
+
+L efecto y nunca tienen un coste en Fuerza (V). Además de
+
+Táctica ─ Las capacidades tácticas (k) son capacidades
+
+K innatas (L) que permiten a las unidades colaborar entre sí.
+
+Los efectos de las capacidades tácticas (k) se resuelven al principio
+de la activación de una unidad.
+Identidad ─ Las capacidades de identidad (M) son capaci-
+
+M dades innatas (L) especiales exclusivas de las unidades
+
+principales. Cada capacidad de identidad (M) explica qué la inicia y
+cómo se utiliza. Debe tenerse en cuenta que aunque las identidades suelen resolverse en respuesta a un evento iniciador, son
+capacidades innatas (L) y no impiden al jugador el uso de una sola
+capacidad reactiva (I) en respuesta a ese mismo evento.
+
+10
+
+Carta de Punto de fractura
+
+

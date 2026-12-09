@@ -1,0 +1,92 @@
+// Partidas de AUTOAPRENDIZAJE de la IA usadas como AUDITORÍA de las reglas (frase a frase).
+// Uso: node tools/audit_selfplay.mjs <modo: std|ko|le|all> <partidas de entrenamiento> <partidas de auditoría> [semilla]
+// Cada paso de cada partida pasa por tools/audit_lib.mjs (invariantes del libro de reglas); la política aprende (REINFORCE) mientras juega.
+import fs from 'fs';
+import * as FKO from '/home/claude/work/ui/engine/ai/features_ko.js';
+import {makeAuditor,INV} from './audit_lib.mjs';
+import {decStat,DEC} from './dec_lib.mjs';
+import {install as oraInstall,ORC,MOV,CTL,installCtl,LOSO,installAtk} from './oracle.mjs';
+import * as GEO from '/home/claude/work/ui/engine/geometry.js';
+globalThis.__ENG_LOS=(a,b,t)=>GEO.hasLOS(a,b,t);
+oraInstall();installCtl();installAtk();
+import * as F0 from '/home/claude/work/ui/engine/ai/features.js';
+import {Policy} from '/home/claude/work/ui/engine/ai/policy.js';
+import {newGame,startGame,legalActions,apply} from '/home/claude/work/ui/engine/game.js';
+import {playGame} from '/home/claude/work/ui/engine/ai/selfplay.js';
+import {randomTeam} from '/home/claude/work/ui/engine/squad.js';
+import * as OP from '/home/claude/work/ui/engine/ops.js';
+const OLDF=process.env.OLDPOL?await import('/home/claude/work/tools/_f_old.mjs'):null;
+const MODE=process.argv[2]||'all',NTRAIN=+process.argv[3]||40,NAUD=+process.argv[4]||30,SEED0=+process.argv[5]||1;
+const D=JSON.parse(fs.readFileSync('/home/claude/work/ui/data/game_data.json'));
+const TERR=JSON.parse(fs.readFileSync('/home/claude/work/data/terrain_default.json'));
+const names=Object.keys(D).filter(n=>D[n].stances.length&&D[n].stanceData[D[n].stances[0]]&&(D[n].stanceData[D[n].stances[0]].melee||D[n].stanceData[D[n].stances[0]].ranged));
+let s0=SEED0*7919;const rng=()=>{s0=(s0*1664525+1013904223)>>>0;return s0/4294967296;};
+const mk=(n)=>{const d=D[n];const ss={};for(const k of d.stances)if(d.stanceData[k]&&(d.stanceData[k].melee||d.stanceData[k].ranged))ss[k]=d.stanceData[k];const k0=Object.keys(ss)[0];return{id:n,name:n,stamina:+d.stamina,durability:+d.durability,chars:d.chars||1,stance:ss[k0],stances:ss,stanceKey:k0,tags:[...(d.tags||[])],role:d.role,abilityImpl:d.abilityImpl};};
+const pick=(L,k)=>{const a=[...L],o=[];while(o.length<k&&a.length)o.push(a.splice(Math.floor(rng()*a.length),1)[0]);return o;};
+// ---- Estándar (escaramuza): equipos aleatorios con la selección de escuadras de la IA
+const stancesOf=d=>{const o={};for(const nm of d.stances){const k=nm.split('|').pop();if(d.stanceData[nm]&&(d.stanceData[nm].melee||d.stanceData[nm].ranged))o[k]=d.stanceData[nm];}return o;};
+const UU=n=>{const d=D[n];const ss=stancesOf(d);const k0=Object.keys(ss)[0];return{id:n,name:n,stamina:+d.stamina,durability:+d.durability,chars:d.chars||1,stance:ss[k0],stances:ss,stanceKey:k0,tags:d.tags||[],role:d.role,abilityImpl:d.abilityImpl||[]};};
+const allNames=Object.keys(D).filter(n=>D[n].role&&D[n].stances.length&&D[n].stanceData[D[n].stances[0]]);
+const INFO={};for(const n of allNames){const d=D[n];INFO[n]={role:d.role,points:d.squad.points,kind:d.squad.kind,eras:d.squad.eras,unique:d.unique};}
+let TEAMS=null;
+const OBJ=()=>[{id:'c',x:450,y:450,z:0,active:true,control:null},{id:'l',x:250,y:450,z:0,active:false,control:null},{id:'r',x:650,y:450,z:0,active:false,control:null}];
+const mkStd=seed=>{const pl=TEAMS.map(t=>({units:t.flatMap((q,k)=>q.names.map(n=>({...UU(n),squad:k}))),force:3}));const ids=['ntmto','ss','fc','sp','stp'];return newGame({seed,players:pl,objectives:OBJ(),objectiveSets:[['c']],terrain:TERR,mission:ids[seed%5],missionSets:[ids[seed%5],ids[(seed*7+3)%5]]});};
+const REPORT={fecha:new Date().toISOString(),modo:MODE,ntrain:NTRAIN,naud:NAUD,secciones:[]};
+const stepHook=A=>(g,la,a,when)=>{if(when==='before'){A.before(g,la,a);if(g.pending)decStat(g,la,F0,g.pending.player,{request:g.pending.sub&&g.pending.sub.request});}else if(when==='after')A.after(g,a,null);else if(when==='end')A.end(g);};
+function runStd(){
+  const pol=process.env.OLDPOL?Policy.fromJSON(JSON.parse(fs.readFileSync('/home/claude/work/data/bk64/policy.json')),OLDF):(fs.existsSync('/home/claude/work/ui/data/policy.json')?Policy.fromJSON(JSON.parse(fs.readFileSync('/home/claude/work/ui/data/policy.json'))):new Policy());
+  const base=pol.games;const A=makeAuditor('std');const evalVsRandom=(P,n,seed0)=>{let w=0,l=0;for(let i=0;i<n;i++){const T0=randomTeam(INFO,rng),T1=randomTeam(INFO,rng);TEAMS=i%2?[T1,T0]:[T0,T1];const pols=i%2?[null,P]:[P,null];const r=playGame({mk:mkStd,policies:pols,seed:seed0+i,rng,learn:false});const me=i%2?1:0;if(r.winner===me)w++;else if(r.winner!=null)l++;}return `${w}/${l} de ${n}`;};
+  const before=evalVsRandom(pol,NAUD,880000);
+  const t0=Date.now();let errs=0;
+  for(let i=0;i<NTRAIN;i++){const T0=pol.squads.choose(INFO,rng,[]),nm0=T0.flatMap(q=>q.names),T1=pol.squads.choose(INFO,rng,nm0);TEAMS=[T0,T1];A.start(SEED0*1000+i);
+    try{playGame({mk:mkStd,policies:[pol,pol],seed:SEED0*1000+i,rng,learn:true,onStep:stepHook(A)});}catch(e){errs++;A.after({players:[],chars:{},log:[]},{type:'EXC'},e);}}
+  const after=evalVsRandom(pol,NAUD,880000);
+  fs.writeFileSync('/home/claude/work/ui/data/policy_audit.json',JSON.stringify(pol.toJSON()));
+  // partidas de auditoría con la política ya aprendida (ambos lados)
+  for(let i=0;i<NAUD;i++){const T0=pol.squads.choose(INFO,rng,[]),nm0=T0.flatMap(q=>q.names),T1=pol.squads.choose(INFO,rng,nm0);TEAMS=[T0,T1];A.start(990000+i);
+    try{playGame({mk:mkStd,policies:[pol,pol],seed:990000+i,rng,learn:false,onStep:stepHook(A)});}catch(e){A.after({players:[],chars:{},log:[]},{type:'EXC'},e);}}
+  const r=A.report();r.aprendizaje={partidasPrevias:base,partidasTrasEntrenar:pol.games,vsAzarAntes:before,vsAzarDespues:after,segundos:Math.round((Date.now()-t0)/1000),excepciones:errs};REPORT.secciones.push(r);}
+// ---- Key Operations: las tres operaciones con Ventajas de campaña (DOC18+DOC23)
+const AGG=['Covert Operations','Reckless','Reset the Clock','Escape Lines','Vendetta','Stalwart','Deft','Strong with the Force','Bulwark','Skulk','Silver Tongued','Sleeper Agent','Hidden Cache','Scrappy','Nothing to Lose','Ruthless','Remorseless','Provide Intel'];
+const SENT=['Special Surprise','Imposing','Stalwart','Vendetta','Driven','Fortified Position','Strong with the Force','Fight to the Last','Run Out the Clock','Operator','Convincing Cover','Unexpected Attack','Superior Equipment','Imperial Authority','Friends in High Places','Down But Not Out','Lie in Wait'];
+function runKO(){
+  const PK=JSON.parse(fs.readFileSync('/home/claude/work/ui/data/policy_ko.json'));const polA=Policy.fromJSON(PK.aggressor,FKO),polS=Policy.fromJSON(PK.sentinel,FKO);const A=makeAuditor('ko');let errs=0,bloq=0;const fin={};
+  for(const opn of ['trigger','extract','jailbreak'])for(let i=0;i<NAUD;i++){const seed=SEED0*100+i,ag=seed%2;
+    const mkT=k=>[0,1,2].map(j=>mk(names[(seed*(3+k*8)+j*7+k)%names.length]));const Ta=mkT(0),Tb=mkT(1);const teams=ag===0?[Ta,Tb]:[Tb,Ta];
+    const adv=[null,null];adv[ag]={unit:teams[ag][0].id,names:pick(AGG,1+Math.floor(rng()*3))};adv[1-ag]={unit:teams[1-ag][1].id,names:pick(SENT,1+Math.floor(rng()*3))};
+    let g;try{g=startGame(newGame({mode:'keyops',op:opn,aggressor:ag,seed,players:[{units:teams[0],force:3},{units:teams[1],force:3}],objectives:OP.opObjectives(opn),objectiveSets:[],terrain:[],adv}));}catch(e){errs++;A.start(seed);A.after({players:[],chars:{},log:[]},{type:'NEWGAME '+opn},e);continue;}
+    A.start(seed);let n=0;
+    try{while(g.winner==null&&n++<9000){const la=legalActions(g);A.before(g,la,null);if(!la.length)break;if(g.pending)decStat(g,la,FKO,g.pending.player,{request:g.pending.sub&&g.pending.sub.request});const pd=g.pending,P=pd.player,rq=pd.sub&&pd.sub.request;const pol=P===g.aggressor?polA:polS;const ch=pol.choose(g,la,P,{request:rq,char:rq&&rq.char},rng,false);const a=la[ch.idx];apply(g,a);A.after(g,a,null);}A.end(g);}
+    catch(e){errs++;A.after(g,{type:'EXC '+opn},e);}
+    fin[opn]=fin[opn]||{ganaAgg:0,ganaSen:0,sinFin:0};if(g.winner==null)fin[opn].sinFin++;else if(g.winner===ag)fin[opn].ganaAgg++;else fin[opn].ganaSen++;}
+  const r=A.report();r.operaciones=fin;r.excepciones=errs;REPORT.secciones.push(r);}
+
+// ---- Legendary Encounters (cadres vs Legend, misiones entrance/guests)
+import {newLEGame,startLE} from '/home/claude/work/ui/engine/le.js';
+import {mk as mkRT} from './rt.mjs';
+{const OB=await import('/home/claude/work/ui/engine/objectives.js');globalThis.__ENG_CONT=(g,o)=>OB.contesting(g,o);}
+{const AC=await import('/home/claude/work/ui/engine/actions.js');globalThis.__ENG_ISENG=(g,c)=>AC.isEngaged(g,c);}
+const LU=JSON.parse(fs.readFileSync('/home/claude/work/data/le_units.json'));
+const lu=(n,id,pos)=>{const d=LU[n];const st=d.stanceData.A;return{id,name:n,stamina:d.stamina,durability:d.durability,chars:pos.length,tags:d.tags,role:d.minion?'Minion':'Primary',abilityImpl:[],stances:{A:st},stance:st,positions:pos,minion:!!d.minion};};
+const LORD=JSON.parse(fs.readFileSync('/home/claude/work/data/le_anakin_orders_raw.json')).cards.map(c=>({name:c.n,refresh:c.refresh,copies:typeof c.copies==='number'?c.copies:(c.n==='Into the Fray'?3:1)}));
+const LNAMES=['General Obi-Wan Kenobi','Nossor Ri','Stormtroopers','B1 Battle Droids','Jedi Master Kit Fisto','Rebel Commandos','Shoretroopers','Wicket, Intrepid Warrior'];
+function mkLE(i){const mission=i%2?'guests':'entrance';const orders=LORD;
+  const mkC=(off)=>({force:4,units:LNAMES.slice(off,off+4).map((n,k)=>mkRT(n,[{x:60+k*150+off*20,y:40+off*10}]))});
+  const g=newLEGame({seed:i+1,mission,cadres:[mkC(0),mkC(4)],legend:{legendId:'anakin',force:7,units:[lu('Anakin Skywalker, General of the Republic','anakin',[{x:450,y:850}]),lu('501st Clone Veteran','v501',[{x:400,y:850},{x:500,y:850}])],orders}});startLE(g);return g;}
+function runLE(){
+  let PJ;try{PJ=JSON.parse(fs.readFileSync('/home/claude/work/ui/data/policy_le.json'));}catch(e){PJ=null;}
+  const PC=PJ?Policy.fromJSON(PJ.cadre):new Policy(),PL=PJ?Policy.fromJSON(PJ.legend):new Policy();const A=makeAuditor('le');let errs=0;const fin={cadres:0,legend:0,sinFin:0};
+  for(let i=0;i<NAUD;i++){const g=mkLE(SEED0*1000+i);A.start(SEED0*1000+i);let n=0;
+    try{while(g.winner==null&&n++<4000){const la=legalActions(g);A.before(g,la,null);if(!la.length)break;if(g.pending)decStat(g,la,FKO,g.pending.player,{request:g.pending.sub&&g.pending.sub.request});const P=g.pending.player;const pol=P===0?PC:PL;const ch=pol.choose(g,la,P,{},rng,false);const a=la[ch.idx];apply(g,a);A.after(g,a,null);}A.end(g);}
+    catch(e){errs++;A.after(g,{type:'EXC le'},e);}
+    if(g.winner==null)fin.sinFin++;else if(g.winner===0)fin.cadres++;else fin.legend++;}
+  const r=A.report();r.resultados=fin;r.excepciones=errs;REPORT.secciones.push(r);}
+if(MODE==='std'||MODE==='all')runStd();
+if(MODE==='ko'||MODE==='all')runKO();
+if(MODE==='le'||MODE==='all')runLE();
+REPORT.oraculo=ORC;REPORT.oraculoLos=LOSO;console.log('ORÁCULO LOS/Trabado:',LOSO.n,'pares LOS; trabado/libre',JSON.stringify(LOSO.eng),'; ok',JSON.stringify(LOSO.ok),'violaciones',JSON.stringify(LOSO.V),JSON.stringify(LOSO.ex));REPORT.oraculoCtl=CTL;console.log('ORÁCULO control objetivos:',CTL.n,'comprobados; cobertura',JSON.stringify(CTL.cov),'; ok',JSON.stringify(CTL.ok),'violaciones',JSON.stringify(CTL.V),JSON.stringify(CTL.ex));REPORT.oraculoMov=MOV;console.log('ORÁCULO movimiento:',MOV.n,'movimientos; ok',JSON.stringify(MOV.ok),'violaciones',JSON.stringify(MOV.V),JSON.stringify(MOV.ex));globalThis.__REPORT=REPORT;console.log('ORÁCULO independiente:',ORC.ataques,'ataques; ok',JSON.stringify(ORC.ok),'violaciones',JSON.stringify(ORC.V),JSON.stringify(ORC.ex));
+const out=`/home/claude/work/data/audit_selfplay_${MODE}.json`;fs.writeFileSync(out,JSON.stringify(REPORT,null,1));
+for(const s of REPORT.secciones){console.log(`== ${s.label}: ${s.games} partidas, ${s.steps} pasos, ${s.attacks} ataques ==`);if(s.aprendizaje)console.log('aprendizaje',JSON.stringify(s.aprendizaje));if(s.operaciones)console.log('operaciones',JSON.stringify(s.operaciones));
+  console.log('invariantes comprobadas:',JSON.stringify(s.seen));console.log('violaciones:',Object.keys(s.violaciones).length?JSON.stringify(s.violaciones,null,1):'ninguna');}
+{const rows=Object.entries(DEC.byKey).sort((a,b)=>b[1].indist-a[1].indist);fs.writeFileSync(`/home/claude/work/data/audit_decisions_${MODE}.json`,JSON.stringify(DEC,null,1));
+ console.log('DECISIONES indistinguibles por la política (pendiente: decisiones con >=2 opciones idénticas en características):');for(const [k,v] of rows)console.log(' ',k,'decisiones',v.dec,'con opciones indistinguibles',v.indist,JSON.stringify(v.tipos));}

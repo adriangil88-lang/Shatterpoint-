@@ -1,0 +1,32 @@
+{
+ "name": "B1 Battle Droids",
+ "stamina": 9,
+ "durability": 2,
+ "tags": [
+  "B1",
+  "Battle Droid",
+  "Droid",
+  "Separatist Alliance",
+  "Trooper"
+ ],
+ "abilities": [
+  {
+   "name": "Combat A.I. Protocols",
+   "kind": "I",
+   "force": false,
+   "text": "After an allied Battle Droid Unit makes a combat action, choose one of the targeted characters that is within [RANGE]4 of all character in this Unit, if able. The chosen character gains [STATUS2?] or [EXPOSE]."
+  },
+  {
+   "name": "Well, I Guess I'm in Charge, Now",
+   "kind": "I",
+   "force": false,
+   "text": "When this Unit's Order Card would be placed in reserve, its controlling player may place it on the bottom of their Order Deck instead."
+  },
+  {
+   "name": "I Hate This Job",
+   "kind": "I",
+   "force": false,
+   "text": "While a character in this Unit is contesting one or more Active objectives, it has Protection."
+  }
+ ]
+}

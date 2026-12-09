@@ -1,0 +1,222 @@
+Composición de las cartas de Postura
+5
+q
+
+6
+3
+
+q
+q
+
+o
+
+9
+q
+
+qq
+q
+
+SABLES DE LUZ
+
+1 – 2 a, a
+3 – 4 b, b
+5+
+
+b, b, b
+
+2
+
+JAR'KAI
+
+q
+q
+
+–
+1
+q
+
+p
+q
+
+f
+
+ACROBACIAS
+
+1 – 2 e, bya
+3 – 4 e, e, bya, t
+5+
+
+–
+
+7
+
+5
+
+5
+
+5
+4
+
+e, e, bya, t, r
+AHSOKA TANO, ANTIGUA JEDI
+
+© LFL © AMG
+
+1
+q
+
+1
+1
+
+Nombre de la unidad ─ El nombre de la unidad.
+
+2
+
+Nombre de la postura ─ El nombre de la postura.
+
+3
+
+Tablas de pericia ─ Cada carta de Postura contiene varias
+tablas de pericia, cada una de las cuales está asociada a uno
+de los ataques cuerpo a cuerpo (O), ataques a distancia (N) o
+defensas (F) de la unidad. Estas tablas se consultan al efectuar
+un ataque con el arma indicada o al defenderse contra un ataque para determinar las consecuencias de los resultados de pericia en ataque (C) y pericia en defensa (F) en las tiradas de ataque o defensa de la unidad.
+
+q
+q
+
+q
+
+p
+q
+
+q y defensa
+Tablas de pericia en ataque
+
+Todas las armas, defensas y pertrechos de una unidad se indican en su
+carta de Postura, y pueden ser algo tan impresionante como un sable
+de luz, un bláster o una armadura de beskar, o tan mundano como un
+golpe violento o un estilo de artes marciales.
+
+5
+
+t
+q
+
+p
+q
+
+qq BLÁSTER
+s
+4
+PISTOLAS
+q q
+q
+t qq
+pq
+n
+WESTAR-35
+rr
+qq
+qq
+Tabla de pericia
+1 a
+(ataque a distancia) 2 –p
+3 b, a
+q
+s 4+j
+r
+b, b, q
+q
+q
+4 Puntuaciones cuerpo a cuerpo (O) ─ Las puntuaciones de
+Tabla
+de
+pericia
+Ataque cuerpo a cuerpo y Defensa cuerpo a cuerpo de la unirr
+GOLPE
+FUSILp
+BLÁSTER pq
+E-5
+n
+qq
+qq or
+dad. El número superior que está dentro del triángulo gris es
+(ataque cuerpo
+
+6
+
+g5
+
+ES
+
+o7
+
+1
+2–3
+4+
+
+f
+
+a
+b
+b
+
+4
+
+–
+
+–
+
+1+ a
+1
+el número de dados de ataque que la unidad tira al efectuar un1 – 2 a a cuerpo)
+ataque cuerpo a cuerpo (O). El número inferior que está dentro 3 a, a
+2–3 e
+del cuadrado azul es el número de dados de defensa que la uni- 4+
+SABLES
+DE
+LUZ
+ENTRENAMIENTO
+a, a, a
+4+ e
+GEMELOS
+DE DUELISTA
+dad tira al defenderse contra un ataque cuerpo a cuerpo (O).
+Tabla
+1 –3 b
+1 De
+, b de pericia
+ROIDES DE COMBATE B1
+Puntuaciones a distancia (N) ─ Las puntuaciones de Ataque
+(defensa)
+,a
+2 – 3 e, e
+a distancia y Defensa a distancia de la unidad. El número superior 4 b, b
+que está dentro del triángulo gris es el número de dados de ata- 5+ b, b, b
+4+ e, e, t
+que que la unidad tira al efectuar un ataque a distancia (N). El
+SAJJ VENTRESS, ASESINA SITH
+número inferior que está dentro del cuadrado azul es el número Cada carta de Postura incluye las tablasAde
+pericia para los ataques disde dados de defensa que la unidad tira al defenderse contra un ponibles de la unidad. Cada tabla de pericia asociada a un ataque indica
+ataque a distancia (N).
+su correspondiente arma y tipo de ataque: cuerpo a cuerpo (O) o a disÁrbol de combate ─ El árbol de combate se utiliza para deter- tancia (N). Los ataques a distancia (N) tienen también un alcance (G),
+minar las consecuencias de los ataques efectuados por persona- que es la distancia máxima a la que el blanco se puede encontrar del
+personaje atacante. Un personaje sólo puede usar ataques cuerpo
+jes de la unidad.
+a cuerpo (O) para atacar a personajes con los que esté trabado (ver
+página 29 para más información sobre trabarse con enemigos).
+
+o
+
+5
+
+I
+
+f
+
+5
+
+13
+
+

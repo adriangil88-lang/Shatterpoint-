@@ -1,0 +1,36 @@
+{
+ "name": "Snowtrooper Lieutenant",
+ "stamina": 9,
+ "durability": 2,
+ "tags": [
+  "Galactic Empire",
+  "Stormtrooper",
+  "Trooper"
+ ],
+ "abilities": [
+  {
+   "name": "Press On",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, you may choose an allied Galactic Empire Supporting Unit. The chosen Unit may remove one condition from itself. Then one character in the chosen Unit may [DASH]."
+  },
+  {
+   "name": "Dogged Assault",
+   "kind": "R",
+   "force": 0,
+   "text": "When another allied Stormtrooper Unit within [RANGE]4 makes a combat action, this Unit may use this ability. After all attacks have been resolved, the attacking Unit may immediately make a Take Cover action."
+  },
+  {
+   "name": "Commanding Presence",
+   "kind": "I",
+   "force": 0,
+   "text": "When an allied Galactic Empire Trooper character within [RANGE]3 would gain a condition, it may instead suffer [DAMAGE]1."
+  },
+  {
+   "name": "Only Imperial Stormtroopers Are So Precise",
+   "kind": "I",
+   "force": 0,
+   "text": "Characters in this Unit have Sharpshooter [1]."
+  }
+ ]
+}

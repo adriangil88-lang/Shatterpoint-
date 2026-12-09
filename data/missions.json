@@ -1,0 +1,184 @@
+{
+ "key_ops": {
+  "trigger_a_chain_reaction": {
+   "cards": {
+    "operation": "m117100",
+    "stage1_back": "m117300",
+    "stage2": [
+     "m117400",
+     "m117500"
+    ],
+    "core_shield": "m117600",
+    "chain_reaction_tracker": "m117700"
+   },
+   "operation_special_rules": {
+    "Strength of Purpose": "When a player chooses a Unit to activate with their Shatterpoint Card, before that Unit activates, choose one: remove one Momentum from either side of the Struggle Tracker; or choose an allied Unit, which receives a Morale Boost.",
+    "Target the Leaders": "When a Supporting Unit becomes Wounded, the opposing player does not add a Momentum token to or remove a Momentum token from the Struggle Tracker.",
+    "Morale Boost": "Choose and resolve one: (a) if the Unit has Wounded/Injured tokens, remove up to one Wounded or Injured token, 5 Damage and one condition; (b) if it has none, remove all Damage and conditions; then one character in the Unit may Reposition."
+   },
+   "objective_layout": "Imagen m117100: 8 puntos de objetivo; pasillos con números 3,4,5,4,5,2,4,5 (valores de camino/distancia; layout exacto pendiente de medir sobre la imagen)",
+   "stage1": {
+    "name": "Expose the Core",
+    "setup": "Place the Core Shield Card next to the Struggle Tracker.",
+    "special_rules": [
+     "Shield Generators (objetivos sin ficha prioritaria), Console (con ficha prioritaria), Destroy the Core Shield: ver §27 rules_spec.",
+     "Sound the Alarm: al final de cada turno del Sentinel, tras determinar control, el Defender tira 1 dado de ataque por Console que controle +1 si controla algún Shield Generator. Crítico: el Sentinel puede elegir una unidad aliada y quitarle una condición. Impacto: un personaje aliado puede Correr hacia un Shield Generator. Pericia: quita una ficha de Daño del último espacio cubierto del Damage Tracker del Core Shield. Fallo: el Sentinel quita un Momentum de su lado."
+    ],
+    "end_of_stage": [
+     "Al final de cualquier turno, si el Aggressor ha destruido el Core Shield: cada jugador elige una unidad aliada que recibe Morale Boost, luego quitar un Momentum de cada lado del Struggle Tracker. Tras determinar si la unidad recién activada es derrotada, pasar a Stage II.",
+     "Al final del turno del Aggressor, si todos los espacios elegibles del Struggle Tracker están llenos de Momentum, la partida termina y el Sentinel gana por Countdown."
+    ]
+   },
+   "stage2": {
+    "name": "Trigger the Reaction",
+    "setup": "Remove the Core Shield Card and replace it with the Chain Reaction Tracker.",
+    "overview": "The Aggressors have breached the shields and must find a way to trigger a chain reaction and destroy the facility. On the back foot, the Sentinels must protect the reactor core at all costs.",
+    "special_rules": {
+     "Data Ports": "Active objectives are Dataports.",
+     "Power Surge": "At the start of each player's Turn, roll a Defense Die. Mark the corresponding Dataports with a Priority Objective token and remove any Control tokens from them. Dataports marked with a Priority Objective token are suffering a Power Surge and cannot be controlled.",
+     "Slicing Spikes": "At the end of each of the Aggressor's Turns, if one or more allied characters are contesting one or more Dataports you control, roll 2 Attack Dice plus 1 additional die if you control as many or more objectives than the Sentinel. For each result that matches an empty space on the Chain Reaction Tracker, place a Damage token in that space. Then, if there were one or more Miss results in the roll, each Unit that has one or more characters contesting a Dataport that is suffering a Power Surge gains Strained.",
+     "Damage Control": "At the end of each of the Sentinel's Turns, if one or more allied characters are contesting one or more Dataports you control, roll 1 Attack Die plus 1 additional die if you control as many or more objectives than the Aggressor. If one or more results in this roll match a filled space on the Chain Reaction tracker, choose one of those spaces and remove its Damage token. Then, if there were one or more Miss results in the roll, each Unit that has one or more characters contesting a Dataport that is suffering a Power Surge gains Strained."
+    },
+    "tracker": "m117400/m117500: 5 casillas (2 de pericia/mira, 2 de impacto/diamante, 2 de crítico? ver imagen m117500: 2 cruz-mira, 2 diamante, 2 crítico-estrella, 1 central gris)",
+    "end_of_stage": [
+     "Al final de cualquier turno, si el Aggressor ha llenado todos los espacios del Chain Reaction Tracker con fichas de Daño, la Key Operation tiene éxito.",
+     "Al final del turno del Aggressor, si todos los espacios elegibles del Struggle Tracker están llenos de Momentum, el Sentinel gana por Countdown."
+    ]
+   }
+  },
+  "extract_the_agent": {
+   "cards": {
+    "stage1": [
+     "m118000",
+     "m118100"
+    ],
+    "stage2": [
+     "m118200",
+     "m118300"
+    ],
+    "extra": [
+     "m118400",
+     "m118500"
+    ]
+   },
+   "stage1": {
+    "name": "Releasing the Clamps",
+    "setup": "Place the Lockdown Tracker next to the Struggle Tracker. Then mark objectives with Priority Objective tokens, as indicated by the mission map. After all squads have been deployed, the Sentinel puts the Agent token on the battlefield touching any part of the Objective token indicated on the mission map.",
+    "overview": "The Aggressor must free the Escape Ship from the Docking Clamps so the Agent can escape, while the Sentinel works against them to put the base on Lockdown.",
+    "special_rules": {
+     "Docking Clamps": "Objectives not marked with Priority Objective tokens are Docking Clamps.",
+     "Security Consoles": "Objectives marked with Priority Objective tokens are Security Consoles.",
+     "Disabling the Docking Clamps": "At the end of each of the Aggressor's Turns, the Aggressor may attempt to disable a Docking Clamp. If they do, they choose one: (a) If the Agent is within range 2 of an Active Docking Clamp the Aggressor controls, set that Docking Clamp to its Inactive side. If a Docking Clamp was set to its Inactive side in this way, roll 3 Defense Dice. If the roll contains one or more Block results, remove a Damage token from the Lockdown Tracker. (b) Choose one Docking Clamp the Aggressor controls that has one or more allied characters contesting it. Roll 3 Attack Dice. If the roll contains one or more Critical or Impact?? results [icons: crítico-círculo y impacto], set the chosen Docking Clamp to its Inactive side. (c) Choose a Docking Clamp the Aggressor contests but does not control. If the Agent is within range 2 of the chosen objective, roll 3 Attack Dice. If the roll contains one or more Critical or Impact results, set the chosen Docking Clamp to its Inactive side. [icono exacto de dados a verificar]",
+     "Lockdown Tracker": "At the end of each of the Sentinel's Turns, count the number of Security Consoles controlled by the Sentinel. Then place an equal number of Damage tokens on the Lockdown Tracker, if able, stopping when all spaces on the tracker are filled. Then, if all spaces on the Lockdown Tracker are filled, the Defender adds 1 Momentum to either side of the Struggle Tracker and removes all tokens from the Lockdown Tracker."
+    },
+    "end_of_stage": [
+     "At the end of each of the Aggressor's Turns, if all eligible spaces of the Struggle Tracker are filled with Momentum, the game ends and the Sentinel wins by Countdown.",
+     "At the end of any Turn, if there are 1 or fewer Active Docking Clamps, the Stage is successfully completed and the Agent boards the ship. The Aggressor may remove one Momentum from each side of the Struggle Tracker, then proceed to Stage II."
+    ]
+   },
+   "stage2": {
+    "name": "It's Time to Leave!",
+    "setup": "If the Agent is within range 2 of an objective not marked with a Priority Objective token, mark that objective with the Escape Ship token. Otherwise, roll 1 Attack Die and place the Escape Ship token on the objective that matches the symbol rolled, as indicated on the mission map. Then place the Escape Ship Armored Target card, and the Cargo Bay card next to the Lockdown tracker, then fill in all empty spaces on the Lockdown Tracker with Damage tokens and remove the Agent from the battlefield.",
+    "overview": "The Agent leaps to the helm of the Escape Ship in a desperate bid to escape. As the ship takes off, it is halted by the powerful grip of a tractor beam. The Aggressor's strike team races to break the tractor beam's grip that is dragging the Escape Ship right where the Sentinel wants it. The Sentinel's strike team rushes forward to cripple the ship and thwart the escape.",
+    "special_rules": {
+     "Security Consoles": "Objectives marked with Priority Objective tokens are Security Consoles.",
+     "Landing Zones": "Objectives not marked with Priority Objective tokens are Landing Zones.",
+     "Escape Ship": "The Landing Zone marked with the Escape Ship token is the Escape Ship. The Escape Ship can be attacked, but only as described by the Blast 'em special rule.",
+     "Accessing the Security Console": "At the end of every Turn, resolve an effect determined by the Active player: if it is the end of the Aggressor's Turn and the Unit that just activated is contesting a Security Console, they roll 3 Attack Dice, plus an additional 2 Attack Dice if the Aggressor controls that Security Console. For each Critical and Impact result in the roll, remove a Damage token from the Lockdown Tracker. Then, if the Lockdown Tracker has no Damage tokens on it, remove it from play. If it is the end of the Sentinel's Turn they roll 1 Attack Die for each Security Console they control. For each Impact result in the roll, place a Damage token on the next open space of the Escape Ship Armored Target card.",
+     "Blast 'em!": "At the end of each of the Sentinel's Turns, after determining control of objectives, one character in the Unit that just activated may make an attack targeting the Escape Ship. A character may make a melee attack targeting the Escape Ship it is contesting. A character may make a ranged attack targeting the Escape Ship if that character is not Engaged and if the Escape Ship is within range of its ranged attack and in that character's LOS. When the Escape Ship defends against an attack, the Aggressor makes the defense roll, using the Escape Ship's ranged or melee Defense stat and Expertise Chart. Damage and effects from the attack are applied to the Escape Ship. The Escape Ship is an Armored Target and suffers damage as described in the Key Operations base rules. When this attack is resolved, if all the spaces on the Escape Ship Armored Target Card are filled, remove all Damage tokens from the Escape Ship Armored Target card and the Sentinel may add 2 Momentum to either side of the Struggle Tracker.",
+     "Embarking": "At the start of each of the Aggressor's Turns, before revealing an Order Card, one allied Unit may Embark on the Escape Ship. Choose an allied Unit. If every character in that Unit is within range 2 of the Escape Ship, the Unit may Embark. Place each character in that Unit on the Cargo Bay Card. While all characters in a Unit are on the Cargo Bay Card, that Unit is Mounted Infantry.",
+     "Mounted Infantry": "Characters in this Unit cannot move or be moved for any reason unless they are Dismounting. While this Unit is not activating, characters in this Unit are considered not within range 5 and outside of LOS by all characters. At the start of this Unit's activation, before resolving any other effects, it must choose to Dismount or to provide Covering Fire. Dismount: Place each character in the activating Unit within range 1 of the Escape Ship. Covering Fire: Until the end of the Turn, when you would measure range or LOS to or from a character in this Unit, instead measure from the Escape Ship. Characters in the Unit cannot be Engaged.",
+     "Taking Flight": "At the beginning of each of the Aggressor's Turns, after Embarking, the Escape Ship moves to a Landing Zone determined as follows: if there are 5 Damage tokens on the Lockdown tracker, the Defender chooses a Landing Zone; if 3-4, roll an attack die and the Landing Zone indicated on the mission map becomes the chosen Landing Zone; if 0-2, the Attacker chooses a Landing Zone. Mark the chosen Landing Zone with the Escape Ship token.",
+     "Mad Dash": "At the end of each of the Aggressor's Turns, they choose an allied character. The chosen character may Advance Toward the Escape Ship (flecha simple)."
+    },
+    "end_of_stage": [
+     "At the end of the Aggressor's Turn, if all eligible spaces of the Struggle Tracker are filled with Momentum, the game ends and the Sentinel wins by Countdown. The Aggressor has been successfully repelled!",
+     "At the end of the Aggressor's Turn, if the Lockdown Tracker has been removed from play and if one or more characters in allied Units are contesting the Escape Ship or are Mounted Infantry, the Aggressor may choose to Evacuate. If they do, for each of the Aggressor's Units that has all its characters within range 2 of the Escape Ship, that Unit immediately Embarks. Then count the number of Mounted Infantry Units in the Aggressor's strike team: 1-3 Defeat (the Agent escapes, but the cost was too great); 4-5 Mournful Victory; 6 Major Victory."
+    ]
+   }
+  },
+  "jailbreak": {
+   "cards": {
+    "operation": "j118600_1783x1192",
+    "stage1": "j118700_1783x2846",
+    "stage1_aux": "j118700_826x1426 (Suspicion Tracker)",
+    "stage2": "j118600_1795x1943",
+    "access_code_tracker": "j118800_803x1423"
+   },
+   "operation": {
+    "name": "Jail Break!",
+    "briefing": "A key squad from a strike team has been captured while carrying out a vital mission. Their allies must break them out. The path will not be easy. The Sentinel's keen-eyed guards are watchful for such a ploy.",
+    "special_rules": {
+     "Operation Pool": "Make an Operation Pool with the 10 Operation tokens: 3 Impact-like asterisco (1 Suspicion), 3 'gota/pin' (0), 2 'miss/estrella rota' (0), 1 círculo-crítico (2) y 1 engranaje/mira (2) — ver tabla de Suspicion.",
+     "Captured": "Before Setup, the Aggressor chooses one of their squads. Each Unit in the chosen squad is Captured. Captured Units cannot move, be moved, make attacks, use Active or Reactive abilities, and do not suffer Damage except by the Press for Information special rule. Captured Units are not deployed as normal. They will be instead put on the battlefield by the Sentinel during Setup for the first Stage.",
+     "Off Duty": "Before Setup, the Sentinel chooses an allied Secondary Unit. The chosen Unit and all Primary Units are Off Duty. While a Unit is Off Duty, characters in that Unit cannot move or be moved and are not in LOS of or within any range of other characters. While a Unit is Off Duty, it cannot use Active or Reactive abilities but can use its Innate and Identity abilities as normal.",
+     "Deployment": "The Sentinel deploys first and deploys all non-Off Duty characters within range 2 of the Security Desk. The Aggressor deploys next and deploys their non-Captured Units anywhere not within range 2 of any objective and not within range 5 of any enemy characters.",
+     "Press for Information": "Mencionada en Captured; texto no presente en las imágenes extraídas (PENDIENTE)."
+    }
+   },
+   "stage1": {
+    "name": "Breakout",
+    "overview": "The mission did not go well. The Sentinel was ready and captured the advanced squad. The Aggressor must use stealth to release their Captured allies from the Sentinel's clutches. The Sentinel has set an increased Security Level, and time is running out to escape.",
+    "setup": "Place the Suspicion Tracker next to the Struggle Tracker and put one Damage token on each space of the Security Level. Then mark the central objective with the Priority Objective token as indicated on the map. Finally, the Sentinel chooses one of the Aggressor's Captured Units and one Active objective not marked with a Priority Objective token. The Sentinel puts all characters from the chosen Captured Unit within range 1 of the chosen objective. The Sentinel repeats this process choosing a different objective and Unit each time until all Captured Units have been put on the battlefield.",
+    "special_rules": {
+     "Containment Fields": "Active objectives not marked with a Priority Objective token are Containment Fields.",
+     "Access Core": "The Active objective marked with the Priority Objective token is the Access Core.",
+     "Noise": "When a player makes Noise, they draw a number of Operation tokens from the Operation Pool equal to the number of Noise made, putting those tokens facedown in the Noise area of the Suspicion Tracker. The Aggressor makes Noise: when an allied character performs an Advance (flecha simple gruesa; DASH con puntos = Run), make 1 Noise; when an allied Unit uses an Active or Reactive ability, make 1 Noise; at the end of an allied Unit's activation, if it attacked during that activation and did not Wound an enemy Unit, make 4 Noise. The Sentinel makes Noise: at the end of each allied Unit's activation, if one or more characters in that Unit are within range 3 of an enemy Unit that is not Captured, make 1 Noise; then if that enemy Unit is within range 2, make 1 additional Noise. When a player makes Noise, if there are no tokens left in the Operation Pool, the Sentinel Sounds the Alarm and the Stage will end at the end of the Turn.",
+     "Gaining Suspicion": "When the Sentinel gains Suspicion, cover the next empty space on the Suspicion Tracker with a Damage token for each Suspicion gained. When all spaces are covered, the Sentinel Sounds the Alarm and the Stage ends at the end of the Turn. At the end of each of the Sentinel's Turns, before checking End of Stage, reveal all Operation tokens on the Noise area and the Sentinel gains Suspicion per token per chart: círculo-crítico=2, asterisco=1, gota=0, estrella-rota=0, engranaje=2. Afterwards the Sentinel returns all tokens to the Operation Pool. Additionally, when one of the Sentinel's characters deals one or more Damage to an enemy Unit with a melee attack, if that Unit is not Captured, the Sentinel gains 4 Suspicion.",
+     "Covert Operations": "Each Aggressor Unit that is not Captured gains: SLICE (Active): Make 0-3 Noise. Then choose an Active Containment Field that one or more characters in this Unit are contesting and roll 3 Defense Dice plus one additional die for each Noise made with this ability. For each Block or Expertise result, put a Damage token on the Containment Field. This ability does not generate the 1 Noise for using an Active ability. SLIP INTO THE SHADOWS (Innate? (icono azul); Slice es Active): Once per turn, when an enemy character ends an Advance, Run, Climb, Jump or Reposition within range 2, each character in this Unit may Run (flecha con puntos). Then if one or more characters Ran, make 1 Noise.",
+     "Locked Up but Not Helpless": "When the Aggressor activates a Captured Unit, it does not activate as normal. Instead, they choose and resolve one: BREAK FREE: Make 0-3 Noise. Then choose an Active Containment Field that one or more characters in this Unit are contesting and roll 3 Defense Dice plus one additional die for each Noise made with this ability. For each Block or Expertise result, put a Damage token on the chosen Containment Field. DISTRACT THE GUARDS: Choose one enemy Unit. Each character in the chosen unit Runs (flecha con puntos). The Aggressor resolves these moves. Then the Aggressor may choose another allied Unit within range 4 of the activating Unit. If they do, the chosen Unit may make one action, as if it were its activation. After choosing and resolving an effect, the Unit's activation ends."
+    },
+    "note": "Iconos exactos (marcados con ?) y End of Stage + Stage II (m118600) pendientes de verificar a resolución completa; el jpg es 1783x2846.",
+    "trackers": {
+     "Suspicion Tracker": "10 casillas en 2 columnas de 5 conectadas (la primera naranja), Noise Area, tabla de Suspicion y Security Level de 4 casillas",
+     "Table": "círculo-crítico=2, asterisco=1, gota=0, estrella-rota=0, mira/engranaje=2"
+    },
+    "end_of_stage": "Cuando el Sentinel hace sonar la alarma (Suspicion llena o Operation Pool vacío), el Stage termina al final del Turno → Stage II (no hay recuadro End of Stage separado en la imagen)."
+   },
+   "stage2": {
+    "name": "Open the Blast Doors",
+    "overview": "With a buzz and a pop, the lights flicker for a moment and the blast doors lock tight. This is a setback but also an opportunity! The power surge has also shut down the Containment Fields. In the ensuing confusion, the Aggressor manages to free their remaining allies. Now, they must fight their way out!",
+    "setup": "First, take all Damage tokens from the Security Level and set them aside. Then replace the Suspicion Tracker with the Access Code Tracker and place each of the set-aside Damage tokens on a different empty space of that tracker. Then the Sentinel must put all their characters that are not on the battlefield onto the battlefield. Put these characters within range 2 of the Security Desk or, if the Sentinel Sounded the Alarm in the previous stage, within range 3 of any battlefield edge. Finally, remove the Security Desk token from the battlefield and any Off Duty Units are no longer Off Duty.",
+    "special_rules": {
+     "Red Alert": "At the start of this Stage, if the Sentinel Sounded the Alarm during Stage 1, they may remove 2 Damage tokens from the Access Code Tracker.",
+     "That's Going to Leave a Mark": "At the start of this Stage, each Captured Unit gains an Injured token. Then each Captured Unit is no longer Captured. For each Injured token gained in this way, the Sentinel adds a Momentum to the Struggle Tracker.",
+     "Access Core": "The objective marked with the Priority Objective token is the Access Core.",
+     "Guard Stations": "Objectives that are not marked with Priority Objective tokens are Guard Stations.",
+     "Accessing the Blast Doors": "At the end of each of the Aggressor's Turns, if an allied Unit is contesting the Access Core, the Aggressor rolls 2 Attack Dice plus an additional die for each Guard Station they control. Starting with Sequence 1, for each result that matches a symbol on an empty space on the Access Code Tracker, place a Damage token covering one of the matching spaces. Each Sequence must be locked in in sequential order and the Aggressor can only fill spaces for a single Sequence during any given Turn. A Sequence is locked in when it has no empty spaces remaining.",
+     "Access Denial": "At the end of each of the Sentinel's Turns, if they control more Active objectives than the Aggressor, the Sentinel may remove a Damage token from a Sequence that has not been locked in."
+    },
+    "access_code_tracker": "Sequence One y Two: cada una 7 casillas: fila A (3): diamante-pin, estrella-rota(miss), asterisco; casilla suelta: asterisco; fila B (3): 'pericia/o diamante', 'pericia/o miss', 'pericia/o asterisco' (casillas que aceptan el símbolo o pericia).",
+    "end_of_stage": [
+     "At the end of any of the Aggressor's Turns, if all eligible spaces of the Struggle Tracker are filled with Momentum, reinforcements have arrived, and the daring escape has been thwarted. The game ends and the Sentinel wins by Countdown.",
+     "At the end of any Turn, if all Sequences on the Access Code Tracker are locked in, the Aggressor makes a desperate escape through the blast doors, surviving to fight another day! The Aggressor wins!"
+    ]
+   }
+  }
+ },
+ "mission_sets": {
+  "first_contact": {
+   "card": "m126200",
+   "text": [
+    "Each Struggle Card has a printed Clever Ploy. When a player reveals their Shatterpoint Card, if they choose not to shuffle it back into the Order Deck, before that player chooses a Unit to activate, resolve the Clever Ploy on the Active Struggle Card starting with the Active player.",
+    "During the second and third Struggles, after moving the Struggle token at the end of each Turn, if the active player controls three or more Active objectives and if neither player has won the Struggle, the opposing player may spend 1 Force or 1 Momentum. If they do, they randomly reveal one of the set-aside Struggle Cards that has the same Phase as the Active Struggle Card and choose one of its maps. The newly chosen card is now the Active Struggle Card. Flip the corresponding Objective tokens to the appropriate sides, but do not reset the Struggle Tracker or remove Control tokens from objectives that are still Active. Any non-Active Struggle Cards are set-aside and can become Active in later Turns."
+   ],
+   "note": "icono de gasto = Force (V) o Momentum según texto; mapa de 12 objetivos con distancias 2/3 (ver imagen)"
+  },
+  "shifting_priorities": {
+   "card": "m126400",
+   "text": [
+    "During the second and third Struggles, at the start of each of their Turns, players roll one Defense Die and consult the Mission Map to mark the corresponding Active Objective token with a Priority Objective token. A player that controls one or more Active objectives marked with a Priority Objective token moves the Struggle token one additional space toward their Momentum tokens at the end of their Turn.",
+    "If a Priority Objective token is already marking an indicated Objective token, it does not move."
+   ]
+  },
+  "strategic_positions": {
+   "card": "m127500",
+   "note": "foto de baja resolución",
+   "text": [
+    "Each Struggle Card has a printed Tactical Advantage. While a Struggle Card is Active, its Tactical Advantage is in effect.",
+    "During the second and third Struggles, at the start of each Turn, if there are no Priority Objective tokens on the battlefield, roll 2 Defense Dice and mark the corresponding objectives with Priority Objective tokens. If two matching results are rolled, mark the objective that corresponds with that result and another eligible objective as chosen by the inactive player.",
+    "A player that controls both Active objectives marked with a Priority Objective token moves the Struggle token one additional space toward their Momentum tokens at the end of their Turn. Then they remove all Priority Objective tokens from the battlefield."
+   ]
+  }
+ }
+}

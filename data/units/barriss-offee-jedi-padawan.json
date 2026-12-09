@@ -1,0 +1,37 @@
+{
+ "name": "Barriss Offee, Jedi Padawan",
+ "stamina": 8,
+ "durability": 2,
+ "tags": [
+  "Force User",
+  "Galactic Republic",
+  "Jedi",
+  "Padawan"
+ ],
+ "abilities": [
+  {
+   "name": "Force Push",
+   "kind": "A",
+   "force": 2,
+   "text": "Choose a character in this Unit and an enemy character within [RANGE]3 of that character. Push the chosen enemy character [RANGE]3 Away from the chosen allied character."
+  },
+  {
+   "name": "Force Speed",
+   "kind": "A",
+   "force": 1,
+   "text": "Each character in this Unit may [ADVANCE]."
+  },
+  {
+   "name": "Slip Away",
+   "kind": "R",
+   "force": 0,
+   "text": "When another allied Galactic Republic character targets an enemy character that is Engaged with one or more characters in this Unit with an attack, this Unit may use this ability. One character in this Unit that is Engaged with the target character may immediately [REPOSITION]. If it does, this Unit gains [FOCUS]."
+  },
+  {
+   "name": "Faithful Padawan",
+   "kind": "I",
+   "force": 0,
+   "text": "While an enemy character is Engaged with a character in this Unit and a character in another allied Jedi Primary Unit, characters in this Unit and characters in that allied Jedi Primary Unit add 2 dice to [MELEE] attacks targeting that enemy character. After this Unit makes a recover action, each other allied Unit within [RANGE]3 may remove [DAMAGE]1 or one condition from itself."
+  }
+ ]
+}

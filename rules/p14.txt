@@ -1,0 +1,131 @@
+Debajo de cada ataque se halla su correspondiente tabla de pericia en
+ataque, que muestra los beneficios de sacar resultados de pericia en
+ataque (C) al efectuar ese ataque.
+Cada unidad posee una tabla de pericia en defensa, que determina
+los efectos de los resultados de pericia en defensa (F) al tirar dados
+de defensa y se utiliza tanto contra los ataques cuerpo a cuerpo (O)
+como los ataques a distancia (N).
+
+Los iconos de efectos aparecen a veces en las tablas de pericia de un
+personaje. Cuando lo hagan, los efectos de esos iconos, con la excepción de los de daño (Q), se aplicarán después de que el ataque haya
+sido resuelto. Los iconos de efectos se explican en la página 31.
+Modificación de una tirada con pericia:
+Un Supercomando mandaloriano efectúa un ataque cuerpo a
+cuerpo (O) contra Ahsoka Tano, otrora jedi y obtiene los siguientes
+resultados: crítico (B), impacto (A), impacto (A), impacto (A),
+fallo (D) y fallo (D).
+
+Los efectos de una tabla de pericia abarcan desde añadir resultados
+a las tiradas a modificar resultados existentes, añadir daño (Q) a la
+reserva de daño, o incluso otorgar movimientos u otras capacidades
+y efectos. Todos los efectos que no consistan en añadir resultados de
+los dados, modificar resultados de los dados, añadir daño (Q) o añadir o negar efectos del ataque se aplicarán después de que el ataque
+haya sido resuelto.
+
+B
+
+E
+
+A
+
+p
+q
+
+E
+
+F
+
+p t rr
+q qq
+
+rr
+
+D
+
+D
+
+F
+
+F
+
+ESTILO V,
+SHIEN CON AGARRE INVER
+
+Al consultar la tabla de pericia en defensa para Acrobacias en su
+carta de Postura Estilo V, shien con agarre invertido, Ahsoka
+Tano, otrora jedi añade dos resultados de bloqueo a su tirada y
+cambia el resultado crítico (B) del Supercomando mandaloriano
+por uno de impacto (A). Tras determinar los resultados, al ataque
+no le queda ningún éxito. Con el ataque resuelto, Ahsoka puede
+usar el efecto de saltar (T) de su tabla de pericia.
+
+–
+
+Cada fila de una tabla de pericia contiene una serie de entradas separadas por comas. Muchas de estas entradas consisten en un único icono
+que añade resultados de los dados o daño (Q). Estas entradas se aplican a la tirada de ataque, la tirada de defensa o la reserva de daño. Algunas entradas muestran un resultado de los dados seguido de una flecha
+SABLES DE LUZ
+que señala otro resultado; esto significa que esa entrada modifica resul1–3 a
+a
+tados. Para aplicar estas entradas, elige un dado que muestre
+el,primer
+resultado indicado y cámbialo a una cara que muestre el4segundo.
+b, bToda
+entrada que muestre un icono de efecto se aplicará después
+de, b
+haber
+5+ b
+,a
+resuelto el ataque. Las entradas se pueden resolver en cualquier orden,
+pero debe tenerse en cuenta que los efectos personales(ver página 32)
+siempre se resuelven después de que todos los efectos dirigidos hayan
+sido resueltos y de que la reserva de daño haya sido aplicada al personaje defensor.
+
+t
+q
+
+14
+
+A
+
+La tirada de defensa de Ahsoka Tano, otrora jedi es bloqueo (E),
+bloqueo (E), pericia en defensa (F), pericia en defensa (F) y
+pericia en defensa (F).
+
+Las tiradas de ataque y de defensa pueden contener resultados de
+pericia en ataque (C) o de pericia en defensa (F) respectivamente.
+Los dados de ataque poseen resultados de pericia en ataque (C),
+mientras que los dados de defensa poseen resultados de pericia en
+defensa (F). Al resolver un ataque, se compara el número de resultados de pericia en ataque (C) o de pericia en defensa (F) obtenidos
+en las tiradas de ataque o de defensa con la tabla de pericia correspondiente al tipo de tirada efectuada por la unidad. Todas las entradas que figuren en la fila que coincida con el número de resultados de
+pericia en ataque (C) o pericia en defensa (F) obtenidos se aplicarán
+a la tirada de ataque o defensa.
+
+o
+
+A
+
+p 1 p
+qq qq qq
+
+–
+
+6
+
+f
+
+7
+
+6
+
+ACROBACIAS
+
+1 e, bya
+2 – 3 e, e, bya, t
+4+
+
+e, e, bya, t, r
+AHSOKA TANO, ANTIGUA JEDI
+
+©L
+
+

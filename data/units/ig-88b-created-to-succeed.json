@@ -1,0 +1,37 @@
+{
+ "name": "IG-88B, Created to Succeed",
+ "stamina": 9,
+ "durability": 2,
+ "tags": [
+  "Bounty Hunter",
+  "Droid",
+  "Mercenary",
+  "Scoundrel"
+ ],
+ "abilities": [
+  {
+   "name": "High-Priority Target",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, one character in this Unit may [DASH]. Then, if there are one or more enemy characters within [RANGE]5, this Unit may immediately make a focus action."
+  },
+  {
+   "name": "Always Gets the Job Done",
+   "kind": "A",
+   "force": 1,
+   "text": "Choose an enemy Unit within [RANGE]2 and roll 3 Defense Dice. If there are any [DEFENSE-A?] results, the chosen Unit gains [STRAIN]. If there are any [DEFENSE-B?] results, it gains [DISARM]. If there are any [BLOCK?] results, it gains [EXPOSE]."
+  },
+  {
+   "name": "Calculated Plans",
+   "kind": "R",
+   "force": 0,
+   "text": "When a character in this Unit makes an attack as part of a combat action, during the Modify Dice Rolls step, this Unit may use this ability. Reroll up to two [BLOCK-ICON?] or [CRIT?] results in the attack roll."
+  },
+  {
+   "name": "I Engineer Success, Yet...It Eludes Me",
+   "kind": "R",
+   "force": 1,
+   "text": "When an allied Bounty Hunter character makes an attack as part of a combat action, if the target is contesting an Active objective that you do not control, this Unit may use this ability. Add 3 dice to the attack roll. If the defender is not Wounded by the attack, lose a Momentum."
+  }
+ ]
+}

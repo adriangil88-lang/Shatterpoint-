@@ -1,0 +1,42 @@
+{
+ "name": "CC-7567 Captain Rex",
+ "stamina": 9,
+ "durability": 2,
+ "tags": [
+  "501st",
+  "Clone Trooper",
+  "Galactic Republic"
+ ],
+ "abilities": [
+  {
+   "name": "Get a Move On, Soldier",
+   "kind": "T",
+   "force": false,
+   "text": "At the start of this Unit's activation, choose a character in this Unit or another allied Galactic Republic character. The chosen character may [DASH] and may gain [STATUS?]."
+  },
+  {
+   "name": "Defensive Maneuver",
+   "kind": "A",
+   "force": true,
+   "text": "Each character in this Unit may [DASH]. If any characters [DASH], this Unit gains [STATUS?]."
+  },
+  {
+   "name": "I'm Always First, Kid",
+   "kind": "R",
+   "force": true,
+   "text": "If this Unit is not Wounded, after an allied Clone Trooper Supporting Unit within [RANGE]3 of this Unit makes a combat action, this Unit may use this ability. One character in this Unit may [DASH]. If it does, it may make a 5 dice [MELEE?] or [RANGED?] attack targeting one of the same enemy characters within [RANGE]1 and LOS."
+  },
+  {
+   "name": "Bring It On, Clankers",
+   "kind": "I",
+   "force": false,
+   "text": "After an allied Clone Trooper Unit within [RANGE]3 of this Unit gains [STATUS?], one character in that Unit may [HEAL?]."
+  },
+  {
+   "name": "Brothers in Arms",
+   "kind": "I",
+   "force": false,
+   "text": "While this Unit has one or more [STATUS?], characters in this Unit have Steadfast."
+  }
+ ]
+}

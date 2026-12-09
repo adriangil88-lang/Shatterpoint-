@@ -1,0 +1,27 @@
+import sys;sys.path.insert(0,"tools")
+from stances_add import *
+add({
+"Bo-Katan Kryze|A": F("Close Support",R(4,6,4,"Westar-35 Blaster Pistols",[["1","HIT"],["2-3","CRIT,HIT"],["4+","CRIT,CRIT,XP"]]),ML(7,4,"Westar-35 Blaster Pistols",[["1","HIT"],["2-3","CRIT,HIT"],["4+","CRIT,CRIT,XP"]]),"Beskar Armor",[["1-3","BLOCK,BLOCK"],["4+","BLOCK,BLOCK,BLOCK"]],
+ T(["a1"],{"a1":[1,0,"D2"],"a2":[0,1,"DASH+D1"],"a3":[0,2,"D1"],"a4":[0,4,"D1"],"a5":[1,3,"DASH+D1"],"a6":[2,1,"JUMP?+D1"],"a7":[2,2,"DASH+D1"],"a8":[2,4,"DASH+D1"]})),
+"Ahsoka Tano, Jedi No More|A": F("Jar'Kai",None,ML(7,5,"Lightsabers",[["1-2","CRIT,HIT"],["3","CRIT,CRIT"],["4+","CRIT,CRIT,CRIT"]]),"Acrobatics",[["1-2","BLOCK,o?>HIT"],["3-4","BLOCK,BLOCK,o?>HIT,JUMP?"],["5+","BLOCK,BLOCK,o?>HIT,JUMP?,MOVE?"]],
+ T(["a1"],{"a1":[1,0,"D2"],"a2":[1,1,"JUMP?+D1"],"a3":[1,2,"D2"],"a4":[0,3,"?drop"],"a5":[0,4,"D1"],"a6":[2,3,"DASH+D1"],"a7":[2,4,"DASH+D1"]})),
+"Ahsoka Tano, Jedi No More|B": F("Form V Shien Reverse Grip",None,ML(6,6,"Lightsabers",[["1-2","CRIT,HIT"],["3","CRIT,CRIT"],["4+","CRIT,CRIT,HIT"]]),"Acrobatics",[["1","BLOCK,o?>HIT"],["2-3","BLOCK,BLOCK,o?>HIT,JUMP?"],["4+","BLOCK,BLOCK,o?>HIT,JUMP?,MOVE?"]],
+ T(["a1"],{"a1":[1,0,"DASH+D1"],"a2":[0,1,"HEAL?+HEAL?"],"a3":[0,2,"DASH+D1"],"a4":[0,3,"JUMP?+D2"],"a5":[0,4,"HEAL?+HEAL?"],"a6":[2,1,"JUMP?+D1"],"a7":[2,2,"DASH+D2"],"a8":[2,3,"DASH+D2"],"a9":[2,4,"DASH+D2"]})),
+"B1 Battle Droids|A": F("Countless",R(5,7,4,"E-5 Blaster Rifle",[["1-2","HIT"],["3","HIT,HIT"],["4+","HIT,HIT,HIT"]]),ML(5,3,"Bash",[["1+","HIT"]]),"Occupation Protocols",[["1","-"],["2-3","BLOCK"],["4+","BLOCK,BLOCK"]],
+ T(["a1"],{"a1":[1,0,"D1"],"a2":[1,1,"MOVE+D1"],"a3":[1,2,"EXPOSE+D2"],"a4":[0,2,"D1"],"a5":[2,2,"DASH+D1"],"a6":[1,3,"D2"]})),
+"Kalani, Super Tactical Droid|A": F("Cold Logic",R(5,7,4,"E-5 Blaster Rifle",[["1","CRIT"],["2+","CRIT,HIT,HIT"]]),ML(6,3,"Bash",[["1-3","HIT"],["4+","CRIT"]]),"Self-Preservation",[["1-2","BLOCK"],["3-4","BLOCK,BLOCK"],["5+","BLOCK,BLOCK,MOVE?"]],
+ T(["a1"],{"a1":[1,0,"D2"],"a2":[1,1,"DASH+D1"],"a3":[1,2,"DROP"],"a4":[1,3,"MOVE+D1"],"a5":[1,4,"DASH+D2"],"a6":[0,3,"?weapon+D2"],"a7":[2,3,"EXPOSE+D2"]})),
+"Asajj Ventress, Sith Assassin|A": F("Form II Makashi",None,ML(7,6,"Twin Lightsabers",[["1-2","CRIT,CRIT"],["3","CRIT,CRIT,HIT"],["4+","CRIT,CRIT,CRIT"]]),"Duelist Training",[["1","BLOCK"],["2-3","BLOCK,BLOCK,EXPOSE?"],["4+","BLOCK,BLOCK,JUMP?,EXPOSE?"]],
+ T(["a1"],{"a1":[1,0,"DASH"],"a2":[0,1,"JUMP?+D1"],"a3":[0,2,"HEAL?+HEAL?"],"a4":[0,3,"DASH+D1"],"a5":[1,2,"MOVE+D1"],"a6":[1,3,"HEAL?+HEAL?"],"a7":[1,4,"D2"],"a8":[2,1,"HEAL?+D1"],"a9":[2,2,"DASH+D1"],"a10":[2,3,"HEAL?x3"]})),
+"Asajj Ventress, Sith Assassin|B": F("Jar'Kai",None,ML(8,6,"Twin Lightsabers",[["1","CRIT,HIT"],["2","CRIT,CRIT,HIT"],["3+","CRIT,CRIT,HIT,HIT"]]),"Aggressive Defense",[["1","BLOCK,o?>HIT"],["2-3","BLOCK,BLOCK,o?>HIT"],["4+","BLOCK,BLOCK,o?>HIT,o?>BLOCK"]],
+ T(["a1","a2"],{"a1":[0,0,"D2"],"a2":[2,0,"D1"],"a3":[0,1,"D2"],"a4":[0,2,"D2"],"a5":[2,1,"JUMP?+D1"],"a6":[2,2,"EXPOSE+D1"],"a7":[1,3,"DROP"],"a8":[1,4,"DASH+D1"],"a9":[1,5,"D2"]})),
+"Mandalorian Super Commandos|A": F("Disruptive Tactics",R(4,5,4,"Westar-35 Blaster Pistol",[["1-3","HIT"],["4+","HIT,XP"]]),ML(6,5,"Flamethrower",[["1-2","CRIT"],["3+","CRIT,CRIT,DASH?"]]),"Beskar Armor",[["1","BLOCK"],["2+","BLOCK,BLOCK"]],
+ T(["a1"],{"a1":[1,0,"D2"],"a2":[0,1,"JUMP?+D1"],"a3":[0,2,"EXPOSE"],"a4":[0,3,"DASH+D1"],"a5":[0,4,"DASH+D1"],"a6":[1,1,"?drop"],"a7":[1,2,"D1"],"a8":[1,3,"D1"],"a9":[1,4,"D1"],"a10":[2,1,"JUMP?+D1"]})),
+"Gar Saxon, Merciless Commander|A": F("Concentrated Assault",R(5,6,4,"Galaar-90",[["1","CRIT"],["2-3","CRIT,DASH?"],["4+","CRIT,CRIT,DASH?"]]),ML(7,4,"Westar-35 Blaster Pistol",[["1","HIT"],["2-3","CRIT,HIT"],["4+","CRIT,CRIT,XP"]]),"Beskar Armor",[["1-3","BLOCK,BLOCK"],["4+","BLOCK,BLOCK,BLOCK"]],
+ T(["a1"],{"a1":[1,0,"D2"],"a2":[1,1,"JUMP?+D1"],"a3":[0,2,"DASH+D1"],"a4":[0,3,"DASH+D1"],"a5":[0,4,"DASH+D1"],"a6":[2,2,"D1"],"a7":[2,3,"?drop"],"a8":[2,4,"D1"]})),
+"Lord Maul|A": F("Sinister Cunning",R(4,7,6,"Thrown Lightsaber",[["1-2","CRIT,XP"],["3","CRIT,HIT,XP"],["4+","CRIT,CRIT,XP,XP"]]),ML(6,6,"Double-Bladed Lightsaber",[["1-2","CRIT,XP"],["3","CRIT,HIT,XP"],["4+","CRIT,CRIT,XP,XP"]]),"Perfect Defense",[["1-3","BLOCK,BLOCK"],["4+","BLOCK,BLOCK,BLOCK"]],
+ T(["a1"],{"a1":[1,0,"DASH+D2"],"a2":[1,1,"MOVE+D1"],"a3":[0,2,"DASH+D1"],"a4":[2,2,"EXPOSE+D1"],"a5":[1,3,"HEAL?+HEAL?"],"a6":[1,4,"JUMP?+D1"],"a7":[1,5,"D2"]})),
+"Lord Maul|B": F("Dark Rage",None,ML(7,5,"Double-Bladed Lightsaber",[["1-2","CRIT,XP"],["3","CRIT,HIT,XP"],["4+","CRIT,CRIT,XP,XP"]]),"Juyo",[["1-2","BLOCK"],["3","BLOCK,HEAL?,JUMP?"],["4+","BLOCK,BLOCK,HEAL?,HEAL?,JUMP?"]],
+ T(["a1"],{"a1":[0,0,"D2"],"a2":[0,1,"?drop"],"a3":[0,2,"JUMP?+D2"],"a4":[1,0,"D2"],"a5":[1,1,"D2"],"a6":[1,2,"DASH+D1"],"a7":[1,3,"DASH+D2"],"a8":[1,4,"DASH"],"a9":[2,1,"D1"],"a10":[2,2,"D2"],"a11":[2,3,"DASH+D2"]})),
+"Bx Commando|B": {"stance":None,"placeholder":True,"_nota":"imagen B = postura Dark Rage de Lord Maul (relleno del mod)"},
+})

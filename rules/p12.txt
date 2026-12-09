@@ -1,0 +1,144 @@
+Las cartas de Postura representan los estilos de combate disponibles
+para una unidad. La mayoría de las cartas de Postura de unidades tienen una sola cara, pero algunas tienen dos, mostrando la versatilidad
+de esa unidad. La cara de una carta de Postura que está boca arriba
+indica la postura activa de esa unidad, mientras que la cara opuesta
+(si es que la tiene) será su postura inactiva. Cada una de las caras de
+una carta de Postura contiene un árbol de combate, las puntuaciones de combate cuerpo a cuerpo (O) y combate a distancia (N), así
+como las tablas de pericia en ataque y defensa para la correspondiente postura.
+Una unidad sólo puede usar las puntuaciones de combate, el árbol
+de combate y las tablas de pericia de su postura activa.
+Una unidad que tenga una carta de Postura de doble cara puede
+darle la vuelta para que muestre su cara opuesta una vez por activación, en cualquier momento de su activación. Cuando lo haga, la
+nueva postura boca arriba pasará a ser la postura activa de la unidad.
+
+12
+
+ASTUCIA SINIESTRA
+
+1
+q
+p s
+qq qq
+
+rr
+q
+
+g4
+
+t qq
+q q
+
+7
+
+4
+q
+
+n
+
+LANZAMIENTO DE
+SABLE DE LUZ
+
+1 – 2 b, q
+3 b, a, q
+4+
+
+b, b, q, q
+
+q
+
+6 q
+o
+
+q
+q
+f
+
+SABLE DE LUZ
+DOBLE
+
+1 – 2 b, q
+3 b, a, q
+4+
+
+q
+
+o
+1–2
+3
+4+
+
+SABLE DE LUZ
+DOBLE
+
+b, q
+b, a, q
+b, b, q, q
+
+FURIA OSCURA
+
+t
+qq
+
+p
+
+p
+
+p
+
+–
+
+q
+
+q
+q
+
+p
+qq
+
+–
+
+7
+
+JUYO
+
+5
+
+5
+
+6
+
+q PERFECTA
+q qq
+DEFENSA
+
+1 – 3 e, e
+4+ e, e, e
+
+b, b, q, q
+LORD MAUL
+
+6
+
+5
+q
+
+© LFL © AMG
+
+f
+
+1–2
+3
+4+
+
+e
+e, r, t
+e, e, r, r, t
+LORD MAUL
+
+© LFL © AMG
+
+Al principio de la activación de Lord Maul, su carta de Postura
+muestra la cara de Furia oscura; ésta es su postura activa,
+mientras que astucia siniestra es su postura inactiva.
+
+

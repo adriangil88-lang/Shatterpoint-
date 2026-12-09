@@ -1,0 +1,42 @@
+{
+ "name": "Darth Vader, The Emperor's Servant",
+ "stamina": 12,
+ "durability": 3,
+ "tags": [
+  "Force User",
+  "Galactic Empire",
+  "Sith"
+ ],
+ "abilities": [
+  {
+   "name": "You Don't Know the Power of the Dark Side",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, it may remove [DAMAGE]2 or one condition from itself, then refresh [FORCE]1."
+  },
+  {
+   "name": "Anger, Hate, Aggression",
+   "kind": "A",
+   "force": 1,
+   "text": "One character in this Unit may [DASH]. If it does, that character adds 3 dice to its next attack roll during this activation. If that attack roll contains one or more [BLOCK?] results, this Unit gains [EXPOSE] after the attack is resolved."
+  },
+  {
+   "name": "You Are Unwise to Lower Your Defenses",
+   "kind": "R",
+   "force": 1,
+   "text": "When a character in this Unit is targeted by a [MELEE] attack, this Unit may use this ability. After the attack is resolved, if the attack roll contained one or more [BLOCK?] results, the attacking Unit suffers [DAMAGE]3."
+  },
+  {
+   "name": "Perhaps I Can Find New Ways to Motivate Them",
+   "kind": "I",
+   "force": 0,
+   "text": "When a character in this Unit Wounds an enemy Unit, after the effect is resolved, another allied Galactic Empire character may [DASH]."
+  },
+  {
+   "name": "You Cannot Hide Forever",
+   "kind": "U",
+   "force": 0,
+   "text": "At the end of this Unit's activation, if no character in this Unit Wounded an enemy Unit during that activation and if this Unit's Order Card is not in the Order Deck or in reserve, shuffle its Order Card into your Order Deck."
+  }
+ ]
+}

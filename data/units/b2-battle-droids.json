@@ -1,0 +1,32 @@
+{
+ "name": "B2 Battle Droids",
+ "stamina": 8,
+ "durability": 2,
+ "tags": [
+  "B2",
+  "Battle Droid",
+  "Droid",
+  "Separatist Alliance",
+  "Trooper"
+ ],
+ "abilities": [
+  {
+   "name": "Relentless Advance",
+   "kind": "A",
+   "force": true,
+   "text": "Each character in this Unit may [DASH]."
+  },
+  {
+   "name": "Saturation Fire",
+   "kind": "R",
+   "force": true,
+   "text": "When a character in this Unit targets an enemy character that is contesting one or more Active objectives with an attack, this Unit may use this ability. Add 2 dice to the attack roll."
+  },
+  {
+   "name": "Enhanced Blast Armor",
+   "kind": "I",
+   "force": false,
+   "text": "Characters in this Unit have Protection."
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+MECÁNICAS DEL JUEGO
+Esta sección explica las reglas del juego.
+
+Partes de una partida
+
+Una partida se juega a lo largo de una serie de turnos que se van alternando, y prosigue hasta que un jugador obtiene la victoria al ganar
+dos confrontaciones.
+
+Preparativos de la partida
+
+Antes de empezar el primer turno, los jugadores crean sus mazos de
+Orden barajando todas sus cartas de Orden de unidad junto con su carta
+de Punto de fractura y dejándolas boca abajo junto al campo de batalla.
+Cada jugador crea su reserva de la voluntad de la Fuerza añadiendo a
+su reserva de Fuerza tantas fichas de Fuerza (V) como la suma total de
+todas las puntuaciones de Afinidad con la Fuerza (V) de sus unidades.
+La ficha de Confrontación empieza en la casilla «0» en el centro del
+medidor de Confrontación. Ambos jugadores empiezan con 1 de sus
+fichas de Predominio en la casilla señalada con un «8» que esté más
+cerca de su lado del campo de batalla.
+
+Despliegue
+
+Tras crear el campo de batalla, el mazo de Misión, los mazos de Orden
+y las reservas de Fuerza, los jugadores se van turnando en desplegar
+sus escuadras, empezando por el jugador inicial. Para desplegar una
+escuadra, el jugador pone un personaje de la unidad principal de una
+de sus escuadras dentro de alcance (G) 2 de su borde del campo de
+batalla. Luego pone todos los personajes restantes de la unidad principal, la unidad secundaria y la unidad de apoyo de esa escuadra dentro de alcance (G) 1 del personaje principal que acaba de desplegar.
+Cuando todas las escuadras han sido desplegadas, empezando por el
+jugador inicial, cada jugador elige una Postura activa para todas sus
+unidades que tengan cartas de Postura de doble cara.
+El jugador inicial revela la primera carta del mazo de Misión y gira las
+fichas de Objetivo pertinentes para que muestren sus caras activas.
+Toda regla especial que se aplique a esta carta de Confrontación afecta
+a partir de este momento la partida.
+
+2. El jugador activo revela la primera carta de su mazo de Orden o
+elige su carta de Orden de unidad en reserva.
+A. Si al jugador no le queda ninguna carta en su mazo de Orden,
+pero tiene una carta de Orden en reserva, el jugador debe
+elegir la carta de Orden en reserva.
+B. Si un jugador revela una carta de Orden de unidad que
+corresponde a una unidad derrotada, retira la carta de Orden
+de unidad de la unidad derrotada de la partida y revela una
+nueva carta de Orden.
+3. El jugador activo activa la unidad que corresponde a la carta de
+Orden de unidad revelada o elegida.
+4. Resolver los efectos que ocurren al principio de la activación.
+A. Resolver los efectos de jugador empezando por el jugador
+activo.
+B. Resolver los efectos que no son de ningún jugador en el
+orden elegido por el jugador activo.
+5. La unidad resuelve su activación, llevando a cabo un máximo
+de dos acciones y utilizando cualesquiera de sus capacidades y
+reglas especiales.
+6. Resolver los efectos que ocurren al final de la activación.
+A. Resolver los efectos de jugador empezando por el jugador
+activo.
+B. Resolver los efectos que no son de ningún jugador en el
+orden elegido por el jugador activo.
+7. La activación de la unidad finaliza.
+A. Resolver los efectos de jugador empezando por el jugador
+activo.
+B. Resolver los efectos que no son de ningún jugador en el
+orden elegido por el jugador activo.
+8. Resolver los efectos que ocurren al final del turno.
+A. Resolver los efectos de jugador empezando por el jugador
+activo.
+B. Resolver los efectos que no son de ningún jugador en el
+orden elegido por el jugador activo.
+
+Con esto terminan los preparativos y puede empezar el primer turno.
+
+9. El jugador activo mueve la ficha de Confrontación una casilla
+hacia sus fichas de Predominio por cada objetivo activo que controle en este turno. Si se trata del primer turno de la partida, se
+omite este paso.
+
+Cómo se juega
+
+10. Si la unidad que acaba de activarse tiene tantas fichas de Lesión
+como su Resistencia (W), la unidad es derrotada.
+
+Las partidas de Shatterpoint consisten en una serie de turnos que se
+van alternando. Los jugadores realizan turnos para activar a sus unidades, empezando por el jugador inicial. Durante el turno de un jugador, éste se convierte en el jugador activo y sigue estos pasos en el
+orden presentado:
+1. Resolver los efectos que ocurren al principio del turno.
+A. Resolver los efectos de jugador empezando por el jugador
+activo.
+B. Resolver los efectos que no son de ningún jugador en el
+orden elegido por el jugador activo.
+
+11. El turno del jugador activo se da por finalizado; su adversario se
+convierte en el jugador activo y empieza su turno tal como se
+explica en el paso 1.
+A. Si al jugador cuyo turno acaba de finalizar no le queda ninguna carta en su mazo de Orden ni en reserva, renueva su
+mazo de Orden.
+
+21
+
+

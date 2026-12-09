@@ -1,0 +1,36 @@
+{
+ "name": "Crosshair",
+ "stamina": 9,
+ "durability": 2,
+ "tags": [
+  "Bad Batch",
+  "Clone Trooper",
+  "Galactic Republic"
+ ],
+ "abilities": [
+  {
+   "name": "Trick Shot",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, if no characters in this Unit are Engaged, choose an enemy Unit in LOS. The chosen Unit suffers [DAMAGE]1 and removes all its [FOCUS]."
+  },
+  {
+   "name": "Find the Shot",
+   "kind": "A",
+   "force": 1,
+   "text": "Each character in this Unit may [CLIMB]. If any characters [CLIMB], this Unit immediately makes a focus action."
+  },
+  {
+   "name": "Relax, I'll Handle This",
+   "kind": "R",
+   "force": 0,
+   "text": "When a character in this Unit makes a [RANGED] attack as part of a combat action, before dice are rolled, this Unit may use this ability. During this attack, each time the attacker would resolve a [HEAL], it may instead choose to remove one condition from an allied Unit that is Engaged with the defending character."
+  },
+  {
+   "name": "The Deadeye of the Batch",
+   "kind": "I",
+   "force": 0,
+   "text": "Characters in this Unit have Sharpshooter [2]. When a character in this Unit makes a [RANGED] attack, the target does not benefit from Cover."
+  }
+ ]
+}

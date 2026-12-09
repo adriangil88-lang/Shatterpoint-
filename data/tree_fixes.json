@@ -1,0 +1,64 @@
+{
+"RC-1138 Boss|B": {
+"t2": "DISPLACE+DASH"
+},
+"Aqua Droids|A": {
+"b": "DASH+D1"
+},
+"Bodhi Rook|A": {
+"e": "DASH"
+},
+"Jyn Erso, Stardust|B": {
+"31": "DASH+D1"
+},
+"Death Troopers|A": {
+"z": "DASH+D1"
+},
+"Fil's Clones|A": {
+"bt": "DASH+D1"
+},
+"Grand Admiral Thrawn|A": {
+"m": "DASH+D1"
+},
+"Gideon Hask|A": {
+"z": "DASH+D1+HEAL",
+"e": "DASH+D1"
+},
+"Commander Iden Versio|A": {
+"t2": "DISPLACE+DASH"
+},
+"Princess Leia, Charming to the Last|B": {
+"b3": "DASH+D2"
+},
+"Zeb Orrelios, Spectre-4|A": {
+"22": "DASH+D1"
+},
+"Greef Karga|A": {
+"b": "DASH+D1"
+},
+"The Mandalorian|A": {
+"c": "DASH+D1"
+},
+"Wrecker and Omega|A": {
+"a": "DASH+D1",
+"c": "DASH+D1"
+},
+"Clone Sergeant Hunter|B": {
+"c": "DASH+D1"
+},
+"Lando and R2-D2, Inside Job|A": {
+"f": "DASH"
+},
+"104th Wolfpack Troopers|A": {
+"f": "DASH"
+},
+"Wicket, Intrepid Warrior|A": {
+"g": "DASH"
+},
+"Grand Inquisitor, Fallen Jedi|A": {
+"n": "DASH+D1"
+},
+"Darth Vader, Jedi Hunter|A": {
+"g": "DASH+D1"
+}
+}

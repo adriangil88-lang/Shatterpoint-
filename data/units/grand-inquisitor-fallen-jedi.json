@@ -1,0 +1,36 @@
+{
+ "name": "Grand Inquisitor, Fallen Jedi",
+ "stamina": 9,
+ "durability": 3,
+ "tags": [
+  "Force User",
+  "Galactic Empire",
+  "Inquisitorius"
+ ],
+ "abilities": [
+  {
+   "name": "You Know Who We Are",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's Activation, choose an allied Inquisitorius Secondary character or an allied Inquisitorius Supporting character. One character in this Unit and the chosen character may [DASH]."
+  },
+  {
+   "name": "Secrets Uncovered",
+   "kind": "A",
+   "force": 2,
+   "text": "Choose an Active objective that is controlled by an opposing player. Remove the opposing player's Control token from the chosen objective."
+  },
+  {
+   "name": "The Temple Records Are Quite Complete",
+   "kind": "R",
+   "force": 1,
+   "text": "When a character in this Unit is targeted with a [MELEE] attack, this Unit may use this ability. This Unit may change its Active Stance. Additionally, if the attacker is a Force User, add 2 dice to the defense roll."
+  },
+  {
+   "name": "Clearly, You Were a Poor Student",
+   "kind": "U",
+   "force": 0,
+   "text": "When an allied Galactic Empire character Wounds an enemy Unit, after the effect is resolved, refresh [FORCE]1 and one allied Inquisitorius character may [HEAL]. Then, if the Wounded Unit was a Force User, refresh [FORCE]1 and one allied Inquisitorius character may [HEAL]."
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+Niveles de altura relativos
+
+Los objetos se hallan en el mismo nivel de altura si la distancia vertical
+entre ellos es menor de alcance (G) 2. Los objetos cuya distancia vertical entre ellos es superior a alcance (G) 2 se encuentran en niveles
+de altura distintos. Al medir esta distancia, debe hacerse desde la posición del objeto a la altura de la parte del terreno sobre la que se
+encuentra solapado, o desde el propio campo de batalla si el objeto
+no está solapado con ninguna parte de terreno; lo alto que sea el propio objeto no se tiene en cuenta.
+
+Bo-Katan Kryze quiere avanzar (x) hacia los Supercomandos mandalorianos encima de esta pasarela. Para comprobar
+el nivel de altura de la pasarela, el jugador coloca la plantilla
+de alcance (G) 2 en posición vertical sobre el campo de batalla junto a la peana del personaje y comprueba la altura de la
+pasarela. Debido a que la distancia vertical entre el punto más
+alto de la pasarela y la posición inicial de Bo-Katan Kryze es
+superior a alcance (G) 2, la pasarela está en un nivel de altura
+superior y Bo-Katan Kryze no puede subir a ella con un movimiento de avanzar (x).
+Las partes de los elementos de terreno pueden estar despejadas u
+obstruidas. Las partes despejadas no bloquean las línea de visión.
+Una pasarela con un área transitable debajo de ella sería una parte
+de terreno despejada; los personajes pueden trazar líneas de visión y
+efectuar ataques debajo de la pasarela sin ningún impedimento. Una
+parte obstruida (como un muro o un edificio) no permite a los personajes trazar líneas de visión a través de ella, impidiéndoles de esta
+manera efectuar ataques.
+Recuerda que cada elemento de terreno puede
+estar compuesto por múltiples partes de terreno
+en distintos niveles de altura. Un edificio de
+dos pisos con un balcón a media altura sería un
+ejemplo excelente.
+
+36
+
+Al determinar niveles de altura, no hay ninguna diferencia
+entre las partes de terreno cuya distancia vertical entre ellas es
+de alcance (G) 2 o más. Esto significa que los personajes pueden trepar (U) o saltar (T) cualquier distancia vertical cuando
+realizan estos tipos de movimientos.
+La última cualidad de los elementos de terreno consiste en si son transitables o infranqueables. Las partes de terreno transitables, como la
+pasarela descrita anteriormente, permiten a los personajes moverse
+por debajo o a través de ellas. Las partes infranqueables, como un
+muro o un edificio, impiden a los personajes moverse a través de
+ellas, por lo que se verán obligados a rodearlas, pasar por debajo o
+por encima de ellas.
+
+

@@ -1,0 +1,30 @@
+{
+ "name": "Stormtroopers",
+ "stamina": 9,
+ "durability": 2,
+ "tags": [
+  "Galactic Empire",
+  "Stormtrooper",
+  "Trooper"
+ ],
+ "abilities": [
+  {
+   "name": "Assault Tactics",
+   "kind": "A",
+   "force": 1,
+   "text": "Each character in this Unit may [DASH]. Then this Unit may suffer [DAMAGE]2 to immediately perform a focus action."
+  },
+  {
+   "name": "For the Empire!",
+   "kind": "A",
+   "force": 1,
+   "text": "Action: Choose an enemy character Engaged with one or more characters in this Unit and one of the allied characters it is Engaged with. Push the chosen enemy character [RANGE]2 Away from the chosen allied character. Then this Unit gains [EXPOSE]."
+  },
+  {
+   "name": "Only Imperial Stormtroopers Are So Precise",
+   "kind": "I",
+   "force": 0,
+   "text": "Characters in this Unit have Sharpshooter [1]."
+  }
+ ]
+}

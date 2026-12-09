@@ -1,0 +1,44 @@
+{
+ "name": "Ezra Bridger, Spectre-6",
+ "stamina": 8,
+ "durability": 2,
+ "tags": [
+  "Force User",
+  "Padawan",
+  "Rebel Alliance",
+  "Scoundrel",
+  "Spectre"
+ ],
+ "abilities": [
+  {
+   "name": "Force Jump",
+   "kind": "A",
+   "force": 1,
+   "text": "Each character in this Unit may [JUMP]."
+  },
+  {
+   "name": "Unreliable Informant",
+   "kind": "A",
+   "force": 1,
+   "text": "Choose an enemy Supporting character within [RANGE]3 and roll a Defense Die. On a [EVADE?] result, the chosen character may [DASH]. You resolve this move. On a [DEFENSE-A?] or [BLOCK?] result, the chosen character gains [PIN]."
+  },
+  {
+   "name": "Helpful Hand",
+   "kind": "R",
+   "force": 0,
+   "text": "When an allied Force User Primary character ends a move action within [RANGE]2, this Unit may use this ability. One character in this Unit may [JUMP]."
+  },
+  {
+   "name": "Thanks for Doing the Heavy Lifting",
+   "kind": "I",
+   "force": 0,
+   "text": "When determining control of an Active objective that a character in this Unit is contesting, if there is a tie, this Unit's controlling player takes control of the objective."
+  },
+  {
+   "name": "This Helmet is Property of Ezra Bridger",
+   "kind": "I",
+   "force": 0,
+   "text": "When a character in this Unit wounds an enemy Supporting Unit with an attack, after the effect is resolved, gain an additional Momentum."
+  }
+ ]
+}

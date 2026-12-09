@@ -1,0 +1,36 @@
+{
+ "name": "Princess Leia, Charming to the Last",
+ "stamina": 9,
+ "durability": 3,
+ "tags": [
+  "Rebel Alliance",
+  "Spy",
+  "Warrior"
+ ],
+ "abilities": [
+  {
+   "name": "Into the Garbage Chute, Flyboy",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, choose another allied Rebel Alliance or Spy Unit. Each character in the chosen Unit may [DASH]. After all moves are resolved, the chosen Unit gains [FOCUS]."
+  },
+  {
+   "name": "It's a Wonder You're Still Alive",
+   "kind": "A",
+   "force": 1,
+   "text": "Choose a character in this Unit and another allied character. One of the chosen characters may [HEAL]. After the effect is resolved, the other chosen character may [DASH]."
+  },
+  {
+   "name": "Crack Shot",
+   "kind": "I",
+   "force": 0,
+   "text": "Characters in this Unit have Sharpshooter [2]. When this Unit makes a focus action, each character in this Unit may [DASH]."
+  },
+  {
+   "name": "Somebody's Gotta Save Our Skins",
+   "kind": "U",
+   "force": 0,
+   "text": "When an enemy character Wounds another allied Unit, after the effect is resolved, one character in this Unit may [DASH] Toward the enemy character that caused the effect and then may make a 5 dice attack targeting that character. Then choose another allied Unit within [RANGE]3. The chosen Unit gains [FOCUS]. Additionally, characters in this Unit add 1 die to their defense rolls for each Wounded allied Unit within [RANGE]3."
+  }
+ ]
+}

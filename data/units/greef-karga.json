@@ -1,0 +1,35 @@
+{
+ "name": "Greef Karga",
+ "stamina": 8,
+ "durability": 2,
+ "tags": [
+  "Mercenary",
+  "Scoundrel"
+ ],
+ "abilities": [
+  {
+   "name": "Some of My Favorite People Are Bounty Hunters",
+   "kind": "A",
+   "force": 1,
+   "text": "Each allied Bounty Hunter character within [RANGE]4 may [HEAL] and then may [DASH]."
+  },
+  {
+   "name": "Close the Deal",
+   "kind": "R",
+   "force": 1,
+   "text": "When an opposing player chooses to activate a Unit from reserve, this Unit may use this ability. Choose an allied Bounty Hunter character. The chosen character may immediately [DASH] then may make a 5 dice attack targeting a character in the Unit that was chosen to activate."
+  },
+  {
+   "name": "There Is One Job...",
+   "kind": "I",
+   "force": 0,
+   "text": "Before revealing the top card of the Mission Deck, choose an opposing player to reveal cards from the top of their Order Deck until a Unit Order Card is revealed. Then the chosen player marks the corresponding Unit with a Priority Objective token and shuffles their Order Deck. The first time an allied Bounty Hunter character Wounds the marked Unit, move the Struggle token one space toward your Momentum tokens. Then remove the Wounded Unit's Priority Objective token."
+  },
+  {
+   "name": "Wolves at My Back",
+   "kind": "I",
+   "force": 0,
+   "text": "When determining control of an Active objective that a character in this Unit is contesting, if there is a tie, this Unit's controlling player takes control of the objective."
+  }
+ ]
+}

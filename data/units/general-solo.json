@@ -1,0 +1,36 @@
+{
+ "name": "General Solo",
+ "stamina": 9,
+ "durability": 3,
+ "tags": [
+  "Rebel Alliance",
+  "Scoundrel",
+  "Scout"
+ ],
+ "abilities": [
+  {
+   "name": "Then We'll do it Real Quiet Like",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, choose another allied Rebel Alliance character. If the chosen character's Unit Order Card is in the Order Deck or in reserve, each character in this Unit and the chosen character may [ADVANCE]. Otherwise, each character in this Unit and the chosen character may [DASH]."
+  },
+  {
+   "name": "Outnumbered, not Outgunned",
+   "kind": "R",
+   "force": 1,
+   "text": "After a character in this Unit makes an attack as part of a combat action, this Unit may use this ability. One character in this Unit may make a 5 dice attack targeting a character in a different enemy Unit."
+  },
+  {
+   "name": "Let's Keep A Little Optimism Here",
+   "kind": "R",
+   "force": 1,
+   "text": "When an allied Unit is Wounded by an enemy effect, after the effect is resolved, this Unit may use this ability. If your opponent has more Momentum than you, gain a Momentum."
+  },
+  {
+   "name": "Hey, It's Me",
+   "kind": "U",
+   "force": 0,
+   "text": "Once per Turn, when an enemy Unit becomes Wounded, after the effect is resolved, remove one condition from this Unit. Then, one character in this Unit may [DASH]. Once per Turn, when an allied Unit is Wounded by an enemy character, after the effect is resolved, one character in this Unit may make a 5 dice attack targeting the enemy character that caused the effect."
+  }
+ ]
+}

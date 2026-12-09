@@ -1,0 +1,1277 @@
+[
+ {
+  "path": "",
+  "name": "Stage",
+  "type": "Custom_Token",
+  "guid": "2d647a",
+  "cardid": null,
+  "desc": " - v.171223a -  Place a Set Bag (SET_SetName) or table art (SBx_ArtName) onto this Stage.",
+  "deck": [],
+  "img": "https://steamusercontent-a.akamaihd.net/ugc/2036225395198049449/26F0B11FA5572155EAC23860FBF03034D9D6E60F/",
+  "pdf": null,
+  "local_decks": [],
+  "local_img": "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc203622539519804944926F0B11FA5572155EAC23860FBF03034D9D6E60F.png"
+ },
+ {
+  "path": "",
+  "name": "Objective Control",
+  "type": "Infinite_Bag",
+  "guid": "d5bccd",
+  "cardid": null,
+  "desc": "",
+  "deck": [],
+  "img": null,
+  "pdf": null,
+  "local_decks": [],
+  "local_img": null
+ },
+ {
+  "path": "/Objective Control",
+  "name": "Control Blue/Red",
+  "type": "Custom_Token",
+  "guid": "553c7e",
+  "cardid": null,
+  "desc": "",
+  "deck": [],
+  "img": "https://steamusercontent-a.akamaihd.net/ugc/2030602392596275567/A80657B7E780FB7BF2A9C21682477FF6D2530663/",
+  "pdf": null,
+  "local_decks": [],
+  "local_img": "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc2030602392596275567A80657B7E780FB7BF2A9C21682477FF6D2530663.png"
+ },
+ {
+  "path": "",
+  "name": "Struggle Tracker",
+  "type": "CardCustom",
+  "guid": "42c0e4",
+  "cardid": 87300,
+  "desc": "",
+  "deck": [
+   [
+    "873",
+    "https://steamusercontent-a.akamaihd.net/ugc/2064379307729424620/5816E83945FD92D1E853B0704C46719E5402A4FE/",
+    "https://steamusercontent-a.akamaihd.net/ugc/2064379307729424620/5816E83945FD92D1E853B0704C46719E5402A4FE/",
+    1,
+    1
+   ]
+  ],
+  "img": null,
+  "pdf": null,
+  "local_decks": [
+   [
+    "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc20643793077294246205816E83945FD92D1E853B0704C46719E5402A4FE.jpg",
+    "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc20643793077294246205816E83945FD92D1E853B0704C46719E5402A4FE.jpg"
+   ]
+  ],
+  "local_img": null
+ },
+ {
+  "path": "",
+  "name": "Clear Objectives",
+  "type": "Checker_red",
+  "guid": "8ea09a",
+  "cardid": null,
+  "desc": "",
+  "deck": [],
+  "img": null,
+  "pdf": null,
+  "local_decks": [],
+  "local_img": null
+ },
+ {
+  "path": "",
+  "name": "Trigger A Chain Reaction",
+  "type": "Checker_red",
+  "guid": "07583a",
+  "cardid": null,
+  "desc": "",
+  "deck": [],
+  "img": null,
+  "pdf": null,
+  "local_decks": [],
+  "local_img": null
+ },
+ {
+  "path": "",
+  "name": "Struggle Token",
+  "type": "BlockSquare",
+  "guid": "bbf3a0",
+  "cardid": null,
+  "desc": "",
+  "deck": [],
+  "img": null,
+  "pdf": null,
+  "local_decks": [],
+  "local_img": null
+ },
+ {
+  "path": "",
+  "name": "Missions,  Rulebooks, Maps",
+  "type": "Custom_Model_Bag",
+  "guid": "cdbb5a",
+  "cardid": null,
+  "desc": "This Box contains all of the cards to play the missions and rulebooks\n",
+  "deck": [],
+  "img": null,
+  "pdf": null,
+  "local_decks": [],
+  "local_img": null
+ },
+ {
+  "path": "/Missions,  Rulebooks, Maps",
+  "name": "Never Tell Me the Odds",
+  "type": "Custom_Model_Bag",
+  "guid": "039d64",
+  "cardid": null,
+  "desc": "This Box contains all of the cards to play the Never Tell Me the Odds",
+  "deck": [],
+  "img": null,
+  "pdf": null,
+  "local_decks": [],
+  "local_img": null
+ },
+ {
+  "path": "/Missions,  Rulebooks, Maps/Never Tell Me the Odds",
+  "name": "Never Tell Me The Odds Mission Card",
+  "type": "CardCustom",
+  "guid": "87ed57",
+  "cardid": 116300,
+  "desc": "",
+  "deck": [
+   [
+    "1163",
+    "https://cdn.svc.asmodee.net/production-amgcom/uploads/2023/09/SWP48_Cards-2_Page_01.png",
+    "https://steamusercontent-a.akamaihd.net/ugc/2041859655263088812/B3E071026559313D251B9739B1B528E701182A96/",
+    1,
+    1
+   ]
+  ],
+  "img": null,
+  "pdf": null,
+  "local_decks": [
+   [
+    null,
+    "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc2041859655263088812B3E071026559313D251B9739B1B528E701182A96.png"
+   ]
+  ],
+  "local_img": null
+ },
+ {
+  "path": "/Missions,  Rulebooks, Maps/Never Tell Me the Odds",
+  "name": "",
+  "type": "Deck",
+  "guid": "4635ab",
+  "cardid": null,
+  "desc": "",
+  "deck": [
+   [
+    "1160",
+    "https://steamusercontent-a.akamaihd.net/ugc/2484375407141706470/B82A03C594D0BE2C22FCA5A0DABD0317767993CA/",
+    "https://steamusercontent-a.akamaihd.net/ugc/2030602392611553355/F2C3BAC71EB2A2ACFE79F6AFB3B25BF803906C5A/",
+    1,
+    1
+   ],
+   [
+    "1159",
+    "https://steamusercontent-a.akamaihd.net/ugc/2484375407141705910/94E3E005D845D0EE5D250D1F6F4442BB6F670699/",
+    "https://steamusercontent-a.akamaihd.net/ugc/2030602392611553355/F2C3BAC71EB2A2ACFE79F6AFB3B25BF803906C5A/",
+    1,
+    1
+   ],
+   [
+    "1158",
+    "https://steamusercontent-a.akamaihd.net/ugc/2484375407141705411/A44CC300819061285B4EE32A7B0B9BDA12466C27/",
+    "https://steamusercontent-a.akamaihd.net/ugc/2030602392611553355/F2C3BAC71EB2A2ACFE79F6AFB3B25BF803906C5A/",
+    1,
+    1
+   ]
+  ],
+  "img": null,
+  "pdf": null,
+  "local_decks": [
+   [
+    "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc2484375407141706470B82A03C594D0BE2C22FCA5A0DABD0317767993CA.png",
+    "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc2030602392611553355F2C3BAC71EB2A2ACFE79F6AFB3B25BF803906C5A.png"
+   ],
+   [
+    "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc248437540714170591094E3E005D845D0EE5D250D1F6F4442BB6F670699.png",
+    "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc2030602392611553355F2C3BAC71EB2A2ACFE79F6AFB3B25BF803906C5A.png"
+   ],
+   [
+    "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc2484375407141705411A44CC300819061285B4EE32A7B0B9BDA12466C27.png",
+    "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc2030602392611553355F2C3BAC71EB2A2ACFE79F6AFB3B25BF803906C5A.png"
+   ]
+  ],
+  "local_img": null
+ },
+ {
+  "path": "/Missions,  Rulebooks, Maps/Never Tell Me the Odds/",
+  "name": "",
+  "type": "CardCustom",
+  "guid": "95aae4",
+  "cardid": 116000,
+  "desc": "",
+  "deck": [
+   [
+    "1160",
+    "https://steamusercontent-a.akamaihd.net/ugc/2484375407141706470/B82A03C594D0BE2C22FCA5A0DABD0317767993CA/",
+    "https://steamusercontent-a.akamaihd.net/ugc/2030602392611553355/F2C3BAC71EB2A2ACFE79F6AFB3B25BF803906C5A/",
+    1,
+    1
+   ]
+  ],
+  "img": null,
+  "pdf": null,
+  "local_decks": [
+   [
+    "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc2484375407141706470B82A03C594D0BE2C22FCA5A0DABD0317767993CA.png",
+    "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc2030602392611553355F2C3BAC71EB2A2ACFE79F6AFB3B25BF803906C5A.png"
+   ]
+  ],
+  "local_img": null
+ },
+ {
+  "path": "/Missions,  Rulebooks, Maps/Never Tell Me the Odds/",
+  "name": "",
+  "type": "CardCustom",
+  "guid": "78cafc",
+  "cardid": 115900,
+  "desc": "",
+  "deck": [
+   [
+    "1159",
+    "https://steamusercontent-a.akamaihd.net/ugc/2484375407141705910/94E3E005D845D0EE5D250D1F6F4442BB6F670699/",
+    "https://steamusercontent-a.akamaihd.net/ugc/2030602392611553355/F2C3BAC71EB2A2ACFE79F6AFB3B25BF803906C5A/",
+    1,
+    1
+   ]
+  ],
+  "img": null,
+  "pdf": null,
+  "local_decks": [
+   [
+    "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc248437540714170591094E3E005D845D0EE5D250D1F6F4442BB6F670699.png",
+    "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc2030602392611553355F2C3BAC71EB2A2ACFE79F6AFB3B25BF803906C5A.png"
+   ]
+  ],
+  "local_img": null
+ },
+ {
+  "path": "/Missions,  Rulebooks, Maps/Never Tell Me the Odds/",
+  "name": "",
+  "type": "CardCustom",
+  "guid": "47be4d",
+  "cardid": 115800,
+  "desc": "",
+  "deck": [
+   [
+    "1158",
+    "https://steamusercontent-a.akamaihd.net/ugc/2484375407141705411/A44CC300819061285B4EE32A7B0B9BDA12466C27/",
+    "https://steamusercontent-a.akamaihd.net/ugc/2030602392611553355/F2C3BAC71EB2A2ACFE79F6AFB3B25BF803906C5A/",
+    1,
+    1
+   ]
+  ],
+  "img": null,
+  "pdf": null,
+  "local_decks": [
+   [
+    "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc2484375407141705411A44CC300819061285B4EE32A7B0B9BDA12466C27.png",
+    "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc2030602392611553355F2C3BAC71EB2A2ACFE79F6AFB3B25BF803906C5A.png"
+   ]
+  ],
+  "local_img": null
+ },
+ {
+  "path": "/Missions,  Rulebooks, Maps/Never Tell Me the Odds",
+  "name": "",
+  "type": "Deck",
+  "guid": "350298",
+  "cardid": null,
+  "desc": "",
+  "deck": [
+   [
+    "1155",
+    "https://steamusercontent-a.akamaihd.net/ugc/2484375407141703713/F1ACDEFAD30FFDFEFDFDE4F7AA212C1370770345/",
+    "https://steamusercontent-a.akamaihd.net/ugc/2030602392611547709/D7735A4A3529A0DD4103AB71D60BF7C50BFA31C1/",
+    1,
+    1
+   ],
+   [
+    "1156",
+    "https://steamusercontent-a.akamaihd.net/ugc/2484375407141704261/37E98C9773CD64E2A2246C1F84A7E966C5EEDCC0/",
+    "https://steamusercontent-a.akamaihd.net/ugc/2030602392611547709/D7735A4A3529A0DD4103AB71D60BF7C50BFA31C1/",
+    1,
+    1
+   ],
+   [
+    "1157",
+    "https://steamusercontent-a.akamaihd.net/ugc/2484375407141704787/D0D9483437D88E647356CA1AA5FD377AB35247E1/",
+    "https://steamusercontent-a.akamaihd.net/ugc/2030602392611547709/D7735A4A3529A0DD4103AB71D60BF7C50BFA31C1/",
+    1,
+    1
+   ]
+  ],
+  "img": null,
+  "pdf": null,
+  "local_decks": [
+   [
+    "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc2484375407141703713F1ACDEFAD30FFDFEFDFDE4F7AA212C1370770345.png",
+    "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc2030602392611547709D7735A4A3529A0DD4103AB71D60BF7C50BFA31C1.png"
+   ],
+   [
+    "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc248437540714170426137E98C9773CD64E2A2246C1F84A7E966C5EEDCC0.png",
+    "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc2030602392611547709D7735A4A3529A0DD4103AB71D60BF7C50BFA31C1.png"
+   ],
+   [
+    "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc2484375407141704787D0D9483437D88E647356CA1AA5FD377AB35247E1.png",
+    "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc2030602392611547709D7735A4A3529A0DD4103AB71D60BF7C50BFA31C1.png"
+   ]
+  ],
+  "local_img": null
+ },
+ {
+  "path": "/Missions,  Rulebooks, Maps/Never Tell Me the Odds/",
+  "name": "",
+  "type": "CardCustom",
+  "guid": "9bddb7",
+  "cardid": 115500,
+  "desc": "",
+  "deck": [
+   [
+    "1155",
+    "https://steamusercontent-a.akamaihd.net/ugc/2484375407141703713/F1ACDEFAD30FFDFEFDFDE4F7AA212C1370770345/",
+    "https://steamusercontent-a.akamaihd.net/ugc/2030602392611547709/D7735A4A3529A0DD4103AB71D60BF7C50BFA31C1/",
+    1,
+    1
+   ]
+  ],
+  "img": null,
+  "pdf": null,
+  "local_decks": [
+   [
+    "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc2484375407141703713F1ACDEFAD30FFDFEFDFDE4F7AA212C1370770345.png",
+    "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc2030602392611547709D7735A4A3529A0DD4103AB71D60BF7C50BFA31C1.png"
+   ]
+  ],
+  "local_img": null
+ },
+ {
+  "path": "/Missions,  Rulebooks, Maps/Never Tell Me the Odds/",
+  "name": "",
+  "type": "CardCustom",
+  "guid": "fbbaaa",
+  "cardid": 115600,
+  "desc": "",
+  "deck": [
+   [
+    "1156",
+    "https://steamusercontent-a.akamaihd.net/ugc/2484375407141704261/37E98C9773CD64E2A2246C1F84A7E966C5EEDCC0/",
+    "https://steamusercontent-a.akamaihd.net/ugc/2030602392611547709/D7735A4A3529A0DD4103AB71D60BF7C50BFA31C1/",
+    1,
+    1
+   ]
+  ],
+  "img": null,
+  "pdf": null,
+  "local_decks": [
+   [
+    "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc248437540714170426137E98C9773CD64E2A2246C1F84A7E966C5EEDCC0.png",
+    "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc2030602392611547709D7735A4A3529A0DD4103AB71D60BF7C50BFA31C1.png"
+   ]
+  ],
+  "local_img": null
+ },
+ {
+  "path": "/Missions,  Rulebooks, Maps/Never Tell Me the Odds/",
+  "name": "",
+  "type": "CardCustom",
+  "guid": "1b078c",
+  "cardid": 115700,
+  "desc": "",
+  "deck": [
+   [
+    "1157",
+    "https://steamusercontent-a.akamaihd.net/ugc/2484375407141704787/D0D9483437D88E647356CA1AA5FD377AB35247E1/",
+    "https://steamusercontent-a.akamaihd.net/ugc/2030602392611547709/D7735A4A3529A0DD4103AB71D60BF7C50BFA31C1/",
+    1,
+    1
+   ]
+  ],
+  "img": null,
+  "pdf": null,
+  "local_decks": [
+   [
+    "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc2484375407141704787D0D9483437D88E647356CA1AA5FD377AB35247E1.png",
+    "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc2030602392611547709D7735A4A3529A0DD4103AB71D60BF7C50BFA31C1.png"
+   ]
+  ],
+  "local_img": null
+ },
+ {
+  "path": "/Missions,  Rulebooks, Maps/Never Tell Me the Odds",
+  "name": "",
+  "type": "Deck",
+  "guid": "8bc038",
+  "cardid": null,
+  "desc": "",
+  "deck": [
+   [
+    "1153",
+    "https://steamusercontent-a.akamaihd.net/ugc/2484375407141702346/2BC9EB550123D4426B7E4CCE9D20A37ABEED5521/",
+    "https://steamusercontent-a.akamaihd.net/ugc/2030602392611543189/842BBF26290A61460FC63E34F5EECE4B7E7CF645/",
+    1,
+    1
+   ],
+   [
+    "1162",
+    "https://steamusercontent-a.akamaihd.net/ugc/2484375407145292947/5B59CEE9E146A47AE5530F7198CDDCFFF1DFEDC2/",
+    "https://steamusercontent-a.akamaihd.net/ugc/2030602392611543189/842BBF26290A61460FC63E34F5EECE4B7E7CF645/",
+    1,
+    1
+   ],
+   [
+    "1154",
+    "https://steamusercontent-a.akamaihd.net/ugc/2484375407141702994/0B4112EC091273280113FCD8527F96325F10C892/",
+    "https://steamusercontent-a.akamaihd.net/ugc/2030602392611543189/842BBF26290A61460FC63E34F5EECE4B7E7CF645/",
+    1,
+    1
+   ]
+  ],
+  "img": null,
+  "pdf": null,
+  "local_decks": [
+   [
+    "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc24843754071417023462BC9EB550123D4426B7E4CCE9D20A37ABEED5521.png",
+    "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc2030602392611543189842BBF26290A61460FC63E34F5EECE4B7E7CF645.png"
+   ],
+   [
+    "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc24843754071452929475B59CEE9E146A47AE5530F7198CDDCFFF1DFEDC2.png",
+    "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc2030602392611543189842BBF26290A61460FC63E34F5EECE4B7E7CF645.png"
+   ],
+   [
+    "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc24843754071417029940B4112EC091273280113FCD8527F96325F10C892.png",
+    "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc2030602392611543189842BBF26290A61460FC63E34F5EECE4B7E7CF645.png"
+   ]
+  ],
+  "local_img": null
+ },
+ {
+  "path": "/Missions,  Rulebooks, Maps/Never Tell Me the Odds/",
+  "name": "",
+  "type": "CardCustom",
+  "guid": "b29fd0",
+  "cardid": 115300,
+  "desc": "",
+  "deck": [
+   [
+    "1153",
+    "https://steamusercontent-a.akamaihd.net/ugc/2484375407141702346/2BC9EB550123D4426B7E4CCE9D20A37ABEED5521/",
+    "https://steamusercontent-a.akamaihd.net/ugc/2030602392611543189/842BBF26290A61460FC63E34F5EECE4B7E7CF645/",
+    1,
+    1
+   ]
+  ],
+  "img": null,
+  "pdf": null,
+  "local_decks": [
+   [
+    "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc24843754071417023462BC9EB550123D4426B7E4CCE9D20A37ABEED5521.png",
+    "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc2030602392611543189842BBF26290A61460FC63E34F5EECE4B7E7CF645.png"
+   ]
+  ],
+  "local_img": null
+ },
+ {
+  "path": "/Missions,  Rulebooks, Maps/Never Tell Me the Odds/",
+  "name": "",
+  "type": "CardCustom",
+  "guid": "47d2bd",
+  "cardid": 116200,
+  "desc": "",
+  "deck": [
+   [
+    "1162",
+    "https://steamusercontent-a.akamaihd.net/ugc/2484375407145292947/5B59CEE9E146A47AE5530F7198CDDCFFF1DFEDC2/",
+    "https://steamusercontent-a.akamaihd.net/ugc/2030602392611543189/842BBF26290A61460FC63E34F5EECE4B7E7CF645/",
+    1,
+    1
+   ]
+  ],
+  "img": null,
+  "pdf": null,
+  "local_decks": [
+   [
+    "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc24843754071452929475B59CEE9E146A47AE5530F7198CDDCFFF1DFEDC2.png",
+    "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc2030602392611543189842BBF26290A61460FC63E34F5EECE4B7E7CF645.png"
+   ]
+  ],
+  "local_img": null
+ },
+ {
+  "path": "/Missions,  Rulebooks, Maps/Never Tell Me the Odds/",
+  "name": "",
+  "type": "CardCustom",
+  "guid": "ba06f5",
+  "cardid": 115400,
+  "desc": "",
+  "deck": [
+   [
+    "1154",
+    "https://steamusercontent-a.akamaihd.net/ugc/2484375407141702994/0B4112EC091273280113FCD8527F96325F10C892/",
+    "https://steamusercontent-a.akamaihd.net/ugc/2030602392611543189/842BBF26290A61460FC63E34F5EECE4B7E7CF645/",
+    1,
+    1
+   ]
+  ],
+  "img": null,
+  "pdf": null,
+  "local_decks": [
+   [
+    "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc24843754071417029940B4112EC091273280113FCD8527F96325F10C892.png",
+    "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc2030602392611543189842BBF26290A61460FC63E34F5EECE4B7E7CF645.png"
+   ]
+  ],
+  "local_img": null
+ },
+ {
+  "path": "/Missions,  Rulebooks, Maps",
+  "name": "",
+  "type": "CardCustom",
+  "guid": "7bb5ec",
+  "cardid": 99500,
+  "desc": "",
+  "deck": [
+   [
+    "995",
+    "https://steamusercontent-a.akamaihd.net/ugc/2064379389795150028/449AFB05AE2F9BBDAD16471ED2EB967E06AA3BBD/",
+    "https://steamusercontent-a.akamaihd.net/ugc/2048623604722455436/68899C83356EDB0C1B74C9583675398C3B5FA7FA/",
+    1,
+    1
+   ]
+  ],
+  "img": null,
+  "pdf": null,
+  "local_decks": [
+   [
+    null,
+    null
+   ]
+  ],
+  "local_img": null
+ },
+ {
+  "path": "/Missions,  Rulebooks, Maps",
+  "name": "Key Operations Rulebook",
+  "type": "Custom_PDF",
+  "guid": "448c05",
+  "cardid": null,
+  "desc": "",
+  "deck": [],
+  "img": null,
+  "pdf": "https://steamusercontent-a.akamaihd.net/ugc/2483256482305216326/098A08EF2422B40024C09A00A96D60E50B660255/",
+  "local_decks": [],
+  "local_img": null
+ },
+ {
+  "path": "/Missions,  Rulebooks, Maps",
+  "name": "Shatterpoint Core Rules",
+  "type": "Custom_PDF",
+  "guid": "1b9a9b",
+  "cardid": null,
+  "desc": "",
+  "deck": [],
+  "img": null,
+  "pdf": "https://steamusercontent-a.akamaihd.net/ugc/2064379307729448269/967B88EB5898A13BE4711D8BB4A403D8B6C789D3/",
+  "local_decks": [],
+  "local_img": null
+ },
+ {
+  "path": "/Missions,  Rulebooks, Maps",
+  "name": "",
+  "type": "CardCustom",
+  "guid": "bddfee",
+  "cardid": 116900,
+  "desc": "",
+  "deck": [
+   [
+    "1169",
+    "https://steamusercontent-a.akamaihd.net/ugc/2483256482304985952/DCA2B8788F5B6456E36D66871331DF34EBA3804A/",
+    "https://steamusercontent-a.akamaihd.net/ugc/2483256482304985952/DCA2B8788F5B6456E36D66871331DF34EBA3804A/",
+    1,
+    1
+   ]
+  ],
+  "img": null,
+  "pdf": null,
+  "local_decks": [
+   [
+    null,
+    null
+   ]
+  ],
+  "local_img": null
+ },
+ {
+  "path": "",
+  "name": "Shifting Priorities Mission Card",
+  "type": "CardCustom",
+  "guid": "f1b8ce",
+  "cardid": 126400,
+  "desc": "",
+  "deck": [
+   [
+    "1264",
+    "https://steamusercontent-a.akamaihd.net/ugc/2041859655263088812/B3E071026559313D251B9739B1B528E701182A96/",
+    "https://steamusercontent-a.akamaihd.net/ugc/2041859655263088812/B3E071026559313D251B9739B1B528E701182A96/",
+    1,
+    1
+   ]
+  ],
+  "img": null,
+  "pdf": null,
+  "local_decks": [
+   [
+    "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc2041859655263088812B3E071026559313D251B9739B1B528E701182A96.png",
+    "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc2041859655263088812B3E071026559313D251B9739B1B528E701182A96.png"
+   ]
+  ],
+  "local_img": null
+ },
+ {
+  "path": "/Extract The Agent",
+  "name": "Stage II - Its Time To Leave",
+  "type": "CardCustom",
+  "guid": "ab956d",
+  "cardid": 118500,
+  "desc": "",
+  "deck": [
+   [
+    "1185",
+    "https://steamusercontent-a.akamaihd.net/ugc/2483256482305195340/754FA199477752F152A96979E952A9F87A046F1C/",
+    "https://steamusercontent-a.akamaihd.net/ugc/2483256482305030364/93101D8BB20667DFFD200F1403AE9C7F87223881/",
+    1,
+    1
+   ]
+  ],
+  "img": null,
+  "pdf": null,
+  "local_decks": [
+   [
+    "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc2483256482305195340754FA199477752F152A96979E952A9F87A046F1C.png",
+    "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc248325648230503036493101D8BB20667DFFD200F1403AE9C7F87223881.png"
+   ]
+  ],
+  "local_img": null
+ },
+ {
+  "path": "/Extract The Agent",
+  "name": "Stage II - Its Time To Leave",
+  "type": "CardCustom",
+  "guid": "dd8a3b",
+  "cardid": 118400,
+  "desc": "",
+  "deck": [
+   [
+    "1184",
+    "https://steamusercontent-a.akamaihd.net/ugc/2483256482305193717/C17271D595B5CBA2AE4408C85193B18AC0C03419/",
+    "https://steamusercontent-a.akamaihd.net/ugc/2483256482305030364/93101D8BB20667DFFD200F1403AE9C7F87223881/",
+    1,
+    1
+   ]
+  ],
+  "img": null,
+  "pdf": null,
+  "local_decks": [
+   [
+    "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc2483256482305193717C17271D595B5CBA2AE4408C85193B18AC0C03419.png",
+    "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc248325648230503036493101D8BB20667DFFD200F1403AE9C7F87223881.png"
+   ]
+  ],
+  "local_img": null
+ },
+ {
+  "path": "/Extract The Agent",
+  "name": "Stage II - Its Time To Leave",
+  "type": "CardCustom",
+  "guid": "acf69e",
+  "cardid": 118200,
+  "desc": "",
+  "deck": [
+   [
+    "1182",
+    "https://steamusercontent-a.akamaihd.net/ugc/2483256482305191785/442D36F942AD21F032CE813D03F71F3269F0A8D0/",
+    "https://steamusercontent-a.akamaihd.net/ugc/2483256482305030364/93101D8BB20667DFFD200F1403AE9C7F87223881/",
+    1,
+    1
+   ]
+  ],
+  "img": null,
+  "pdf": null,
+  "local_decks": [
+   [
+    "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc2483256482305191785442D36F942AD21F032CE813D03F71F3269F0A8D0.png",
+    "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc248325648230503036493101D8BB20667DFFD200F1403AE9C7F87223881.png"
+   ]
+  ],
+  "local_img": null
+ },
+ {
+  "path": "/Extract The Agent",
+  "name": "Stage II - Its Time To Leave",
+  "type": "CardCustom",
+  "guid": "ccfd78",
+  "cardid": 118300,
+  "desc": "",
+  "deck": [
+   [
+    "1183",
+    "https://steamusercontent-a.akamaihd.net/ugc/2483256482305192828/5695D09E059B0D57A19C7E6A36D134FA37AB32E2/",
+    "https://steamusercontent-a.akamaihd.net/ugc/2483256482305030364/93101D8BB20667DFFD200F1403AE9C7F87223881/",
+    1,
+    1
+   ]
+  ],
+  "img": null,
+  "pdf": null,
+  "local_decks": [
+   [
+    "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc24832564823051928285695D09E059B0D57A19C7E6A36D134FA37AB32E2.png",
+    "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc248325648230503036493101D8BB20667DFFD200F1403AE9C7F87223881.png"
+   ]
+  ],
+  "local_img": null
+ },
+ {
+  "path": "/Extract The Agent",
+  "name": "Stage 1 - Releasing The Clamps",
+  "type": "CardCustom",
+  "guid": "c591f2",
+  "cardid": 118100,
+  "desc": "",
+  "deck": [
+   [
+    "1181",
+    "https://steamusercontent-a.akamaihd.net/ugc/2483256482305191028/9218FBA6036451BA617E9629BDADF4F9608FAFE7/",
+    "https://steamusercontent-a.akamaihd.net/ugc/2483256482305030364/93101D8BB20667DFFD200F1403AE9C7F87223881/",
+    1,
+    1
+   ]
+  ],
+  "img": null,
+  "pdf": null,
+  "local_decks": [
+   [
+    "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc24832564823051910289218FBA6036451BA617E9629BDADF4F9608FAFE7.png",
+    "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc248325648230503036493101D8BB20667DFFD200F1403AE9C7F87223881.png"
+   ]
+  ],
+  "local_img": null
+ },
+ {
+  "path": "/Extract The Agent",
+  "name": "Stage 1 - Releasing The Clamps",
+  "type": "CardCustom",
+  "guid": "7110ab",
+  "cardid": 118000,
+  "desc": "",
+  "deck": [
+   [
+    "1180",
+    "https://steamusercontent-a.akamaihd.net/ugc/2483256482305190298/6C9FFC10C46D90B90DC082F4742036D5DB7A675F/",
+    "https://steamusercontent-a.akamaihd.net/ugc/2483256482305030364/93101D8BB20667DFFD200F1403AE9C7F87223881/",
+    1,
+    1
+   ]
+  ],
+  "img": null,
+  "pdf": null,
+  "local_decks": [
+   [
+    "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc24832564823051902986C9FFC10C46D90B90DC082F4742036D5DB7A675F.png",
+    "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc248325648230503036493101D8BB20667DFFD200F1403AE9C7F87223881.png"
+   ]
+  ],
+  "local_img": null
+ },
+ {
+  "path": "/Extract The Agent",
+  "name": "Key Operations Rulebook",
+  "type": "Custom_PDF",
+  "guid": "813596",
+  "cardid": null,
+  "desc": "",
+  "deck": [],
+  "img": null,
+  "pdf": "https://steamusercontent-a.akamaihd.net/ugc/2483256482305216326/098A08EF2422B40024C09A00A96D60E50B660255/",
+  "local_decks": [],
+  "local_img": null
+ },
+ {
+  "path": "",
+  "name": "Never Tell Me The Odds Mission Card",
+  "type": "CardCustom",
+  "guid": "f84596",
+  "cardid": 116300,
+  "desc": "",
+  "deck": [
+   [
+    "1163",
+    "https://cdn.svc.asmodee.net/production-amgcom/uploads/2023/09/SWP48_Cards-2_Page_01.png",
+    "https://steamusercontent-a.akamaihd.net/ugc/2041859655263088812/B3E071026559313D251B9739B1B528E701182A96/",
+    1,
+    1
+   ]
+  ],
+  "img": null,
+  "pdf": null,
+  "local_decks": [
+   [
+    null,
+    "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc2041859655263088812B3E071026559313D251B9739B1B528E701182A96.png"
+   ]
+  ],
+  "local_img": null
+ },
+ {
+  "path": "",
+  "name": "Jailbreak",
+  "type": "Checker_red",
+  "guid": "5390de",
+  "cardid": null,
+  "desc": "",
+  "deck": [],
+  "img": null,
+  "pdf": null,
+  "local_decks": [],
+  "local_img": null
+ },
+ {
+  "path": "",
+  "name": "Jailbreak",
+  "type": "Custom_Model_Bag",
+  "guid": "5fcdb2",
+  "cardid": null,
+  "desc": "This Box contains all of the cards to play the Key Mission: Jailbreak",
+  "deck": [],
+  "img": null,
+  "pdf": null,
+  "local_decks": [],
+  "local_img": null
+ },
+ {
+  "path": "/Jailbreak",
+  "name": "Objective",
+  "type": "Custom_Tile",
+  "guid": "9bd043",
+  "cardid": null,
+  "desc": "",
+  "deck": [],
+  "img": "https://steamusercontent-a.akamaihd.net/ugc/2064379307729467460/FF2260B2A452DEE45BB4D37328EDF5F71B8FE10D/",
+  "pdf": null,
+  "local_decks": [],
+  "local_img": "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc2064379307729467460FF2260B2A452DEE45BB4D37328EDF5F71B8FE10D.jpg"
+ },
+ {
+  "path": "/Jailbreak",
+  "name": "",
+  "type": "CardCustom",
+  "guid": "8a0002",
+  "cardid": 118800,
+  "desc": "",
+  "deck": [
+   [
+    "1188",
+    "https://steamusercontent-a.akamaihd.net/ugc/17552812848205487/B0787C68AAEB34E2D3C0ABF5140E7D9F906D8208/",
+    "https://steamusercontent-a.akamaihd.net/ugc/17552812848205487/B0787C68AAEB34E2D3C0ABF5140E7D9F906D8208/",
+    1,
+    1
+   ]
+  ],
+  "img": null,
+  "pdf": null,
+  "local_decks": [
+   [
+    "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc17552812848205487B0787C68AAEB34E2D3C0ABF5140E7D9F906D8208.jpg",
+    "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc17552812848205487B0787C68AAEB34E2D3C0ABF5140E7D9F906D8208.jpg"
+   ]
+  ],
+  "local_img": null
+ },
+ {
+  "path": "/Jailbreak",
+  "name": "",
+  "type": "CardCustom",
+  "guid": "bc79b5",
+  "cardid": 118700,
+  "desc": "",
+  "deck": [
+   [
+    "1187",
+    "https://steamusercontent-a.akamaihd.net/ugc/17552812848201014/9335D02FD19950FF30AC79C79271891FD7C6EC3A/",
+    "https://steamusercontent-a.akamaihd.net/ugc/17552812848201014/9335D02FD19950FF30AC79C79271891FD7C6EC3A/",
+    1,
+    1
+   ]
+  ],
+  "img": null,
+  "pdf": null,
+  "local_decks": [
+   [
+    "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc175528128482010149335D02FD19950FF30AC79C79271891FD7C6EC3A.jpg",
+    "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc175528128482010149335D02FD19950FF30AC79C79271891FD7C6EC3A.jpg"
+   ]
+  ],
+  "local_img": null
+ },
+ {
+  "path": "/Jailbreak",
+  "name": "jailbreak Stage2",
+  "type": "CardCustom",
+  "guid": "9f5b2b",
+  "cardid": 118600,
+  "desc": "",
+  "deck": [
+   [
+    "1186",
+    "https://steamusercontent-a.akamaihd.net/ugc/17552812848183526/4BDCC9293F09538ABD4F45D696A95936A9A6FD5D/",
+    "https://steamusercontent-a.akamaihd.net/ugc/17552812848183526/4BDCC9293F09538ABD4F45D696A95936A9A6FD5D/",
+    1,
+    1
+   ]
+  ],
+  "img": null,
+  "pdf": null,
+  "local_decks": [
+   [
+    "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc175528128481835264BDCC9293F09538ABD4F45D696A95936A9A6FD5D.jpg",
+    "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc175528128481835264BDCC9293F09538ABD4F45D696A95936A9A6FD5D.jpg"
+   ]
+  ],
+  "local_img": null
+ },
+ {
+  "path": "/Jailbreak",
+  "name": "Jailbreak Stage 1",
+  "type": "CardCustom",
+  "guid": "e71cf5",
+  "cardid": 118700,
+  "desc": "",
+  "deck": [
+   [
+    "1187",
+    "https://steamusercontent-a.akamaihd.net/ugc/17552812848158931/49C4867709A53D5A0BCE88D9999FF1D4D9CE9222/",
+    "https://steamusercontent-a.akamaihd.net/ugc/17552812848158931/49C4867709A53D5A0BCE88D9999FF1D4D9CE9222/",
+    1,
+    1
+   ]
+  ],
+  "img": null,
+  "pdf": null,
+  "local_decks": [
+   [
+    "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc1755281284815893149C4867709A53D5A0BCE88D9999FF1D4D9CE9222.jpg",
+    "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc1755281284815893149C4867709A53D5A0BCE88D9999FF1D4D9CE9222.jpg"
+   ]
+  ],
+  "local_img": null
+ },
+ {
+  "path": "/Jailbreak",
+  "name": "",
+  "type": "CardCustom",
+  "guid": "e200e9",
+  "cardid": 118600,
+  "desc": "",
+  "deck": [
+   [
+    "1186",
+    "https://steamusercontent-a.akamaihd.net/ugc/17552812848175919/9450F24EC71329FA798F2A591CB062133AAE1CE2/",
+    "https://steamusercontent-a.akamaihd.net/ugc/17552812848175919/9450F24EC71329FA798F2A591CB062133AAE1CE2/",
+    1,
+    1
+   ]
+  ],
+  "img": null,
+  "pdf": null,
+  "local_decks": [
+   [
+    "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc175528128481759199450F24EC71329FA798F2A591CB062133AAE1CE2.png",
+    "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc175528128481759199450F24EC71329FA798F2A591CB062133AAE1CE2.png"
+   ]
+  ],
+  "local_img": null
+ },
+ {
+  "path": "/Jailbreak",
+  "name": "Key Operations Rulebook",
+  "type": "Custom_PDF",
+  "guid": "813596",
+  "cardid": null,
+  "desc": "",
+  "deck": [],
+  "img": null,
+  "pdf": "https://steamusercontent-a.akamaihd.net/ugc/2483256482305216326/098A08EF2422B40024C09A00A96D60E50B660255/",
+  "local_decks": [],
+  "local_img": null
+ },
+ {
+  "path": "",
+  "name": "Objective",
+  "type": "Custom_Tile",
+  "guid": "6cfe5d",
+  "cardid": null,
+  "desc": "",
+  "deck": [],
+  "img": "https://steamusercontent-a.akamaihd.net/ugc/2064379307729467460/FF2260B2A452DEE45BB4D37328EDF5F71B8FE10D/",
+  "pdf": null,
+  "local_decks": [],
+  "local_img": "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc2064379307729467460FF2260B2A452DEE45BB4D37328EDF5F71B8FE10D.jpg"
+ },
+ {
+  "path": "",
+  "name": "Trigger A Chain Reaction",
+  "type": "Custom_Model_Bag",
+  "guid": "184a04",
+  "cardid": null,
+  "desc": "This Box contains all of the cards to play the Key Mission: Trigger A Chain Reaction",
+  "deck": [],
+  "img": null,
+  "pdf": null,
+  "local_decks": [],
+  "local_img": null
+ },
+ {
+  "path": "/Trigger A Chain Reaction",
+  "name": "Chain Reaction Tracker",
+  "type": "CardCustom",
+  "guid": "36df28",
+  "cardid": 117700,
+  "desc": "",
+  "deck": [
+   [
+    "1177",
+    "https://steamusercontent-a.akamaihd.net/ugc/2483256482305049452/B796A3662E722316F9BEF07D014EB784B9CB396E/",
+    "https://steamusercontent-a.akamaihd.net/ugc/2483256482305030364/93101D8BB20667DFFD200F1403AE9C7F87223881/",
+    1,
+    1
+   ]
+  ],
+  "img": null,
+  "pdf": null,
+  "local_decks": [
+   [
+    "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc2483256482305049452B796A3662E722316F9BEF07D014EB784B9CB396E.png",
+    "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc248325648230503036493101D8BB20667DFFD200F1403AE9C7F87223881.png"
+   ]
+  ],
+  "local_img": null
+ },
+ {
+  "path": "/Trigger A Chain Reaction",
+  "name": "Core Chield",
+  "type": "CardCustom",
+  "guid": "f4a82e",
+  "cardid": 117600,
+  "desc": "",
+  "deck": [
+   [
+    "1176",
+    "https://steamusercontent-a.akamaihd.net/ugc/2483256482305048114/7F25AC5E0A3C029E6B53A35E3506EF4B0AFAA154/",
+    "https://steamusercontent-a.akamaihd.net/ugc/2483256482305030364/93101D8BB20667DFFD200F1403AE9C7F87223881/",
+    1,
+    1
+   ]
+  ],
+  "img": null,
+  "pdf": null,
+  "local_decks": [
+   [
+    "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc24832564823050481147F25AC5E0A3C029E6B53A35E3506EF4B0AFAA154.png",
+    "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc248325648230503036493101D8BB20667DFFD200F1403AE9C7F87223881.png"
+   ]
+  ],
+  "local_img": null
+ },
+ {
+  "path": "/Trigger A Chain Reaction",
+  "name": "Stage II - Trigger The Reaction",
+  "type": "CardCustom",
+  "guid": "551fa6",
+  "cardid": 117500,
+  "desc": "",
+  "deck": [
+   [
+    "1175",
+    "https://steamusercontent-a.akamaihd.net/ugc/2483256482305044054/D640F308EFA2C909408462FA4D7286F4C755F3B9/",
+    "https://steamusercontent-a.akamaihd.net/ugc/2483256482305030364/93101D8BB20667DFFD200F1403AE9C7F87223881/",
+    1,
+    1
+   ]
+  ],
+  "img": null,
+  "pdf": null,
+  "local_decks": [
+   [
+    "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc2483256482305044054D640F308EFA2C909408462FA4D7286F4C755F3B9.png",
+    "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc248325648230503036493101D8BB20667DFFD200F1403AE9C7F87223881.png"
+   ]
+  ],
+  "local_img": null
+ },
+ {
+  "path": "/Trigger A Chain Reaction",
+  "name": "Stage II - Trigger The Reaction",
+  "type": "CardCustom",
+  "guid": "cc3506",
+  "cardid": 117400,
+  "desc": "",
+  "deck": [
+   [
+    "1174",
+    "https://steamusercontent-a.akamaihd.net/ugc/2483256482305042972/8A76C1D255B382D6E246342E342B776BF742F7CC/",
+    "https://steamusercontent-a.akamaihd.net/ugc/2483256482305030364/93101D8BB20667DFFD200F1403AE9C7F87223881/",
+    1,
+    1
+   ]
+  ],
+  "img": null,
+  "pdf": null,
+  "local_decks": [
+   [
+    "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc24832564823050429728A76C1D255B382D6E246342E342B776BF742F7CC.png",
+    "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc248325648230503036493101D8BB20667DFFD200F1403AE9C7F87223881.png"
+   ]
+  ],
+  "local_img": null
+ },
+ {
+  "path": "/Trigger A Chain Reaction",
+  "name": "Stage 1 - Expose The Core",
+  "type": "CardCustom",
+  "guid": "3ccd68",
+  "cardid": 117300,
+  "desc": "",
+  "deck": [
+   [
+    "1173",
+    "https://steamusercontent-a.akamaihd.net/ugc/2483256482305036517/3BF11DE9EF5797686C1D99672821DB47EAFC666A/",
+    "https://steamusercontent-a.akamaihd.net/ugc/2483256482305030364/93101D8BB20667DFFD200F1403AE9C7F87223881/",
+    1,
+    1
+   ]
+  ],
+  "img": null,
+  "pdf": null,
+  "local_decks": [
+   [
+    "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc24832564823050365173BF11DE9EF5797686C1D99672821DB47EAFC666A.png",
+    "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc248325648230503036493101D8BB20667DFFD200F1403AE9C7F87223881.png"
+   ]
+  ],
+  "local_img": null
+ },
+ {
+  "path": "/Trigger A Chain Reaction",
+  "name": "Key Operations Rulebook",
+  "type": "Custom_PDF",
+  "guid": "448c05",
+  "cardid": null,
+  "desc": "",
+  "deck": [],
+  "img": null,
+  "pdf": "https://steamusercontent-a.akamaihd.net/ugc/2483256482305216326/098A08EF2422B40024C09A00A96D60E50B660255/",
+  "local_decks": [],
+  "local_img": null
+ },
+ {
+  "path": "/Trigger A Chain Reaction",
+  "name": "Tigger A Chain Reaction",
+  "type": "CardCustom",
+  "guid": "6e6c68",
+  "cardid": 117100,
+  "desc": "",
+  "deck": [
+   [
+    "1171",
+    "https://steamusercontent-a.akamaihd.net/ugc/2483256482305024796/3C75A00E1CF197A6FAFA6CBC0A3AD7AA656D48B4/",
+    "https://steamusercontent-a.akamaihd.net/ugc/2483256482305030364/93101D8BB20667DFFD200F1403AE9C7F87223881/",
+    1,
+    1
+   ]
+  ],
+  "img": null,
+  "pdf": null,
+  "local_decks": [
+   [
+    "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc24832564823050247963C75A00E1CF197A6FAFA6CBC0A3AD7AA656D48B4.png",
+    "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc248325648230503036493101D8BB20667DFFD200F1403AE9C7F87223881.png"
+   ]
+  ],
+  "local_img": null
+ },
+ {
+  "path": "",
+  "name": "First Contact Mission Card",
+  "type": "CardCustom",
+  "guid": "5d5da1",
+  "cardid": 126200,
+  "desc": "",
+  "deck": [
+   [
+    "1262",
+    "https://steamusercontent-a.akamaihd.net/ugc/17554715046976407/01881F48294E486DFE608AAE47689EC1783A206C/",
+    "https://steamusercontent-a.akamaihd.net/ugc/17554715046976407/01881F48294E486DFE608AAE47689EC1783A206C/",
+    1,
+    1
+   ]
+  ],
+  "img": null,
+  "pdf": null,
+  "local_decks": [
+   [
+    "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc1755471504697640701881F48294E486DFE608AAE47689EC1783A206C.png",
+    "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc1755471504697640701881F48294E486DFE608AAE47689EC1783A206C.png"
+   ]
+  ],
+  "local_img": null
+ },
+ {
+  "path": "",
+  "name": "Struggle Token",
+  "type": "BlockSquare",
+  "guid": "100459",
+  "cardid": null,
+  "desc": "",
+  "deck": [],
+  "img": null,
+  "pdf": null,
+  "local_decks": [],
+  "local_img": null
+ },
+ {
+  "path": "",
+  "name": "Strategic Positions Mission Card",
+  "type": "CardCustom",
+  "guid": "22599b",
+  "cardid": 127500,
+  "desc": "",
+  "deck": [
+   [
+    "1275",
+    "https://steamusercontent-a.akamaihd.net/ugc/17425392643803140726/ABE345CA32A1720E03CDDC5C34A012B8B4C45100/",
+    "https://steamusercontent-a.akamaihd.net/ugc/2041859655263088812/B3E071026559313D251B9739B1B528E701182A96/",
+    1,
+    1
+   ]
+  ],
+  "img": null,
+  "pdf": null,
+  "local_decks": [
+   [
+    "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc17425392643803140726ABE345CA32A1720E03CDDC5C34A012B8B4C45100.jpg",
+    "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc2041859655263088812B3E071026559313D251B9739B1B528E701182A96.png"
+   ]
+  ],
+  "local_img": null
+ }
+]

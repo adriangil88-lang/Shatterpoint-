@@ -1,0 +1,39 @@
+{
+ "name": "Agent Kallus, Inside Man",
+ "stamina": 9,
+ "durability": 2,
+ "tags": [
+  "Galactic Empire",
+  "Rebel Alliance",
+  "Scoundrel",
+  "Spectre",
+  "Spy",
+  "Trooper"
+ ],
+ "abilities": [
+  {
+   "name": "All Leads Must Be Pursued",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, each character in this Unit may [DASH] Toward an enemy character."
+  },
+  {
+   "name": "Prepared for Any Encounter",
+   "kind": "A",
+   "force": 1,
+   "text": "This Unit immediately makes a focus action. Additionally, characters in this Unit have Sharpshooter [2] and Impact [2] until the end of the Turn."
+  },
+  {
+   "name": "Imperial Intelligence",
+   "kind": "R",
+   "force": 1,
+   "text": "When an allied character is attacking or defending, this Unit may use this ability during the Modify Dice Rolls step. That allied character may reroll one die for each Tag it shares with this Unit."
+  },
+  {
+   "name": "Uncertain Loyalties",
+   "kind": "I",
+   "force": 0,
+   "text": "At the end of Setup, choose one of the following: Loyal Servant: This Unit has the Galactic Empire, Spy, and Trooper Tags. Double Agent: This Unit has the Rebel Alliance, Scoundrel, and Spectre Tags."
+  }
+ ]
+}

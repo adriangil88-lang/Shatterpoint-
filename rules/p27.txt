@@ -1,0 +1,75 @@
+Avanzar
+
+Cuando un personaje avanza (x), el jugador que lo controla utiliza
+la plantilla de avance, poniendo el extremo curvo de esa plantilla en
+contacto con la peana del personaje. El jugador puede girar la plantilla de movimiento por su punto de articulación como considere oportuno. La plantilla de movimiento puede solaparse con toda parte de
+terreno transitable y toda parte de terreno infranqueable cuyo nivel de
+altura sea igual o inferior al del personaje que avanza, pero no puede
+solaparse con ninguna parte de terreno infranqueable cuyo nivel de
+altura sea mayor que el del personaje que avanza. La plantilla también puede solaparse con la peana de cualquier personaje. Cuando la
+plantilla de movimiento esté en la posición deseada, el jugador pone
+el personaje en contacto con cualquier parte de la plantilla. El personaje no puede terminar este movimiento en un nivel de altura superior al que tenía cuando lo empezó, pero sí que puede terminarlo en
+un nivel de altura inferior.
+Un personaje que está trabado con un personaje
+de una unidad que no está herida no puede
+avanzar (x); en vez de eso, correrá (H).
+
+Trepar
+
+Cuando un personaje trepa (U), el jugador que lo controla utiliza la plantilla de carrera, poniendo el extremo curvo de esa plantilla en contacto con
+la peana del personaje. El jugador puede girar la plantilla de movimiento
+por su punto de articulación como considere oportuno. La plantilla de
+movimiento puede solaparse con toda parte de terreno transitable y toda
+parte de terreno infranqueable de cualquier nivel de altura. La plantilla
+también puede solaparse con la peana de cualquier personaje. Cuando
+la plantilla de movimiento esté en la posición deseada, el jugador pone
+el personaje en contacto con cualquier parte de la plantilla. El personaje
+puede terminar este movimiento en cualquier nivel de altura.
+
+Un personaje que está trabado con un personaje de
+una unidad que no está herida no puede trepar (U).
+
+Correr
+
+Cuando un personaje corre (H), el jugador que lo controla utiliza la
+plantilla de carrera, poniendo el extremo curvo de esa plantilla en contacto con la peana del personaje. El jugador puede girar la plantilla de
+movimiento por su punto de articulación como considere oportuno. La
+plantilla de movimiento puede solaparse con toda parte de terreno transitable y toda parte de terreno infranqueable cuyo nivel de altura sea
+igual o inferior al del personaje que corre, pero no puede solaparse con
+ninguna parte de terreno infranqueable cuyo nivel de altura sea mayor
+que el del personaje que corre. La plantilla también puede solaparse
+con la peana de cualquier personaje. Cuando la plantilla de movimiento
+esté en la posición deseada, el jugador pone el personaje en contacto
+con cualquier parte de la plantilla. El personaje no puede terminar
+este movimiento en un nivel de altura superior al que tenía cuando lo
+empezó, pero sí que puede terminarlo en un nivel de altura inferior.
+
+Saltar
+
+Cuando un personaje corre (H), el jugador que lo controla utiliza la plantilla de carrera, poniendo el extremo curvo de esa plantilla en contacto con
+la peana del personaje. El jugador puede girar la plantilla de movimiento
+por su punto de articulación como considere oportuno. La plantilla de
+movimiento puede solaparse con toda parte de terreno transitable y toda
+parte de terreno infranqueable de cualquier nivel de altura. La plantilla
+también puede solaparse con la peana de cualquier personaje. Cuando
+la plantilla de movimiento esté en la posición deseada, el jugador pone
+el personaje en contacto con cualquier parte de la plantilla. El personaje
+puede terminar este movimiento en cualquier nivel de altura.
+
+Empujar y atraer
+
+Algunas capacidades o reglas especiales empujan o atraen objetos;
+empujar y atraer son unas formas únicas de movimiento que emplean
+reglas de alcance en vez de movimiento. El jugador que resuelve un
+empujón sitúa la plantilla de alcance indicada con uno de sus extremos en contacto con el objeto empujado, que será movido a lo largo
+de toda la longitud de la plantilla, manteniendo su peana centrada
+sobre ella. Cuando un objeto es empujado, éste debe moverse alejándose del origen del empujón, y cuando es atraído, sigue las mismas reglas que para un empujón, excepto que un objeto atraído debe
+moverse hacia el origen de la atracción.
+
+El General Anakin Skywalker desplaza (P) al Conde Dooku, líder separatista durante un ataque, empujándolo una distancia
+de alcance (G) 1. Aunque este desplazamiento haga que la peana del Conde Dooku, líder separatista sobresalga de la pasarela,
+el personaje acabará colocándose de manera que toda su peana esté solapada con la pasarela.
+
+27
+
+

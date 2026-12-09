@@ -1,0 +1,37 @@
+{
+ "name": "General Anakin Skywalker",
+ "stamina": 11,
+ "durability": 3,
+ "tags": [
+  "501st",
+  "Force User",
+  "Galactic Republic",
+  "Jedi"
+ ],
+ "abilities": [
+  {
+   "name": "Force Jump",
+   "kind": "A",
+   "force": true,
+   "text": "Each character in this Unit may [JUMP]."
+  },
+  {
+   "name": "I'm Going to End This",
+   "kind": "R",
+   "force": true,
+   "text": "(cost 2 Force) After this Unit makes a combat action, it may use this ability. This Unit may change its Active Stance. Then one character in this Unit may make a [MELEE?] attack."
+  },
+  {
+   "name": "Deflect",
+   "kind": "R",
+   "force": false,
+   "text": "After a [RANGED?] attack targeting a character in this Unit is resolved, this Unit may use this ability. If the attack roll contained one or more [BLOCK?] results, the attacking Unit suffers [DAMAGE][DAMAGE]."
+  },
+  {
+   "name": "This Is Where the Fun Begins",
+   "kind": "U",
+   "force": false,
+   "text": "Each time a character in this Unit Wounds an enemy Unit, after the effect is resolved, refresh [FORCE].\nAdditionally, at the end of this Unit's activation, if it Wounded one or more Secondary or Primary Units during that activation, each allied Galactic Republic Secondary and each allied Galactic Republic Supporting character may [DASH]. Then, if this Unit Wounded one or more Primary Units during its activation, move the Struggle token one space toward your Momentum tokens."
+  }
+ ]
+}

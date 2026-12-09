@@ -1,0 +1,36 @@
+{
+ "name": "Jedi Master Luminara Unduli",
+ "stamina": 9,
+ "durability": 3,
+ "tags": [
+  "Force User",
+  "Galactic Republic",
+  "Jedi"
+ ],
+ "abilities": [
+  {
+   "name": "Full Recovery",
+   "kind": "A",
+   "force": 2,
+   "text": "Choose an allied Unit within [RANGE]3. The chosen Unit removes all [DAMAGE] and conditions from itself."
+  },
+  {
+   "name": "Sprint",
+   "kind": "A",
+   "force": 1,
+   "text": "Each character in this Unit may [DASH]."
+  },
+  {
+   "name": "Precise Strike",
+   "kind": "R",
+   "force": 1,
+   "text": "After this Unit makes a combat action, it may use this ability. Choose an allied Galactic Republic Supporting Unit within [RANGE]3 of a character in this Unit. If the chosen Unit's Order Card is in the Order Deck, each character in that Unit may [DASH]. If the chosen Unit's Order Card is not in the Order Deck, one character in the chosen Unit may make a 5 dice attack."
+  },
+  {
+   "name": "Flow of the Force",
+   "kind": "U",
+   "force": 0,
+   "text": "Once per Turn, when an enemy Unit becomes Wounded, after the effect is resolved, one allied character may [DASH]. When an enemy character Wounds an allied Unit, after the effect is resolved, a character in another allied Unit may [HEAL3?]. You may look at the top card of your Order Deck before revealing an Order Card or choosing to activate a Unit from reserve."
+  }
+ ]
+}

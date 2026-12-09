@@ -1,0 +1,62 @@
+LÍNEA DE VISIÓN
+
+Un personaje tiene línea de visión hasta un objeto si se puede trazar
+una línea recta e ininterrumpida desde cualquier parte de la peana
+del personaje hasta ese objeto. La línea puede pasar ininterrumpida
+a través de personajes, cualquier parte de terreno despejado, cualquier parte de terreno obstruido con el que el personaje se encuentre
+solapado, y cualquier parte de terreno obstruido cuyo nivel de altura
+sea igual o inferior al del personaje. La línea no puede pasar a través
+de elementos de terreno obstruido cuyo nivel de altura sea superior
+al del personaje. Si el objeto se encuentra encima de una parte de
+terreno, la línea puede pasar ininterrumpida a través de todas las partes de terreno cuyo nivel de altura sea igual o inferior al del objeto.
+
+FICHAS DE RESGUARDO Y
+COBERTURA
+Cuando tracen líneas de visión, los personajes siempre pueden
+ignorar las partes de terreno despejado independientemente
+de cuál sea su nivel de altura.
+
+Puntos de acceso
+
+Los puntos de acceso pueden representarse de muchas formas: las
+escaleras y los ascensores son algunos ejemplos habituales. Un punto
+de acceso es una manera para que los personajes puedan cruzar rápidamente una distancia vertical.
+Los puntos de acceso están conectados uno con otro, generalmente
+por parejas, pero puede haber más de dos puntos de acceso conectados entre sí. Antes de empezar una partida, los jugadores deben estar
+de acuerdo respecto a cómo están conectados los puntos de acceso,
+para evitar cualquier posible confusión.
+Cuando un personaje vaya a terminar un movimiento de avanzar
+(x), trepar (U), correr (H) o saltar (T) dentro de alcance (G) 1 de
+un punto de acceso, puede elegir utilizarlo. Si lo hace, el personaje es
+colocado dentro de alcance (G) 1 de cualquier otro punto de acceso
+con el que estuviera conectado, y luego su movimiento termina.
+
+Un personaje que esté beneficiándose de cobertura añade tantos
+dados de defensa como su valor de Cobertura a su tirada de defensa
+cuando se esté defendiendo contra un ataque a distancia (N).
+Para que un personaje pueda recibir cobertura de algún elemento de
+terreno, debe cumplir todos los siguientes requisitos:
+• El personaje defensor debe estar dentro de alcance (G) 1 de una
+o más partes de terreno que se encuentren en un nivel de altura
+igual o superior al del personaje atacante.
+• Debe poder trazarse una línea recta desde cualquier parte de la
+peana del personaje atacante hasta cualquier parte de la peana del
+personaje defensor a través de cualquier cantidad de esas partes
+de terreno.
+• El personaje atacante debe estar usando un ataque a distancia (N).
+Si el personaje cumple todos estos requisitos, tiene Cobertura [1].
+Las unidades también pueden recibir cobertura de fichas de Resguardo (3). Cada ficha de Resguardo (3) que tenga una unidad
+otorga a los personajes de esa unidad Cobertura [1]. Una unidad
+pierde todas sus fichas de Resguardo (3) al principio de su activación
+o cuando un personaje de esa unidad se traba con un enemigo Una
+unidad que esté trabada no puede recibir ni tampoco tener fichas de
+Resguardo (3).
+
+ficha de resguardo
+
+La parte superior e inferior de una escalera son puntos de acceso
+conectados entre sí.
+
+37
+
+

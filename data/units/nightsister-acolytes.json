@@ -1,0 +1,36 @@
+{
+ "name": "Nightsister Acolytes",
+ "stamina": 7,
+ "durability": 2,
+ "tags": [
+  "Dathomirian",
+  "Nightsister",
+  "Trooper"
+ ],
+ "abilities": [
+  {
+   "name": "Acrobatic Advance",
+   "kind": "A",
+   "force": true,
+   "text": "Each character in this Unit may [JUMP]. If any characters [JUMP], this Unit gains [STATUS?]."
+  },
+  {
+   "name": "Coordinated Fire: [EXPOSE]",
+   "kind": "R",
+   "force": false,
+   "text": "When a character in another allied Dathomirian Unit makes an attack as part of a combat action, before dice are rolled, this Unit may use this ability. If the targeted character is within [RANGE]5 of a character in this Unit, the target Unit gains [EXPOSE]."
+  },
+  {
+   "name": "Darkness and Shadows",
+   "kind": "I",
+   "force": false,
+   "text": "While this Unit has one or more [STATUS?], characters in this Unit add 1 die to their defense rolls against [RANGED?] attacks."
+  },
+  {
+   "name": "Night Hunter",
+   "kind": "I",
+   "force": false,
+   "text": "When a character in this Unit makes a [RANGED?] attack as part of a combat action, if it targets an enemy character that is Engaged with another allied Dathomirian character, it adds 2 dice to the attack roll."
+  }
+ ]
+}

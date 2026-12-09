@@ -1,0 +1,6 @@
+{"source":"DOC37 p14 (visión; coincide con el ejemplo de la pág.5 de las reglas)","unit":"501st Clone Veteran","stance":"Combat Training",
+ "ranged":{"range":"G5","dodge":6,"def":4},"melee":{"dodge":5,"def":3},
+ "attack_charts":{"DC-15A Blaster (ranged)":{"1":["HIT"],"2+":["CRIT"]},"Bash (melee)":{"1-2":["HIT"],"3+":["HIT","HIT"]}},
+ "defense_chart":{"Phase II Clone Armor":{"1-2":["BLOCK"],"3+":["BLOCK","BLOCK"]}},
+ "tree":{"nodes":{"S1":{"start":true,"dmg":1},"S2":{"start":true,"fx":"Advance?(flecha arriba)"},"C":{"fx":"Disarm?","dmg":2},"U1":{"dmg":1},"U2":{"fx":"flecha arriba"},"U3":{"fx":"flecha arriba doble","dmg":1}},
+  "edges":[["S1","C"],["S2","C"],["C","U1"],["C","U2"],["U2","U3"]],"nota":"fx/aristas por confirmar con recorte; el ejemplo de reglas p5 coincide"}}

@@ -1,0 +1,43 @@
+{
+ "name": "Boba Fett, On Contract",
+ "stamina": 9,
+ "durability": 2,
+ "tags": [
+  "Bounty Hunter",
+  "Galactic Empire",
+  "Mercenary",
+  "Scoundrel"
+ ],
+ "abilities": [
+  {
+   "name": "You're Running out of Options",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, one character in this Unit may [JUMP] or may make a 5 dice attack targeting an enemy Primary Unit."
+  },
+  {
+   "name": "Knee Rockets",
+   "kind": "A",
+   "force": 1,
+   "text": "Choose up to two enemy Units within [RANGE]3. Each chosen Unit suffers [DAMAGE]1."
+  },
+  {
+   "name": "Whipcord Launcher",
+   "kind": "A",
+   "force": 1,
+   "text": "Choose an enemy Unit within [RANGE]3. The chosen Unit gains [PIN] and [DISARM]."
+  },
+  {
+   "name": "Dead or Alive",
+   "kind": "R",
+   "force": 0,
+   "text": "When an enemy Primary Unit ends its activation, this Unit may use this ability. One character in this Unit may [JUMP] Toward a character in enemy Primary Unit."
+  },
+  {
+   "name": "Hired Hand",
+   "kind": "I",
+   "force": 0,
+   "text": "At the end of Setup, choose one of the following: As You Wish: This Unit has the Galactic Empire Tag. He's Worth a Lot to Me: This Unit has the Scoundrel Tag."
+  }
+ ]
+}

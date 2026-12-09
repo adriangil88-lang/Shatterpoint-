@@ -1,0 +1,43 @@
+{
+ "name": "Savage Opress",
+ "stamina": 10,
+ "durability": 2,
+ "tags": [
+  "Dathomirian",
+  "Force User",
+  "Separatist Alliance",
+  "Sith"
+ ],
+ "abilities": [
+  {
+   "name": "Dark Fury",
+   "kind": "A",
+   "force": true,
+   "text": "Choose an enemy Unit within [RANGE]2 and roll 5 Attack Dice. The chosen Unit suffers [DAMAGE] for each [CRIT?] and [STRIKE?] result in the roll. If the chosen Unit is a Force User and suffers [DAMAGE] from this ability, that Unit gains [EXPOSE]. (cost 2 Force)"
+  },
+  {
+   "name": "Furious Rush",
+   "kind": "A",
+   "force": true,
+   "text": "Each character in this Unit may [DASH]. If this Unit is Injured, each character in this unit may [ADVANCE?] instead."
+  },
+  {
+   "name": "Overpowering Monster",
+   "kind": "I",
+   "force": false,
+   "text": "When a character in this Unit makes an attack targeting a Primary character, add 2 dice to the attack roll."
+  },
+  {
+   "name": "Pain is Weakness",
+   "kind": "I",
+   "force": false,
+   "text": "Characters in this Unit have Protection and Steadfast."
+  },
+  {
+   "name": "Unwitting Brute",
+   "kind": "I",
+   "force": false,
+   "text": "When an allied Separatist Alliance Primary Unit or an allied Dathomirian Primary Unit starts its activation within [RANGE]3 of this Unit, one character in this Unit may [DASH]."
+  }
+ ]
+}

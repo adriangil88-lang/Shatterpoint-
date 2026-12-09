@@ -1,0 +1,35 @@
+{
+ "name": "Lobot, Computer Liaison Officer",
+ "stamina": 8,
+ "durability": 2,
+ "tags": [
+  "Bespin",
+  "Scoundrel"
+ ],
+ "abilities": [
+  {
+   "name": "Detain",
+   "kind": "T",
+   "force": 0,
+   "text": "Choose an allied Scoundrel character. The chosen character may [DASH]. Then choose an enemy character within [RANGE]3 of that allied character. The chosen character gains [PIN] or [DISARM]."
+  },
+  {
+   "name": "Security Network",
+   "kind": "A",
+   "force": 1,
+   "text": "Choose another allied Scoundrel Secondary character within [RANGE]4 or another allied Scoundrel Supporting character within [RANGE]4. The chosen character may [DASH], then may make a 5 dice attack targeting an enemy character that is contesting an Active objective."
+  },
+  {
+   "name": "Battlefield Calculations",
+   "kind": "R",
+   "force": 0,
+   "text": "When another allied character ends an [ADVANCE], [DASH], [JUMP] or [CLIMB] within [RANGE]2 of this character during its activation, this Unit may use this ability. The activating Unit immediately makes a focus action."
+  },
+  {
+   "name": "Lockdown",
+   "kind": "I",
+   "force": 0,
+   "text": "While this Unit is not Wounded, your opponent cannot remove your Control token from an objective that one or more characters in this Unit are contesting."
+  }
+ ]
+}

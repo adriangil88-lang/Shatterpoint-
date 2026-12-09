@@ -1,0 +1,95 @@
+PREPARACIÓN
+DE LA PARTIDA
+
+Antes de que la batalla puede empezar, los jugadores deben formar
+primero las escuadras que compondrán sus equipos de asalto, determinar cuál será la misión y, por último, crear el campo de batalla.
+
+Formación de equipos de asalto
+
+A medida que el conflicto se extiende por la galaxia, las facciones
+enfrentadas despliegan equipos de asalto liderados por sus mayores
+héroes para llevar a cabo misiones de gran importancia. Estos héroes
+y las tropas que sirven en sus escuadras luchan entre sí tratando de
+obtener la victoria para su bando.
+Cada jugador debe traer un equipo de asalto con el que jugar la partida. El equipo de asalto de un jugador está compuesto por un único
+Set de Misión y una lista de sus escuadras elegidas y las unidades
+que las componen. Cada equipo de asalto contiene dos escuadras, y
+cada una de las escuadras contiene tres unidades. Cuando forme un
+equipo de asalto, un jugador no puede incluir ninguna unidad cuyo
+nombre único sea el mismo que el de otra unidad que tenga en su
+equipo de asalto y nunca puede incluir dos unidades que tengan el
+mismo nombre de unidad.
+
+Una escuadra siempre debe contener una unidad
+principal, una unidad secundaria y una unidad
+de apoyo.
+Cuando los jugadores forman una escuadra, siguen estos
+pasos:
+1. Elegir una unidad principal
+2. Elegir una unidad secundaria y una unidad de apoyo que pertenezcan a la misma época que la unidad principal. El coste en
+puntos (CP) combinado de las unidades elegidas no puede
+superar el valor de puntos de escuadra (PE) de la unidad principal de la escuadra.
+0
+
+4CP
+
+8PE
+
+3
+
+Formación de escuadras
+
+Las escuadras se crean antes de que empiece la partida, para lo cual se
+elige una combinación de unidades. Cada escuadra consiste exactamente en una unidad principal, una unidad secundaria y una unidad
+de apoyo. Cuando los jugadores crean sus escuadras, primero eligen
+una unidad principal para que lidere la escuadra. La unidad principal
+elegida determina la época y los puntos de escuadra disponibles para
+ésta. Debe escogerse una de las épocas disponibles para la unidad
+principal, y todas las unidades elegidas después de la unidad principal deben pertenecer a la época que se ha escogido.
+
+Guerras clon Guerra civil galáctica
+A continuación, los jugadores eligen una unidad secundaria y una unidad de apoyo para añadir a la escuadra. Cada unidad principal muestra un valor de puntos de escuadra (PE) en el reverso de su carta de
+Perfil de unidad. Este valor determina el número de puntos de escuadra que el jugador puede gastar para añadir unidades secundarias y
+de apoyo a su escuadra. Cada unidad secundaria y de apoyo muestra un valor de coste en puntos (CP) en el reverso de su carta de Perfil de unidad. Al formar una escuadra, el coste en puntos (CP) combinado de las unidades secundarias y las unidades de apoyo elegidas
+no puede superar los puntos de escuadra (PE) proporcionados por la
+unidad principal.
+
+AHSOKA TAN(8)O
+PADAWAN Uni
+dad secundaria
+Ahsoka Tano •
+
+© LFL © AMG
+
+AHSOKA TANO, OTRO
+Preston Stone
+
+© LFL © AMG
+
+Ahsoka Tano •
+
+RA JEDI
+
+Unidad principa
+
+l (8)
+
+Patrick Brown
+
+Ahsoka Tano, otrora jedi y la Padawan Ahsoka Tano comparten
+el mismo nombre único, por lo que no se puede incluir a
+ambas en el mismo equipo de asalto.
+
+Jugador inicial y elección de lados
+
+Acto seguido, los jugadores determinan quién empezará la partida.
+Para ello, cada jugador tira cinco dados de ataque. El jugador que
+obtenga más resultados críticos (B) será el jugador inicial.
+Si se produce un empate, el jugador inicial será quien haya obtenido
+más resultados de impacto (A). Si el empate persiste, lo será el jugador con más resultados de pericia en ataque (C). Si el empate continúa, los jugadores vuelven a tirar los dados y repiten todo el procedimiento hasta romper el empate.
+El jugador inicial elige a continuación un lado del campo de batalla en
+el que desplegar sus fuerzas.
+
+17
+
+

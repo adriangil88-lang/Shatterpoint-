@@ -1,0 +1,37 @@
+{
+ "name": "Mandalorian Super Commandos",
+ "stamina": 8,
+ "durability": 2,
+ "tags": [
+  "Mandalorian",
+  "Shadow Collective",
+  "Super Commando",
+  "Trooper"
+ ],
+ "abilities": [
+  {
+   "name": "Jet Pack",
+   "kind": "A",
+   "force": true,
+   "text": "Each character in this Unit may [JUMP]."
+  },
+  {
+   "name": "Mandalorians are Stronger Together",
+   "kind": "R",
+   "force": false,
+   "text": "After this Unit makes a move action, it may use this ability. If a character in this Unit is within [RANGE]2 of another allied Mandalorian character, this Unit immediately makes a focus action."
+  },
+  {
+   "name": "No Mercy",
+   "kind": "I",
+   "force": false,
+   "text": "When an enemy character that is Engaged with one or more characters in this Unit [ADVANCE?] or [DASH], after the move is resolved, the moving character's Unit suffers [DAMAGE][DAMAGE] if the moving character is no longer Engaged with one or more characters in this Unit."
+  },
+  {
+   "name": "Victory or Death!",
+   "kind": "I",
+   "force": false,
+   "text": "Characters in this Unit have Impact [1]."
+  }
+ ]
+}

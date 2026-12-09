@@ -1,0 +1,432 @@
+{
+ "Anakin Skywalker, General of the Republic": {
+  "legend": "anakin",
+  "side": "general",
+  "stamina": 20,
+  "durability": 3,
+  "force": 7,
+  "chars": 1,
+  "tags": [
+   "Encounter",
+   "Force User",
+   "Galactic Republic",
+   "Jedi"
+  ],
+  "stanceData": {
+   "A": {
+    "stance": "Form V Djem So",
+    "melee": {
+     "atk": 8,
+     "def": 4,
+     "weapon": "Anakin's Lightsaber",
+     "table": [
+      [
+       "1-2",
+       "HIT,HIT"
+      ],
+      [
+       "3",
+       "CRIT,HIT,HIT"
+      ],
+      [
+       "4+",
+       "CRIT,CRIT,CRIT"
+      ]
+     ]
+    },
+    "defense": {
+     "name": "Defensive Form",
+     "table": [
+      [
+       "1",
+       "BLOCK"
+      ],
+      [
+       "2-3",
+       "BLOCK,BLOCK,CRIT>HIT"
+      ],
+      [
+       "4+",
+       "BLOCK,BLOCK,CRIT>HIT,CRIT>MISS"
+      ]
+     ]
+    },
+    "tree": {
+     "start": [
+      "s0",
+      "s1"
+     ],
+     "nodes": {
+      "s0": [
+       0,
+       0,
+       "D2"
+      ],
+      "s1": [
+       0,
+       2,
+       "DASH+D1"
+      ],
+      "c": [
+       1,
+       1,
+       "DASH+D1"
+      ],
+      "f": [
+       2,
+       1,
+       "ACTIVE+D1"
+      ],
+      "t": [
+       3,
+       0,
+       "JUMP+D1"
+      ],
+      "m": [
+       3,
+       1,
+       "STRAIN+D1"
+      ],
+      "b": [
+       3,
+       2,
+       "D2"
+      ],
+      "r": [
+       4,
+       1,
+       "D2"
+      ]
+     },
+     "edges": [
+      [
+       "s0",
+       "c",
+       "="
+      ],
+      [
+       "s1",
+       "c",
+       "="
+      ],
+      [
+       "c",
+       "f",
+       "="
+      ],
+      [
+       "f",
+       "t",
+       "="
+      ],
+      [
+       "f",
+       "b",
+       "="
+      ],
+      [
+       "t",
+       "m",
+       "="
+      ],
+      [
+       "m",
+       "b",
+       "="
+      ],
+      [
+       "m",
+       "r",
+       "="
+      ],
+      [
+       "t",
+       "r",
+       "="
+      ],
+      [
+       "b",
+       "r",
+       "="
+      ]
+     ],
+     "exact": true
+    },
+    "exact": true
+   }
+  }
+ },
+ "Anakin Skywalker, Tempted by the Dark Side": {
+  "legend": "anakin",
+  "side": "tempted",
+  "stamina": 20,
+  "durability": 3,
+  "force": 7,
+  "chars": 1,
+  "tags": [
+   "Encounter",
+   "Force User",
+   "Galactic Republic",
+   "Jedi"
+  ],
+  "stanceData": {
+   "A": {
+    "stance": "Form V Shien",
+    "melee": {
+     "atk": 7,
+     "def": 5,
+     "weapon": "Anakin's Lightsaber",
+     "table": [
+      [
+       "1",
+       "CRIT"
+      ],
+      [
+       "2",
+       "CRIT,CRIT"
+      ],
+      [
+       "3+",
+       "CRIT,CRIT,CRIT"
+      ]
+     ]
+    },
+    "defense": {
+     "name": "Defensive Form",
+     "table": [
+      [
+       "1",
+       "BLOCK,BLOCK"
+      ],
+      [
+       "2-3",
+       "BLOCK,BLOCK,JUMP"
+      ],
+      [
+       "4+",
+       "BLOCK,BLOCK,JUMP,CRIT>MISS"
+      ]
+     ]
+    },
+    "tree": {
+     "start": [
+      "s"
+     ],
+     "nodes": {
+      "s": [
+       0,
+       1,
+       "DASH+D2"
+      ],
+      "a": [
+       1,
+       0,
+       "DASH+D1"
+      ],
+      "b": [
+       2,
+       0,
+       "ADVANCE+D1"
+      ],
+      "m": [
+       3,
+       1,
+       "JUMP+D2"
+      ],
+      "r": [
+       4,
+       1,
+       "HEAL+D1"
+      ],
+      "c": [
+       1,
+       2,
+       "HEAL+D1"
+      ],
+      "d": [
+       2,
+       2,
+       "HEAL+D2"
+      ]
+     },
+     "edges": [
+      [
+       "s",
+       "a",
+       "="
+      ],
+      [
+       "a",
+       "b",
+       "="
+      ],
+      [
+       "b",
+       "m",
+       "="
+      ],
+      [
+       "s",
+       "m",
+       "="
+      ],
+      [
+       "s",
+       "c",
+       "="
+      ],
+      [
+       "c",
+       "d",
+       "="
+      ],
+      [
+       "d",
+       "m",
+       "="
+      ],
+      [
+       "m",
+       "r",
+       "="
+      ]
+     ],
+     "exact": true
+    },
+    "exact": true
+   }
+  }
+ },
+ "501st Clone Veteran": {
+  "minion": true,
+  "stamina": 7,
+  "durability": "-",
+  "chars": 2,
+  "tags": [
+   "Clone Trooper",
+   "Galactic Republic",
+   "Encounter"
+  ],
+  "stanceData": {
+   "A": {
+    "stance": "Combat Training",
+    "ranged": {
+     "range": 5,
+     "atk": 6,
+     "def": 4,
+     "weapon": "DC-15A Blaster",
+     "table": [
+      [
+       "1",
+       "HIT"
+      ],
+      [
+       "2+",
+       "CRIT"
+      ]
+     ]
+    },
+    "melee": {
+     "atk": 5,
+     "def": 3,
+     "weapon": "Bash",
+     "table": [
+      [
+       "1-2",
+       "HIT"
+      ],
+      [
+       "3+",
+       "HIT,HIT"
+      ]
+     ]
+    },
+    "defense": {
+     "name": "Phase II Clone Armor",
+     "table": [
+      [
+       "1-2",
+       "BLOCK"
+      ],
+      [
+       "3+",
+       "BLOCK,BLOCK"
+      ]
+     ]
+    },
+    "tree": {
+     "start": [
+      "s1",
+      "s2"
+     ],
+     "nodes": {
+      "s1": [
+       0,
+       0,
+       "D1"
+      ],
+      "s2": [
+       0,
+       2,
+       "DASH"
+      ],
+      "c": [
+       1,
+       1,
+       "HEAL+D1"
+      ],
+      "u": [
+       2,
+       0,
+       "D1"
+      ],
+      "m": [
+       2,
+       1,
+       "ADVANCE"
+      ],
+      "r": [
+       3,
+       1,
+       "DASH+D1"
+      ]
+     },
+     "edges": [
+      [
+       "s1",
+       "c",
+       "="
+      ],
+      [
+       "s2",
+       "c",
+       "="
+      ],
+      [
+       "c",
+       "u",
+       "="
+      ],
+      [
+       "c",
+       "m",
+       "="
+      ],
+      [
+       "m",
+       "r",
+       "="
+      ],
+      [
+       "u",
+       "r",
+       "="
+      ]
+     ],
+     "exact": true
+    },
+    "exact": true
+   }
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "name": "Jedi Master Shaak Ti",
+ "stamina": 8,
+ "durability": 2,
+ "tags": [
+  "Force User",
+  "Galactic Republic",
+  "Jedi"
+ ],
+ "abilities": [
+  {
+   "name": "Unity Wins War",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, choose another allied Galactic Republic character or another allied Mercenary character. The chosen character may [DASH]. Then, one character in this Unit may [JUMP]."
+  },
+  {
+   "name": "Force Repulse",
+   "kind": "A",
+   "force": 2,
+   "text": "Choose a character in this Unit. Push each other character within [RANGE]2 of the chosen character [RANGE]2 Away from it."
+  },
+  {
+   "name": "Feinting Blow",
+   "kind": "R",
+   "force": 0,
+   "text": "When a character in this Unit makes a [MELEE] attack as part of a combat action, during the Modify Dice step, this Unit may use this ability. If there are one or more [EVADE?] results in the defense roll, change one [DEFENSE-FACE?] result in the defense roll to a [BLOCK?] result."
+  },
+  {
+   "name": "Virtuoso",
+   "kind": "I",
+   "force": 0,
+   "text": "Characters in this Unit have Immunity [DISARM] and Immunity [EXPOSE]."
+  }
+ ]
+}

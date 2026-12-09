@@ -1,0 +1,31 @@
+{
+ "name": "104th Wolfpack Troopers",
+ "stamina": 8,
+ "durability": 2,
+ "tags": [
+  "Clone Trooper",
+  "Galactic Republic",
+  "Trooper",
+  "Wolfpack"
+ ],
+ "abilities": [
+  {
+   "name": "Run and Gun",
+   "kind": "A",
+   "force": 1,
+   "text": "Each character in this Unit may [DASH]. If any characters [DASH], this Unit immediately makes a focus action."
+  },
+  {
+   "name": "Coordinated Fire: [STRAIN]",
+   "kind": "R",
+   "force": 0,
+   "text": "When a character in another allied Galactic Republic Unit makes an attack as part of a combat action, before dice are rolled, this Unit may use this ability. If the targeted character is within [RANGE]5 of a character in this Unit, the target Unit gains [STRAIN]."
+  },
+  {
+   "name": "Pack Hunter",
+   "kind": "I",
+   "force": 0,
+   "text": "When a character in this Unit makes a [MELEE] attack targeting an enemy character that is Engaged with another allied Clone Trooper character, it adds 2 dice to the attack roll."
+  }
+ ]
+}

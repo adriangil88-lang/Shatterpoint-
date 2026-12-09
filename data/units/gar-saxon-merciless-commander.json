@@ -1,0 +1,42 @@
+{
+ "name": "Gar Saxon, Merciless Commander",
+ "stamina": 9,
+ "durability": 2,
+ "tags": [
+  "Mandalorian",
+  "Shadow Collective",
+  "Super Commando"
+ ],
+ "abilities": [
+  {
+   "name": "Pride of the Mandalore",
+   "kind": "T",
+   "force": false,
+   "text": "At the start of this Unit's activation, choose another allied Mandalorian character. The chosen character may [JUMP]."
+  },
+  {
+   "name": "Jet Pack",
+   "kind": "A",
+   "force": true,
+   "text": "Each character in this Unit may [JUMP]."
+  },
+  {
+   "name": "Mandalorians are Stronger Together",
+   "kind": "R",
+   "force": false,
+   "text": "After this Unit makes a move action, it may use this ability. If a character in this Unit is within [RANGE]2 of another allied Mandalorian character, this Unit immediately makes a focus action."
+  },
+  {
+   "name": "I've Got You in My Sights",
+   "kind": "I",
+   "force": false,
+   "text": "Characters in this Unit have Sharpshooter [2]. When a character in this Unit makes a [RANGED?] attack, the target does not benefit from Cover. After this Unit makes a focus action, it gains [STATUS?]."
+  },
+  {
+   "name": "Pack Hunter",
+   "kind": "I",
+   "force": false,
+   "text": "When a character in this Unit makes a [MELEE?] attack targeting an enemy character that is Engaged with another allied Mandalorian character, it adds 2 dice to the attack roll."
+  }
+ ]
+}

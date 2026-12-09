@@ -1,0 +1,16 @@
+import fs from 'fs';
+import {Policy} from '/home/claude/work/ui/engine/ai/policy.js';
+import {newGame,startGame,legalActions,apply} from '/home/claude/work/ui/engine/game.js';
+const D=JSON.parse(fs.readFileSync('/home/claude/work/ui/data/game_data.json'));
+const pol=Policy.fromJSON(JSON.parse(fs.readFileSync('/home/claude/work/ui/data/policy.json')));
+const names=Object.keys(D).filter(n=>D[n].stances.length&&D[n].stanceData[D[n].stances[0]]&&(D[n].stanceData[D[n].stances[0]].melee||D[n].stanceData[D[n].stances[0]].ranged));
+const mk=(n)=>{const d=D[n];const ss={};for(const k of d.stances)if(d.stanceData[k]&&(d.stanceData[k].melee||d.stanceData[k].ranged))ss[k]=d.stanceData[k];const k0=Object.keys(ss)[0];return{id:n,name:n,stamina:+d.stamina,durability:+d.durability,chars:d.chars||1,stance:ss[k0],stances:ss,stanceKey:k0,tags:[...(d.tags||[])],role:d.role,abilityImpl:d.abilityImpl};};
+const OBJ=[{id:'c',x:450,y:450,z:0,active:true,control:null},{id:'l',x:250,y:450,z:0,active:false,control:null},{id:'r',x:650,y:450,z:0,active:false,control:null}];
+const g=startGame(newGame({seed:3,players:[{units:[mk('Nossor Ri'),mk('Jedi Master Kit Fisto'),mk('B2 Battle Droids')],force:3},{units:[mk('B1 Battle Droids')],force:3}],objectives:JSON.parse(JSON.stringify(OBJ)),objectiveSets:[['c']],terrain:[]}));
+const P=g.players[0];const id=n=>Object.values(P.units).find(u=>u.name===n).id;
+P.deck=P.deck.filter(c=>c.kind==='unit'&&c.unit!==id('Nossor Ri')&&c.unit!==id('Jedi Master Kit Fisto'));
+P.reserve={kind:'unit',unit:id('B2 Battle Droids')};P.revealed={kind:'unit',unit:id('Nossor Ri')};
+g.active=0;g.pending={type:'REVEALED_UNIT',player:0,unit:id('Nossor Ri')};g.phase='revealed';
+console.log(legalActions(g).map(a=>a.type).join());
+apply(g,legalActions(g).find(a=>a.type==='SUBMERGE_BOTTOM'));
+console.log(P.reserve&&P.units[P.reserve.unit].name,P.deck.at(-1)&&P.units[P.deck.at(-1).unit].name,g.pending.type,g.log.slice(-3).map(l=>l.text).join(' // ').slice(0,300));

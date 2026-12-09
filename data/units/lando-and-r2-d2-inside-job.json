@@ -1,0 +1,36 @@
+{
+ "name": "Lando and R2-D2, Inside Job",
+ "stamina": 7,
+ "durability": 2,
+ "tags": [
+  "Rebel Alliance",
+  "Scoundrel",
+  "Spy"
+ ],
+ "abilities": [
+  {
+   "name": "Mingle",
+   "kind": "A",
+   "force": 1,
+   "text": "Each character in this Unit may [DASH]. If there are no enemy characters within [RANGE]3, each character in this Unit may [ADVANCE] instead."
+  },
+  {
+   "name": "Element of Surprise",
+   "kind": "R",
+   "force": 1,
+   "text": "When this Unit makes a combat action, before dice are rolled, it may use this ability. Characters in this Unit add 2 dice to each attack roll made as part of this combat action. After each attack is resolved, if that attack roll contained 2 or more [BLOCK?] results, this Unit gains [EXPOSE]."
+  },
+  {
+   "name": "Forward Planning",
+   "kind": "R",
+   "force": 0,
+   "text": "When an allied Primary Unit within [RANGE]4 or an allied Secondary Unit within [RANGE]4 starts its activation, this Unit may use this ability. The activating Unit may remove one condition from itself."
+  },
+  {
+   "name": "Clever Disguise",
+   "kind": "I",
+   "force": 0,
+   "text": "While this Unit's Order Card is in the Order Deck or in reserve, characters in this Unit cannot be targeted with [RANGED] attacks."
+  }
+ ]
+}

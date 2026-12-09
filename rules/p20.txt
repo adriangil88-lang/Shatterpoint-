@@ -1,0 +1,82 @@
+Cómo ganar la partida
+
+El primer jugador que logre reclamar dos cartas de Confrontación
+gana la partida. Un jugador gana la confrontación cuando la ficha de
+Confrontación está en la misma casilla del medidor de Confrontación
+que una de las fichas de Predominio de ese jugador. Cada vez que
+un jugador gana una confrontación, reclama la carta de Confrontación
+actual, dejándola delante de él.
+Un jugador gana la confrontación si la ficha
+de Confrontación va a ser colocada en una
+casilla que está ocupada por una de sus fichas
+de Predominio, o si ese jugador va a colocar
+una ficha de Predominio en la misma casilla
+que la ficha de Confrontación. ¡Recuerda que
+una ficha de Predominio nunca puede ser
+colocada en la casilla central del medidor de
+Confrontación!
+
+La confrontación
+
+Las confrontaciones de Shatterpoint se representan como una especie de tira y afloja bélico para reflejar las tornas cambiantes de la batalla. Para preparar el medidor de Confrontación, los jugadores ponen la
+ficha de Confrontación en la casilla central señalada con un «0». Luego,
+cada jugador pone 1 ficha de Predominio en la casilla señalada con un
+«8» que esté más cerca de su borde del campo de batalla. A partir del
+segundo turno de la primera confrontación, al final del turno de cada
+jugador, éste mueve la ficha de Confrontación tantas casillas hacia sus
+fichas de Predominio como el número de objetivos activos que controla.
+A veces un objetivo activo estará señalado con una ficha de Objetivo
+prioritario. Consulta las reglas especiales de la misión para determinar
+los efectos de la ficha de Objetivo prioritario. ¡Cuando la ficha de Confrontación vaya a ocupar la misma casilla que la ficha de Predominio de
+un jugador, éste habrá ganado la confrontación! Dicho jugador reclama
+la carta de Confrontación actual, poniéndola delante de él.
+Al final de un turno en el que un jugador ha ganado la confrontación,
+se retiran todas las fichas de Predominio del medidor de Confrontación, se ponen boca arriba las caras inactivas de todas las fichas de
+Objetivo, y se retiran todas las fichas de Control. El medidor de Confrontación se devuelve a su estado inicial, dejando la ficha de Confrontación en la casilla «0» y poniendo 1 de las fichas de Predominio
+de cada jugador en la octava casilla del medidor de Confrontación que
+esté más cerca de su borde del campo de batalla. Luego, el jugador
+inicial roba la siguiente carta de Confrontación del mazo de Misión
+y la pone junto al campo de batalla de manera que la parte inferior
+del mapa de la carta coincida con el borde del campo de batalla del
+jugador inicial. Algunas cartas de Confrontación tienen dos mapas en
+ellas; cuando esto ocurra, el jugador que ha perdido la última confrontación elige cuál de los dos mapas utilizar para la confrontación que
+se acaba de robar. Las fichas de Objetivo resaltadas se vuelven activas
+y toda regla especial que se aplique a la carta de Confrontación recién
+robada entra en efecto.
+
+20
+
+Al final de un turno en el que un jugador ha
+ganado una confrontación, el medidor de
+Confrontación regresa a su estado inicial y
+nuevos objetivos se vuelven activos según la
+carta de Confrontación que se acaba de robar.
+Cuando se mire una carta de Confrontación, la
+parte inferior del mapa siempre será el borde
+del campo de batalla del jugador inicial.
+
+Fichas de Predominio
+
+En Shatterpoint, los equipos de asalto se enfrentan entre sí, persiguiendo cada uno sus propios fines mientras trata de frustrar los planes del enemigo. Las fichas de Predominio representan el éxito global
+de un equipo de asalto, y las posibilidades de completar una misión
+disminuyen a medida que las fichas de Predominio del jugador adversario se van acercando al centro del medidor de Confrontación.
+Cuando un jugador recibe una ficha de Predominio, la añade a su lado
+del medidor de Confrontación en la siguiente casilla vacía más alejada
+del centro. Hay diversas maneras en las que un jugador puede recibir
+fichas de Predominio:
+• Cuando una unidad queda herida, el jugador adversario recibe una
+ficha de Predominio.
+• Después de que un jugador mueva la ficha de Confrontación al
+final de su turno, si la ficha de Confrontación sigue estando en la
+mitad del medidor de Confrontación perteneciente a su adversario,
+el jugador activo recibe una ficha de Predominio.
+• Excepto en el primer turno, después de que un jugador mueva la
+ficha de Confrontación al final de su turno, si la ficha de Confrontación se encuentra en la casilla central del medidor de Confrontación, cada jugador recibe una ficha de Predominio.
+Las fichas de Predominio no pueden colocarse en la casilla central del
+medidor de Confrontación. Si un jugador ha llenado completamente
+el medidor de Confrontación y va a colocar otra ficha de Predominio
+en la casilla ocupada por la ficha de Confrontación, ninguno de los
+jugadores gana, y la partida prosigue hasta que la ficha de Confrontación vaya a moverse a una casilla ocupada por la ficha de Predominio
+de algún jugador.
+
+

@@ -1,0 +1,37 @@
+{
+ "name": "Lando Calrissian, Galactic Entrepreneur",
+ "stamina": 9,
+ "durability": 3,
+ "tags": [
+  "Bespin",
+  "Galactic Empire",
+  "Rebel Alliance",
+  "Scoundrel"
+ ],
+ "abilities": [
+  {
+   "name": "How You Doin' Ya Old Pirate?",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, choose any non-Wounded Scoundrel Unit within [RANGE]4. If an allied Unit was chosen, one character in that Unit may [DASH]. Then, this Unit may remove all conditions from itself. If it does, the chosen Unit gains each removed condition."
+  },
+  {
+   "name": "Hedged Bets",
+   "kind": "I",
+   "force": 0,
+   "text": "Before you refresh your Order Deck, choose a Unit for each readied [FORCE] in your Force Pool. Each chosen allied Unit removes a condition from itself. Each chosen enemy Unit gains a condition of your choice."
+  },
+  {
+   "name": "Sabacc Shift",
+   "kind": "I",
+   "force": 0,
+   "text": "Once per Turn, when you reveal this Unit's Order Card, this Unit may gain a condition it does not have. If it does, refresh [FORCE]2 and shuffle this Unit's Order Card into your Order Deck. Then reveal the next card in your Order Deck. If a Unit Order Card is revealed, it cannot be put in reserve."
+  },
+  {
+   "name": "Conflicting Responsibilities",
+   "kind": "U",
+   "force": 0,
+   "text": "At the end of Setup, choose one of the following: I've Got My Own Problems: This Unit has the Galactic Empire Tag. This Deal's Getting Worse All the Time: This Unit has the Rebel Alliance Tag. Additionally, each time you reveal an Order Card, you may choose an allied Scoundrel Unit. If you do, the chosen Unit gains another Tag this Unit has until the end of the Turn."
+  }
+ ]
+}

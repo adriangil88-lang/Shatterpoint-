@@ -1,0 +1,36 @@
+{
+ "name": "Chewie",
+ "stamina": 12,
+ "durability": 2,
+ "tags": [
+  "Rebel Alliance",
+  "Scoundrel",
+  "Scout"
+ ],
+ "abilities": [
+  {
+   "name": "Wookiee Loyalty",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, each character in this Unit may [DASH] Toward an allied Primary character. If, at the end of this movement, this character is within [RANGE]3 of the chosen character, that character gains [FOCUS] and each character in this Unit may [HEAL]."
+  },
+  {
+   "name": "It's Not Wise to Upset a Wookiee",
+   "kind": "A",
+   "force": 1,
+   "text": "Choose an enemy Unit within [RANGE]3 and in LOS. Roll 5 Attack Dice. The chosen Unit suffers [DAMAGE]1 for each [CRIT?] and [IMPACT?] result in the roll."
+  },
+  {
+   "name": "Bodyguard",
+   "kind": "I",
+   "force": 0,
+   "text": "Allied Primary characters within [RANGE]2 and allied Secondary characters within [RANGE]2 of a character in this Unit have Cover [1]."
+  },
+  {
+   "name": "Intimidating Presence",
+   "kind": "I",
+   "force": 0,
+   "text": "While this Unit is not Wounded, allied Rebel Alliance characters within [RANGE]2 add [DEFENSE-FACE?] to their defense rolls."
+  }
+ ]
+}

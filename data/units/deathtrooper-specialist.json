@@ -1,0 +1,36 @@
+{
+ "name": "Deathtrooper Specialist",
+ "stamina": 8,
+ "durability": 2,
+ "tags": [
+  "Death Trooper",
+  "Galactic Empire",
+  "Stormtrooper"
+ ],
+ "abilities": [
+  {
+   "name": "Oppression",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, each character in this Unit may [DASH]. Then choose an enemy Unit within [RANGE]3. The chosen Unit gains [STRAIN] or [PIN]."
+  },
+  {
+   "name": "Imperial Brutality",
+   "kind": "A",
+   "force": 1,
+   "text": "Choose this Unit or an allied Galactic Empire Supporting Unit. One character in the chosen Unit may [DASH]. Then, if one or more characters in that Unit are Engaged, choose one of the enemy characters Engaged with that Unit. The chosen allied Unit gains [EXPOSE] and the chosen enemy character gains [EXPOSE]."
+  },
+  {
+   "name": "Unrelenting Assault",
+   "kind": "R",
+   "force": 1,
+   "text": "After a character in this Unit makes an attack as part of a combat action, this Unit may use this ability. One character in this Unit may make a 5 dice attack targeting a character in a different enemy Unit."
+  },
+  {
+   "name": "Elite Conditioning",
+   "kind": "I",
+   "force": 0,
+   "text": "Characters in this Unit have Protection and Immunity [EXPOSE]."
+  }
+ ]
+}

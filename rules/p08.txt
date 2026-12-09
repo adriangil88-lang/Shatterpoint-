@@ -1,0 +1,138 @@
+activa
+
+Fichas de Objetivo
+
+Las fichas de Objetivo representan diversos puntos de interés, recursos del campo de batalla o
+individuos que los jugadores se están disputando.
+Las fichas de Objetivo tienen dos caras: una activa
+y otra inactiva. Las fichas de Objetivo siempre
+empiezan la partida teniendo visible su cara inactiva y serán activadas por cartas de Confrontación
+y otros efectos de juego. Algunas cartas de Misión
+pueden mencionar reglas especiales que afecten
+a las fichas de Objetivo durante la partida.
+
+inactivo
+
+Todas las unidades están compuestas por uno o más personajes, cada
+uno de los cuales está representado en la mesa de juego por una o más
+miniaturas sobre una peana individual. Cada unidad posee su correspondiente carta de Perfil de unidad en la que se explican sus reglas.
+Existen tres tipos de unidades: principales, secundarias y de apoyo.
+Algunas unidades representan a personajes concretos, mientras que
+otras representan a los soldados anónimos que combaten a su lado.
+La mayoría de las unidades son de personajes individuales, por lo que
+están compuestas por un único personaje. Las unidades de apoyo suelen estar compuestas por varios personajes; las reglas para estas unidades se explican en la página 23.
+
+Medidor de Confrontación
+
+El medidor de Confrontación permite a los jugadores controlar la
+situación de la confrontación actual. Tiene 17 casillas: una con un «0»,
+que es la posición inicial de la ficha de Confrontación, y ocho casillas a
+cada lado que los jugadores van llenando con fichas de Predominio a
+medida que avanza la partida. Los jugadores van desplazando la ficha
+de Confrontación por el medidor mientras compiten por superar la
+puntuación de su adversario e inclinar el curso de la batalla a su favor.
+
+Objetos
+
+Los personajes y las fichas son denominados colectivamente como
+objetos.
+
+Unidades y personajes
+
+En Shatterpoint los jugadores crean un equipo de héroes y villanos
+procedentes de la galaxia de Star Wars. Estos héroes y villanos son
+denominados colectivamente como unidades.
+
+3CP
+
+0
+
+Por ejemplo, «General Anakin Skywalker» es una unidad de personaje
+individual, mientras que «Soldados clon de la 501» es una unidad de
+varios personajes compuesta por dos personajes.
+
+Aliados, enemigos y control
+
+En Shatterpoint, las reglas utilizan frecuentemente los términos
+«aliado» o «enemigo» al mencionar unidades, personajes o efectos.
+Un jugador controla a todas las unidades que forman su equipo de
+asalto, así como a los personajes que constituyen esas unidades. Las
+unidades y personajes controlados por un mismo jugador son unidades y personajes aliados. Los efectos causados por unidades y personajes aliados son efectos aliados. Las unidades y personajes controlados por el adversario de un jugador son unidades y personajes
+enemigos. Los efectos causados por unidades y personajes enemigos
+son efectos enemigos.
+
+Cartas de Perfil de unidad
+
+Cada unidad tiene su correspondiente carta de Perfil de unidad que
+contiene la información necesaria sobre ella. Las cartas de Perfil de
+unidad tienen dos caras. El reverso de la carta muestra el nombre de la
+unidad, su nombre único, tipo de unidad, afinidad con la Fuerza (V),
+la época a la que pertenece, el número de personajes que hay en esa
+unidad, y o bien los puntos de escuadra de la unidad o su coste en
+puntos. El anverso de la carta muestra todos los calificativos, capacidades, Vigor (R) y Resistencia (6) de la unidad. El reverso de la carta
+se utiliza durante la formación de equipos de asalto, mientras que el
+anverso se utiliza durante la partida.
+8PE
+
+3
+
+ASAJJ VENTRESS, ASESINA SITH
+DATHOMIRIANA v
+j DESTREZA
+Cada personaje de esta unidad puede t. Esta unidad puede usar esta capacidad dos veces
+durante su activación en vez del uso único normal.
+
+CON LA FUERZA vv
+j EMPUJAR
+Elige a un personaje de esta unidad y a un personaje enemigo dentro de g3 de ese personaje.
+Empuja al personaje enemigo elegido g3, alejándolo del personaje aliado elegido.
+
+CONTRAGOLPE
+
+de que un ataque o efectuado contra un personaje de esta unidad sea resuelto, esta
+i Después
+unidad puede usar esta capacidad. Si la tirada de ataque contenía uno o más resultados ,
+la unidad atacante sufre qq.
+
+d
+
+i ESCABULLIRSE
+Cuando otro personaje DATHOMIRIANO o ALIANZA SEPARATISTA aliado declare como blanco de un
+
+SOLDADOS CLON DE LA 501
+Unidad de apoyo (88)
+© LFL © AMG
+
+Simone Buonfantino / Tomato Farm
+
+ataque a un personaje enemigo que esté trabado con uno o más personajes de esta unidad, esta
+unidad puede usar esta capacidad. Uno de los personajes de esta unidad que esté trabado con el
+personaje blanco del ataque puede s inmediatamente. Si lo hace, esta unidad recibe 3.
+
+SITH
+m ASESINA
+Cuando un personaje de esta unidad hiera a una unidad enemiga, después de resolver el efecto,
+ese personaje puede rrr. Si ha herido a una unidad principal o unidad secundaria,
+también puede x o t. Si ha herido a una unidad principal, renueva vv.
+
+ALIANZA SEPARATISTA • DATHOMIRIANO • HERMANA NOCTURNA • USUARIO DE LA FUERZA
+
+9
+3
+
+ASAJJ VENTRESS, AS
+© LFL © AMG
+
+Asajj Ventress
+
+ESINA SITH
+
+• Unidad principa
+
+l (8)
+
+Chris Bjors
+
+8
+
+

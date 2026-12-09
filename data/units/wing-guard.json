@@ -1,0 +1,30 @@
+{
+ "name": "Wing Guard",
+ "stamina": 8,
+ "durability": 2,
+ "tags": [
+  "Bespin",
+  "Scoundrel",
+  "Trooper"
+ ],
+ "abilities": [
+  {
+   "name": "Headlong Assault",
+   "kind": "A",
+   "force": 1,
+   "text": "Each character in this Unit may [DASH]. If one or more characters end this movement within [RANGE]2 of an enemy character, this Unit immediately makes a focus action and characters in this Unit have Impact [1] until the end of the Turn."
+  },
+  {
+   "name": "Rapid Response Team",
+   "kind": "I",
+   "force": 0,
+   "text": "When you spend [FORCE]1 to place this Unit's Order Card in reserve, spend 1 less [FORCE]."
+  },
+  {
+   "name": "Security Force",
+   "kind": "I",
+   "force": 0,
+   "text": "While a character in this Unit is contesting one or more Active objectives, it has Steadfast."
+  }
+ ]
+}

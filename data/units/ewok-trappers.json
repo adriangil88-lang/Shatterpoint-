@@ -1,0 +1,36 @@
+{
+ "name": "Ewok Trappers",
+ "stamina": 7,
+ "durability": 2,
+ "tags": [
+  "Endor",
+  "Ewok",
+  "Scout"
+ ],
+ "abilities": [
+  {
+   "name": "Stealthy Approach",
+   "kind": "A",
+   "force": 1,
+   "text": "Each character in this Unit may [DASH]. Then this Unit may gain [FOCUS] or immediately make a focus action."
+  },
+  {
+   "name": "Battle Tactics: Primitive Artifice",
+   "kind": "I",
+   "force": 0,
+   "text": "When you create your starting Order Deck, you may include up to one Primitive Artifice Battle Tactics Card. When you draw a Battle Tactics Card, resolve the effects of that card then draw another Order Card and continue your Turn as normal."
+  },
+  {
+   "name": "Camouflage",
+   "kind": "I",
+   "force": 0,
+   "text": "At the end of Setup, this Unit may gain [FOCUS]."
+  },
+  {
+   "name": "Strength in Numbers",
+   "kind": "I",
+   "force": 0,
+   "text": "When a character in this Unit makes an attack as part of a combat action, for each other allied Ewok character Engaged with the target that is not Wounded, add 1 attack die to the attack roll."
+  }
+ ]
+}

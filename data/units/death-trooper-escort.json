@@ -1,0 +1,36 @@
+{
+ "name": "Death Trooper Escort",
+ "stamina": 9,
+ "durability": 2,
+ "tags": [
+  "Death Trooper",
+  "Galactic Empire",
+  "Stormtrooper"
+ ],
+ "abilities": [
+  {
+   "name": "Imperial Efficiency",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, choose this Unit or an allied Galactic Empire Supporting Unit. Each character in the chosen Unit may [DASH]. If the chosen Unit has any [DAMAGE], each character in that Unit may instead [REPOSITION]."
+  },
+  {
+   "name": "Tactical Advance",
+   "kind": "A",
+   "force": 1,
+   "text": "Each character in this Unit may [DASH]. If any characters [DASH], this Unit immediately makes a focus action."
+  },
+  {
+   "name": "Disciplined",
+   "kind": "R",
+   "force": 1,
+   "text": "After an attack targeting a character in this Unit is resolved, if this Unit is not Wounded, this Unit may use this ability. Each character in this Unit may [REPOSITION] Toward an Active objective. After the move is resolved, if no characters in this Unit are Engaged, this Unit gains [FOCUS]."
+  },
+  {
+   "name": "Rigorous Training",
+   "kind": "I",
+   "force": 0,
+   "text": "Characters in this Unit have Protection and Sharpshooter [1]."
+  }
+ ]
+}

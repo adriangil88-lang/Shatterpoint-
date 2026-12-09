@@ -1,0 +1,102 @@
+Activación de una unidad
+
+1. Activar la unidad correspondiente a la carta de Orden de unidad
+revelada, la carta de Orden de unidad elegida de la reserva, o la
+unidad elegida por la carta de Punto de fractura.
+2. Resolver los efectos que ocurren al principio de la activación.
+A. Si la unidad está herida:
+I. Se le da la vuelta a la ficha de Herida para que muestre
+su cara de Lesión.
+II. Se le retiran todas las fichas de Daño (Q).
+III. Se le retira un estado.
+B. Retirar todas las fichas de Resguardo (3).
+C. Resolver todas las capacidades tácticas (k).
+D. Resolver todos los efectos de jugador empezando por el jugador activo.
+E. Resolver todos los efectos que no son de ningún jugador en
+el orden elegido por el jugador activo.
+3. La unidad lleva a cabo sus acciones y utiliza cualesquiera de sus
+capacidades o reglas especiales.
+4. Resolver los efectos que ocurren al final de la activación.
+A. Resolver todos los efectos de jugador empezando por el jugador activo.
+B. Resolver todos los efectos que no son de ningún jugador en
+el orden elegido por el jugador activo.
+
+Secuencia de un turno
+
+1. Resolver los efectos que ocurren al principio del turno.
+A. Resolver los efectos de jugador empezando por el jugador
+activo.
+B. Resolver los efectos que no son de ningún jugador en el
+orden elegido por el jugador activo.
+
+2. El jugador activo revela la primera carta de su mazo de Orden o
+elige su carta de Orden de unidad en reserva.
+A. Si al jugador no le queda ninguna carta en su mazo de Orden,
+pero tiene una carta de Orden en reserva, el jugador debe
+elegir la carta de Orden en reserva.
+B. Si un jugador revela una carta de Orden de unidad que
+corresponde a una unidad derrotada, retira la carta de Orden
+de unidad de la unidad derrotada de la partida y revela una
+nueva carta de Orden.
+3. El jugador activo activa la unidad que corresponde a la carta de
+Orden de unidad revelada o elegida.
+4. Resolver los efectos que ocurren al principio de la activación.
+A. Resolver los efectos de jugador empezando por el jugador
+activo.
+B. Resolver los efectos que no son de ningún jugador en el
+orden elegido por el jugador activo.
+5. La unidad resuelve su activación, llevando a cabo un máximo
+de dos acciones y utilizando cualesquiera de sus capacidades y
+reglas especiales.
+6. Resolver los efectos que ocurren al final de la activación.
+A. Resolver los efectos de jugador empezando por el jugador
+activo.
+
+B. Resolver los efectos que no son de ningún jugador en el
+orden elegido por el jugador activo.
+7. La activación de la unidad finaliza.
+A. Resolver los efectos de jugador empezando por el jugador
+activo.
+B. Resolver los efectos que no son de ningún jugador en el
+orden elegido por el jugador activo.
+8. Resolver los efectos que ocurren al final del turno.
+A. Resolver los efectos de jugador empezando por el jugador
+activo.
+B. Resolver los efectos que no son de ningún jugador en el
+orden elegido por el jugador activo.
+9. El jugador activo mueve la ficha de Confrontación una casilla
+hacia sus fichas de Predominio por cada objetivo activo que controle en este turno. Si se trata del primer turno de la partida, se
+omite este paso.
+10. Si la unidad que acaba de activarse tiene tantas fichas de Lesión
+como su Resistencia (6), la unidad es derrotada.
+11. El turno del jugador activo se da por finalizado; su adversario se
+convierte en el jugador activo y empieza su turno tal como se
+explica en el paso 1.
+A. Si al jugador cuyo turno acaba de finalizar no le queda ninguna carta en su mazo de Orden ni en reserva, renueva su
+mazo de Orden.
+
+APÉNDICE B:
+PALABRAS CLAVE
+
+Aquí encontrarás una lista de todas las palabras clave de las capacidades y sus reglas:
+Contundencia [X]: Cuando este personaje realiza una acción de concentración, añade X dados adicionales a su siguiente ataque cuerpo
+a cuerpo (O) además del dado de ataque añadido por la acción de
+concentración.
+Escalar: Cuando este personaje vaya a avanzar (x) o correr (H),
+en vez de eso puede trepar (U).
+Inmunidad [X]: Esta unidad no puede sufrir el estado indicado. Si
+una unidad tiene asignado un estado y adquiere Inmunidad a él, la
+unidad retira ese estado.
+Protección: Cuando este personaje se está defendiendo, antes de
+aplicar la reserva de daño, retira 1 ficha de Daño (Q) de la reserva
+de daño.
+Tenaz: Cuando este personaje se está defendiendo, no es movido por
+el primer efecto de desplazamiento (P) procedente de las opciones
+elegidas del árbol de combate del jugador atacante.
+Tirador de primera [X]: Cuando este personaje realiza una acción
+de concentración, añade X dados adicionales a su siguiente ataque a distancia (N) además del dado de ataque añadido por la
+acción de concentración.
+
+39
+
+

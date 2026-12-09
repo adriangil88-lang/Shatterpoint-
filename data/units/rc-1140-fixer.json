@@ -1,0 +1,37 @@
+{
+ "name": "RC-1140 \"Fixer\"",
+ "stamina": 8,
+ "durability": 2,
+ "tags": [
+  "Clone Commando",
+  "Clone Trooper",
+  "Delta Squad",
+  "Galactic Republic"
+ ],
+ "abilities": [
+  {
+   "name": "Grab Yourself Some Bacta, Trooper",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, choose an allied Clone Trooper character. The chosen character [HEAL] and then may [DASH]."
+  },
+  {
+   "name": "Forming Up, Sir",
+   "kind": "R",
+   "force": 0,
+   "text": "When another allied Clone Trooper Unit makes a move action, after all moves have been resolved, this Unit may use this ability. If one or more characters in the Unit that moved are within [RANGE]3, that Unit gains [FOCUS]."
+  },
+  {
+   "name": "String 'em Along and We'll Mop 'em Up",
+   "kind": "R",
+   "force": 0,
+   "text": "When an allied Clone Trooper character makes an attack as part of a combat action, before dice are rolled, this Unit may use this ability. Add 1 die to the attack roll for each Delta Squad Unit, other than the attacking Unit, that is within [RANGE]5 and LOS of the target."
+  },
+  {
+   "name": "Watch the Master at Work",
+   "kind": "I",
+   "force": 0,
+   "text": "When determining control of an Active objective that a character in this Unit is contesting, if there is a tie, this Unit's controlling player takes control of the objective."
+  }
+ ]
+}

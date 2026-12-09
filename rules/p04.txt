@@ -1,0 +1,96 @@
+CAPÍTULOS
+CONTENIDO.. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
+RESUMEN DEL JUEGO . . . . . . . . . . . . . . . . . . . . . . . . 6
+CONCEPTOS FUNDAMENTALES. . . . . . . . . . . . . . . . 6
+Misiones, confrontaciones y objetivos. . . . . . . . . . . . . . 6
+Composición de las cartas de Misión. . . . . . . . . . . . . . . . 6
+Composición de las cartas de Confrontación. . . . . . . . . 6
+Fichas de Objetivo. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+Medidor de Confrontación. . . . . . . . . . . . . . . . . . . . . . . . 8
+Objetos. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+Unidades y personajes . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+Aliados, enemigos y control. . . . . . . . . . . . . . . . . . . . . . . 8
+Cartas de Perfil de unidad. . . . . . . . . . . . . . . . . . . . . . . . . 8
+Composición de las cartas de Perfil de Unidad. . . . . . . . 9
+Composición de las cartas de Postura. . . . . . . . . . . . . . 11
+Tablas de pericia en ataque y defensa. . . . . . . . . . . . . . . 13
+Carta de Postura. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 13
+Efectos . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15
+Efectos apilables. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15
+La voluntad de la Fuerza . . . . . . . . . . . . . . . . . . . . . . . . . 16
+Medición de distancias. . . . . . . . . . . . . . . . . . . . . . . . . . . 16
+
+PREPARACIÓN DE LA PARTIDA.. . . . . . . . . . . . . . 17
+Formación de equipos de asalto. . . . . . . . . . . . . . . . . . . 17
+Formación de escuadras. . . . . . . . . . . . . . . . . . . . . . . . . . 17
+Jugador inicial y elección de lados. . . . . . . . . . . . . . . . 17
+Preparación de la misión. . . . . . . . . . . . . . . . . . . . . . . . . 18
+Creación del campo de batalla . . . . . . . . . . . . . . . . . . . . 18
+Control de objetivos . . . . . . . . . . . . . . . . . . . . . . . . . . . . 19
+Cómo ganar la partida. . . . . . . . . . . . . . . . . . . . . . . . . . . 20
+La confrontación . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20
+Fichas de Predominio. . . . . . . . . . . . . . . . . . . . . . . . . . . . 20
+
+MECÁNICAS DEL JUEGO. . . . . . . . . . . . . . . . . . . . . . 21
+Partes de la partida . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 21
+Preparativos de la partida. . . . . . . . . . . . . . . . . . . . . . . . 21
+Despliegue . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 21
+Cómo se juega . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 21
+Reserva de cartas de Orden. . . . . . . . . . . . . . . . . . . . . . . 22
+Cartas de Punto de fractura. . . . . . . . . . . . . . . . . . . . . . 22
+Renovación del mazo de Orden. . . . . . . . . . . . . . . . . . . . 22
+Activación de unidades. . . . . . . . . . . . . . . . . . . . . . . . . . . 22
+Unidades de varios personajes. . . . . . . . . . . . . . . . . . . . 23
+
+MOVIMIENTO. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 24
+Solapamientos. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 26
+Avanzar . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 27
+Trepar. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 27
+Correr . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 27
+Saltar. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 27
+Empujar y atraer. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 27
+Hacia o alejándolo. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 27
+Colocar . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 29
+
+REALIZACIÓN DE ATAQUES . . . . . . . . . . . . . . . . . . 29
+Alcance del ataque. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 29
+Ataques a distancia. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 29
+Ataques cuerpo a cuerpo. . . . . . . . . . . . . . . . . . . . . . . . . 29
+Trabarse con enemigos. . . . . . . . . . . . . . . . . . . . . . . . . . . 29
+
+DADOS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 30
+PUNTUACIONES DE ATAQUE Y DEFENSA . . . . . 31
+ÁRBOL DE COMBATE.. . . . . . . . . . . . . . . . . . . . . . . . 31
+Iconos de efectos dirigidos. . . . . . . . . . . . . . . . . . . . . . . 31
+Iconos de efectos personales . . . . . . . . . . . . . . . . . . . . . 32
+La reserva de daño . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 32
+
+REALIZACIÓN DE UN ATAQUE. . . . . . . . . . . . . . . . 32
+Ejemplo de ataque. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 33
+
+DAÑO A UNIDADES . . . . . . . . . . . . . . . . . . . . . . . . . . 34
+Unidades heridas. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 34
+Unidades lesionadas. . . . . . . . . . . . . . . . . . . . . . . . . . . . . 34
+Unidades derrotadas . . . . . . . . . . . . . . . . . . . . . . . . . . . . 34
+
+ESTADOS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 35
+TERRENO. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 35
+Niveles de altura relativos . . . . . . . . . . . . . . . . . . . . . . . 36
+Puntos de acceso. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 37
+
+LÍNEA DE VISIÓN . . . . . . . . . . . . . . . . . . . . . . . . . . . . 37
+FICHAS DE RESGUARDO Y COBERTURA. . . . . . 37
+APÉNDICE A: ORDEN DE EFECTOS.. . . . . . . . . . . 38
+Realización de un ataque. . . . . . . . . . . . . . . . . . . . . . . . . 38
+Activación de una unidad. . . . . . . . . . . . . . . . . . . . . . . . . 39
+Secuencia de un turno . . . . . . . . . . . . . . . . . . . . . . . . . . . 39
+
+APÉNDICE B: PALABRAS CLAVE . . . . . . . . . . . . . . 39
+
+Comentarios de Ahsoka
+Aprender todas las complejidades de un nuevo juego puede resultar amedrentador al principio, y muchos jugadores
+tendrán dudas sobre las reglas durante sus primeras partidas. Ahsoka ira comentando diversas reglas e interacciones
+básicas para que las respuestas a las dudas más habituales sean fáciles de encontrar y los jugadores puedan centrar su
+atención en la mesa de juego en vez de en la consulta de las reglas.
+
+

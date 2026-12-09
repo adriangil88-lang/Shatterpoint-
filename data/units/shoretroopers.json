@@ -1,0 +1,36 @@
+{
+ "name": "Shoretroopers",
+ "stamina": 8,
+ "durability": 2,
+ "tags": [
+  "Galactic Empire",
+  "Stormtrooper",
+  "Trooper"
+ ],
+ "abilities": [
+  {
+   "name": "Defensive Maneuver",
+   "kind": "A",
+   "force": 1,
+   "text": "Each character in this Unit may [DASH]. If any characters [DASH], this Unit gains [FOCUS]."
+  },
+  {
+   "name": "For the Empire",
+   "kind": "A",
+   "force": 1,
+   "text": "Action: Choose an enemy character Engaged with one or more characters in this Unit and one of the allied characters it is Engaged with. Push the chosen enemy character [RANGE]2 Away from the chosen allied character. Then this Unit gains [EXPOSE]."
+  },
+  {
+   "name": "Garrison Force",
+   "kind": "I",
+   "force": 0,
+   "text": "When a character in this Unit makes an attack outside of this Unit's activation, if this Unit has one or more [FOCUS], add 1 die to the attack roll. Additionally, while a character in this Unit is contesting one or more Active objectives, it has Steadfast and Protection."
+  },
+  {
+   "name": "Only Imperial Stormtroopers Are So Precise",
+   "kind": "I",
+   "force": 0,
+   "text": "Characters in this Unit have Sharpshooter [1]."
+  }
+ ]
+}

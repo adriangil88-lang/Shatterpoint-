@@ -1,0 +1,37 @@
+{
+ "name": "CC-2224 Clone Commander Cody",
+ "stamina": 9,
+ "durability": 2,
+ "tags": [
+  "212th",
+  "Clone Commando",
+  "Clone Trooper",
+  "Galactic Republic"
+ ],
+ "abilities": [
+  {
+   "name": "We've Got a Big Problem...",
+   "kind": "T",
+   "force": false,
+   "text": "At the start of this Unit's activation, choose an Active objective. One character in this Unit may [JUMP] Toward the chosen objective. Then choose an enemy character within [RANGE]3 that is contesting the chosen objective, if able. The chosen character gains [EXPOSE]."
+  },
+  {
+   "name": "Defensive Maneuver",
+   "kind": "A",
+   "force": true,
+   "text": "Each character in this Unit may [DASH]. If any characters [DASH], this Unit gains [STATUS?]."
+  },
+  {
+   "name": "Bring it Down!",
+   "kind": "I",
+   "force": false,
+   "text": "When an allied Clone Trooper Supporting character within [RANGE]4 that has one or more [STATUS?] makes a [RANGED?] attack as part of a combat action, it may reroll up to two of its [BLOCK?] results."
+  },
+  {
+   "name": "Say Goodnight, Clanker!",
+   "kind": "I",
+   "force": false,
+   "text": "Characters in this Unit have Sharpshooter [2]. When a character in this Unit makes a [RANGED?] attack, the target does not benefit from Cover."
+  }
+ ]
+}

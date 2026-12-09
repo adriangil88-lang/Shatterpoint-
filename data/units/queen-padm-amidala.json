@@ -1,0 +1,34 @@
+{
+ "name": "Queen Padmé Amidala",
+ "stamina": 9,
+ "durability": 3,
+ "tags": [
+  "Galactic Republic"
+ ],
+ "abilities": [
+  {
+   "name": "Royal Command",
+   "kind": "A",
+   "force": true,
+   "text": "Choose an allied Galactic Republic Unit. Each character in the chosen Unit may [ADVANCE?]."
+  },
+  {
+   "name": "Coordinated Fire: [DAMAGE][DAMAGE]",
+   "kind": "R",
+   "force": false,
+   "text": "When a character in an allied Handmaiden Unit makes an attack as part of a combat action, before dice are rolled, this Unit may use this ability. If the targeted character is within [RANGE]5 of a character in this Unit, the target Unit suffers [DAMAGE][DAMAGE]."
+  },
+  {
+   "name": "Crack Shot",
+   "kind": "I",
+   "force": false,
+   "text": "Characters in this Unit have Sharpshooter [2]. When this Unit makes a focus action, each character in this Unit may [DASH]."
+  },
+  {
+   "name": "Servant of the People",
+   "kind": "U",
+   "force": false,
+   "text": "While this Unit is not Wounded and while one or more characters in this Unit are contesting an Active objective, if this Unit's Active Stance is Faith in Diplomacy, allied Galactic Republic Supporting characters can contest the same Active objective, even while they are Wounded.\nWhile this Unit is not Wounded, if this Unit's Active Stance is Aggressive Negotiations, allied Galactic Republic Supporting characters within [RANGE]4 add 1 die to their attack rolls."
+  }
+ ]
+}

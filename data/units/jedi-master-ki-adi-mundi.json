@@ -1,0 +1,36 @@
+{
+ "name": "Jedi Master Ki-Adi-Mundi",
+ "stamina": 10,
+ "durability": 3,
+ "tags": [
+  "Force User",
+  "Galactic Republic",
+  "Jedi"
+ ],
+ "abilities": [
+  {
+   "name": "Wise Counsel",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, choose another allied Galactic Republic Unit. Each character in the chosen Unit may [DASH]. Then, if the chosen Unit was a Jedi, one character in this Unit may [DASH]."
+  },
+  {
+   "name": "Force Push",
+   "kind": "A",
+   "force": 2,
+   "text": "Choose a character in this Unit and an enemy character within [RANGE]3 of that character. The chosen enemy character is Pushed [RANGE]3 Away from the chosen allied character."
+  },
+  {
+   "name": "Force-Enhanced Reflexes",
+   "kind": "R",
+   "force": 1,
+   "text": "When a character in this Unit is targeted by an attack, this Unit may use this ability. After the attack is resolved, if the attack roll contained one or more [BLOCK?] results, the attacking character suffers [DAMAGE]3."
+  },
+  {
+   "name": "Guardians of the Republic",
+   "kind": "U",
+   "force": 0,
+   "text": "When an allied Galactic Republic character Wounds an enemy Unit, after the effect is resolved, choose an allied Jedi Unit. One character in the chosen Unit may [REPOSITION] then [DASH]. Additionally, once per Turn, when an allied Jedi Unit uses an [ACTIVE] or [REACTIVE] ability, if it is within [RANGE]3 of a Wounded allied Unit, reduce the cost of that ability by [FORCE]1."
+  }
+ ]
+}

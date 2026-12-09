@@ -1,0 +1,30 @@
+{
+ "name": "CT-411 Commander Ponds",
+ "stamina": 7,
+ "durability": 2,
+ "tags": [
+  "Clone Commando",
+  "Clone Trooper",
+  "Galactic Republic"
+ ],
+ "abilities": [
+  {
+   "name": "Charge",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, choose a character in this Unit or an allied Galactic Republic character. The chosen character may [DASH]."
+  },
+  {
+   "name": "Incoming",
+   "kind": "I",
+   "force": 0,
+   "text": "Allied Clone Trooper Units within [RANGE]3 that have one or more [FOCUS], have Immunity [EXPOSE]."
+  },
+  {
+   "name": "Forward Scout",
+   "kind": "I",
+   "force": 0,
+   "text": "When deploying a squad that includes this Unit, after putting the first Primary character from that squad on the battlefield, put each character in this unit within [RANGE]2 of that character. Allied Clone Trooper Supporting characters in this Unit's squad may be deployed within [RANGE]1 of a character in this Unit, instead of within [RANGE]1 of the first Primary character deployed."
+  }
+ ]
+}

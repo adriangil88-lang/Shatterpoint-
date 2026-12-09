@@ -1,0 +1,200 @@
+{
+ "n": 6238,
+ "byKey": {
+  "DEPLOY": {
+   "dec": 316,
+   "indist": 51,
+   "tipos": {
+    "DEPLOY": 51
+   }
+  },
+  "SHATTERPOINT": {
+   "dec": 328,
+   "indist": 0,
+   "tipos": {}
+  },
+  "OPSOP": {
+   "dec": 418,
+   "indist": 0,
+   "tipos": {}
+  },
+  "OPDASH": {
+   "dec": 386,
+   "indist": 0,
+   "tipos": {}
+  },
+  "ACTIVATION": {
+   "dec": 3397,
+   "indist": 0,
+   "tipos": {}
+  },
+  "REVEALED_UNIT": {
+   "dec": 388,
+   "indist": 0,
+   "tipos": {}
+  },
+  "OPCORE": {
+   "dec": 240,
+   "indist": 1,
+   "tipos": {
+    "OPCORE_ATTACK": 1
+   }
+  },
+  "OPCHOICE": {
+   "dec": 286,
+   "indist": 0,
+   "tipos": {}
+  },
+  "ORDER_CHOICE": {
+   "dec": 146,
+   "indist": 0,
+   "tipos": {}
+  },
+  "END_EFFECT": {
+   "dec": 24,
+   "indist": 0,
+   "tipos": {}
+  },
+  "EFFECT_OPT": {
+   "dec": 102,
+   "indist": 13,
+   "tipos": {
+    "EFFECT_TOKEN": 13
+   }
+  },
+  "MOMENTUM": {
+   "dec": 21,
+   "indist": 0,
+   "tipos": {}
+  },
+  "HEDGED": {
+   "dec": 11,
+   "indist": 0,
+   "tipos": {}
+  },
+  "OPAGENT": {
+   "dec": 103,
+   "indist": 0,
+   "tipos": {}
+  },
+  "ADV_ASK": {
+   "dec": 4,
+   "indist": 0,
+   "tipos": {}
+  },
+  "JCAP": {
+   "dec": 68,
+   "indist": 2,
+   "tipos": {
+    "JCAP_PICK": 1,
+    "DEPLOY": 1
+   }
+  }
+ },
+ "ej": {
+  "DEPLOY": [
+   [
+    {
+     "type": "DEPLOY",
+     "char": "0:General Grievous:0",
+     "x": 460,
+     "y": 877
+    },
+    {
+     "type": "DEPLOY",
+     "char": "0:General Grievous:0",
+     "x": 440,
+     "y": 877
+    }
+   ],
+   [
+    {
+     "type": "DEPLOY",
+     "char": "1:General Veers, Tactical Genius:0",
+     "x": 460,
+     "y": 23
+    },
+    {
+     "type": "DEPLOY",
+     "char": "1:General Veers, Tactical Genius:0",
+     "x": 440,
+     "y": 23
+    }
+   ]
+  ],
+  "OPCORE_ATTACK": [
+   [
+    {
+     "type": "OPCORE_ATTACK",
+     "char": "1:Han and Chewie, In It for the Money:1",
+     "kind": "ranged",
+     "gen": "O5"
+    },
+    {
+     "type": "OPCORE_ATTACK",
+     "char": "1:Han and Chewie, In It for the Money:0",
+     "kind": "ranged",
+     "gen": "O5"
+    }
+   ]
+  ],
+  "EFFECT_TOKEN": [
+   [
+    {
+     "type": "EFFECT_TOKEN",
+     "dest": {
+      "x": 510,
+      "y": 30,
+      "z": 0
+     },
+     "label": "Escape Lines: primera ficha de Ventaja (a más de G2 de todo objetivo): (510, 30)"
+    },
+    {
+     "type": "EFFECT_TOKEN",
+     "dest": {
+      "x": 390,
+      "y": 30,
+      "z": 0
+     },
+     "label": "Escape Lines: primera ficha de Ventaja (a más de G2 de todo objetivo): (390, 30)"
+    }
+   ],
+   [
+    {
+     "type": "EFFECT_TOKEN",
+     "dest": {
+      "x": 510,
+      "y": 150,
+      "z": 0
+     },
+     "label": "Hidden Cache: ficha de Ventaja (a más de G2 de todo objetivo): (510, 150)"
+    },
+    {
+     "type": "EFFECT_TOKEN",
+     "dest": {
+      "x": 390,
+      "y": 150,
+      "z": 0
+     },
+     "label": "Hidden Cache: ficha de Ventaja (a más de G2 de todo objetivo): (390, 150)"
+    }
+   ]
+  ],
+  "JCAP_PICK": [
+   [
+    {
+     "type": "JCAP_PICK",
+     "unit": "Mandalorian Super Commandos",
+     "obj": "J3",
+     "label": "Mandalorian Super Commandos → J3"
+    },
+    {
+     "type": "JCAP_PICK",
+     "unit": "Lando Calrissian, Galactic Entrepreneur",
+     "obj": "J1",
+     "label": "Lando Calrissian, Galactic Entrepreneur → J1"
+    }
+   ]
+  ]
+ }
+}

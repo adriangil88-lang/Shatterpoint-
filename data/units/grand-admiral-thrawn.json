@@ -1,0 +1,36 @@
+{
+ "name": "Grand Admiral Thrawn",
+ "stamina": 9,
+ "durability": 3,
+ "tags": [
+  "Galactic Empire",
+  "Warrior",
+  "Officer"
+ ],
+ "abilities": [
+  {
+   "name": "I Want You to Know Failure, Utter Defeat",
+   "kind": "A",
+   "force": 1,
+   "text": "One character in this Unit may [REPOSITION]. If it ends that movement contesting an Active objective, that character adds 3 dice to its next attack roll during this activation."
+  },
+  {
+   "name": "Battle Tactics: Architects of Their Own Destruction",
+   "kind": "I",
+   "force": 0,
+   "text": "When you create your starting Order Deck, you may include up to two Grand Strategy Battle Tactics Cards. When you draw a Battle Tactics Card, resolve the effects of that card then reveal another Order Card and continue your Turn as normal."
+  },
+  {
+   "name": "We Must Wait and Watch",
+   "kind": "I",
+   "force": 0,
+   "text": "When you spend [FORCE]1 to place an allied Galactic Empire Unit's Order Card in reserve, spend 1 less [FORCE]. Then, if there are one or more cards in your Order Deck, you may spend [FORCE]1. If you do, the reserved Unit may remove [DAMAGE]1 or one condition from itself and one character in that Unit may [REPOSITION]."
+  },
+  {
+   "name": "To Defeat An Enemy You Must Know Them",
+   "kind": "U",
+   "force": 0,
+   "text": "Characters in allied Galactic Empire Units that have one or more Injured tokens and that are Engaged with one or more enemy characters have Protection. Additionally, when an allied Primary Unit is Wounded by an enemy attack, after the effect is resolved, you may refresh your Order Deck."
+  }
+ ]
+}

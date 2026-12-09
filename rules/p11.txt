@@ -1,0 +1,199 @@
+Las capacidades activas (J) y reactivas (I) siempre tienen un coste
+en Fuerza (V), aunque sea cero, mientras que las capacidades innatas (L) no lo tienen. El coste en Fuerza (V) de una capacidad nunca
+puede verse reducido por debajo de cero.
+
+Cuando las reglas del juego dicen «en cualquier
+momento», no lo dicen en un sentido literal; las
+capacidades con ese momento de activación sólo
+pueden utilizarse cuando no se está resolviendo
+ninguna otra capacidad o efecto. Por ejemplo:
+una unidad no puede utilizar una capacidad «en
+cualquier momento» en medio de un ataque, de
+un movimiento o de cualquier otro efecto.
+
+Para utilizar una capacidad activa (J) o reactiva (I), una unidad
+debe gastar tanta Fuerza (V) de la reserva de Fuerza del jugador que
+la controla como el coste de la capacidad. Si el jugador no dispone de
+suficientes fichas de Fuerza (V) preparadas para pagar el coste, la unidad no puede usar esa capacidad. Además, una unidad debe gastar 1
+de Fuerza (V) por cada ficha de Herida y de Lesión que tenga como
+un coste adicional para utilizar la capacidad. La Fuerza (V) gastada de Cartas de Postura
+esta manera no se contabiliza para los efectos de capacidades que ten- La manera en que una unidad encara el combate es tan definitoria
+como su personalidad o su trasfondo. Puede que una unidad domine
+gan un coste en Fuerza (V) variable.
+el estilo djem so con el sable de luz o recurra a la astucia y a las artimaUna unidad sólo puede utilizar cada una de sus capacidades activas ñas para desconcertar y vencer a sus adversarios, pero sus técnicas de
+(J) y reactivas (I) un máximo de una sola vez por turno.
+combate siempre tendrán una importante influencia en su forma de
+Las capacidades reactivas (I) sólo pueden utilizarse en respuesta a contribuir a la batalla.
+
+un evento iniciador, y cada jugador sólo puede utilizar una sola capa- Cada unidad posee una carta adicional denominada carta de Postura.
+cidad reactiva (I) para cada evento iniciador.
+Las cartas de Postura enumeran todos los ataques y defensas de una
+Las capacidades innatas (L), tácticas (k) y de identidad (M) siempre unidad, así como sus árboles de combate. Algunas cartas de Postura
+son de doble cara y permiten ir alternando entre los distintos estilos
+están en efecto.
+de combate disponibles para la unidad. Los árboles de combate se
+El texto de muchas capacidades indica a los jugadores que apliquen explican con detalle en la página 31.
+distintos efectos que se representan mediante iconos. En la página 31
+hay una lista de todos los iconos de efectos.
+J 'K
+AR
+
+q
+q
+
+o
+
+9
+q
+
+q
+q
+
+1
+q
+
+p
+q
+
+f
+
+ACROBACIAS
+
+qq
+q
+
+SABLES DE LUZ
+
+1 – 2 a, a
+3 – 4 b, b
+5+ b, b, b
+
+5
+q
+
+AI
+
+–
+p
+
+p
+q
+
+1 – 2 e, bya
+3 – 4 e, e, bya, t
+5+ e, e, bya, t, r
+AHSOKA TANO, ANTIGUA JEDI
+
+ESTILO V,
+SHIEN CON AGARRE INVERTIDO
+
+t
+
+– rr q7 qq rr
+5t
+q
+
+o
+
+© LFL © AMG
+
+f
+
+SABLES DE LUZ
+
+a, a
+b, b
+b, b, a
+
+1–3
+4
+5+
+
+–
+
+5
+
+p 1 p
+qq qq qq
+ACROBACIAS
+
+1 e, bya
+2 – 3 e, e, bya, t
+4+ e, e, bya, t, r
+
+Aurra Sing efectúa un ataque contra Ahsoka Tano, otrora jedi como
+parte de una acción de combate. En respuesta a este evento iniciador, Aurra Sign utiliza la capacidad Hostigamiento. Aurra Sing
+no puede utilizar también Cuantas más presas, mayor recompensa porque cada jugador sólo puede utilizar una sola capacidad
+reactiva (I) en respuesta a un mismo evento iniciador.
+
+–
+
+6
+
+7
+
+6
+
+AHSOKA TANO, ANTIGUA JEDI
+
+© LFL © AMG
+
+INNUMERABLES
+
+5
+q
+
+g5
+
+qq
+q
+
+s
+4
+q qq
+
+7
+
+p
+q
+
+n
+1–2
+3
+4+
+
+© LFL © AMG
+
+FUSIL BLÁSTER E-5
+
+a
+a, a
+a, a, a
+
+4
+GOLPE
+
+o
+1+
+
+5
+
+a
+
+f
+
+3
+PROTOCOLOS DE
+OCUPACIÓN
+
+1
+2–3 e
+4+ e, e
+
+DROIDES DE COMBATE B1
+
+© LFL © AMG
+
+11
+
+

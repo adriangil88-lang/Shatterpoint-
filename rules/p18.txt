@@ -1,0 +1,38 @@
+Preparación de la misión
+
+El jugador inicial determina qué Set de Misión se utilizará para la partida, eligiendo un Set de Misión del equipo de asalto de cualquier
+jugador. Se colocan fichas de Objetivo en el campo de batalla con su
+cara inactiva boca arriba en las posiciones indicadas en la carta de
+Misión. Cada Set de Misión incluye tres mazos de cartas de Confrontación; cada uno de estos mazos tiene asignada una fase distinta (I, II o
+III) y ofrece una serie de confrontaciones.
+Cada mazo se baraja por separado y luego se roba una carta de cada
+uno de ellos sin revelarla. Las cartas robadas se dejan boca abajo, en
+orden, con la carta de la fase I encima de todo y la de la fase III debajo
+de todo. Esto será el mazo de Misión. Estas cartas determinan qué
+fichas de Objetivo se volverán activas durante cada confrontación. Las
+cartas de Confrontación restantes se dejan aparte; no se usarán para
+esta partida.
+
+Creación del campo de batalla
+
+Shatterpoint se juega sobre una superficie de 90 x 90 centímetros a la
+que se denomina campo de batalla. Éste puede representar cualquier
+cosa dentro de la posible para la imaginación y el repertorio de escenografía de los jugadores, desde una de las bellas ciudades de Naboo
+a una refinería chamuscada por la lava de Mustafar.
+El campo de batalla debe contener una mezcla de elementos de
+terreno de distintas formas y tamaños, situados predominantemente
+en la parte central del campo de batalla, aunque los jugadores deberían intentar crear entornos visualmente interesantes que los personajes puedan explorar, trepar y saltar durante la partida. Se anima a
+los jugadores a que llenen buena parte del campo de batalla con elementos de terreno de distintos niveles de altura.
+El campo de batalla se crea después de elegir la misión y colocar las
+fichas de Objetivo. Si algún elemento de terreno queda solapado con el
+sitio donde se ha puesto una ficha de Objetivo, ésta debe trasladarse al
+mayor nivel de altura donde la totalidad de la ficha quede superpuesta
+sobre la parte de terreno con la que está en contacto. Si esto no es posible, ese elemento de terreno deberá colocarse en otro lugar.
+
+Tras preparar la misión, los jugadores colocan elementos de terreno en el campo de batalla. Al poner esta pasarela para conectar los
+dos edificios, se solapa con una de las fichas de Objetivo. Tras colocar esta parte de terreno, la ficha de Objetivo se traslada a lo alto de
+la pasarela.
+
+18
+
+

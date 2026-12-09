@@ -1,0 +1,94 @@
+APÉNDICE A:
+ORDEN DE EFECTOS
+
+Si los jugadores intentan usar una capacidad reactiva (I) al mismo
+tiempo, el jugador activo declara y resuelve sus efectos primero.
+Si, en cualquier momento en que ocurran simultáneamente varios
+efectos, las reglas no proporcionan instrucciones específicas respecto
+a su orden, y no hay ningún jugador atacando, siempre se empieza
+por el jugador activo y se continúa por orden de turno. Después de
+que todos los efectos de jugador hayan sido resueltos, se resuelven
+todos los efectos que no son de ningún jugador en el orden elegido
+por el jugador activo.
+Si un jugador está atacando, el jugador atacante resuelve todos sus
+efectos, luego el jugador defensor resuelve los suyos, y luego se
+resuelven los efectos que no son de ningún jugador en el orden elegido por el jugador atacante.
+Si un jugador tiene varios efectos que ocurren simultáneamente, el
+jugador siempre elige el orden de sus propios efectos.
+A continuación se ofrece todo el proceso de realización de un ataque
+detallado paso por paso:
+
+Realización de un ataque
+
+1. Declarar un tipo de ataque: a distancia (N) o cuerpo a cuerpo (O).
+2. Buscar blancos válidos: dentro del alcance (G) para los ataques
+a distancia (N) o trabado con ellos para los ataques cuerpo a
+cuerpo (O) y dentro de la línea de visión.
+
+3. Elegir un blanco válido (dentro del alcance (G) o trabado con él).
+A. El personaje que está realizando el ataque será el atacante. El
+blanco del ataque será el defensor.
+B. Resolver los efectos que se inician cuando un personaje
+se convierte en el blanco de un ataque, empezando por el
+atacante.
+4. Formar las reservas de dados iniciales.
+A. El atacante añade tantos dados de ataque como su puntuación de Ataque.
+I. Resolver todos los efectos que añaden dados a la tirada
+de ataque.
+II. Resolver todos los efectos que retiran dados de la
+tirada de ataque,
+B. El defensor añade tantos dados de defensa como su puntuación de Defensa.
+I. Resolver todos los efectos que añaden dados a la tirada
+de defensa.
+II. Resolver todos los efectos que retiran dados de la
+tirada de defensa.
+5. Tirar los dados iniciales.
+A. La tirada de los dados es la reserva de ataque o de defensa
+actual.
+
+38
+
+6. Modificar las tiradas de los dados.
+A. Modificar la tirada de ataque.
+I. El atacante añade o retira resultados de los dados,
+modifica resultados de los dados, y vuelve a tirar dados
+en la tirada de ataque.
+II. El defensor añade o retira resultados de los dados,
+modifica resultados de los dados y vuelve a tirar dados
+en la tirada de ataque.
+B. Modificar la tirada de defensa.
+I. El atacante añade o retira resultados de los dados,
+modifica resultados de los dados, y vuelve a tirar dados
+en la tirada de defensa.
+II. El defensor añade o retira resultados de los dados,
+modifica resultados de los dados y vuelve a tirar dados
+en la tirada de defensa.
+7. Determinar los resultados.
+A. Retirar 1 resultado de impacto (A) de la tirada de ataque por
+cada resultado de bloqueo (E) en la tirada de defensa.
+B. Si queda algún crítico (B) o impacto (A) en la tirada de ataque, proseguir con el paso 8. Si no queda ningún crítico (B)
+ni tampoco ningún impacto (A), omitir el paso 8 y proseguir
+con el paso 9.
+8. El atacante tendrá tantos éxitos como el número de resultados
+críticos (B) y de impacto (A) que queden en la tirada de ataque. Empezando por una de las opciones de color naranja en el
+extremo izquierdo del árbol de combate del personaje atacante,
+el atacante elige tantas opciones como la cantidad de éxitos que
+tiene, aplicando todos los efectos de la opción elegida antes de
+elegir la siguiente. Ver la página 31 para información sobre el
+uso de los árboles de combate.
+9. Aplicar todo el daño (Q) de la reserva de daño al personaje
+defensor.
+10. Resolver todos los efectos que ocurren después de que el ataque
+sea resuelto.
+A. El atacante resuelve todos los efectos restantes de su tabla de
+pericia en ataque.
+B. El defensor resuelve todos los efectos restantes de su tabla de
+pericia en defensa.
+C. El atacante resuelve todas sus capacidades y reglas especiales
+en el orden que prefiera.
+D. El defensor resuelve todas sus capacidades y reglas especiales en el orden que prefiera.
+E. Resolver todas las reglas especiales y capacidades que no
+son de ningún jugador en el orden elegido por el jugador
+atacante.
+
+

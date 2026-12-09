@@ -1,0 +1,43 @@
+{
+ "name": "Bo-Katan Kryze",
+ "stamina": 8,
+ "durability": 2,
+ "tags": [
+  "Clan Kryze",
+  "Death Watch",
+  "Mandalorian",
+  "Nite Owls"
+ ],
+ "abilities": [
+  {
+   "name": "Pride of the Mandalore",
+   "kind": "T",
+   "force": false,
+   "text": "At the start of this Unit's activation, choose another allied Mandalorian character. The chosen character may [JUMP]."
+  },
+  {
+   "name": "Jet Pack",
+   "kind": "A",
+   "force": true,
+   "text": "Each character in this Unit may [JUMP]."
+  },
+  {
+   "name": "Mandalorians are Stronger Together",
+   "kind": "R",
+   "force": false,
+   "text": "After this Unit makes a move action, it may use this ability. If a character in this Unit is within [RANGE]2 of another allied Mandalorian character, this Unit immediately makes a focus action."
+  },
+  {
+   "name": "Mandalore Will Survive",
+   "kind": "I",
+   "force": false,
+   "text": "After this Unit makes a focus action, one character in this Unit may [DASH] and [HEAL?][HEAL?]."
+  },
+  {
+   "name": "Some of Us Serve a Higher Purpose",
+   "kind": "I",
+   "force": false,
+   "text": "Allied Mandalorian characters within [RANGE]3 of this Unit that are contesting one or more Active objectives have Protection and Steadfast."
+  }
+ ]
+}

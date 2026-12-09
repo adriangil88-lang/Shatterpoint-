@@ -1,0 +1,37 @@
+{
+ "name": "General Obi-Wan Kenobi",
+ "stamina": 10,
+ "durability": 3,
+ "tags": [
+  "212th",
+  "Force User",
+  "Galactic Republic",
+  "Jedi"
+ ],
+ "abilities": [
+  {
+   "name": "Hello There!",
+   "kind": "A",
+   "force": true,
+   "text": "One character in this Unit may [JUMP]. If it does, that character adds 3 dice to its next attack roll during this activation."
+  },
+  {
+   "name": "So Uncivilized....",
+   "kind": "R",
+   "force": true,
+   "text": "When a character in this Unit is targeted by a [RANGED?] attack, this Unit may use this ability. This Unit gains [STATUS?]. After the attack is resolved, if the attack roll contained one or more [BLOCK?] results, the attacking Unit suffers [DAMAGE][DAMAGE][DAMAGE]."
+  },
+  {
+   "name": "Patience",
+   "kind": "I",
+   "force": false,
+   "text": "When you reveal this Unit's Order Card, if you have an Order Card in reserve, you may put that card on the top or bottom of your Order Deck. If you do, put this Unit's Order Card in reserve.\nWhen this Unit's Order Card is put in reserve, one character in this Unit may [HEAL?][HEAL?][HEAL?] and [JUMP]."
+  },
+  {
+   "name": "Knowledge and Defense",
+   "kind": "U",
+   "force": false,
+   "text": "Allied Units do not lose their [STATUS?] when they become Engaged and can gain and have [STATUS?] while they are Engaged. While an allied Galactic Republic Unit has one or more [STATUS?], it adds 1 die to its defense rolls against [MELEE?] attacks. After an attack targeting a character in an allied Galactic Republic Unit is resolved, that character's Unit may remove all its [STATUS?]. If it does, one character in that Unit may [HEAL?] for each [STATUS?] removed. Then each character that [HEAL?] may [DASH]."
+  }
+ ]
+}

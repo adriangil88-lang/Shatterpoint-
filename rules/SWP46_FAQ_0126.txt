@@ -1,0 +1,253 @@
+             FAQ & ERRATA
+1 01/09/26
+                          © & TM Lucasfilm Ltd. Permission granted to print or photocopy for personal use.
+              Atomic Mass Games and logo are TM of Atomic Mass Games. Atomic Mass Games, 1995 West County Road
+                   B2, Roseville, MN 55113, USA, 1-651-639-1905. Actual components may vary from those shown.    1
+    FAQ:                                                                                         Q: Can I attack a Wounded Unit?
+    Below you will find a list of frequenly asked questions and
+    clarifications to the Star Wars: Shatterpoint miniatures game.                               A: Yes. Wounded Units cannot suffer any further damage,
+                                                                                                 but they can gain conditions and characters in those Units
+    Core Rules:                                                                                  can be moved.
+    Q: If a multiple character Unit is Pinned, are both
+    characters prevented from moving?                                                            Q: When a multiple character Unit makes a move action,
+    A: No. Although a condition effects the entire Unit, Pinned                                  can each character in the Unit perform a different type
+    instructs you to not move the first character in a Unit                                      of move, or do they all have to perform the same type of
+    that performs an advance, dash, climb or jump and then                                       move?
+    remove the Pinned condition. After the first character does                                  A: When a multiple character Unit makes an action all the
+    not move, the condition is removed and any subsequent                                        characters in the Unit make the same action: in this case
+    moves are not effected.                                                                      "Move". The move action allows characters to advance,
+                                                                                                 dash or climb. In this case, each character is allowed to
+    Q: Can a Unit use the Recover action to remove the                                           make a single move – but they do not have to be the same
+    Strained condition from itself wihout suffering damage?                                      type of move. Character "A" could Advance, and Character
+    A: Yes. Strained causes a Unit to suffer 3 damage “after                                     "B" could climb.
+    the effect is resolved” when they perform an action.
+    However, the Recover action allows you to Heal, which                                        Q: Is there any hidden information in the game?
+    allows you to remove a condition. This means that the                                        A: The only hidden information in Shatterpoint is the
+    Strained condition will no longer be present when you                                        order of cards in each player's Order Deck.
+    reach “after the effect is resolved” for your Recover action.
+                                                                                                 Q: Can a Unit have multiple Hunker tokens?
+    Q: Several abilties grant characters the option to "make a                                   A: Yes.
+    5 dice attack". How is this resolved?
+    A: When a character makes a 5 dice attack, it makes an                                       Q: In what order do you resolve a series of effects in an
+    attack with a base attack pool of 5 dice, regardless of the                                  ability?
+    relevant stat. Note that a character can still only make
+                                                                                                 A: In the order they are written.
+    a ranged (n) attack if it has a a ranged (N) attack
+    Expertise Chart and a listed range (G) in its attack stats.
+                                                                                                 Units:
+                                                                                                 Q: Does the Jump provided by Bo-Katan Kryze’s Jet Pack
+    Q: The Coordinated Fire ability shows a Strained icon where                                  ability allow her to trigger Mandalorians are Stronger
+    the abilitie's Force cost is usually listed. Does this mean the                              Together?
+    ability applies Strained to my Unit when I use it?
+                                                                                                 A: No. Mandalorians are Stronger Together must be
+    A: No. The Strained icon in that ability is part of the                                      triggered by a move action. Jet Pack allows each character
+    ability's name and serves as a quick reference of what                                       in the unit to Jump, which is a type of movement, but not
+    effect it applies. Ability costs in the title line are always                                specifically a move action.
+    Force, any additional effect from using the ability will be
+    included in its text.                                                                        Q: The rules say "A Unit’s ability or special rule cannot be
+                                                                                                 used if it requires a player to spend more Force than they
+    Q: If an ability allows me to make a type of action for free,                                have Ready in their Force Pool". Does this mean that a
+    can I then still choose that action later as one of my two                                   Lord Maul with 1 injured Token couldn't use Sustained by
+    actions?                                                                                     Rage to activate There is No Place to Run if he only has two
+    A: No. Even when an ability provides you an action for                                       Ready Force tokens?
+    free, that doesn't circumvent the core rule that each action
+    can only be performed once per activation.
+
+
+                                                     © & TM Lucasfilm Ltd. Permission granted to print or photocopy for personal use.
+
+
+2                                        Atomic Mass Games and logo are TM of Atomic Mass Games. Atomic Mass Games, 1995 West County Road
+                                              B2, Roseville, MN 55113, USA, 1-651-639-1905. Actual components may vary from those shown.
+A: No. Lord Maul's Sustained by Rage allows him to
+suffer damage as a replacement of spending Force to                                    Objective token with a Priority Objective token. A player
+use abilities. Since Lord Maul is not required to spend                                that controls the Active objective marked with a Priority
+Force when using an abilty in this way, this restriction                               Objective token moves the Struggle token one additional
+does not apply.                                                                        space toward their Momentum tokens.
+Q: Asajj Ventress, Sith Assassin has reached the combat
+tree option providing her the use of an active ability. She                            After moving the Struggle token at the end of each
+has one wound token on her already though. Do I have to                                Turn, remove all Priority Objective tokens from Active
+pay one force to use it?                                                               Objectives."
+A: No.                                                                                 This is The Way Squad Pack [SWP29] Paz Visla Unit
+Q: If I have elected to shuffle a revealed Shatterpoint                                Stat Card: Replace the text of the I'll Cover the Rear
+card instead of playing it and reveal an Order Card that                               ability with the following text:
+has a special rule that triggers when it is revealed, which                            " When an enemy character makes an attack targeting an
+resolves first, the Order Card or the shuffling of the Order                           allied character, after the effect is resolved, this Unit may
+Deck?                                                                                  use this ability. If the targeted character is within G2
+                                                                                       and if this Unit’s Active Stance is Heavy Firepower, one
+A: When this happens, the Shatterpoint card is shuffled
+into the Order Deck before resolving the effects of the                                character in this Unit may t and then may make a 5 dice
+revealed Order Card.                                                                   n attack targeting the attacking character. "
+Q: When an ability allows me to Refresh my Order Deck
+while I have an Order Card in reserve, is that Order Card                              Stronger Than Fear Squad Pack [SWP29] Kanan
+shuffled into my new Order Deck?                                                       Jarrus, Spectre-1 Stance Card: On the Pack Leader
+                                                                                       side, Replace the DL-18 Blaster Pistol Ranged Attack
+A: Yes.
+                                                                                       Expertise with the following:
+Q: I have just used General Obi-Wan Kenobi's Patience
+ability to put his Order Card in reserve. Then I reveal Nossor
+Ri's Unit Order Card and use his Opportunistic Usurper
+                                                                                                                          N DL-18 Blaster Pistol
+                                                                                                                            1       b, a
+ability, what happens?                                                                                                      2       B, b
+A: You may put Obi-Wan’s Unit Order Card on the top or                                                                     3+       B, B, s
+bottom of your Order Deck. Then Nossor Ri activates, since
+only one Unit Order Card can be put in reserve per Turn.                               FOREIGN LANGUAGE
+ERRATA:                                                                                ERRATA:
+From time to time there may be a typo that needs                                       From time to time there may be a typo that needs
+correcting or a rule that requires updating on a printed                               correcting or a rule that requires updating on a printed
+Card. Where that is the case, we will list any updates below.                          Card. Where that is the case, we will list any updates below.
+
+Core Set [SWP01] Gar Saxon, Merciless                                                  Grundspiel [SWP01] CT-7567, Captain Rex: Ersetze
+Commander Stance Card: The bottom row of Options                                       den Einheitennamen durch CC-7567 Captain Rex und den
+on the "Concentrated Assault" Stance Card should be                                    einzigartigen Namen durch CC-7567.
+connected by horizontal white lines.                                                   Pack de Escuadra «Si doble es el orgullo»
+Core Set [SWP01] Shifting Priorities Mission                                           [SWP03], carta de Unidad «Conde Dooku, LÍder
+Card: Replace the Mission Special Rules text with the                                  separatista»: Reemplaza el texto de la capacidad
+following text:                                                                        «¡Seguro que lo haces mejor!» por el siguiente texto:
+
+"During the second and third Struggles, at the start of                                «Cuando un personaje de esta unidad se defienda, durante
+each of their Turns, players roll one Defense Die and                                  el paso de «Modificar los resultados de los dados», esta
+consult the Mission Map to mark the corresponding Active                               unidad puede gastar 1-3 v para usar esta capacidad.
+                                                                                       Cambia un resultado a por un d por cada v gastado.»
+
+                                                      © & TM Lucasfilm Ltd. Permission granted to print or photocopy for personal use.
+                                          Atomic Mass Games and logo are TM of Atomic Mass Games. Atomic Mass Games, 1995 West County Road
+                                               B2, Roseville, MN 55113, USA, 1-651-639-1905. Actual components may vary from those shown.              3
+    Pack de Escuadra «Planes y preparativos»                                                  •        Hello There Squad Pack [SWP06]
+    [SWP04], carta de Unidad «Maestra Jedi Luminara                                                    General Obi-Wan Kenobi. (Unit Card)
+    Unduli»: Reemplaza la primera frase de la capacidad «El
+                                                                                              •        Hello There Squad Pack [SWP06]
+    fluir de la Fuerza» por el siguiente texto
+                                                                                                       CT-2224 Clone Commander Cody. (Unit Card and
+                                                                                                       Stance Card)
+    “Una vez por turno, cuando una unidad enemiga sea
+    herida, después de resolver el efecto, un personaje aliado                                •        Hello There Squad Pack [SWP06]
+    puede H.”                                                                                          CT-2224 Clone Commander Cody. (Unit Card and
+    Pack de Escuadra «Cazadores de jedi» [SWP12],                                                      Stance Card)
+    carta de Unidad «Cuarta Hermana»: Reemplaza el
+                                                                                              •        Hello There Squad Pack [SWP06] 212th Clone
+    nombre de unidad en el anverso de esta carta por el de
+                                                                                                       Troopers. (Unit Card and Stance Card)
+    «Cuarta Hermana».
+                                                                                              •        This Party's Over Squad Pack [SWP06]
+    UPDATED CARDS:                                                                                     Jedi Master Mace Windu. (Unit Card and Stance
+    The following cards have been replaced by versions                                                 Card)
+    presented in the 2024 and 2025 Unit Updates. The
+                                                                                              •        This Party's Over Squad Pack [SWP06] CT-411
+    updated cards replace any previous iterations with the
+                                                                                                       Commander Ponds. (Unit Card)
+    same name. These Updated cards can be found at https://
+    www.atomicmassgames.com/swp-rules/                                                        •        This Party's Over Squad Pack [SWP06] ARF
+                                                                                                       Troopers. (Unit Card)
+    •   Core Set [SWP01]
+        Ashoka Tano, Jedi No More.(Unit Card and                                              •        Fist Full of Credits Squad Pack [SWP09]
+        Stance Card)                                                                                   Cad Bame. Notorious Hunter. (Unit Card)
+    •   Core Set [SWP01]                                                                      •        Fist Full of Credits Squad Pack [SWP09]
+        Asajj Ventress, Sith Assassin.(Unit Card and                                                   Aurra Sing. (Unit Card and Stance Card)
+        Stance Card)
+                                                                                              •        Fist Full of Credits Squad Pack [SWP09]
+    •   Core Set [SWP01]                                                                               Bounty Hunters. (Unit Card)
+        General Anakin Skywalker. (Unit Card and
+        Stance Card)                                                                          •        That's Good Business Squad Pack [SWP10]
+                                                                                                       Hondo Onaka, Honest Business Man. (Unit
+    •   Core Set [SWP01]                                                                               Card)
+        Bo-Katan Kryze. (Unit Card)
+                                                                                              •        That's Good Business Squad Pack [SWP10]
+    •   Core Set [SWP01]                                                                               Gwarm. (Unit Card and Stance Card)
+        501st Clone Troopers. (Unit Card and Stance
+        Card)                                                                                 •        That's Good Business Squad Pack [SWP10]
+                                                                                                       Weequay Pirates. (Unit Card and Stance Card)
+    •   Core Set [SWP01]
+        Clan Kryze Mandalorians. (Unit Card)                                                  •        Lead By Example Squad Pack [SWP11]
+                                                                                                       104th Wolf Pack. (Stance Card)
+    •   Twice the Pride Squad Pack [SWP03]
+        Count Dooku, Separatist Leader. (Unit Card)                                           •        Jedi Hunters Squad Pack [SWP12]
+                                                                                                       Grand Inquisitor, Fallen Jedi. (Unit Card and
+    •   Twice the Pride Squad Pack [SWP03]                                                             Stance Card)
+        Jango Fett.(Unit Card)
+                                                                                              •        Jedi Hunters Squad Pack [SWP12]
+    •   Twice the Pride Squad Pack[SWP03]                                                              Third Sister. (Unit Card and Stance Card)
+        MagnaGuard. (Unit Card and Stance Card)
+                                                                                              •        Jedi Hunters Squad Pack [SWP12]
+    •   Plans and Preparations Squad Pack [SWP04]                                                      Fourth Sister. (Unit Card and Stance Card))
+        Republic Clone Commandos. (Unit Card and
+        Stance Card)
+                                                  © & TM Lucasfilm Ltd. Permission granted to print or photocopy for personal use.
+
+
+4                                     Atomic Mass Games and logo are TM of Atomic Mass Games. Atomic Mass Games, 1995 West County Road
+                                           B2, Roseville, MN 55113, USA, 1-651-639-1905. Actual components may vary from those shown.
+•   Fearless and Inventive Squad Pack [SWP22]                                    •        I AM No Jedi Duel Pack [SWP42/SWP81]
+    Jedi Knight Luke Skywalker. (Unit Card)                                               Darth Vader, Fallen master. (Stance Card)
+•   Certified Guild Squad Pack [SWP24]                                           •        Maximum Firepower Squad Pack [SWP46]
+    Greef Karga. (Unit Card and Stance Card)                                              General Veers, Tactical Genius. (Unit Card)
+•   You Have Something I want Squad Pack [SWP26]                                 •        What Have We Here Squad Pack [SWP47]
+    Dark Trooper. (Unit Card and Stance Card)                                             Lobot, Computer Liaison Officer. (Unit Card)
+•   Ee Chee Maw Waaa! Squad Pack [SWP27]
+    Chief Chirpa. (Unit Card and Stance Card)                                    CORE RULE BOOK
+•   Ee Chee Maw Waaa! Squad Pack [SWP27]
+                                                                                 CHANGE LOG
+    Paploo, Curious Creature. (Unit Card)                                        •        Updated language for Refreshing an Order Deck.
+                                                                                 •        Added clarifying language to Appendix C: Cross-
+•   Not Accepting Surrenders Squad Pack [SWP27]
+    Grand Admiral Thrawn. (Unit Card)                                                     Era Units.
+                                                                                 •        Adjustments to timing chart for Making an Attack,
+•   You Cannot Run Duel Pack [SWP30]                                                      Step 6.
+    Darth Vader, Jedi Hunter. (Unit Card)
+                                                                                 •        Clarified language around Enaged Units and
+•   You Cannot Run Duel Pack [SWP30]                                                      Hunker tokens.
+    Obi-Wan Kenobi, Out of Hiding. (Unit Card)                                   •        Adjustments to Appendix D: Battle Tactics Cards.
+•   Today The Rebellion Dies Squad Pack [SWP34]                                  •        Added language defining how to spend Momentum.
+    Gideon Hask, Inferno Squad. (Unit Card)
+                                                                                 •        Added language defining each player's side of the
+•   Today The Rebellion Dies Squad Pack [SWP34]                                           Struggle Tracker and how the Struggle token moves
+    Imperial Special Forces. (Stance Card)                                                when a player has no Momentum.
+
+•   Good Soldiers Follow Orders Squad Pack [SWP36]                               •        Added Appendix D: Battle Tactics Cards.
+    CT-9904, Elite Squad Leader (Unit Card)                                      •        Changed the naming convention on Wounded and
+                                                                                          Injured tokens and updated related examples.
+•   Good Soldiers Follow Orders Squad Pack [SWP36]
+    Elite Squad Trooper (Unit Card)                                              •        Updated Mission card images in the rulebook to show
+                                                                                          the errata'd card text.
+•   Clone Force 99 Squad Pack [SWP38]                                            •        Clarified timing of when a new Struggle is drawn after
+    Crosshair. (Unit Card)
+                                                                                          one player wins a Struggle and updated the timing
+•   Yub Nub [SWP39]                                                                       steps of "Taking a Turn" to reflect this change.
+    Logray, Bright Tree Shaman. (Unit Card)                                      •        Updated language around applying the Damage Pool
+                                                                                          to better reflect the timing chart.
+•   Yub Nub Squad Pack [SWP39]
+    C-3PO and R2-D2. (Unit Card and Stance Card)                                 •        Updated the Timing Chart for Making an Attack to
+                                                                                          clarify timing inside the Modify Dice step.
+•   Yub Nub Squad Pack [SWP39]
+    Wicket, Intrepid Warrior. (Unit Card)                                        •        Updated the timing of additional damage gained
+                                                                                          from duplicated damage while resolving an attack.
+•   Yub Nub Squad Pack [SWP39]                                                   •        Added Appendix C: Cross-Era Units.
+    Ewok Trapper. (Unit Card)
+                                                                                 •        Updated "Snip'et" under Movement for clarity.
+•   This Is Some Rescue Squad Pack [SWP41]
+                                                                                 •        Updated language for Push & Pull Movements.
+    Luke Skywalker, Daring Hero. (Unit Card)
+                                                                                 •        Updated rules language for the Strained condition.
+•   I Am No Jedi Duel Pack [SWP42/SWP81]
+                                                                                 •        Updated rules language for Ingress Points.
+    Ahsoka Tano, Fulcrum. (Unit Card)
+
+                                                © & TM Lucasfilm Ltd. Permission granted to print or photocopy for personal use.
+                                    Atomic Mass Games and logo are TM of Atomic Mass Games. Atomic Mass Games, 1995 West County Road
+                                         B2, Roseville, MN 55113, USA, 1-651-639-1905. Actual components may vary from those shown.                5
+    •   Updated rules for Hunker Tokens & Cover.
+    •   Added additional clarifications in rules for Push
+        and Pull.
+    •   Updated language of Reserving an Order Card.
+    •   General typo fixes, as required.
+
+
+
+
+                                                  © & TM Lucasfilm Ltd. Permission granted to print or photocopy for personal use.
+
+
+6                                     Atomic Mass Games and logo are TM of Atomic Mass Games. Atomic Mass Games, 1995 West County Road
+                                           B2, Roseville, MN 55113, USA, 1-651-639-1905. Actual components may vary from those shown.
+

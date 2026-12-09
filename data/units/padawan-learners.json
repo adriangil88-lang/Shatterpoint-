@@ -1,0 +1,37 @@
+{
+ "name": "Padawan Learners",
+ "stamina": 7,
+ "durability": 2,
+ "tags": [
+  "Force User",
+  "Galactic Republic",
+  "Jedi",
+  "Padawan"
+ ],
+ "abilities": [
+  {
+   "name": "Lessons Learned",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, one character in this Unit may [HEAL]."
+  },
+  {
+   "name": "Force Rush",
+   "kind": "A",
+   "force": 1,
+   "text": "Each character in this Unit may [DASH]. After all moves have been resolved, if a character in this Unit is within [RANGE]2 of another allied Force User character, this Unit immediately makes a focus action."
+  },
+  {
+   "name": "Deflect",
+   "kind": "R",
+   "force": 1,
+   "text": "After a [RANGED] attack targeting a character in this Unit is resolved, this Unit may use this ability. If the attack roll contained one or more [BLOCK?] results, the attacking Unit suffers [DAMAGE]2."
+  },
+  {
+   "name": "Stretch Out With Your Feelings",
+   "kind": "R",
+   "force": 0,
+   "text": "When a character in this Unit makes a [MELEE] attack as part of a combat action, before dice are rolled, this Unit may use this ability. During this attack, when resolving a [HEAL] from one of its chosen Combat Tree Options, the attacker may choose another allied character within [RANGE]3, instead of the normal [RANGE]2, to remove a condition or [DAMAGE]1 from."
+  }
+ ]
+}

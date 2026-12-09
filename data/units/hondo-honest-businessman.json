@@ -1,0 +1,42 @@
+{
+ "name": "Hondo, Honest Businessman",
+ "stamina": 9,
+ "durability": 3,
+ "tags": [
+  "Mercenary",
+  "Scoundrel",
+  "Weequay"
+ ],
+ "abilities": [
+  {
+   "name": "That's Just Good Business",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, refresh [FORCE]1 for each Active objective controlled by another player."
+  },
+  {
+   "name": "Inspiring Stories, So Many of Them True",
+   "kind": "A",
+   "force": 1,
+   "text": "Choose an allied Unit. One character in this Unit and each character in the chosen Unit may [DASH]."
+  },
+  {
+   "name": "What Have We Here?",
+   "kind": "A",
+   "force": 1,
+   "text": "Choose an enemy Unit within [RANGE]2. The chosen Unit gains [PIN] and [STRAIN]. Then, if that Unit's Order Card is in reserve, you may spend [FORCE]1 to shuffle it into its controlling player's Order Deck."
+  },
+  {
+   "name": "This Effort is No Longer Profitable",
+   "kind": "R",
+   "force": 1,
+   "text": "When another allied Unit within [RANGE]4 becomes Wounded, this Unit may use this ability. One character in this Unit may [REPOSITION]. That character may not end this movement Engaged."
+  },
+  {
+   "name": "Fair? What's Fair?",
+   "kind": "U",
+   "force": 0,
+   "text": "When an allied Scoundrel character makes an attack as part of a combat action, if the defender is Engaged with one or more characters in other allied Units that are not Wounded, it may add 2 dice to the attack roll. If it does, after the attack is resolved, each allied Unit within [RANGE]2 of the defender, except the attacking Unit, gains [STRAIN]."
+  }
+ ]
+}

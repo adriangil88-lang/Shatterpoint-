@@ -1,0 +1,36 @@
+{
+ "name": "Captain Cassian Andor",
+ "stamina": 10,
+ "durability": 3,
+ "tags": [
+  "Rebel Alliance",
+  "Scoundrel",
+  "Spy"
+ ],
+ "abilities": [
+  {
+   "name": "We Need to Blend In",
+   "kind": "A",
+   "force": 1,
+   "text": "Choose another allied Rebel Alliance Unit. One character in this Unit and one character in the chosen Unit may [DASH]. Then, if the chosen Unit is a Spy, this Unit and the chosen Unit gain [FOCUS]."
+  },
+  {
+   "name": "This Town is Ready to Blow",
+   "kind": "R",
+   "force": 0,
+   "text": "When a player claims a Struggle Card, this Unit may use this ability. Roll 3 Attack Dice. Each enemy Unit that is contesting one or more Active objectives suffers [DAMAGE]1 for each [?] and [CRIT?] result in the roll."
+  },
+  {
+   "name": "We've All Done Terrible Things",
+   "kind": "I",
+   "force": 0,
+   "text": "When a character in this Unit makes a [RANGED] attack as part of a combat action, if the defender is Engaged with one or more allied characters in Units that are not Wounded, it may add 3 dice to its attack roll. If it does, choose one of those Engaged allied characters. The chosen character suffers [DAMAGE]2."
+  },
+  {
+   "name": "Make Ten Men Feel Like a Hundred",
+   "kind": "U",
+   "force": 0,
+   "text": "Once per Turn, when an allied Unit becomes Wounded, after the effect is resolved, choose another allied Unit. One character in the chosen Unit may [ADVANCE]. If the chosen Unit is a Spy, that character may instead [REPOSITION]. Additionally, when an allied Rebel Alliance Unit is chosen to activate with a Shatterpoint Card, characters in that Unit have Impact [2] and Sharpshooter [2] until the end of the Turn."
+  }
+ ]
+}

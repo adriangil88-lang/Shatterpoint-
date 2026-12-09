@@ -1,0 +1,36 @@
+{
+ "name": "Han and Chewie, In It for the Money",
+ "stamina": 10,
+ "durability": 2,
+ "tags": [
+  "Mercenary",
+  "Scoundrel",
+  "Spy"
+ ],
+ "abilities": [
+  {
+   "name": "Look Out, He's Loose",
+   "kind": "A",
+   "force": 1,
+   "text": "One character in this Unit may [DASH]. After the move is resolved, if that character is Engaged with one or more enemy characters, choose one of those enemy characters. The chosen character may [DASH]. After the enemy character's move is resolved, if it is no longer Engaged with any characters in this Unit, it gains [DISARM]. If the enemy character is still Engaged with a character in this Unit, it gains [EXPOSE]."
+  },
+  {
+   "name": "Boring Conversation Anyway",
+   "kind": "R",
+   "force": 1,
+   "text": "When this Unit makes a combat action, after all attacks have been resolved, this Unit may use this ability. One character in this Unit may [REPOSITION]."
+  },
+  {
+   "name": "I Expect to Be Well Paid",
+   "kind": "R",
+   "force": 1,
+   "text": "After you reveal an Order Card, this Unit may use this ability. If it does, this Unit gains one Tag of your choice until the end of the Turn."
+  },
+  {
+   "name": "We're All Fine Here, Now, Thank You",
+   "kind": "I",
+   "force": 0,
+   "text": "Once per Turn, when a character in this Unit Wounds an enemy Unit, after the effect is resolved, one character in this Unit may [HEAL]. Then refresh [FORCE]1."
+  }
+ ]
+}

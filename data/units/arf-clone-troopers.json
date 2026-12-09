@@ -1,0 +1,37 @@
+{
+ "name": "ARF Clone Troopers",
+ "stamina": 8,
+ "durability": 2,
+ "tags": [
+  "ARF",
+  "Clone Trooper",
+  "Galactic Republic",
+  "Trooper"
+ ],
+ "abilities": [
+  {
+   "name": "Defensive Maneuver",
+   "kind": "A",
+   "force": 1,
+   "text": "Each character in this Unit may [DASH]. If any characters [DASH], this Unit gains [FOCUS]."
+  },
+  {
+   "name": "Supporting Fire: [DASH]",
+   "kind": "R",
+   "force": 0,
+   "text": "When a character in another allied Galactic Republic Unit makes an attack as part of a combat action, after the effect is resolved, this Unit may use this ability. If the attacking character is within [RANGE]5, that character may [DASH]."
+  },
+  {
+   "name": "Brothers in Arms",
+   "kind": "I",
+   "force": 0,
+   "text": "While this Unit has one or more [FOCUS], characters in this Unit have Steadfast."
+  },
+  {
+   "name": "Lay Low",
+   "kind": "I",
+   "force": 0,
+   "text": "When a character in this Unit rolls defense dice during a [RANGED] attack, if this Unit has one or more [FOCUS], add [DEFENSE-FACE?] to the roll."
+  }
+ ]
+}

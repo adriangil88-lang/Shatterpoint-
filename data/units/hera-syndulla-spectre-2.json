@@ -1,0 +1,35 @@
+{
+ "name": "Hera Syndulla, Spectre-2",
+ "stamina": 9,
+ "durability": 3,
+ "tags": [
+  "Rebel Alliance",
+  "Spectre"
+ ],
+ "abilities": [
+  {
+   "name": "Phoenix Leader",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, choose another allied Rebel Alliance Unit. One character in the chosen Unit may [DASH]. If the chosen Unit is a Spectre, one character in the chosen Unit may instead [ADVANCE]."
+  },
+  {
+   "name": "We Will Not Stand Down",
+   "kind": "A",
+   "force": 2,
+   "text": "Choose an allied Rebel Alliance Unit and an Active objective. The chosen Unit may remove one Wounded token, all [DAMAGE], and one condition from itself. Then the chosen Unit gains an Injured token and one character in the chosen Unit may [REPOSITION] Toward the chosen Active objective."
+  },
+  {
+   "name": "Crew of the Ghost",
+   "kind": "I",
+   "force": 0,
+   "text": "Allied Rebel Alliance characters within [RANGE]4 have Cover [1]."
+  },
+  {
+   "name": "We Have Hope",
+   "kind": "U",
+   "force": 0,
+   "text": "At the start of this Unit's activation, you may spend 1 Momentum. If you do, each allied Rebel Alliance Unit within [RANGE]5 may remove [DAMAGE]3 and one condition from itself. If this Unit was chosen to activate with a Shatterpoint Card, you may resolve this effect without spending Momentum."
+  }
+ ]
+}

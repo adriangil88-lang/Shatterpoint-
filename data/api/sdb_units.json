@@ -1,0 +1,1090 @@
+{
+ "104th Wolfpack Troopers": {
+  "slug": "104th-wolfpack-troopers",
+  "stamina": 8,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 14108
+ },
+ "212th Clone Troopers": {
+  "slug": "212th-clone-troopers",
+  "stamina": 8,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 14198
+ },
+ "501st Clone Troopers": {
+  "slug": "501st-clone-troopers",
+  "stamina": 8,
+  "durability": 2,
+  "force": 0,
+  "points": 3,
+  "len": 13872
+ },
+ "Agent Kallus, Inside Man": {
+  "slug": "agent-kallus-inside-man",
+  "stamina": 9,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 14443
+ },
+ "Ahsoka Tano, Fulcrum": {
+  "slug": "ahsoka-tano-fulcrum",
+  "stamina": 9,
+  "durability": 3,
+  "force": 4,
+  "points": 8,
+  "len": 14703
+ },
+ "Ahsoka Tano, Jedi No More": {
+  "slug": "ahsoka-tano-jedi-no-more",
+  "stamina": 9,
+  "durability": 3,
+  "force": 3,
+  "points": 8,
+  "len": 15453
+ },
+ "Aqua Droids": {
+  "slug": "aqua-droids",
+  "stamina": 8,
+  "durability": 2,
+  "force": 0,
+  "points": 5,
+  "len": 14016
+ },
+ "ARF Clone Troopers": {
+  "slug": "arf-clone-troopers",
+  "stamina": 8,
+  "durability": 2,
+  "force": 0,
+  "points": 3,
+  "len": 14387
+ },
+ "Asajj Ventress, Sith Assassin": {
+  "slug": "asajj-ventress-sith-assassin",
+  "stamina": 9,
+  "durability": 3,
+  "force": 3,
+  "points": 8,
+  "len": 15485
+ },
+ "Aurra Sing": {
+  "slug": "aurra-sing",
+  "stamina": 8,
+  "durability": 2,
+  "force": 0,
+  "points": 5,
+  "len": 14112
+ },
+ "B1 Battle Droids": {
+  "slug": "b1-battle-droids",
+  "stamina": 8,
+  "durability": 3,
+  "force": 0,
+  "points": 3,
+  "len": 14094
+ },
+ "B2 Battle Droids": {
+  "slug": "b2-battle-droids",
+  "stamina": 8,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 13978
+ },
+ "Barriss Offee, Jedi Padawan": {
+  "slug": "barriss-offee-jedi-padawan",
+  "stamina": 8,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 14898
+ },
+ "Baylan Skoll": {
+  "slug": "baylan-skoll",
+  "stamina": 10,
+  "durability": 3,
+  "force": 3,
+  "points": 7,
+  "len": 15324
+ },
+ "Baze Malbus and Chirrut Imwe": {
+  "slug": "baze-malbus-and-chirrut-imwe",
+  "stamina": 9,
+  "durability": 2,
+  "force": 0,
+  "points": 5,
+  "len": 14775
+ },
+ "Bo-Katan Kryze": {
+  "slug": "bo-katan-kryze",
+  "stamina": 8,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 14823
+ },
+ "Boba Fett, On Contract": {
+  "slug": "boba-fett-on-contract",
+  "stamina": 9,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 14643
+ },
+ "Bodhi Rook": {
+  "slug": "bodhi-rook",
+  "stamina": 8,
+  "durability": 2,
+  "force": 0,
+  "points": 3,
+  "len": 14043
+ },
+ "Bossk, Single-Minded Slayer": {
+  "slug": "bossk-single-minded-slayer",
+  "stamina": 8,
+  "durability": 2,
+  "force": 0,
+  "points": 3,
+  "len": 14443
+ },
+ "Bounty Hunters": {
+  "slug": "bounty-hunters",
+  "stamina": 8,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 14233
+ },
+ "Boushh (Leia Organa)": {
+  "slug": "boushh-leia-organa",
+  "stamina": 9,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 14566
+ },
+ "C-3PO and R2-D2": {
+  "slug": "c-3po-and-r2-d2",
+  "stamina": 8,
+  "durability": 2,
+  "force": 0,
+  "points": 3,
+  "len": 15059
+ },
+ "Cad Bane, Notorious Hunter": {
+  "slug": "cad-bane-notorious-hunter",
+  "stamina": 9,
+  "durability": 3,
+  "force": 2,
+  "points": 9,
+  "len": 15934
+ },
+ "Captain Cassian Andor": {
+  "slug": "captain-cassian-andor",
+  "stamina": 10,
+  "durability": 3,
+  "force": 2,
+  "points": 9,
+  "len": 15241
+ },
+ "CC-2224 Clone Commander Cody": {
+  "slug": "cc-2224-clone-commander-cody",
+  "stamina": 9,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 14725
+ },
+ "CC-3636 Commander Wolffe": {
+  "slug": "cc-3636-commander-wolffe",
+  "stamina": 9,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 14120
+ },
+ "CC-7567 Captain Rex": {
+  "slug": "cc-7567-captain-rex",
+  "stamina": 9,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 14968
+ },
+ "Chewie": {
+  "slug": "chewie",
+  "stamina": 12,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 14259
+ },
+ "Chief Chirpa": {
+  "slug": "chief-chirpa",
+  "stamina": 10,
+  "durability": 2,
+  "force": 3,
+  "points": 7,
+  "len": 14753
+ },
+ "\"Chopper\" (C1-10P), Spectre-3": {
+  "slug": "chopper-c1-10p-spectre-3",
+  "stamina": 8,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 14894
+ },
+ "Clan Kryze Mandalorians": {
+  "slug": "clan-kryze-mandalorians",
+  "stamina": 7,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 14041
+ },
+ "Clone Sergeant Hunter": {
+  "slug": "clone-sergeant-hunter",
+  "stamina": 9,
+  "durability": 3,
+  "force": 3,
+  "points": 8,
+  "len": 15216
+ },
+ "Commander Iden Versio": {
+  "slug": "commander-iden-versio",
+  "stamina": 9,
+  "durability": 3,
+  "force": 3,
+  "points": 8,
+  "len": 14986
+ },
+ "Count Dooku, Separatist Leader": {
+  "slug": "count-dooku-separatist-leader",
+  "stamina": 10,
+  "durability": 3,
+  "force": 4,
+  "points": 7,
+  "len": 15138
+ },
+ "Covert Mandalorians": {
+  "slug": "covert-mandalorians",
+  "stamina": 7,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 13810
+ },
+ "Crosshair": {
+  "slug": "crosshair",
+  "stamina": 9,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 14189
+ },
+ "CC-3714 Clone Commander Fil": {
+  "slug": "cc-3714-clone-commander-fil",
+  "stamina": 8,
+  "durability": 2,
+  "force": 0,
+  "points": 3,
+  "len": 14515
+ },
+ "CT-411 Commander Ponds": {
+  "slug": "ct-411-commander-ponds",
+  "stamina": 7,
+  "durability": 2,
+  "force": 0,
+  "points": 3,
+  "len": 14066
+ },
+ "CT-9904, Elite Squad Leader": {
+  "slug": "ct-9904-elite-squad-leader",
+  "stamina": 9,
+  "durability": 3,
+  "force": 2,
+  "points": 8,
+  "len": 15780
+ },
+ "Dark Troopers": {
+  "slug": "dark-troopers",
+  "stamina": 7,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 13661
+ },
+ "Darth Vader, Fallen Master": {
+  "slug": "darth-vader-fallen-master",
+  "stamina": 9,
+  "durability": 2,
+  "force": 0,
+  "points": 5,
+  "len": 15005
+ },
+ "Darth Vader, Jedi Hunter": {
+  "slug": "darth-vader-jedi-hunter",
+  "stamina": 12,
+  "durability": 3,
+  "force": 4,
+  "points": 7,
+  "len": 15667
+ },
+ "Darth Vader, The Emperor's Servant": {
+  "slug": "darth-vader-the-emperors-servant",
+  "stamina": 12,
+  "durability": 3,
+  "force": 3,
+  "points": 7,
+  "len": 15364
+ },
+ "Death Trooper Escort": {
+  "slug": "death-trooper-escort",
+  "stamina": 9,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 14539
+ },
+ "Death Troopers": {
+  "slug": "death-troopers",
+  "stamina": 7,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 14237
+ },
+ "Deathtrooper Specialist": {
+  "slug": "deathtrooper-specialist",
+  "stamina": null,
+  "durability": null,
+  "force": null,
+  "points": null,
+  "len": 824
+ },
+ "Del Meeko, Inferno Squad": {
+  "slug": "del-meeko-inferno-squad",
+  "stamina": 8,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 13989
+ },
+ "Dengar, the Demolisher": {
+  "slug": "dengar-the-demolisher",
+  "stamina": 9,
+  "durability": 2,
+  "force": null,
+  "points": 4,
+  "len": 14069
+ },
+ "Director Krennic": {
+  "slug": "director-krennic",
+  "stamina": 9,
+  "durability": 3,
+  "force": 2,
+  "points": 9,
+  "len": 14873
+ },
+ "Echo and Tech": {
+  "slug": "echo-and-tech",
+  "stamina": 7,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 14655
+ },
+ "Elite Squad Troopers": {
+  "slug": "elite-squad-troopers",
+  "stamina": 8,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 14363
+ },
+ "ES-04, Firebrand": {
+  "slug": "es-04-firebrand",
+  "stamina": 8,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 14614
+ },
+ "Ewok Hunters": {
+  "slug": "ewok-hunters",
+  "stamina": 8,
+  "durability": 2,
+  "force": 0,
+  "points": 3,
+  "len": 14111
+ },
+ "Ewok Trappers": {
+  "slug": "ewok-trappers",
+  "stamina": 7,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 14365
+ },
+ "Ezra Bridger, Spectre-6": {
+  "slug": "ezra-bridger-spectre-6",
+  "stamina": 8,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 14853
+ },
+ "Fifth Brother": {
+  "slug": "fifth-brother",
+  "stamina": 9,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 14749
+ },
+ "Fil's Clones": {
+  "slug": "fils-clones",
+  "stamina": 8,
+  "durability": 2,
+  "force": 0,
+  "points": 3,
+  "len": 14300
+ },
+ "Fourth Sister": {
+  "slug": "fourth-sister",
+  "stamina": 8,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 14788
+ },
+ "Gar Saxon, Merciless Commander": {
+  "slug": "gar-saxon-merciless-commander",
+  "stamina": 9,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 14480
+ },
+ "General Anakin Skywalker": {
+  "slug": "general-anakin-skywalker",
+  "stamina": 11,
+  "durability": 3,
+  "force": 4,
+  "points": 7,
+  "len": 15049
+ },
+ "General Grievous": {
+  "slug": "general-grievous",
+  "stamina": 11,
+  "durability": 3,
+  "force": 3,
+  "points": 8,
+  "len": 15612
+ },
+ "General Obi-Wan Kenobi": {
+  "slug": "general-obi-wan-kenobi",
+  "stamina": 10,
+  "durability": 3,
+  "force": 3,
+  "points": 8,
+  "len": 15924
+ },
+ "General Solo": {
+  "slug": "general-solo",
+  "stamina": 9,
+  "durability": 3,
+  "force": 3,
+  "points": 8,
+  "len": 14554
+ },
+ "General Veers, Tactical Genius": {
+  "slug": "general-veers-tactical-genius",
+  "stamina": 9,
+  "durability": 3,
+  "force": 3,
+  "points": 8,
+  "len": 15250
+ },
+ "Gideon Hask, Inferno Squad": {
+  "slug": "gideon-hask-inferno-squad",
+  "stamina": 8,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 14781
+ },
+ "Grand Admiral Thrawn": {
+  "slug": "grand-admiral-thrawn",
+  "stamina": 9,
+  "durability": 3,
+  "force": 2,
+  "points": 7,
+  "len": 15925
+ },
+ "Grand Inquisitor, Fallen Jedi": {
+  "slug": "grand-inquisitor-fallen-jedi",
+  "stamina": 9,
+  "durability": 3,
+  "force": 3,
+  "points": 8,
+  "len": 15179
+ },
+ "Greef Karga": {
+  "slug": "greef-karga",
+  "stamina": 8,
+  "durability": 2,
+  "force": 0,
+  "points": 3,
+  "len": 14398
+ },
+ "Gwarm": {
+  "slug": "gwarm",
+  "stamina": 8,
+  "durability": 2,
+  "force": 0,
+  "points": 3,
+  "len": 14562
+ },
+ "Han and Chewie, In It for the Money": {
+  "slug": "han-and-chewie-in-it-for-the-money",
+  "stamina": 10,
+  "durability": 2,
+  "force": 0,
+  "points": 5,
+  "len": 14634
+ },
+ "Hera Syndulla, Spectre-2": {
+  "slug": "hera-syndulla-spectre-2",
+  "stamina": 9,
+  "durability": 3,
+  "force": 3,
+  "points": 8,
+  "len": 14786
+ },
+ "HK-87 Assassin Droids": {
+  "slug": "hk-87-assassin-droids",
+  "stamina": 7,
+  "durability": 2,
+  "force": 0,
+  "points": 3,
+  "len": 14266
+ },
+ "Hondo, Honest Businessman": {
+  "slug": "hondo-honest-businessman",
+  "stamina": 9,
+  "durability": 3,
+  "force": 2,
+  "points": 7,
+  "len": 15394
+ },
+ "IG-11, Assassin Droid": {
+  "slug": "ig-11-assassin-droid",
+  "stamina": 9,
+  "durability": 3,
+  "force": 0,
+  "points": 5,
+  "len": 15067
+ },
+ "IG-88B, Created to Succeed": {
+  "slug": "ig-88b-created-to-succeed",
+  "stamina": 9,
+  "durability": 2,
+  "force": 0,
+  "points": 5,
+  "len": 14746
+ },
+ "Imperial Special Forces": {
+  "slug": "imperial-special-forces",
+  "stamina": 8,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 13862
+ },
+ "ISB Agents": {
+  "slug": "isb-agents",
+  "stamina": 8,
+  "durability": 2,
+  "force": 0,
+  "points": 3,
+  "len": 13664
+ },
+ "Jango Fett, Bounty Hunter": {
+  "slug": "jango-fett-bounty-hunter",
+  "stamina": 9,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 14935
+ },
+ "Jedi Knight Luke Skywalker": {
+  "slug": "jedi-knight-luke-skywalker",
+  "stamina": 11,
+  "durability": 3,
+  "force": 3,
+  "points": 7,
+  "len": 15899
+ },
+ "Jedi Master Ki-Adi-Mundi": {
+  "slug": "jedi-master-ki-adi-mundi",
+  "stamina": 10,
+  "durability": 3,
+  "force": 3,
+  "points": 8,
+  "len": 15407
+ },
+ "Jedi Master Kit Fisto": {
+  "slug": "jedi-master-kit-fisto",
+  "stamina": 10,
+  "durability": 3,
+  "force": 3,
+  "points": 8,
+  "len": 15085
+ },
+ "Jedi Master Luminara Unduli": {
+  "slug": "jedi-master-luminara-unduli",
+  "stamina": 9,
+  "durability": 3,
+  "force": 3,
+  "points": 8,
+  "len": 15103
+ },
+ "Jedi Master Mace Windu": {
+  "slug": "jedi-master-mace-windu",
+  "stamina": 11,
+  "durability": 3,
+  "force": 4,
+  "points": 7,
+  "len": 14765
+ },
+ "Jedi Master Plo Koon": {
+  "slug": "jedi-master-plo-koon",
+  "stamina": 10,
+  "durability": 3,
+  "force": 3,
+  "points": 8,
+  "len": 15169
+ },
+ "Jedi Master Shaak Ti": {
+  "slug": "jedi-master-shaak-ti",
+  "stamina": 8,
+  "durability": 2,
+  "force": 1,
+  "points": 5,
+  "len": 14365
+ },
+ "Jyn Erso, Stardust": {
+  "slug": "jyn-erso-stardust",
+  "stamina": 9,
+  "durability": 3,
+  "force": 3,
+  "points": 8,
+  "len": 14686
+ },
+ "K-2SO, Outspoken Enforcer": {
+  "slug": "k-2so-outspoken-enforcer",
+  "stamina": 9,
+  "durability": 2,
+  "force": 0,
+  "points": 5,
+  "len": 14906
+ },
+ "Kalani, Super Tactical Droid": {
+  "slug": "kalani-super-tactical-droid",
+  "stamina": 10,
+  "durability": 2,
+  "force": 0,
+  "points": 5,
+  "len": 14304
+ },
+ "Kanan Jarrus, Spectre-1": {
+  "slug": "kanan-jarrus-spectre-1",
+  "stamina": 10,
+  "durability": 3,
+  "force": 3,
+  "points": 8,
+  "len": 15569
+ },
+ "Kraken, Super Tactical Droid": {
+  "slug": "kraken-super-tactical-droid",
+  "stamina": 10,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 14113
+ },
+ "Lando and R2-D2, Inside Job": {
+  "slug": "lando-and-r2-d2-inside-job",
+  "stamina": 7,
+  "durability": 2,
+  "force": 0,
+  "points": 3,
+  "len": 14520
+ },
+ "Lando Calrissian, Galactic Entrepreneur": {
+  "slug": "lando-calrissian-galactic-entrepreneur",
+  "stamina": null,
+  "durability": null,
+  "force": null,
+  "points": null,
+  "len": 824
+ },
+ "Leia Organa, Freedom Fighter": {
+  "slug": "leia-organa-freedom-fighter",
+  "stamina": 10,
+  "durability": 3,
+  "force": 3,
+  "points": 7,
+  "len": 15467
+ },
+ "Lobot, Computer Liaison Officer": {
+  "slug": "lobot-computer-liaison-officer",
+  "stamina": 8,
+  "durability": 2,
+  "force": 0,
+  "points": 5,
+  "len": 14658
+ },
+ "Logray, Bright Tree Shaman": {
+  "slug": "logray-bright-tree-shaman",
+  "stamina": 9,
+  "durability": 2,
+  "force": 3,
+  "points": 8,
+  "len": 15163
+ },
+ "Lord Maul": {
+  "slug": "lord-maul",
+  "stamina": 11,
+  "durability": 2,
+  "force": 3,
+  "points": 8,
+  "len": 14982
+ },
+ "Luke Skywalker, Daring Hero": {
+  "slug": "luke-skywalker-daring-hero",
+  "stamina": 7,
+  "durability": 2,
+  "force": 0,
+  "points": 3,
+  "len": 14481
+ },
+ "MagnaGuard": {
+  "slug": "magnaguard",
+  "stamina": 9,
+  "durability": 2,
+  "force": 0,
+  "points": 3,
+  "len": 13716
+ },
+ "Mandalorian Super Commandos": {
+  "slug": "mandalorian-super-commandos",
+  "stamina": 8,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 14290
+ },
+ "Moff Gideon": {
+  "slug": "moff-gideon",
+  "stamina": 10,
+  "durability": 3,
+  "force": 3,
+  "points": 8,
+  "len": 14826
+ },
+ "Mother Talzin": {
+  "slug": "mother-talzin",
+  "stamina": 10,
+  "durability": 3,
+  "force": 3,
+  "points": 8,
+  "len": 14390
+ },
+ "Naboo Royal Handmaidens": {
+  "slug": "naboo-royal-handmaidens",
+  "stamina": 8,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 14104
+ },
+ "Nahdar Vebb, Jedi Knight": {
+  "slug": "nahdar-vebb-jedi-knight",
+  "stamina": 8,
+  "durability": 2,
+  "force": 0,
+  "points": 5,
+  "len": 14842
+ },
+ "Nightsister Acolytes": {
+  "slug": "nightsister-acolytes",
+  "stamina": 7,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 14404
+ },
+ "Nossor Ri": {
+  "slug": "nossor-ri",
+  "stamina": 7,
+  "durability": 2,
+  "force": 0,
+  "points": 3,
+  "len": 13964
+ },
+ "Obi-Wan Kenobi, Out of Hiding": {
+  "slug": "obi-wan-kenobi-out-of-hiding",
+  "stamina": 8,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 14492
+ },
+ "Padawan Ahsoka Tano": {
+  "slug": "padawan-ahsoka-tano",
+  "stamina": 8,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 14653
+ },
+ "Padawan Learners": {
+  "slug": "padawan-learners",
+  "stamina": 8,
+  "durability": 2,
+  "force": 0,
+  "points": 3,
+  "len": 15058
+ },
+ "Paploo, Curious Creature": {
+  "slug": "paploo-curious-creature",
+  "stamina": 9,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 14999
+ },
+ "Paz Vizsla": {
+  "slug": "paz-vizsla",
+  "stamina": 8,
+  "durability": 3,
+  "force": 0,
+  "points": 5,
+  "len": 14801
+ },
+ "Princess Leia, Charming to the Last": {
+  "slug": "princess-leia-charming-to-the-last",
+  "stamina": 9,
+  "durability": 3,
+  "force": 3,
+  "points": 8,
+  "len": 15027
+ },
+ "Queen Padm\u00e9 Amidala": {
+  "slug": "queen-padme-amidala",
+  "stamina": 10,
+  "durability": 3,
+  "force": 3,
+  "points": 8,
+  "len": 14204
+ },
+ "RC-1138 \"Boss\"": {
+  "slug": "rc-1138-boss",
+  "stamina": 10,
+  "durability": 3,
+  "force": 2,
+  "points": 9,
+  "len": 15619
+ },
+ "RC-1140 \"Fixer\"": {
+  "slug": "rc-1140-fixer",
+  "stamina": 8,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 14291
+ },
+ "Rebel Commandos": {
+  "slug": "rebel-commandos",
+  "stamina": 8,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 14323
+ },
+ "Rebel Pathfinders": {
+  "slug": "rebel-pathfinders",
+  "stamina": 8,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 14753
+ },
+ "Republic Clone Commandos": {
+  "slug": "republic-clone-commandos",
+  "stamina": 7,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 14424
+ },
+ "Riff Tamson": {
+  "slug": "riff-tamson",
+  "stamina": 9,
+  "durability": 3,
+  "force": 2,
+  "points": 8,
+  "len": 14948
+ },
+ "Sab\u00e9, Royal Bodyguard": {
+  "slug": "sabe-royal-bodyguard",
+  "stamina": 9,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 14889
+ },
+ "Sabine Wren, Spectre-5": {
+  "slug": "sabine-wren-spectre-5",
+  "stamina": 8,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 15034
+ },
+ "Savage Opress": {
+  "slug": "savage-opress",
+  "stamina": 10,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 14699
+ },
+ "\"Sev\" and \"Scorch\"": {
+  "slug": "sev-and-scorch",
+  "stamina": 8,
+  "durability": 2,
+  "force": 0,
+  "points": 5,
+  "len": 14722
+ },
+ "Shin Hati, Eager Apprentice": {
+  "slug": "shin-hati-eager-apprentice",
+  "stamina": 8,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 15119
+ },
+ "Shoretroopers": {
+  "slug": "shoretroopers",
+  "stamina": 8,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 14287
+ },
+ "Snowtrooper Lieutenant": {
+  "slug": "snowtrooper-lieutenant",
+  "stamina": 9,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 14269
+ },
+ "Snowtroopers": {
+  "slug": "snowtroopers",
+  "stamina": 8,
+  "durability": 2,
+  "force": 0,
+  "points": 3,
+  "len": 13729
+ },
+ "Stormtrooper Sergeant": {
+  "slug": "stormtrooper-sergeant",
+  "stamina": 9,
+  "durability": 2,
+  "force": 0,
+  "points": 3,
+  "len": 14226
+ },
+ "Stormtroopers": {
+  "slug": "stormtroopers",
+  "stamina": 9,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 13673
+ },
+ "The Armorer": {
+  "slug": "the-armorer",
+  "stamina": 10,
+  "durability": 3,
+  "force": 2,
+  "points": 9,
+  "len": 14653
+ },
+ "The Mandalorian": {
+  "slug": "the-mandalorian",
+  "stamina": 11,
+  "durability": 3,
+  "force": 3,
+  "points": 8,
+  "len": 15667
+ },
+ "Third Sister": {
+  "slug": "third-sister",
+  "stamina": 9,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 14337
+ },
+ "Weequay Pirates": {
+  "slug": "weequay-pirates",
+  "stamina": 9,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 14015
+ },
+ "Wicket, Intrepid Warrior": {
+  "slug": "wicket-intrepid-warrior",
+  "stamina": 9,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 14258
+ },
+ "Wing Guard": {
+  "slug": "wing-guard",
+  "stamina": 8,
+  "durability": 2,
+  "force": 0,
+  "points": 3,
+  "len": 13540
+ },
+ "Wrecker and Omega": {
+  "slug": "wrecker-and-omega",
+  "stamina": 10,
+  "durability": 2,
+  "force": 0,
+  "points": 4,
+  "len": 15092
+ },
+ "\"Zeb\" Orrelios, Spectre-4": {
+  "slug": "zeb-orrelios-spectre-4",
+  "stamina": 9,
+  "durability": 3,
+  "force": 0,
+  "points": 4,
+  "len": 14365
+ }
+}

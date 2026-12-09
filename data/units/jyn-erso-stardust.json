@@ -1,0 +1,36 @@
+{
+ "name": "Jyn Erso, Stardust",
+ "stamina": 9,
+ "durability": 3,
+ "tags": [
+  "Rebel Alliance",
+  "Scoundrel",
+  "Spy"
+ ],
+ "abilities": [
+  {
+   "name": "This Is a Rebellion, Isn't It?",
+   "kind": "T",
+   "force": 0,
+   "text": "Choose this Unit or an allied Rebel Alliance Supporting Unit. One character in the chosen Unit may [DASH] or may make a 5 dice attack."
+  },
+  {
+   "name": "Reckless, Aggressive, and Undisciplined",
+   "kind": "R",
+   "force": 1,
+   "text": "When a character in this Unit makes a [MELEE] attack as part of a combat action, before dice are rolled, this Unit may use this ability. Add 2 dice to the attack roll for each enemy character, other than the target, that is not Wounded and is Engaged with one or more characters in this Unit."
+  },
+  {
+   "name": "I Rebel",
+   "kind": "R",
+   "force": 0,
+   "text": "When a character in this Unit makes an attack, after the effect is resolved, this Unit may use this ability. That character may [DASH]. This Unit may use this ability two times during its activation instead of the normal one."
+  },
+  {
+   "name": "The Time to Fight Is Now",
+   "kind": "U",
+   "force": 0,
+   "text": "When an allied Rebel Alliance Unit would spend one or more [FORCE] to use an ability, if you do not have enough Ready [FORCE], it may instead spend 1 Momentum. Additionally, once per Turn, when an opposing player gains one or more Momentum, one character in this Unit may [HEAL2?]."
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "name": "K-2SO, Outspoken Enforcer",
+ "stamina": 9,
+ "durability": 2,
+ "tags": [
+  "Droid",
+  "Rebel Alliance",
+  "Spy"
+ ],
+ "abilities": [
+  {
+   "name": "Why Does She Get a Blaster and I Don't?",
+   "kind": "A",
+   "force": 1,
+   "text": "Choose an allied Rebel Alliance character. One character in this Unit may [DASH] Toward the chosen character. Then the chosen character may gain [FOCUS] or remove one condition from itself."
+  },
+  {
+   "name": "Congratulations, You are Being Rescued",
+   "kind": "R",
+   "force": 1,
+   "text": "When another allied Rebel Alliance Unit within [RANGE]4 becomes Wounded by an attack, after that effect is resolved, this Unit may use this ability. One character in this Unit may [DASH] Toward the enemy character that caused the effect and then may make a 5 dice attack targeting that character."
+  },
+  {
+   "name": "Goodbye",
+   "kind": "I",
+   "force": 0,
+   "text": "When this Unit is Wounded by an enemy attack, after the effect is resolved, the attacking character gains [PUSH?] and [STRAIN]. Then choose an allied Spy character within [RANGE]3. The chosen character may [DASH]. Additionally, if this Unit has one or more Wounded or Injured tokens, you may spend up to 2 Momentum at the end of your Turn. If you do, move the Struggle token one space toward your Momentum tokens for each Momentum spent and this Unit becomes Defeated."
+  },
+  {
+   "name": "Lockdown",
+   "kind": "I",
+   "force": 0,
+   "text": "While this Unit is not Wounded, your opponent cannot remove or replace your Control token from an objective that one or more characters in this Unit are contesting."
+  }
+ ]
+}

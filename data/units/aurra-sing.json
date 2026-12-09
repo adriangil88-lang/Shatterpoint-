@@ -1,0 +1,36 @@
+{
+ "name": "Aurra Sing",
+ "stamina": 8,
+ "durability": 2,
+ "tags": [
+  "Bounty Hunter",
+  "Mercenary",
+  "Scoundrel"
+ ],
+ "abilities": [
+  {
+   "name": "Double the Contract, Double the Payout",
+   "kind": "R",
+   "force": true,
+   "text": "After a character in this Unit makes an attack as part of a combat action, this Unit may use this ability. One character in this Unit may make a 5 dice attack targeting a character in a different enemy Unit."
+  },
+  {
+   "name": "Hit and Run",
+   "kind": "R",
+   "force": true,
+   "text": "After a character in this Unit makes an attack as part of a combat action, this Unit may use this ability. One character in this Unit may [REPOSITION?]."
+  },
+  {
+   "name": "Expendable Distraction",
+   "kind": "I",
+   "force": false,
+   "text": "When a character in this Unit makes a [RANGED?] attack as part of a combat action, if the defender is Engaged with one or more allied characters in Units that are not Wounded, it may add 3 dice to its attack roll. If it does, choose one of those Engaged allied Units. The chosen Unit suffers [DAMAGE][DAMAGE]."
+  },
+  {
+   "name": "On Contract",
+   "kind": "I",
+   "force": false,
+   "text": "At the end of Setup, choose an allied Primary Unit and a Tag that Unit has. This Unit has the chosen Tag."
+  }
+ ]
+}

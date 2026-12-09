@@ -1,0 +1,35 @@
+{
+ "name": "Del Meeko, Inferno Squad",
+ "stamina": 8,
+ "durability": 2,
+ "tags": [
+  "Galactic Empire",
+  "Scout"
+ ],
+ "abilities": [
+  {
+   "name": "Trick Shot",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, if no characters in this Unit are Engaged, choose an enemy Unit in LOS. The chosen Unit suffers [DAMAGE]1 and removes all its [FOCUS]."
+  },
+  {
+   "name": "Covert Operations",
+   "kind": "A",
+   "force": 1,
+   "text": "Each character in this Unit may [DASH]. If one or more characters end this movement within [RANGE]4 of an enemy character, this Unit immediately makes a focus action and characters in this Unit have Sharpshooter [1] until the end of the Turn."
+  },
+  {
+   "name": "Deadeye",
+   "kind": "I",
+   "force": 0,
+   "text": "Characters in this Unit have Sharpshooter [2]. When a character in this Unit makes a [RANGED] attack, the target does not benefit from Cover."
+  },
+  {
+   "name": "Special Forces Sniper",
+   "kind": "I",
+   "force": 0,
+   "text": "This Unit may make a combat action up to two times during its activation instead of the normal one."
+  }
+ ]
+}

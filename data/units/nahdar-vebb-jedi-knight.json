@@ -1,0 +1,37 @@
+{
+ "name": "Nahdar Vebb, Jedi Knight",
+ "stamina": 8,
+ "durability": 2,
+ "tags": [
+  "Aquatic",
+  "Force User",
+  "Galactic Republic",
+  "Jedi"
+ ],
+ "abilities": [
+  {
+   "name": "You Can't Defeat Us All",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, choose an allied Galactic Republic character. The chosen character may [DASH]."
+  },
+  {
+   "name": "I Will Hold Them Off",
+   "kind": "R",
+   "force": 1,
+   "text": "When a character in this Unit makes an attack as a combat action, before dice are rolled, this Unit may use this ability. If the attack is targeting a Supporting character, add 1 die to the attack roll. If the attack is targeting a Secondary character, add 2 dice to the attack roll. If the attack is targeting a Primary character, add 3 dice to the attack roll."
+  },
+  {
+   "name": "I Got Carried Away",
+   "kind": "R",
+   "force": 0,
+   "text": "When an enemy Primary Unit makes a move action, after all moves have been resolved, this Unit may use this ability. One character in this Unit may [DASH] Toward a character in that enemy Unit."
+  },
+  {
+   "name": "I've Been Waiting For This",
+   "kind": "I",
+   "force": 0,
+   "text": "When an enemy Primary character or an enemy Secondary character ends an [ADVANCE], [DASH], [JUMP], or [CLIMB] Engaged with one or more characters in this Unit, one character in this Unit may [REPOSITION2?]. Then refresh [FORCE]1."
+  }
+ ]
+}

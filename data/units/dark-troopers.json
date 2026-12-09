@@ -1,0 +1,35 @@
+{
+ "name": "Dark Troopers",
+ "stamina": 7,
+ "durability": 2,
+ "tags": [
+  "Droid",
+  "Galactic Empire"
+ ],
+ "abilities": [
+  {
+   "name": "Jump Boots",
+   "kind": "A",
+   "force": 1,
+   "text": "Each character in this Unit may [JUMP]."
+  },
+  {
+   "name": "Coordinated Fire: [STRAIN]",
+   "kind": "R",
+   "force": 0,
+   "text": "When a character in another allied Galactic Empire Unit makes an attack as part of a combat action, before dice are rolled, this Unit may use this ability. If the targeted character is within [RANGE]5 of a character in this Unit, the target Unit gains [STRAIN]."
+  },
+  {
+   "name": "Immovable",
+   "kind": "I",
+   "force": 0,
+   "text": "Characters in this Unit cannot be Pushed or Pulled by abilities."
+  },
+  {
+   "name": "Unrelenting",
+   "kind": "I",
+   "force": 0,
+   "text": "Characters in this Unit have Protection and Immunity [PIN]."
+  }
+ ]
+}

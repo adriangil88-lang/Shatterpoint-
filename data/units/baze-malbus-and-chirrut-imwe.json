@@ -1,0 +1,35 @@
+{
+ "name": "Baze Malbus and Chirrut Imwe",
+ "stamina": 9,
+ "durability": 2,
+ "tags": [
+  "Rebel Alliance",
+  "Scoundrel"
+ ],
+ "abilities": [
+  {
+   "name": "I Fear Nothing, For All Is as the Force Wills It",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, refresh [FORCE]1. Then, for each Wounded and Injured token this Unit has, you may refresh [FORCE]1 or this Unit may remove [DAMAGE]1 or one condition from itself."
+  },
+  {
+   "name": "We've Been in Worse Cages Than This One",
+   "kind": "A",
+   "force": 1,
+   "text": "If this Unit's Active Stance is I Am One With the Force, each character in this Unit may [DASH]. If its Active Stance is The Force Is With Me, one character in this Unit may [REPOSITION]."
+  },
+  {
+   "name": "Guardians of the Whills",
+   "kind": "I",
+   "force": 0,
+   "text": "While this Unit's Active Stance is I Am One With the Force, characters in this Unit have Cover [1] and Sharpshooter [1]. While this Unit's Active Stance is The Force Is With Me, characters in this Unit have Steadfast and Impact [1]. Additionally, after this Unit changes its Active Stance, it may immediately make a focus action."
+  },
+  {
+   "name": "He's Praying for the Door To Open",
+   "kind": "I",
+   "force": 0,
+   "text": "When determining control of an Active objective that all characters in this Unit contest, if there is a tie, you may spend [FORCE]1. If you do, remove an opponent's Control token from that objective. Then, if you spent [FORCE]1 and if you did not remove an opponent's Control token, gain a Momentum."
+  }
+ ]
+}

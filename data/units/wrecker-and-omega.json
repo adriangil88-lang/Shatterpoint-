@@ -1,0 +1,37 @@
+{
+ "name": "Wrecker and Omega",
+ "stamina": 10,
+ "durability": 2,
+ "tags": [
+  "Bad Batch",
+  "Clone Trooper",
+  "Galactic Republic",
+  "Scoundrel"
+ ],
+ "abilities": [
+  {
+   "name": "Bulldoze",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, one character in this Unit may [DASH]. If it ends this movement within [RANGE]1 of one or more enemy characters it may [PUSH?] one of those characters."
+  },
+  {
+   "name": "HAHAHAHA, YEAH!!!",
+   "kind": "A",
+   "force": 2,
+   "text": "Action: One character in this Unit may make a [RANGED] attack."
+  },
+  {
+   "name": "I Wasn't Sneaking...",
+   "kind": "A",
+   "force": 1,
+   "text": "Choose an Active objective within [RANGE]3 that you do not control and an enemy Unit that is contesting that objective. Roll 5 Attack Dice. The chosen Unit suffers [DAMAGE]1 for each [CRIT?] and [IMPACT?] result in the roll. Then, if the chosen Unit was Wounded by this effect, gain an additional Momentum token."
+  },
+  {
+   "name": "The Muscle of the Batch",
+   "kind": "I",
+   "force": 0,
+   "text": "While this Unit is not Wounded, allied Bad Batch characters within [RANGE]3 have Steadfast. While this Unit is not Wounded, allied Clone Trooper characters within [RANGE]3 and allied Scoundrel characters within [RANGE]3 have Protection."
+  }
+ ]
+}

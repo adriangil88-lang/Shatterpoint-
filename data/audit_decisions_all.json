@@ -1,0 +1,412 @@
+{
+ "n": 45433,
+ "byKey": {
+  "DEPLOY": {
+   "dec": 1558,
+   "indist": 78,
+   "tipos": {
+    "DEPLOY": 78
+   }
+  },
+  "EFFECT_OPT": {
+   "dec": 460,
+   "indist": 49,
+   "tipos": {
+    "EFFECT_PICK": 26,
+    "EFFECT_TOKEN": 23
+   }
+  },
+  "REVEALED_UNIT": {
+   "dec": 1839,
+   "indist": 0,
+   "tipos": {}
+  },
+  "ACTIVATION": {
+   "dec": 35643,
+   "indist": 22,
+   "tipos": {
+    "PERSONAL_HEAL": 2,
+    "TREE_PICK": 10,
+    "TACTIC_CHOOSE": 10
+   }
+  },
+  "SHATTERPOINT": {
+   "dec": 1012,
+   "indist": 0,
+   "tipos": {}
+  },
+  "END_EFFECT": {
+   "dec": 102,
+   "indist": 15,
+   "tipos": {
+    "END_PICK": 15
+   }
+  },
+  "MAP_CHOICE": {
+   "dec": 79,
+   "indist": 0,
+   "tipos": {}
+  },
+  "ORDER_CHOICE": {
+   "dec": 748,
+   "indist": 0,
+   "tipos": {}
+  },
+  "PLOY": {
+   "dec": 90,
+   "indist": 0,
+   "tipos": {}
+  },
+  "CHALLENGE": {
+   "dec": 4,
+   "indist": 0,
+   "tipos": {}
+  },
+  "REMOVE_STATUS": {
+   "dec": 28,
+   "indist": 0,
+   "tipos": {}
+  },
+  "STRUGGLE_REVEAL": {
+   "dec": 7,
+   "indist": 0,
+   "tipos": {}
+  },
+  "PRIO_PICK": {
+   "dec": 9,
+   "indist": 0,
+   "tipos": {}
+  },
+  "KEEPCOVER": {
+   "dec": 27,
+   "indist": 0,
+   "tipos": {}
+  },
+  "OPSOP": {
+   "dec": 532,
+   "indist": 0,
+   "tipos": {}
+  },
+  "OPDASH": {
+   "dec": 454,
+   "indist": 1,
+   "tipos": {
+    "OPDASH_MOVE": 1
+   }
+  },
+  "OPCORE": {
+   "dec": 313,
+   "indist": 23,
+   "tipos": {
+    "OPCORE_ATTACK": 23
+   }
+  },
+  "OPCHOICE": {
+   "dec": 305,
+   "indist": 0,
+   "tipos": {}
+  },
+  "ADV_ASK": {
+   "dec": 7,
+   "indist": 0,
+   "tipos": {}
+  },
+  "MOMENTUM": {
+   "dec": 25,
+   "indist": 0,
+   "tipos": {}
+  },
+  "OPAGENT": {
+   "dec": 104,
+   "indist": 0,
+   "tipos": {}
+  },
+  "JCAP": {
+   "dec": 74,
+   "indist": 3,
+   "tipos": {
+    "DEPLOY": 3
+   }
+  },
+  "LE_CADRE_PICK": {
+   "dec": 772,
+   "indist": 0,
+   "tipos": {}
+  },
+  "LE_ORDER": {
+   "dec": 579,
+   "indist": 0,
+   "tipos": {}
+  },
+  "LE_GENATK": {
+   "dec": 472,
+   "indist": 0,
+   "tipos": {}
+  },
+  "LE_WRENCH": {
+   "dec": 190,
+   "indist": 0,
+   "tipos": {}
+  }
+ },
+ "ej": {
+  "DEPLOY": [
+   [
+    {
+     "type": "DEPLOY",
+     "char": "0:The Mandalorian:0",
+     "x": 460,
+     "y": 23
+    },
+    {
+     "type": "DEPLOY",
+     "char": "0:The Mandalorian:0",
+     "x": 440,
+     "y": 23
+    }
+   ],
+   [
+    {
+     "type": "DEPLOY",
+     "char": "1:Hondo, Honest Businessman:0",
+     "x": 460,
+     "y": 23
+    },
+    {
+     "type": "DEPLOY",
+     "char": "1:Hondo, Honest Businessman:0",
+     "x": 440,
+     "y": 23
+    }
+   ]
+  ],
+  "END_PICK": [
+   [
+    {
+     "type": "END_PICK",
+     "obj": "n"
+    },
+    {
+     "type": "END_PICK",
+     "obj": "N"
+    }
+   ],
+   [
+    {
+     "type": "END_PICK",
+     "obj": "n"
+    },
+    {
+     "type": "END_PICK",
+     "obj": "N"
+    }
+   ]
+  ],
+  "PERSONAL_HEAL": [
+   [
+    {
+     "type": "PERSONAL_HEAL",
+     "what": "damage",
+     "char": "0:HK-87 Assassin Droids:1"
+    },
+    {
+     "type": "PERSONAL_HEAL",
+     "what": "damage",
+     "char": "0:HK-87 Assassin Droids:0"
+    }
+   ],
+   [
+    {
+     "type": "PERSONAL_HEAL",
+     "what": "damage",
+     "char": "0:HK-87 Assassin Droids:1"
+    },
+    {
+     "type": "PERSONAL_HEAL",
+     "what": "damage",
+     "char": "0:HK-87 Assassin Droids:0"
+    }
+   ]
+  ],
+  "TREE_PICK": [
+   [
+    {
+     "type": "TREE_PICK",
+     "id": "b0"
+    },
+    {
+     "type": "TREE_PICK",
+     "id": "t0"
+    }
+   ],
+   [
+    {
+     "type": "TREE_PICK",
+     "id": "b0"
+    },
+    {
+     "type": "TREE_PICK",
+     "id": "t0"
+    }
+   ]
+  ],
+  "EFFECT_PICK": [
+   [
+    {
+     "type": "EFFECT_PICK",
+     "tag": "Separatist Alliance",
+     "label": "Separatist Alliance"
+    },
+    {
+     "type": "EFFECT_PICK",
+     "tag": "Death Trooper",
+     "label": "Death Trooper"
+    }
+   ],
+   [
+    {
+     "type": "EFFECT_PICK",
+     "tag": "Separatist Alliance",
+     "label": "Separatist Alliance"
+    },
+    {
+     "type": "EFFECT_PICK",
+     "tag": "Death Trooper",
+     "label": "Death Trooper"
+    }
+   ]
+  ],
+  "TACTIC_CHOOSE": [
+   [
+    {
+     "type": "TACTIC_CHOOSE",
+     "id": "1:Nossor Ri"
+    },
+    {
+     "type": "TACTIC_CHOOSE",
+     "id": "0:Lando Calrissian, Galactic Entrepreneur"
+    }
+   ],
+   [
+    {
+     "type": "TACTIC_CHOOSE",
+     "id": "obj:H"
+    },
+    {
+     "type": "TACTIC_CHOOSE",
+     "id": "obj:F"
+    }
+   ]
+  ],
+  "OPCORE_ATTACK": [
+   [
+    {
+     "type": "OPCORE_ATTACK",
+     "char": "0:Rebel Commandos:1",
+     "kind": "ranged",
+     "gen": "O5"
+    },
+    {
+     "type": "OPCORE_ATTACK",
+     "char": "0:Rebel Commandos:0",
+     "kind": "ranged",
+     "gen": "O5"
+    }
+   ],
+   [
+    {
+     "type": "OPCORE_ATTACK",
+     "char": "0:Padawan Learners:1",
+     "kind": "melee",
+     "gen": "O4"
+    },
+    {
+     "type": "OPCORE_ATTACK",
+     "char": "0:Padawan Learners:0",
+     "kind": "melee",
+     "gen": "O4"
+    }
+   ]
+  ],
+  "EFFECT_TOKEN": [
+   [
+    {
+     "type": "EFFECT_TOKEN",
+     "dest": {
+      "x": 510,
+      "y": 450,
+      "z": 0
+     },
+     "label": "Friends in High Places: ficha de Ventaja (a más de G5 de todo personaje): (510, 450)"
+    },
+    {
+     "type": "EFFECT_TOKEN",
+     "dest": {
+      "x": 390,
+      "y": 450,
+      "z": 0
+     },
+     "label": "Friends in High Places: ficha de Ventaja (a más de G5 de todo personaje): (390, 450)"
+    }
+   ],
+   [
+    {
+     "type": "EFFECT_TOKEN",
+     "dest": {
+      "x": 510,
+      "y": 450,
+      "z": 0
+     },
+     "label": "Friends in High Places: ficha de Ventaja (a más de G5 de todo personaje): (510, 450)"
+    },
+    {
+     "type": "EFFECT_TOKEN",
+     "dest": {
+      "x": 390,
+      "y": 450,
+      "z": 0
+     },
+     "label": "Friends in High Places: ficha de Ventaja (a más de G5 de todo personaje): (390, 450)"
+    }
+   ]
+  ],
+  "OPDASH_MOVE": [
+   [
+    {
+     "type": "OPDASH_MOVE",
+     "char": "0:Queen Padmé Amidala:0",
+     "dest": {
+      "id": "0:Queen Padmé Amidala:0",
+      "owner": 0,
+      "unit": "Queen Padmé Amidala",
+      "x": 426.25449302174616,
+      "y": 850.6267249923253,
+      "z": 0,
+      "r": 20,
+      "base": 40,
+      "placed": true,
+      "bonusAtk": 0,
+      "bonusExpose": false
+     }
+    },
+    {
+     "type": "OPDASH_MOVE",
+     "char": "0:Queen Padmé Amidala:0",
+     "dest": {
+      "id": "0:Queen Padmé Amidala:0",
+      "owner": 0,
+      "unit": "Queen Padmé Amidala",
+      "x": 473.74550697825384,
+      "y": 850.6267249923253,
+      "z": 0,
+      "r": 20,
+      "base": 40,
+      "placed": true,
+      "bonusAtk": 0,
+      "bonusExpose": false
+     }
+    }
+   ]
+  ]
+ }
+}

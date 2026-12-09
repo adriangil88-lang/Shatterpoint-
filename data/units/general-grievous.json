@@ -1,0 +1,41 @@
+{
+ "name": "General Grievous",
+ "stamina": 11,
+ "durability": 3,
+ "tags": [
+  "Droid",
+  "Separatist Alliance"
+ ],
+ "abilities": [
+  {
+   "name": "Onward",
+   "kind": "T",
+   "force": false,
+   "text": "At the start of this Unit's activation, choose another allied Battle Droid character within [RANGE]4. The chosen character may [DASH]."
+  },
+  {
+   "name": "Scuttle",
+   "kind": "A",
+   "force": true,
+   "text": "Characters in this Unit have Scale until the end of the Turn. One character in this Unit may [ADVANCE?]."
+  },
+  {
+   "name": "I Have Been Trained In Your Jedi Arts",
+   "kind": "R",
+   "force": true,
+   "text": "(cost 2 Force) After a [MELEE?] attack made by a character in this Unit is resolved, this Unit may use this ability. Each enemy Unit that has one or more characters Engaged with the attacker, except the defending Unit, suffers [DAMAGE][DAMAGE]."
+  },
+  {
+   "name": "Appetite for Destruction",
+   "kind": "I",
+   "force": false,
+   "text": "After this Unit makes a combat action, choose an allied Battle Droid Supporting character within [RANGE]3. The chosen character may [DASH]. Then, that character may make a 5 dice attack targeting one of the same enemy characters within [RANGE]1 and LOS."
+  },
+  {
+   "name": "Another Fine Addition to My Collection",
+   "kind": "U",
+   "force": false,
+   "text": "When a character in this Unit Wounds an enemy Unit, after the effect is resolved, that character may [HEAL?]. Then, if the Wounded Unit was a Force User, refresh [FORCE][FORCE]."
+  }
+ ]
+}

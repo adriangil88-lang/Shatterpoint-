@@ -1,0 +1,87 @@
+Reserva de cartas de Orden
+
+Una vez por turno, después de revelar una carta de Orden de unidad,
+un jugador puede gastar 1 de Fuerza (V) para poner la carta de Orden
+de unidad que acaba de revelar en reserva. Cuando una carta de
+Orden de unidad se pone en reserva, se deja boca arriba junto al mazo
+de Orden. La unidad correspondiente a esa carta no se activa; en vez
+de eso, el jugador revela de inmediato la siguiente carta de su mazo
+de Orden y activa esa unidad. Cada jugador puede tener una sola carta
+de Orden de unidad en reserva en todo momento.
+Si un jugador tiene una carta en reserva, puede
+elegir activar la unidad correspondiente a esa
+carta en vez de revelar la primera carta de su mazo
+de Orden.
+Las cartas de Punto de fractura nunca pueden ponerse en reserva.
+En vez de eso, tras revelar una carta de Punto de fractura de su mazo
+de Orden, el jugador puede gastar 1 de Fuerza (V) para revelar la
+siguiente carta del mazo de Orden. y luego devolver la carta de Punto
+de fractura al mazo de Orden y barajarlo. La unidad que acaba de
+ser revelada debe activarse y su carta de Orden de unidad no puede
+ponerse en reserva.
+Si un jugador tiene una carta de Orden de unidad en reserva al principio de su turno, puede elegir activar la unidad correspondiente en vez
+de revelar la primera carta de su mazo de Orden.
+
+Recuerda que las cartas reservadas deben ser
+elegidas antes de renovar el mazo de Orden.
+
+Cartas de Punto de fractura
+
+Las cartas de Punto de fractura son cartas de Orden especiales que no
+son cartas de Orden de unidad. Cuando se revela una carta de Punto
+de fractura, el jugador activo puede elegir una de sus unidades para
+activarla para este turno.
+
+Renovación del mazo de Orden
+
+Las cartas de Orden se revelan en el transcurso de la partida. El mazo
+de Orden se renueva al cumplirse una de las siguientes condiciones:
+• Si, al final del turno de un jugador, a éste no le queda ninguna carta
+de Orden en su mazo de Orden ni tampoco en reserva, renueva su
+mazo de Orden.
+• Si un jugador debe revelar una carta de Orden pero no le queda
+ninguna carta de Orden en su mazo de Orden ni tampoco en
+reserva, renueva su mazo de Orden.
+
+22
+
+Para renovar un mazo de Orden, sigue estos pasos:
+1. Baraja la pila de descartes de cartas de Orden.
+No devuelvas ninguna carta de Orden que haya sido retirada de
+la partida (como las de unidades derrotadas) al mazo de Orden
+renovado.
+2. Renueva todas las fichas de Fuerza (V) del jugador en su reserva
+de Fuerza.
+3. Prosigue con el efecto que provocó la renovación del mazo de
+Orden, si hay alguno.
+Cuando un jugador renueva su mazo de Orden,
+también renueva su reserva de Fuerza. Sus
+adversarios no renovarán su reserva de Fuerza
+hasta que renueven su propio mazo de Orden.
+
+Activación de unidades
+
+Cada unidad posee su correspondiente carta de Orden de unidad, que
+sirve para determinar cuándo se activará durante la partida. Estas cartas se barajan junto con la carta de Punto de fractura del jugador para
+crear el mazo de Orden. Cada turno, un jugador revela una de sus cartas de Orden y activa la unidad que le corresponde.
+Las unidades pueden llevar a cabo un máximo de dos acciones de la
+siguiente lista durante su activación:
+Movimiento ─ Cada personaje de la unidad puede avanzar (x),
+correr (H) o trepar (U). Las reglas para el movimiento están en la
+página 34.
+Concentración ─ Durante el siguiente ataque efectuado por cada
+personaje de la unidad en esta activación, añade 1 dado a la tirada
+de ataque.
+Combate ─ Cada personaje de la unidad puede efectuar un ataque.
+Las reglas para atacar están en la página 29.
+Capacidad ─ La unidad puede usar una capacidad que requiera el
+uso de una acción.
+Recuperación ─ Cada personaje de la unidad puede curarse (R). Las
+reglas para la curación están en la página 32.
+Ponerse a cubierto ─ Cada personaje de la unidad puede ser
+empujado una distancia de alcance (G) 1 y la unidad recibe una
+ficha de Resguardo (3). Las reglas para la cobertura y las fichas de
+Resguardo (3) están en la página 37. Las reglas para los empujones
+están en la página 24.
+
+

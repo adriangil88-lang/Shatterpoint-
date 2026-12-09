@@ -1,0 +1,36 @@
+{
+ "name": "Jedi Master Plo Koon",
+ "stamina": 10,
+ "durability": 3,
+ "tags": [
+  "Force User",
+  "Galactic Republic",
+  "Jedi"
+ ],
+ "abilities": [
+  {
+   "name": "I Know If We Work Together, We Will Stay Alive",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, choose an allied Galactic Republic Unit. Each character in the chosen Unit may [DASH]. Then, if the chosen Unit was a Trooper or Padawan, one character in this Unit may [DASH]."
+  },
+  {
+   "name": "Force Push",
+   "kind": "A",
+   "force": 2,
+   "text": "Choose a character in this Unit and an enemy character within [RANGE]3 of that character. The chosen enemy character is Pushed [RANGE]3 Away from the chosen allied character."
+  },
+  {
+   "name": "Deflect",
+   "kind": "R",
+   "force": 0,
+   "text": "After a [RANGED] attack targeting a character in this Unit is resolved, this Unit may use this ability. If the attack roll contained one or more [BLOCK?] results, the attacking Unit suffers [DAMAGE]3."
+  },
+  {
+   "name": "We Can Do This the Simple Way or the Difficult Way",
+   "kind": "U",
+   "force": 0,
+   "text": "While this Unit is not Wounded, when another allied Galactic Republic character within [RANGE]3 is targeted by an attack, this Unit may gain [EXPOSE]. If it does, the defending character may use this Unit's [DEFENSE-EXPERTISE?] Expertise Chart during the attack. Then, after the attack is resolved, if the defending character was a Trooper or Padawan, one character in this Unit may [DASH] Toward the attacker."
+  }
+ ]
+}

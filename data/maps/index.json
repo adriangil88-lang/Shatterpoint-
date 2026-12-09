@@ -1,0 +1,1018 @@
+[
+{
+"id": 0,
+"file": "m000.json",
+"name": "AMG Map Pack / CanCon '25 1",
+"n": 61,
+"terrain": 15,
+"pieces": 61
+},
+{
+"id": 1,
+"file": "m001.json",
+"name": "AMG Map Pack / GenCon 1",
+"n": 38,
+"terrain": 17,
+"pieces": 38
+},
+{
+"id": 2,
+"file": "m002.json",
+"name": "AMG Map Pack / WetCoast GT '25 6",
+"n": 61,
+"terrain": 15,
+"pieces": 61
+},
+{
+"id": 3,
+"file": "m003.json",
+"name": "AMG Map Pack / Exotic Stronghold",
+"n": 45,
+"terrain": 19,
+"pieces": 45
+},
+{
+"id": 4,
+"file": "m004.json",
+"name": "AMG Map Pack / LSO 5",
+"n": 29,
+"terrain": 12,
+"pieces": 29
+},
+{
+"id": 5,
+"file": "m005.json",
+"name": "AMG Map Pack / Coruscant Underworld",
+"n": 149,
+"terrain": 5,
+"pieces": 148
+},
+{
+"id": 6,
+"file": "m006.json",
+"name": "AMG Map Pack / LSO 7",
+"n": 26,
+"terrain": 12,
+"pieces": 26
+},
+{
+"id": 7,
+"file": "m007.json",
+"name": "AMG Map Pack / Polish GT 4",
+"n": 33,
+"terrain": 11,
+"pieces": 33
+},
+{
+"id": 8,
+"file": "m008.json",
+"name": "AMG Map Pack / GenCon 5",
+"n": 35,
+"terrain": 11,
+"pieces": 35
+},
+{
+"id": 9,
+"file": "m009.json",
+"name": "AMG Map Pack / WetCoast GT '25 3",
+"n": 39,
+"terrain": 9,
+"pieces": 39
+},
+{
+"id": 10,
+"file": "m010.json",
+"name": "AMG Map Pack / Volcanic Central",
+"n": 41,
+"terrain": 2,
+"pieces": 41
+},
+{
+"id": 11,
+"file": "m011.json",
+"name": "AMG Map Pack / Polish GT 7",
+"n": 35,
+"terrain": 8,
+"pieces": 35
+},
+{
+"id": 12,
+"file": "m012.json",
+"name": "AMG Map Pack / Forrest Supply Center",
+"n": 43,
+"terrain": 8,
+"pieces": 43
+},
+{
+"id": 13,
+"file": "m013.json",
+"name": "AMG Map Pack / Polish GT 2",
+"n": 38,
+"terrain": 9,
+"pieces": 38
+},
+{
+"id": 14,
+"file": "m014.json",
+"name": "AMG Map Pack / Gamers Guild PHX '24 2",
+"n": 41,
+"terrain": 14,
+"pieces": 41
+},
+{
+"id": 15,
+"file": "m015.json",
+"name": "AMG Map Pack / LSO 3",
+"n": 29,
+"terrain": 7,
+"pieces": 27
+},
+{
+"id": 16,
+"file": "m016.json",
+"name": "AMG Map Pack / cancon '25 2",
+"n": 31,
+"terrain": 10,
+"pieces": 31
+},
+{
+"id": 17,
+"file": "m017.json",
+"name": "AMG Map Pack / PAX GT '24 4",
+"n": 19,
+"terrain": 6,
+"pieces": 19
+},
+{
+"id": 18,
+"file": "m018.json",
+"name": "AMG Map Pack / Distant Factory",
+"n": 109,
+"terrain": 9,
+"pieces": 43
+},
+{
+"id": 19,
+"file": "m019.json",
+"name": "AMG Map Pack / Nova Open 1",
+"n": 46,
+"terrain": 12,
+"pieces": 46
+},
+{
+"id": 20,
+"file": "m020.json",
+"name": "AMG Map Pack / WetCoast GT '25 5",
+"n": 33,
+"terrain": 8,
+"pieces": 33
+},
+{
+"id": 21,
+"file": "m021.json",
+"name": "AMG Map Pack / Gamers Guild PHX '24 8",
+"n": 43,
+"terrain": 6,
+"pieces": 43
+},
+{
+"id": 22,
+"file": "m022.json",
+"name": "AMG Map Pack / Gamers Guild PHX '24 7",
+"n": 34,
+"terrain": 14,
+"pieces": 34
+},
+{
+"id": 23,
+"file": "m023.json",
+"name": "AMG Map Pack / Nova Open 11",
+"n": 37,
+"terrain": 7,
+"pieces": 37
+},
+{
+"id": 24,
+"file": "m024.json",
+"name": "AMG Map Pack / Polish GT 5",
+"n": 37,
+"terrain": 14,
+"pieces": 37
+},
+{
+"id": 25,
+"file": "m025.json",
+"name": "AMG Map Pack / Torchlight GT '25 2",
+"n": 39,
+"terrain": 9,
+"pieces": 39
+},
+{
+"id": 26,
+"file": "m026.json",
+"name": "AMG Map Pack / WetCoast GT '25 4",
+"n": 38,
+"terrain": 9,
+"pieces": 38
+},
+{
+"id": 27,
+"file": "m027.json",
+"name": "AMG Map Pack / Cancon '24 9",
+"n": 24,
+"terrain": 7,
+"pieces": 24
+},
+{
+"id": 28,
+"file": "m028.json",
+"name": "AMG Map Pack / WetCoast GT '25 1",
+"n": 36,
+"terrain": 6,
+"pieces": 36
+},
+{
+"id": 29,
+"file": "m029.json",
+"name": "AMG Map Pack / Muddy Levels",
+"n": 41,
+"terrain": 7,
+"pieces": 41
+},
+{
+"id": 30,
+"file": "m030.json",
+"name": "AMG Map Pack / LSO 8",
+"n": 41,
+"terrain": 13,
+"pieces": 41
+},
+{
+"id": 31,
+"file": "m031.json",
+"name": "AMG Map Pack / Dank Station",
+"n": 63,
+"terrain": 3,
+"pieces": 34
+},
+{
+"id": 32,
+"file": "m032.json",
+"name": "AMG Map Pack / WetCoast GT '25 2",
+"n": 30,
+"terrain": 2,
+"pieces": 30
+},
+{
+"id": 33,
+"file": "m033.json",
+"name": "AMG Map Pack / Torchlight GT '25 1",
+"n": 27,
+"terrain": 5,
+"pieces": 27
+},
+{
+"id": 34,
+"file": "m034.json",
+"name": "AMG Map Pack / Torchlight GT '25 5",
+"n": 29,
+"terrain": 6,
+"pieces": 29
+},
+{
+"id": 35,
+"file": "m035.json",
+"name": "AMG Map Pack / Remote Complex",
+"n": 49,
+"terrain": 11,
+"pieces": 49
+},
+{
+"id": 36,
+"file": "m036.json",
+"name": "AMG Map Pack / GenCon 14",
+"n": 48,
+"terrain": 16,
+"pieces": 48
+},
+{
+"id": 37,
+"file": "m037.json",
+"name": "AMG Map Pack / PAX GT '24 8",
+"n": 31,
+"terrain": 4,
+"pieces": 31
+},
+{
+"id": 38,
+"file": "m038.json",
+"name": "AMG Map Pack / Obsidian Base",
+"n": 37,
+"terrain": 6,
+"pieces": 37
+},
+{
+"id": 39,
+"file": "m039.json",
+"name": "AMG Map Pack / Lush Respite",
+"n": 32,
+"terrain": 5,
+"pieces": 32
+},
+{
+"id": 40,
+"file": "m040.json",
+"name": "AMG Map Pack / PAX GT '24 1",
+"n": 29,
+"terrain": 7,
+"pieces": 29
+},
+{
+"id": 41,
+"file": "m041.json",
+"name": "AMG Map Pack / Polish GT 10",
+"n": 37,
+"terrain": 12,
+"pieces": 37
+},
+{
+"id": 42,
+"file": "m042.json",
+"name": "AMG Map Pack / GenCon 15",
+"n": 30,
+"terrain": 7,
+"pieces": 30
+},
+{
+"id": 43,
+"file": "m043.json",
+"name": "AMG Map Pack / Torchlight GT '25 3",
+"n": 47,
+"terrain": 11,
+"pieces": 47
+},
+{
+"id": 44,
+"file": "m044.json",
+"name": "AMG Map Pack / CSWGO 2",
+"n": 39,
+"terrain": 15,
+"pieces": 39
+},
+{
+"id": 45,
+"file": "m045.json",
+"name": "AMG Map Pack / Industrial Depot",
+"n": 34,
+"terrain": 2,
+"pieces": 23
+},
+{
+"id": 46,
+"file": "m046.json",
+"name": "AMG Map Pack / Nova Open 4",
+"n": 31,
+"terrain": 8,
+"pieces": 31
+},
+{
+"id": 47,
+"file": "m047.json",
+"name": "AMG Map Pack / Torchlight GT '25 4",
+"n": 33,
+"terrain": 13,
+"pieces": 33
+},
+{
+"id": 48,
+"file": "m048.json",
+"name": "AMG Map Pack / LSO 2",
+"n": 27,
+"terrain": 2,
+"pieces": 27
+},
+{
+"id": 49,
+"file": "m049.json",
+"name": "AMG Map Pack / PAX GT '24 2",
+"n": 27,
+"terrain": 9,
+"pieces": 27
+},
+{
+"id": 50,
+"file": "m050.json",
+"name": "AMG Map Pack / LSO 1",
+"n": 27,
+"terrain": 2,
+"pieces": 27
+},
+{
+"id": 51,
+"file": "m051.json",
+"name": "AMG Map Pack / Mossy Hideaway",
+"n": 38,
+"terrain": 7,
+"pieces": 38
+},
+{
+"id": 52,
+"file": "m052.json",
+"name": "AMG Map Pack / CSWGO 1",
+"n": 31,
+"terrain": 9,
+"pieces": 31
+},
+{
+"id": 53,
+"file": "m053.json",
+"name": "Non-Gt-Map Pack / Dathomir",
+"n": 33,
+"terrain": 0,
+"pieces": 33
+},
+{
+"id": 54,
+"file": "m054.json",
+"name": "Non-Gt-Map Pack / Mustafar - Great Duel",
+"n": 54,
+"terrain": 29,
+"pieces": 49
+},
+{
+"id": 55,
+"file": "m055.json",
+"name": "Non-Gt-Map Pack / Ewok Village",
+"n": 79,
+"terrain": 0,
+"pieces": 79
+},
+{
+"id": 56,
+"file": "m056.json",
+"name": "Non-Gt-Map Pack / Grassy Compound",
+"n": 41,
+"terrain": 4,
+"pieces": 41
+},
+{
+"id": 57,
+"file": "m057.json",
+"name": "Non-Gt-Map Pack / Nevarro - Plaza",
+"n": 104,
+"terrain": 36,
+"pieces": 101
+},
+{
+"id": 58,
+"file": "m058.json",
+"name": "Non-Gt-Map Pack / Naboo - Theed Generator Room",
+"n": 111,
+"terrain": 21,
+"pieces": 111
+},
+{
+"id": 59,
+"file": "m059.json",
+"name": "Non-Gt-Map Pack / Dank Station",
+"n": 34,
+"terrain": 3,
+"pieces": 34
+},
+{
+"id": 60,
+"file": "m060.json",
+"name": "Non-Gt-Map Pack / Imperial Hanger",
+"n": 42,
+"terrain": 0,
+"pieces": 42
+},
+{
+"id": 61,
+"file": "m061.json",
+"name": "Non-Gt-Map Pack / Geonosis - Arena",
+"n": 178,
+"terrain": 23,
+"pieces": 178
+},
+{
+"id": 62,
+"file": "m062.json",
+"name": "Non-Gt-Map Pack / Bespin - Carbon Freezing Chamber",
+"n": 114,
+"terrain": 36,
+"pieces": 114
+},
+{
+"id": 63,
+"file": "m063.json",
+"name": "Non-Gt-Map Pack / Bracca Shipbreaking Yard",
+"n": 40,
+"terrain": 0,
+"pieces": 37
+},
+{
+"id": 64,
+"file": "m064.json",
+"name": "Non-Gt-Map Pack / Crait - Battlefield",
+"n": 213,
+"terrain": 24,
+"pieces": 213
+},
+{
+"id": 65,
+"file": "m065.json",
+"name": "Non-Gt-Map Pack / Lush Battlefield",
+"n": 32,
+"terrain": 2,
+"pieces": 32
+},
+{
+"id": 66,
+"file": "m066.json",
+"name": "Non-Gt-Map Pack / Lookout Post",
+"n": 62,
+"terrain": 5,
+"pieces": 62
+},
+{
+"id": 67,
+"file": "m067.json",
+"name": "Non-Gt-Map Pack / Industrial Depot",
+"n": 23,
+"terrain": 2,
+"pieces": 23
+},
+{
+"id": 68,
+"file": "m068.json",
+"name": "Non-Gt-Map Pack / Damp Terminal",
+"n": 52,
+"terrain": 6,
+"pieces": 52
+},
+{
+"id": 69,
+"file": "m069.json",
+"name": "Non-Gt-Map Pack / Yavin 4 - Outer Jedi Temple",
+"n": 145,
+"terrain": 30,
+"pieces": 145
+},
+{
+"id": 70,
+"file": "m070.json",
+"name": "Non-Gt-Map Pack / Frozen Outpost",
+"n": 37,
+"terrain": 4,
+"pieces": 37
+},
+{
+"id": 71,
+"file": "m071.json",
+"name": "Non-Gt-Map Pack / Frosty Rocks",
+"n": 47,
+"terrain": 4,
+"pieces": 47
+},
+{
+"id": 72,
+"file": "m072.json",
+"name": "Discord League Map / cancon '25 2",
+"n": 31,
+"terrain": 10,
+"pieces": 31
+},
+{
+"id": 73,
+"file": "m073.json",
+"name": "bad Map / Gamers Guild PHX '24 6",
+"n": 57,
+"terrain": 18,
+"pieces": 57
+},
+{
+"id": 74,
+"file": "m074.json",
+"name": "bad Map / CanCon '24 5",
+"n": 33,
+"terrain": 10,
+"pieces": 33
+},
+{
+"id": 75,
+"file": "m075.json",
+"name": "bad Map / Polish GT 1",
+"n": 27,
+"terrain": 6,
+"pieces": 27
+},
+{
+"id": 76,
+"file": "m076.json",
+"name": "bad Map / CanCon '24 7",
+"n": 33,
+"terrain": 13,
+"pieces": 33
+},
+{
+"id": 77,
+"file": "m077.json",
+"name": "bad Map / GenCon 4",
+"n": 42,
+"terrain": 12,
+"pieces": 42
+},
+{
+"id": 78,
+"file": "m078.json",
+"name": "bad Map / CSWGO 4",
+"n": 33,
+"terrain": 6,
+"pieces": 33
+},
+{
+"id": 79,
+"file": "m079.json",
+"name": "bad Map / CAnCon '24 4",
+"n": 37,
+"terrain": 9,
+"pieces": 37
+},
+{
+"id": 80,
+"file": "m080.json",
+"name": "bad Map / CanCon '24 3",
+"n": 32,
+"terrain": 12,
+"pieces": 32
+},
+{
+"id": 81,
+"file": "m081.json",
+"name": "bad Map / Polish GT 11",
+"n": 29,
+"terrain": 6,
+"pieces": 29
+},
+{
+"id": 82,
+"file": "m082.json",
+"name": "bad Map / Gamers Guild PHX '24 1",
+"n": 33,
+"terrain": 8,
+"pieces": 33
+},
+{
+"id": 83,
+"file": "m083.json",
+"name": "bad Map / Nova open 6",
+"n": 23,
+"terrain": 7,
+"pieces": 23
+},
+{
+"id": 84,
+"file": "m084.json",
+"name": "bad Map / Gamers Guild PHX '24 3",
+"n": 39,
+"terrain": 11,
+"pieces": 39
+},
+{
+"id": 85,
+"file": "m085.json",
+"name": "bad Map / Adepticon 6",
+"n": 48,
+"terrain": 18,
+"pieces": 48
+},
+{
+"id": 86,
+"file": "m086.json",
+"name": "bad Map / GenCon 9",
+"n": 40,
+"terrain": 9,
+"pieces": 40
+},
+{
+"id": 87,
+"file": "m087.json",
+"name": "bad Map / Adepticon 5",
+"n": 46,
+"terrain": 18,
+"pieces": 46
+},
+{
+"id": 88,
+"file": "m088.json",
+"name": "bad Map / GenCon 10",
+"n": 40,
+"terrain": 14,
+"pieces": 40
+},
+{
+"id": 89,
+"file": "m089.json",
+"name": "bad Map / Nova Open 3",
+"n": 35,
+"terrain": 8,
+"pieces": 35
+},
+{
+"id": 90,
+"file": "m090.json",
+"name": "bad Map / Nova Open 8",
+"n": 35,
+"terrain": 13,
+"pieces": 35
+},
+{
+"id": 91,
+"file": "m091.json",
+"name": "bad Map / GenCon 13",
+"n": 44,
+"terrain": 15,
+"pieces": 44
+},
+{
+"id": 92,
+"file": "m092.json",
+"name": "bad Map / Gamers Guild PHX '24 5",
+"n": 55,
+"terrain": 17,
+"pieces": 55
+},
+{
+"id": 93,
+"file": "m093.json",
+"name": "bad Map / Polish GT 9",
+"n": 25,
+"terrain": 7,
+"pieces": 25
+},
+{
+"id": 94,
+"file": "m094.json",
+"name": "bad Map / Nova Open 10",
+"n": 38,
+"terrain": 9,
+"pieces": 38
+},
+{
+"id": 95,
+"file": "m095.json",
+"name": "bad Map / Polish GT 8",
+"n": 47,
+"terrain": 10,
+"pieces": 47
+},
+{
+"id": 96,
+"file": "m096.json",
+"name": "bad Map / Polish GT 10",
+"n": 15,
+"terrain": 8,
+"pieces": 15
+},
+{
+"id": 97,
+"file": "m097.json",
+"name": "bad Map / GenCon 5",
+"n": 33,
+"terrain": 9,
+"pieces": 33
+},
+{
+"id": 98,
+"file": "m098.json",
+"name": "bad Map / CSWGO 5",
+"n": 27,
+"terrain": 7,
+"pieces": 27
+},
+{
+"id": 99,
+"file": "m099.json",
+"name": "bad Map / GenCon 12",
+"n": 49,
+"terrain": 14,
+"pieces": 49
+},
+{
+"id": 100,
+"file": "m100.json",
+"name": "bad Map / Nova Open 14",
+"n": 29,
+"terrain": 6,
+"pieces": 29
+},
+{
+"id": 101,
+"file": "m101.json",
+"name": "bad Map / LSO 4",
+"n": 32,
+"terrain": 8,
+"pieces": 32
+},
+{
+"id": 102,
+"file": "m102.json",
+"name": "LSO 4 / PAX GT '24 6",
+"n": 32,
+"terrain": 6,
+"pieces": 32
+},
+{
+"id": 103,
+"file": "m103.json",
+"name": "bad Map / Nova open  5",
+"n": 35,
+"terrain": 12,
+"pieces": 35
+},
+{
+"id": 104,
+"file": "m104.json",
+"name": "bad Map / Nova Open 2",
+"n": 29,
+"terrain": 10,
+"pieces": 29
+},
+{
+"id": 105,
+"file": "m105.json",
+"name": "bad Map / Nova Open 7",
+"n": 30,
+"terrain": 8,
+"pieces": 30
+},
+{
+"id": 106,
+"file": "m106.json",
+"name": "bad Map / GenCon 11",
+"n": 40,
+"terrain": 15,
+"pieces": 40
+},
+{
+"id": 107,
+"file": "m107.json",
+"name": "bad Map / Evergreen OP 1",
+"n": 49,
+"terrain": 17,
+"pieces": 49
+},
+{
+"id": 108,
+"file": "m108.json",
+"name": "bad Map / Nova Open 13",
+"n": 42,
+"terrain": 13,
+"pieces": 42
+},
+{
+"id": 109,
+"file": "m109.json",
+"name": "bad Map",
+"n": 22,
+"terrain": 9,
+"pieces": 22
+},
+{
+"id": 110,
+"file": "m110.json",
+"name": "bad Map / Nova Open 9",
+"n": 34,
+"terrain": 9,
+"pieces": 34
+},
+{
+"id": 111,
+"file": "m111.json",
+"name": "bad Map / Adepticon 4",
+"n": 50,
+"terrain": 15,
+"pieces": 50
+},
+{
+"id": 112,
+"file": "m112.json",
+"name": "bad Map / CanCon '24 1",
+"n": 24,
+"terrain": 6,
+"pieces": 24
+},
+{
+"id": 113,
+"file": "m113.json",
+"name": "bad Map / French GT 1",
+"n": 35,
+"terrain": 7,
+"pieces": 35
+},
+{
+"id": 114,
+"file": "m114.json",
+"name": "bad Map / CSWGO 3",
+"n": 56,
+"terrain": 15,
+"pieces": 56
+},
+{
+"id": 115,
+"file": "m115.json",
+"name": "bad Map / Gamers Guild PHX '24 4",
+"n": 49,
+"terrain": 12,
+"pieces": 49
+},
+{
+"id": 116,
+"file": "m116.json",
+"name": "bad Map / GenCon 8",
+"n": 34,
+"terrain": 9,
+"pieces": 34
+},
+{
+"id": 117,
+"file": "m117.json",
+"name": "bad Map / PAX GT '24 5",
+"n": 22,
+"terrain": 7,
+"pieces": 22
+},
+{
+"id": 118,
+"file": "m118.json",
+"name": "bad Map / Polish GT 3",
+"n": 40,
+"terrain": 11,
+"pieces": 40
+},
+{
+"id": 119,
+"file": "m119.json",
+"name": "bad Map / Adepticon 2",
+"n": 55,
+"terrain": 20,
+"pieces": 55
+},
+{
+"id": 120,
+"file": "m120.json",
+"name": "bad Map / GenCon 6",
+"n": 16,
+"terrain": 3,
+"pieces": 16
+},
+{
+"id": 121,
+"file": "m121.json",
+"name": "bad Map / PAX GT '24 7",
+"n": 26,
+"terrain": 9,
+"pieces": 26
+},
+{
+"id": 122,
+"file": "m122.json",
+"name": "bad Map / Unknown",
+"n": 31,
+"terrain": 7,
+"pieces": 31
+},
+{
+"id": 123,
+"file": "m123.json",
+"name": "bad Map / LSO 6",
+"n": 46,
+"terrain": 10,
+"pieces": 46
+},
+{
+"id": 124,
+"file": "m124.json",
+"name": "bad Map / Evergreen OP 2",
+"n": 37,
+"terrain": 7,
+"pieces": 37
+},
+{
+"id": 125,
+"file": "m125.json",
+"name": "bad Map / GenCon 3",
+"n": 27,
+"terrain": 11,
+"pieces": 27
+},
+{
+"id": 126,
+"file": "m126.json",
+"name": "bad Map / GenCon 7",
+"n": 40,
+"terrain": 16,
+"pieces": 40
+}
+]

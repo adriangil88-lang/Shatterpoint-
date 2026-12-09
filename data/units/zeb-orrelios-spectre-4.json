@@ -1,0 +1,36 @@
+{
+ "name": "\"Zeb\" Orrelios, Spectre-4",
+ "stamina": 9,
+ "durability": 3,
+ "tags": [
+  "Rebel Alliance",
+  "Spectre",
+  "Warrior"
+ ],
+ "abilities": [
+  {
+   "name": "This is Gonna Hurt, Pal",
+   "kind": "A",
+   "force": 1,
+   "text": "Choose an allied Rebel Alliance character in LOS. One character in this Unit may [DASH] Toward the chosen character. If the chosen character is a Spectre, one character in this Unit may instead [ADVANCE] Toward the chosen character. After the move is resolved, if one or more characters in this Unit are Engaged, this Unit immediately makes a focus action."
+  },
+  {
+   "name": "Lasan Honor Guard",
+   "kind": "R",
+   "force": 0,
+   "text": "When this Unit becomes Wounded, after the effect is resolved, this Unit may use this ability. This Unit gains two Injured tokens. Then it removes one Wounded token, all [DAMAGE], and one condition from itself."
+  },
+  {
+   "name": "It's Just Something About the Feel of Their Helmets on My Fists",
+   "kind": "R",
+   "force": 1,
+   "text": "After a character in this Unit makes an attack as part of a combat action, this Unit may use this ability. One character in this Unit may make a 5 dice attack targeting a character in the same enemy Unit."
+  },
+  {
+   "name": "Karabast",
+   "kind": "I",
+   "force": 0,
+   "text": "While this Unit has one or more Injured tokens, its Order Card cannot be placed in reserve."
+  }
+ ]
+}

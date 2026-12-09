@@ -1,0 +1,101 @@
+HOJA DE REFERENCIA RÁPIDA
+SECUENCIA DE TURNO
+1. RESOLVER EFECTOS
+
+que ocurren al principio del turno.
+
+2. REVELAR UNA CARTA DE ORDEN
+
+o elegir la carta de Orden de unidad en reserva.
+
+3. ACTIVAR UNIDAD
+4. RESOLVER EFECTOS
+
+que ocurren al principio de la activación.
+
+5. RESOLVER EFECTOS
+
+que ocurren al final del turno.
+
+6. LA ACTIVACIÓN DE LA UNIDAD
+FINALIZA MOVER EL MEDIDOR DE
+CONFRONTACIÓN
+
+Si es el primer turno de la partida, se omite
+este paso.
+COMPROBAR SI LA UNIDAD QUE ACABA DE ACTIVARSE HA
+SIDO DERROTADA
+
+7. EL TURNO DEL JUGADOR ACTIVO HA
+CONCLUIDO
+
+Si al jugador cuyo turno acaba de terminar no
+le queda ninguna carta en su mazo de Orden ni
+tampoco en reserva, renueva su mazo de Orden.
+
+SECUENCIA DE ATAQUE
+1. DECLARAR UN TIPO DE ATAQUE
+A distancia (N) o cuerpo a cuerpo (O).
+
+2. BUSCAR BLANCOS VÁLIDOS
+3. CREAR LAS RESERVAS DE DADOS
+INICIALES
+4. TIRAR LOS DADOS INICIALES
+5. MODIFICAR LOS RESULTADOS
+DE LOS DADOS
+
+ICONOS
+
+1 Inmovilizado J Capacidad activa
+I Capacidad reactiva
+4 Expuesto
+5 Extenuado L Capacidad innata
+9 Desarmado K Capacidad táctica
+R Curación
+M
+8 Personaje
+O Cuerpo a cuerpo
+G Alcance
+N A distancia
+X Avanzar
+P Desplazamiento
+H Correr
+Q Daño
+T Saltar
+S Reposicionamiento
+U Trepar
+V Fuerza
+3 Resguardo
+
+Capacidad de identidad
+
+CARAS DE LOS DADOS
+
+A
+B
+C
+E
+F
+D
+
+Impacto
+Crítico
+Pericia en ataque
+Bloqueo
+Pericia en defensa
+Fallo
+
+6. DETERMINAR LOS RESULTADOS
+7. APLICAR TODO EL DAÑO
+8. RESOLVER TODOS LOS EFECTOS
+DEL ATAQUE
+
+© & TM Lucasfilm Ltd. Ninguna parte de este producto puede utilizarse sin un permiso escrito específico.
+Atomic Mass Games y su logotipo son TM de Atomic Mass Games . Las oficinas de Atomic Mass Games están
+ubicadas en 1995 West County Road B2, Roseville, MN 55113, EE.UU., 1-651-639-1905. Los componentes del
+producto pueden variar de los mostrados. Distribuido en español por Asmodee Spain, Zurbano 76, Planta 3,
+Puerta 1B, 28010 Madrid, España y Asmodee Chile, Carlos Antúnez 1934, Providencia, Chile. Conserve esta
+información para su referencia. Los componentes de la caja pueden variar de los mostrados. Fabricado en
+China. Este producto no es un juguete. Su uso no está pensado para personas menores de 14 años.
+
+

@@ -1,0 +1,36 @@
+{
+ "name": "Covert Mandalorians",
+ "stamina": 7,
+ "durability": 2,
+ "tags": [
+  "Mandalorian",
+  "Mercenary",
+  "Scoundrel"
+ ],
+ "abilities": [
+  {
+   "name": "Jet Pack",
+   "kind": "A",
+   "force": 1,
+   "text": "Each character in this Unit may [JUMP]."
+  },
+  {
+   "name": "Mandalorian Armaments",
+   "kind": "A",
+   "force": 0,
+   "text": "Choose one of the following effects: Characters in this Unit have Sharpshooter [1] until the end of the Turn. / Characters in this Unit have Impact [1] until the end of the Turn."
+  },
+  {
+   "name": "Mandalorians Are Stronger Together",
+   "kind": "R",
+   "force": 0,
+   "text": "After this Unit makes a move action, it may use this ability. If a character in this Unit is within [RANGE]2 of another allied Mandalorian character, this Unit immediately makes a focus action."
+  },
+  {
+   "name": "Our Secrecy Is Our Survival. This is the Way",
+   "kind": "I",
+   "force": 0,
+   "text": "While this Unit's Order Card is in the Order Deck or in reserve, characters in this Unit have Protection."
+  }
+ ]
+}

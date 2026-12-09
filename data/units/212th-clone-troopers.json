@@ -1,0 +1,37 @@
+{
+ "name": "212th Clone Troopers",
+ "stamina": 8,
+ "durability": 2,
+ "tags": [
+  "212th",
+  "Clone Trooper",
+  "Galactic Republic",
+  "Trooper"
+ ],
+ "abilities": [
+  {
+   "name": "Defensive Maneuver",
+   "kind": "A",
+   "force": true,
+   "text": "Each character in this Unit may [DASH]. If any characters [DASH], this Unit gains [STATUS?]."
+  },
+  {
+   "name": "Coordinated Fire: [STATUS?]",
+   "kind": "R",
+   "force": false,
+   "text": "When a character in another allied Galactic Republic Unit makes an attack as part of a combat action, before dice are rolled, this Unit may use this ability. If the targeted character is within [RANGE]5 of a character in this Unit, the target Unit gains [STATUS?]."
+  },
+  {
+   "name": "Brothers in Arms",
+   "kind": "I",
+   "force": false,
+   "text": "While this Unit has one or more [STATUS?], characters in this Unit have Steadfast."
+  },
+  {
+   "name": "Clone Marksmen",
+   "kind": "I",
+   "force": false,
+   "text": "Characters in this Unit have Sharpshooter [1]."
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "name": "\"Chopper\" (C1-10P), Spectre-3",
+ "stamina": 8,
+ "durability": 2,
+ "tags": [
+  "Droid",
+  "Rebel Alliance",
+  "Spectre"
+ ],
+ "abilities": [
+  {
+   "name": "Mayhem",
+   "kind": "A",
+   "force": 1,
+   "text": "Choose an enemy Unit within [RANGE]2 and roll 3 Defense Dice. If there are any [DEFENSE-A?] results, the chosen Unit gains [STRAIN]. If there are any [DEFENSE-B?] results, it gains [DISARM]. If there are any [BLOCK?] results, it gains [EXPOSE]."
+  },
+  {
+   "name": "Rocket Booster",
+   "kind": "A",
+   "force": 1,
+   "text": "One character in this Unit may [JUMP]."
+  },
+  {
+   "name": "\"Chopper,\" Sometimes You do it Right",
+   "kind": "R",
+   "force": 0,
+   "text": "When a character in this Unit wounds an enemy Unit with an attack, after the effect is resolved, this Unit may use this ability. Choose an allied Rebel Alliance character within [RANGE]2. The chosen character may [DASH]. If the chosen character is a Spectre, it may instead [REPOSITION]."
+  },
+  {
+   "name": "Sturdy Construction",
+   "kind": "I",
+   "force": 0,
+   "text": "Characters in this Unit have Protection, Immunity [PIN], and Immunity [DISARM]."
+  },
+  {
+   "name": "Is That One of Ours?",
+   "kind": "I",
+   "force": 0,
+   "text": "While this Unit's Order card is in the Order Deck or in reserve, characters in this Unit cannot be targeted with [RANGED] attacks."
+  }
+ ]
+}

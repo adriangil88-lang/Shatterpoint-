@@ -1,0 +1,42 @@
+{
+ "name": "Logray, Bright Tree Shaman",
+ "stamina": 9,
+ "durability": 2,
+ "tags": [
+  "Endor",
+  "Ewok",
+  "Shaman"
+ ],
+ "abilities": [
+  {
+   "name": "Inspiring Presence",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, each allied Ewok Warrior Unit gains [FOCUS] and may remove [DAMAGE]2 or one condition from itself. Then each allied Ewok Scout character may [DASH]."
+  },
+  {
+   "name": "Elder's Command",
+   "kind": "A",
+   "force": 1,
+   "text": "Choose an allied Ewok Supporting character within [RANGE]4. The chosen character may [DASH], then may gain [FOCUS], remove one condition from itself or make a 5 dice attack."
+  },
+  {
+   "name": "Stealthy Approach",
+   "kind": "A",
+   "force": 1,
+   "text": "Each character in this Unit may [DASH]. Then this Unit may gain [FOCUS] or immediately make a focus action."
+  },
+  {
+   "name": "Protective Wards",
+   "kind": "I",
+   "force": 0,
+   "text": "While this Unit is not Wounded, characters in other allied Ewok Units add 1 die to their defense rolls."
+  },
+  {
+   "name": "Secret Ingredients",
+   "kind": "U",
+   "force": 0,
+   "text": "Each time an allied Ewok Unit Wounds an enemy Unit, after the effect is resolved, roll an attack die. On a [CRIT?] or a [IMPACT?] result, refresh [FORCE]1. On a [BLOCK?] or a [?] result, each character in that allied Unit may [DASH]."
+  }
+ ]
+}

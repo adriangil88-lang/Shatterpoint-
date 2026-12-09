@@ -1,0 +1,69 @@
+DADOS
+
+Shatterpoint utiliza dados especiales de ocho caras denominados
+dados de ataque y dados especiales de seis caras denominados dados
+de defensa para resolver el combate. A continuación se muestran
+todas las caras de cada dado.
+
+dados de ataque
+
+B
+C
+
+A
+C
+
+A
+D
+
+A
+D
+
+dados de defensa
+
+E
+En el ejemplo de arriba, el General Anakin Skywalker y Lord Maul
+están en el mismo nivel de altura y dentro de alcance (G) 2 el
+uno del otro. Están trabados. En el ejemplo de abajo, el General
+Anakin Skywalker y Lord Maul están en distintos niveles de altura
+y dentro de alcance (G) 2 el uno del otro. No están trabados.
+
+E
+
+F
+
+F
+
+D
+
+D
+
+Los dados de ataque se usan para las tiradas de ataque y tienen los
+siguientes resultados:
+Crítico (B) (1 cara) ─ Los resultados críticos (B) son éxitos cuando
+se ataca y representan que el atacante ha pillado por sorpresa a su
+adversario, ha descubierto el punto débil perfecto, o que sus armas
+han sido demasiado poderosas para el enemigo. Los resultados críticos (B) no pueden ser retirados por resultados de bloqueo (E).
+Impacto (A) (3 caras) ─ Los resultados de impacto (A) son éxitos
+cuando se ataca y representan la efectividad del ataque del personaje.
+Pericia en ataque (C) (2 caras) ─ Cuando se obtienen resultados
+de pericia en ataque (C), se suman todos esos resultados y se consulta
+la tabla de pericia de la unidad. Todos los efectos de los resultados de
+pericia en ataque (C) se aplican a la tirada de ataque. Las reglas para
+la aplicación de efectos de las tablas de pericia están en la página 14.
+Fallo (D) (2 caras) ─ Los resultados de fallo (D) indican que el personaje ha vacilado, tropezado o fallado de alguna otra manera durante
+este ataque.
+Los dados de defensa se usan en las tiradas de defensa y tienen los
+siguientes resultados:
+Bloqueo (E) (2 caras) ─ Cada resultado de bloqueo (E) anula un
+resultado de impacto (A) de la tirada de ataque, pero no puede anular resultados críticos (B).
+Pericia en defensa (F) (2 caras) ─ Cuando se obtienen resultados de pericia en defensa (F), se suman todos esos resultados y se
+consulta la tabla de pericia en defensa de la unidad. Todos los efectos
+de los resultados de pericia en defensa (F) se aplican a la tirada de
+defensa. Las reglas para la aplicación de efectos de las tablas de pericia están en la página 14.
+Fallo (D) (2 caras) ─ Los resultados de fallo (D) indican que el personaje ha vacilado, tropezado o fallado de alguna otra manera durante
+este ataque.
+
+30
+
+

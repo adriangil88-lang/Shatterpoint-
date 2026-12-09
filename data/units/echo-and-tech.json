@@ -1,0 +1,37 @@
+{
+ "name": "Echo and Tech",
+ "stamina": 7,
+ "durability": 2,
+ "tags": [
+  "Bad Batch",
+  "Clone Trooper",
+  "Galactic Republic",
+  "Scoundrel"
+ ],
+ "abilities": [
+  {
+   "name": "Fight Smarter, Not Harder",
+   "kind": "A",
+   "force": 1,
+   "text": "Choose an Active objective within [RANGE]3 that is controlled by an opposing player and remove one of this Unit's [FOCUS]. If any [FOCUS] were removed, remove the opposing player's Control token from the chosen objective."
+  },
+  {
+   "name": "Keep a Low Profile",
+   "kind": "A",
+   "force": 1,
+   "text": "Each character in this Unit may [DASH]. If any characters [DASH], this Unit gains [FOCUS]."
+  },
+  {
+   "name": "Forward Planning",
+   "kind": "R",
+   "force": 0,
+   "text": "When an allied Primary Unit within [RANGE]4 or an allied Secondary Unit within [RANGE]4 starts its activation, this Unit may use this ability. The activating Unit may remove one condition from itself."
+  },
+  {
+   "name": "The Brains of the Batch",
+   "kind": "I",
+   "force": 0,
+   "text": "While this Unit has one or more [FOCUS], characters in this Unit add 1 die to their attack and defense rolls."
+  }
+ ]
+}

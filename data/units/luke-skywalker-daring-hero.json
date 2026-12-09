@@ -1,0 +1,36 @@
+{
+ "name": "Luke Skywalker, Daring Hero",
+ "stamina": 7,
+ "durability": 2,
+ "tags": [
+  "Force User",
+  "Rebel Alliance",
+  "Spy"
+ ],
+ "abilities": [
+  {
+   "name": "I'm Here to Rescue You",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, choose a character in this Unit or another allied Spy character. The chosen character may [REPOSITION]."
+  },
+  {
+   "name": "Grappling Hook",
+   "kind": "A",
+   "force": 1,
+   "text": "Each character in this Unit may [CLIMB]. If any characters [CLIMB], this Unit gains [FOCUS]."
+  },
+  {
+   "name": "He's The Brains, Sweetheart",
+   "kind": "I",
+   "force": 0,
+   "text": "When an allied Rebel Alliance character within [RANGE]3 or an allied Spy character within [RANGE]3 makes a [RANGED] attack as part of a combat action, if it has one or more [FOCUS], it may reroll up to two of its [BLOCK?] results."
+  },
+  {
+   "name": "Oh, the Uniform",
+   "kind": "I",
+   "force": 0,
+   "text": "This Unit does not lose its [FOCUS] when it becomes Engaged and can gain and have [FOCUS] while it is Engaged."
+  }
+ ]
+}

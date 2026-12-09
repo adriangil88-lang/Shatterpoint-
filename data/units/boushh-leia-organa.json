@@ -1,0 +1,37 @@
+{
+ "name": "Boushh (Leia Organa)",
+ "stamina": 9,
+ "durability": 2,
+ "tags": [
+  "Bounty Hunter",
+  "Rebel Alliance",
+  "Scoundrel",
+  "Spy"
+ ],
+ "abilities": [
+  {
+   "name": "Fan Out",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, one character in this Unit or another allied Spy character may [REPOSITION]."
+  },
+  {
+   "name": "Low Blow",
+   "kind": "A",
+   "force": 2,
+   "text": "Choose a character in this Unit and an enemy character it is Engaged with. Push the chosen enemy character [RANGE]2 Away from the chosen allied character. Then, Push the chosen allied character [RANGE]2 Toward the chosen enemy character. After all moves are resolved, this Unit may make a focus action."
+  },
+  {
+   "name": "Fearless and Inventive",
+   "kind": "R",
+   "force": 1,
+   "text": "When a character in this Unit makes a [MELEE] attack as part of a combat action, before dice are rolled, this Unit may use this ability. Add 2 dice to the attack roll for each enemy character, other than the target, that is not Wounded and is Engaged with one or more characters in this Unit."
+  },
+  {
+   "name": "I Want Fifty Thousand, No Less",
+   "kind": "I",
+   "force": 0,
+   "text": "When a character in this Unit Wounds an enemy Primary Unit, gain an additional Momentum token unless that Unit's controlling player spends [FORCE]1."
+  }
+ ]
+}

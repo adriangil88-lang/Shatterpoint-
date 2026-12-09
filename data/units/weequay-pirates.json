@@ -1,0 +1,37 @@
+{
+ "name": "Weequay Pirates",
+ "stamina": 9,
+ "durability": 2,
+ "tags": [
+  "Mercenary",
+  "Scoundrel",
+  "Trooper",
+  "Weequay"
+ ],
+ "abilities": [
+  {
+   "name": "Raiding Party",
+   "kind": "A",
+   "force": 1,
+   "text": "Each character in this Unit may [CLIMB]."
+  },
+  {
+   "name": "Exit Strategy",
+   "kind": "I",
+   "force": 0,
+   "text": "Characters in this Unit can [CLIMB] even while they are Engaged."
+  },
+  {
+   "name": "Greedy",
+   "kind": "I",
+   "force": 0,
+   "text": "While a character in this Unit is contesting one or more Active objectives, it has Steadfast."
+  },
+  {
+   "name": "Pack Hunter",
+   "kind": "I",
+   "force": 0,
+   "text": "When a character in this Unit makes a [MELEE] attack targeting an enemy character that is Engaged with another allied Weequay character, it adds 2 dice to the attack roll."
+  }
+ ]
+}

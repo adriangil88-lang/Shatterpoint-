@@ -1,0 +1,72 @@
+La voluntad de la Fuerza
+
+La Fuerza es una poderosa aliada, y aunque sólo ciertos individuos
+entrenados en su uso pueden recurrir a todo su potencial, la presencia
+de la Fuerza sigue teniendo una poderosa influencia en los personajes y en el mundo que los rodea.
+Al principio de la partida, los jugadores crean sus reservas de la voluntad de la Fuerza. Cada jugador añade a su
+reserva de Fuerza tantas fichas de Fuerza como la suma preparada
+total de todas las puntuaciones de Afinidad con la Fuerza
+(V) en las cartas de Perfil de unidad de sus equipos de
+asalto. Estas fichas se añaden a la reserva con la cara preparada boca arriba.
+gastada
+Durante la partida, los jugadores gastan fichas de Fuerza (V) de sus
+reservas de Fuerza para activar las capacidad y reglas especiales de sus
+unidades, dándole la vuelta a las fichas de Fuerza (V) para dejar boca
+arriba su cara gastada. A esto se le llama gastar Fuerza (V). Cuando
+una regla o efecto indique a un jugador que renueve Fuerza (V), se le
+da la vuelta a la ficha para dejar boca arriba su cara preparada. A esto
+se le llama renovar Fuerza (V).
+La capacidad o regla especial de una unidad no puede usarse si
+requiere que el jugador gaste más Fuerza (V) de la que tiene preparada en su reserva de Fuerza. Cuando una capacidad o regla especial
+indique a un jugador que renueve más Fuerza (V) de la que tiene
+gastada en su reserva de Fuerza, el jugador renueva toda la Fuerza
+(V) de su reserva, pero no recibe Fuerza (V) adicional para su reserva
+de Fuerza.
+
+Medición de distancias
+
+Shatterpoint utiliza dos tipos distintos de herramientas de medición:
+las plantillas de alcance y las plantillas de movimiento. Para medir la
+distancia entre objetos, los jugadores sólo deben tener en cuenta la
+distancia horizontal entre dos objetos e ignorar la distancia vertical
+que halla entre ellos. La distancia vertical sólo se mide para determinar el nivel de altura del terreno (ver página 35 para más información
+sobre el terreno). Cuando un jugador mida distancias en Shatterpoint,
+sólo podrá usar una plantilla de cada tipo en todo momento y no
+podrá emplear ningún otro utensilio para medir distancias. Los jugadores pueden medir distancias en cualquier momento de la partida.
+Las plantillas de alcance sirven para medir distancias para ataques, acciones, capacidades y movimientos causados por efectos
+de empujón, atracción y colocación. Hay cinco plantillas de alcance:
+cuatro para los alcances del 2 al 5, y una plantilla de desplazamiento
+para resolver los resultados de desplazamiento (P) en los árboles de combate y las tablas de pericia. El alcance (G) 1 se determina usando el grosor de cualquier plantilla de alcance o cualquier
+extremo de la plantilla de desplazamiento.
+Las plantillas de movimiento se utilizan para medir distancias para
+avanzar (x), correr (H), saltar (T) y trepar (U). Hay dos plantillas
+de movimiento: la de avance (x) y la de carrera (H).
+
+16
+
+En Shatterpoint hay dos plantillas de movimiento. La plantilla
+de avance y la plantilla de carrera se distinguen por el icono que
+aparece en su punto de articulación.
+
+La plantilla de desplazamiento se utiliza para resolver resultados de desplazamiento (P).
+Para medir una distancia, debe cogerse la plantilla apropiada y colocarla con cualquiera de sus extremos (si es una plantilla de alcance) o
+su extremo curvo (si es una plantilla de movimiento) en contacto con
+el objeto desde el que se está midiendo, que será el personaje que
+está efectuando el ataque o usando la acción o capacidad relevante,
+la ficha u otro objeto. Cuando se mide desde un personaje, siempre
+debe hacerse desde la peana, no de la miniatura. Si esto no es posible (por ejemplo, debido al terreno), habrá que sostener la plantilla
+de movimiento por encima del campo de batalla y situar el personaje
+según la posición de la plantilla.
+Siempre que un efecto diga que un objeto o elemento de terreno
+debe estar dentro de cierta distancia de otro objeto o elemento de
+terreno, se considerará que el objeto se encuentra dentro de esa distancia si cualquier parte de él se halla dentro de la distancia especificada de cualquier parte del otro objeto o elemento de terreno. Un
+objeto siempre se considera que está dentro de alcance (G) de sí
+mismo. Una unidad se considerará que está dentro de una distancia
+si cualquier personaje de la unidad se halla dentro de esa distancia.
+
+Tras realizar una acción de movimiento, Bo-Katan Kryze usa su
+capacidad Los mandalorianos juntos son más fuertes.
+Midiendo con la plantilla de alcance 2, la peana del Mandaloriano del clan Kryze está en contacto con la plantilla, por lo que
+se encuentra dentro de alcance (G) 2.
+
+

@@ -1,0 +1,43 @@
+{
+ "name": "Jango Fett, Bounty Hunter",
+ "stamina": 9,
+ "durability": 2,
+ "tags": [
+  "Bounty Hunter",
+  "Mercenary",
+  "Scoundrel",
+  "Separatist Alliance"
+ ],
+ "abilities": [
+  {
+   "name": "Capture Wire",
+   "kind": "A",
+   "force": true,
+   "text": "Choose a character in this Unit and an enemy character within [RANGE]3 of that character. Pull the chosen enemy character [RANGE]2 Toward the chosen allied character. Then the chosen enemy character gains [STATUS?]."
+  },
+  {
+   "name": "Jet Pack",
+   "kind": "A",
+   "force": true,
+   "text": "Each character in this Unit may [JUMP]."
+  },
+  {
+   "name": "Not So Fast",
+   "kind": "R",
+   "force": true,
+   "text": "When an opposing player chooses to activate a Unit from reserve, this Unit may use this ability. One character in this Unit may immediately [DASH] then may make a 5 dice attack targeting a character in the Unit that was chosen to activate."
+  },
+  {
+   "name": "I'm Just Looking to Get Paid",
+   "kind": "I",
+   "force": false,
+   "text": "When a character in this Unit Wounds an enemy Primary Unit or an enemy Secondary Unit, after the effect is resolved, refresh [FORCE] and one character in this Unit may [HEAL?]."
+  },
+  {
+   "name": "My Client Is Getting Impatient",
+   "kind": "I",
+   "force": false,
+   "text": "After this Unit makes a focus action, one character in this Unit may [JUMP]."
+  }
+ ]
+}

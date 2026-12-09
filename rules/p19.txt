@@ -1,0 +1,49 @@
+Control de objetivos
+
+Las confrontaciones requieren que los personajes disputen objetivos
+para controlarlos. Un personaje está disputando un objetivo activo si
+se halla dentro de alcance (G) 2 de la ficha de Objetivo y su unidad no
+está herida (para más información sobre las unidades heridas, ver
+página 34). A veces un objetivo activo estará señalado con una ficha
+de Objetivo prioritario. Consulta las reglas especiales del Set de
+Misión para determinar los efectos de la ficha de Objetivo prioritario.
+
+activo / inactivo
+
+control
+
+objetivo prioritario
+
+Al final de cada turno, el jugador que tenga a más personajes situados
+en el mismo nivel de altura que una ficha de Objetivo y disputando
+ese objetivo logrará controlarlo. Si se produce un empate, el control
+del objetivo no sufre ningún cambio. Si no hay ningún personaje disputando el objetivo que esté situado en el mismo nivel de altura que
+la ficha de Objetivo, el jugador con más personajes disputando el
+objetivo que estén situados en niveles de altura distintos al de la ficha
+de Objetivo se hará con su control. Si se produce un empate, el control
+del objetivo no cambia. Cuando un jugador controla un objetivo, pone
+una ficha de Control sobre él para indicar que lo está controlando, sustituyendo la ficha de Control de su adversario, si había alguna. Los
+objetivos inactivos no pueden ser disputados ni controlados.
+
+El General Anakin Skywalker se encuentra dentro de alcance
+(G) 2 y en el mismo nivel de altura que el objetivo activo. Los
+dos Supercomandos mandalorianos también están dentro de
+alcance (G) 2 del objetivo, pero en un nivel de altura distinto.
+El General Anakin Skywalker se hace con el control del objetivo, a pesar de que el jugador adversario tiene a más personajes dentro de alcance (G) 2, porque él está en el mismo nivel
+de altura que la ficha de Objetivo.
+
+En cuanto un jugador se ha hecho con el control de
+un objetivo, lo conserva hasta que le sea arrebatado
+por un adversario o la confrontación finalice.
+
+CC-7567, capitán Rex se encuentra dentro de alcance (G) 2 y
+en un nivel de altura distinto al de este objetivo activo. Los dos
+Droides de combate B1 también están dentro de alcance (G)
+2 del objetivo activo, aunque en un nivel de altura distinto. Los
+Droides de combate B1 controlan el objetivo porque tienen a
+más personajes dentro de alcance (G) 2 de la ficha de Objetivo, y no hay ningún personaje situado dentro de alcance (G)
+y en el mismo nivel de altura que la ficha de Objetivo.
+
+19
+
+

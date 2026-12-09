@@ -1,0 +1,2392 @@
+{
+ "104th Wolfpack Troopers": {
+  "name": "104th Wolfpack Troopers",
+  "stamina": 8,
+  "durability": 2,
+  "tags": [
+   "Clone Trooper",
+   "Galactic Republic",
+   "Trooper",
+   "Wolfpack"
+  ],
+  "stances": [
+   "104th Wolfpack Troopers|A"
+  ],
+  "card": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc23289929790651197532803BCF7266649E7BFF75D90F5A076050ED87C73.png",
+  "cardBack": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc2328992979065120354B3985F2DC33C1541C259EFFDB9DC87D6ABAD63D1.png",
+  "stanceMatch": "104th wolfpack troopers",
+  "cardMatch": "104th wolfpack troopers"
+ },
+ "212th Clone Troopers": {
+  "name": "212th Clone Troopers",
+  "stamina": 8,
+  "durability": 2,
+  "tags": [
+   "212th",
+   "Clone Trooper",
+   "Galactic Republic",
+   "Trooper"
+  ],
+  "stances": [
+   "212th Clone Troopers|A"
+  ],
+  "card": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc111240893100667995895F887E0CC7E3CEC4CC091AC1E16DE83F4E8BC121.png",
+  "cardBack": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc2065508297731720006845CA5A57A5040D89D86042D1274103376A832E1.png",
+  "stanceMatch": "212th clone troopers",
+  "cardMatch": "212th clone troopers"
+ },
+ "501st Clone Troopers": {
+  "name": "501st Clone Troopers",
+  "stamina": 8,
+  "durability": 2,
+  "tags": [
+   "501st",
+   "Clone Trooper",
+   "Galactic Republic",
+   "Trooper"
+  ],
+  "stances": [
+   "501st Clone Troopers|A",
+   "501st Clone Troopers|B"
+  ],
+  "card": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc10983563927589820603ABF31C499659E06082673782CB71A71C8855348C.png",
+  "cardBack": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc206437922844933274842A8425AA319C03663E5C03B7484E0DA595116AA.jpg",
+  "stanceMatch": "501st clone troopers",
+  "cardMatch": "501st clone troopers"
+ },
+ "Agent Kallus, Inside Man": {
+  "name": "Agent Kallus, Inside Man",
+  "stamina": 9,
+  "durability": 2,
+  "tags": [
+   "Galactic Empire",
+   "Spy",
+   "Trooper"
+  ],
+  "stances": [
+   "Agent Kallus, Inside Man|A"
+  ],
+  "card": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc25181578018738520326CB4BEABC668D9C97E0135BADA49B1B182D1216B.png",
+  "cardBack": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc251815780187385246535385F07EEF50B37C08E1390CB072911F6523C23.png",
+  "stanceMatch": "agent kallus inside man",
+  "cardMatch": "agent kallus inside man"
+ },
+ "Ahsoka Tano, Fulcrum": {
+  "name": "Ahsoka Tano, Fulcrum",
+  "stamina": 9,
+  "durability": 3,
+  "tags": [
+   "Force User",
+   "Rebel Alliance"
+  ],
+  "stances": [
+   "Ahsoka Tano, Fulcrum|A",
+   "Ahsoka Tano, Fulcrum|B"
+  ],
+  "card": "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc175553502374999636A451022AB20A8D2008D6AB1A4328C449C33751F.png",
+  "cardBack": "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc175553502375002153B1F0327BCB611259418A549385BAA17A5974AFD.png",
+  "stanceMatch": "ahsoka tano fulcrum",
+  "cardMatch": "ahsoka tano fulcrum"
+ },
+ "Ahsoka Tano, Jedi No More": {
+  "name": "Ahsoka Tano, Jedi No More",
+  "stamina": 9,
+  "durability": 3,
+  "tags": [
+   "Force User",
+   "Galactic Republic"
+  ],
+  "stances": [
+   "Ahsoka Tano, Jedi No More|A",
+   "Ahsoka Tano, Jedi No More|B"
+  ],
+  "card": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc17167973094577548190316F780C72C14F898274CDC23363C5AB4538B7AE.png",
+  "cardBack": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc2064377962738357962188405F2F4FB68436BDE463E86BCC9F0D1678E4F.png",
+  "stanceMatch": "ahsoka tano jedi no more",
+  "cardMatch": "ahsoka tano jedi no more"
+ },
+ "Aqua Droids": {
+  "name": "Aqua Droids",
+  "stamina": 8,
+  "durability": 2,
+  "tags": [
+   "Aquatic",
+   "Battle Droid",
+   "Droid",
+   "Separatist Alliance",
+   "Trooper"
+  ],
+  "stances": [
+   "Aqua Droids|A",
+   "Aqua Droids|B"
+  ],
+  "card": "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc17851629602173119085A61E192D92BBBA6BEF62E63834315AC8B911B4E7.png",
+  "cardBack": "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc153694477681054652651F6FAEDB1536EB26D38DEE0AF72B33D14EA8DAC3.png",
+  "stanceMatch": "aqua droids",
+  "cardMatch": "aqua droids"
+ },
+ "ARF Clone Troopers": {
+  "name": "ARF Clone Troopers",
+  "stamina": 8,
+  "durability": 2,
+  "tags": [
+   "ARF",
+   "Clone Trooper",
+   "Galactic Republic",
+   "Trooper"
+  ],
+  "stances": [
+   "ARF Clone Troopers|A"
+  ],
+  "card": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc10459430702777061939AFBB0F315438A18424CCCEEDEAEC6491B676F627.png",
+  "cardBack": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc2048625506472456908D6FCE8267A5B4A3CF48E260FB9AB89E393BB73EA.png",
+  "stanceMatch": "arf clone troopers",
+  "cardMatch": "arf clone troopers"
+ },
+ "Asajj Ventress, Sith Assassin": {
+  "name": "Asajj Ventress, Sith Assassin",
+  "stamina": 9,
+  "durability": 3,
+  "tags": [
+   "Dathomirian",
+   "Force User",
+   "Nightsister",
+   "Separatist Alliance"
+  ],
+  "stances": [
+   "Asajj Ventress, Sith Assassin|A",
+   "Asajj Ventress, Sith Assassin|B"
+  ],
+  "card": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc13823589985659557413D74D24E5609B059F477BB0BF502AE794CD5B8C71.png",
+  "cardBack": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc20655052076355618369FD04481C3B8FA7C3F6BB83581BD9CDD3BFC729B.png",
+  "stanceMatch": "asajj ventress sith assassin",
+  "cardMatch": "asajj ventress sith assassin"
+ },
+ "Aurra Sing": {
+  "name": "Aurra Sing",
+  "stamina": 8,
+  "durability": 2,
+  "tags": [
+   "Bounty Hunter",
+   "Mercenary",
+   "Scoundrel"
+  ],
+  "stances": [
+   "Aurra Sing|A"
+  ],
+  "card": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc1838024943094712667284159E8E5F2999F8DE648590AF0422EE7F28DEFC.png",
+  "cardBack": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc204862876744389325088CFD8B4AD9A43007912A475FB6181F6C280A22E.jpg",
+  "stanceMatch": "aurra sing",
+  "cardMatch": "aurra sing"
+ },
+ "B1 Battle Droids": {
+  "name": "B1 Battle Droids",
+  "stamina": 9,
+  "durability": 2,
+  "tags": [
+   "B1",
+   "Battle Droid",
+   "Droid",
+   "Separatist Alliance",
+   "Trooper"
+  ],
+  "stances": [
+   "B1 Battle Droids|A"
+  ],
+  "card": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc206550702932071327571F3795A8F45E29435087024ED1AAB60A17AB719.png",
+  "cardBack": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc20655058536764062836420B161744E81D656E8738BFDFBE3AC4526E4BC.png",
+  "stanceMatch": "b1 battle droids",
+  "cardMatch": "b1 battle droids"
+ },
+ "B2 Battle Droids": {
+  "name": "B2 Battle Droids",
+  "stamina": 8,
+  "durability": 2,
+  "tags": [
+   "B2",
+   "Battle Droid",
+   "Droid",
+   "Separatist Alliance",
+   "Trooper"
+  ],
+  "stances": [
+   "B2 Battle Droids|A"
+  ],
+  "card": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc204862360470913279968CC6D9590C7F3BE65F0D7274185DED94417C20A.png",
+  "cardBack": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc204862360470913323558688B574CF5B2D7BA145715E1357C6FD189DA41.png",
+  "stanceMatch": "b2 battle droids",
+  "cardMatch": "b2 battle droids"
+ },
+ "Barriss Offee, Jedi Padawan": {
+  "name": "Barriss Offee, Jedi Padawan",
+  "stamina": 8,
+  "durability": 2,
+  "tags": [
+   "Force User",
+   "Galactic Republic",
+   "Jedi",
+   "Padawan"
+  ],
+  "stances": [
+   "Barriss Offee, Jedi Padawan|A"
+  ],
+  "card": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc205875353248799674829193E2DED73E3D05190A0FC03B54BA500BDA8BA.png",
+  "cardBack": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc20587535324879970927800523BA7B03D54BCF27546EECCDDD979CFE2A4.png",
+  "stanceMatch": "barriss offee jedi padawan",
+  "cardMatch": "barriss offee jedi padawan"
+ },
+ "Baylan Skoll": {
+  "name": "Baylan Skoll",
+  "stamina": 10,
+  "durability": 3,
+  "tags": [
+   "Force User",
+   "Mercenary",
+   "Scoundrel"
+  ],
+  "stances": [
+   "Baylan Skoll|A",
+   "Baylan Skoll|B"
+  ],
+  "card": "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc11379537763100097870182A9C500848262D2F79AC8757FE42692A60A569.png",
+  "cardBack": "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc2064379228449351554957EF0D8387480E75685C5E6D75700E0F74313DD.jpg",
+  "stanceMatch": "baylan skoll",
+  "cardMatch": "baylan skoll"
+ },
+ "Baze Malbus and Chirrut Imwe": {
+  "name": "Baze Malbus and Chirrut Imwe",
+  "stamina": 9,
+  "durability": 2,
+  "tags": [
+   "Rebel Alliance",
+   "Scoundrel"
+  ],
+  "stances": [
+   "Baze Malbus and Chirrut Imwe|A",
+   "Baze Malbus and Chirrut Imwe|B"
+  ],
+  "card": "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc15953924024371280357CB8A1280283D4753FC56A3E107CA3FE2347AD732.png",
+  "cardBack": "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc16795264577124457979847E7633F58F3B60EE1E4BAF35B9A7E4D2E22CAF.png",
+  "stanceMatch": "baze malbus and chirrut imwe",
+  "cardMatch": "baze malbus and chirrut imwe"
+ },
+ "Bo-Katan Kryze": {
+  "name": "Bo-Katan Kryze",
+  "stamina": 8,
+  "durability": 2,
+  "tags": [
+   "Clan Kryze",
+   "Death Watch",
+   "Mandalorian",
+   "Nite Owls"
+  ],
+  "stances": [
+   "Bo-Katan Kryze|A"
+  ],
+  "card": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc2065507029320646276BD1E05D3378A115F7006720EA1FA0C0719C55AA5.png",
+  "cardBack": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc2064379389818932475EAA6D3B5AD7EE9DDBD29148A77B162665754EEA0.png",
+  "stanceMatch": "bo katan kryze",
+  "cardMatch": "bo katan kryze"
+ },
+ "Boba Fett, On Contract": {
+  "name": "Boba Fett, On Contract",
+  "stamina": 9,
+  "durability": 2,
+  "tags": [
+   "Bounty Hunter",
+   "Mercenary"
+  ],
+  "stances": [
+   "Boba Fett, On Contract|A"
+  ],
+  "card": "ex/46ED4734743/httpscdnsvcasmodeenetproductionamgcomuploads20240909232024SWP25BobaFettH11024x700png.png",
+  "cardBack": "ex/46ED4734743/httpscdnsvcasmodeenetproductionamgcomuploads20240909232024SWP25BobaFettVpng.png",
+  "stanceMatch": "boba fett on contract",
+  "cardMatch": "boba fett on contract"
+ },
+ "Bodhi Rook": {
+  "name": "Bodhi Rook",
+  "stamina": 8,
+  "durability": 2,
+  "tags": [
+   "Rebel Alliance",
+   "Scoundrel",
+   "Spy"
+  ],
+  "stances": [
+   "Bodhi Rook|A"
+  ],
+  "card": "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc151072931375107622164E4B5DB11993143BED4DEB176F5C5608AA81C118.png",
+  "cardBack": "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc171319714357278289058FF213EF515CAB1F47C0E71AF5600278E89E2766.png",
+  "stanceMatch": "bodhi rook",
+  "cardMatch": "bodhi rook"
+ },
+ "Bossk, Single-Minded Slayer": {
+  "name": "Bossk, Single-Minded Slayer",
+  "stamina": 8,
+  "durability": 2,
+  "tags": [
+   "Bounty Hunter",
+   "Mercenary",
+   "Scoundrel"
+  ],
+  "stances": [
+   "Bossk, Single-Midned Slayer|A"
+  ],
+  "card": "ex/46ED4734743/httpscdnsvcasmodeenetproductionamgcomuploads20240909232024SWP25BosskH1024x700png.png",
+  "cardBack": "ex/46ED4734743/httpscdnsvcasmodeenetproductionamgcomuploads20240909232024SWP25BosskVpng.png",
+  "stanceMatch": "bossk single midned slayer",
+  "cardMatch": "bossk single midned slayer"
+ },
+ "Bounty Hunters": {
+  "name": "Bounty Hunters",
+  "stamina": 8,
+  "durability": 2,
+  "tags": [
+   "Bounty Hunter",
+   "Mercenary",
+   "Scoundrel",
+   "Trooper"
+  ],
+  "stances": [
+   "Bounty Hunters|A"
+  ],
+  "card": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc2048628767443900315F053903DAA584AA2DBBC669DC61811018B7A970C.png",
+  "cardBack": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc20486287674439007800A3ACFAB11DB22F399596D109B85FD7373FC13A1.png",
+  "stanceMatch": "bounty hunters",
+  "cardMatch": "bounty hunters"
+ },
+ "Boushh (Leia Organa)": {
+  "name": "Boushh (Leia Organa)",
+  "stamina": 9,
+  "durability": 2,
+  "tags": [
+   "Bounty Hunter",
+   "Rebel Alliance",
+   "Scoundrel",
+   "Spy"
+  ],
+  "stances": [
+   "Boushh (Leia Organa)|A"
+  ],
+  "card": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc22648128818914200008368007F0853EC962CF7EF3853880DDA4613414D.png",
+  "cardBack": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc2264812881891420291F268B97084CEAB1E3F14B8D214A6075B386DD327.png",
+  "stanceMatch": "boushh leia organa",
+  "cardMatch": "boushh leia organa"
+ },
+ "C-3PO and R2-D2": {
+  "name": "C-3PO and R2-D2",
+  "stamina": 8,
+  "durability": 2,
+  "tags": [
+   "Droid",
+   "Rebel Alliance"
+  ],
+  "stances": [
+   "C-3PO and R2-D2|A",
+   "C-3PO and R2-D2|B"
+  ],
+  "card": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc161439367596232113514C2C693426F67CF21DB9B5F4A724193E7C872935.png",
+  "cardBack": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc207452691282308927540C43B0B9398B1DCA9577CDE4550E09DEC06F73A.jpg",
+  "stanceMatch": "c 3po and r2 d2",
+  "cardMatch": "c 3po and r2 d2"
+ },
+ "Cad Bane, Notorious Hunter": {
+  "name": "Cad Bane, Notorious Hunter",
+  "stamina": 9,
+  "durability": 3,
+  "tags": [
+   "Bounty Hunter",
+   "Mercenary",
+   "Scoundrel"
+  ],
+  "stances": [
+   "Cad Bane, Notorious Hunter|A",
+   "Cad Bane, Notorious Hunter|B"
+  ],
+  "card": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc2048627498535653877FAF573C3B7370B7ED09E8109BAEF4D727BC1B727.png",
+  "cardBack": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc142082313386296379526A44046D51B63477DDB7C749F34A6FB5380C1712.png",
+  "stanceMatch": "cad bane notorious hunter",
+  "cardMatch": "cad bane notorious hunter"
+ },
+ "Captain Cassian Andor": {
+  "name": "Captain Cassian Andor",
+  "stamina": 10,
+  "durability": 3,
+  "tags": [
+   "Rebel Alliance",
+   "Scoundrel",
+   "Spy"
+  ],
+  "stances": [
+   "Captain Cassian Andor|A",
+   "Captain Cassian Andor|B"
+  ],
+  "card": "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc175553502396017638ADFB05834F2AC43D52C7136BBB8703D7E524BDC.png",
+  "cardBack": "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc1755535023960196780AA1A7C61FB3150AA190EE7FA75033A3A56551F.png",
+  "stanceMatch": "captain cassian andor",
+  "cardMatch": "captain cassian andor"
+ },
+ "CC-2224 Clone Commander Cody": {
+  "name": "CC-2224 Clone Commander Cody",
+  "stamina": 9,
+  "durability": 2,
+  "tags": [
+   "212th",
+   "Clone Commando",
+   "Clone Trooper",
+   "Galactic Republic"
+  ],
+  "stances": [
+   "CC-2224 Clone Commander Cody|A"
+  ],
+  "card": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc18308010319888875038651534C125EA61FC67C6A1984810576364EACAB7.png",
+  "cardBack": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc20655082977317170528799BC4055F0C9AF6FDA4496B3606755921637A4.png",
+  "stanceMatch": "cc 2224 clone commander cody",
+  "cardMatch": "cc 2224 clone commander cody"
+ },
+ "CC-3636 Commander Wolffe": {
+  "name": "CC-3636 Commander Wolffe",
+  "stamina": 9,
+  "durability": 2,
+  "tags": [
+   "Clone Trooper",
+   "Galactic Republic",
+   "Wolfpack"
+  ],
+  "stances": [
+   "CC-3636 Clone Commander Wolffe|A"
+  ],
+  "card": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc2328992979065121404DD5CE057BC005DAD8021EC3603517C740BD9FB0B.png",
+  "cardBack": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc23289929790651221577E7AAB975FA529C3E64D05ECBC73313BF61BE55A.png",
+  "stanceMatch": "cc 3636 clone commander wolffe",
+  "cardMatch": "cc 3636 clone commander wolffe"
+ },
+ "CC-7567 Captain Rex": {
+  "name": "CC-7567 Captain Rex",
+  "stamina": 9,
+  "durability": 2,
+  "tags": [
+   "501st",
+   "Clone Trooper",
+   "Galactic Republic"
+  ],
+  "stances": [
+   "CC-7567 Captain Rex|A"
+  ],
+  "card": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc20655082977315963383411C2C6A21E93BA4EFA64DF16B5E6EC9A790704.png",
+  "cardBack": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc206437922844933726681EEFCA487600449A72F27516CC800545EA0918D.jpg",
+  "stanceMatch": "cc 7567 captain rex",
+  "cardMatch": "cc 7567 captain rex"
+ },
+ "Chewie": {
+  "name": "Chewie",
+  "stamina": 12,
+  "durability": 2,
+  "tags": [
+   "Rebel Alliance",
+   "Scoundrel",
+   "Scout"
+  ],
+  "stances": [
+   "Chewie|A"
+  ],
+  "card": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc24843747715070644811CB3685E9711BA0BA5BEC19182EEA87EDA91E880.png",
+  "cardBack": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc248437477150706505027164F2F15BA6877BD47E710033D809C7876988C.png",
+  "stanceMatch": "chewie",
+  "cardMatch": "chewie"
+ },
+ "Chief Chirpa": {
+  "name": "Chief Chirpa",
+  "stamina": 10,
+  "durability": 2,
+  "tags": [
+   "Endor",
+   "Ewok",
+   "Chief"
+  ],
+  "stances": [
+   "Chief Chirpa|A",
+   "Chief Chirpa|B"
+  ],
+  "card": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc17519090334254449249691DD0538D51E4D2ACBE8D573FEE2195D632B1F7.png",
+  "cardBack": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc2272697307301004519CBC3AA9A96693E4615313FF8CEB1B009582BFD56.png",
+  "stanceMatch": "chief chirpa",
+  "cardMatch": "chief chirpa"
+ },
+ "\"Chopper\" (C1-10P), Spectre-3": {
+  "name": "\"Chopper\" (C1-10P), Spectre-3",
+  "stamina": 8,
+  "durability": 2,
+  "tags": [
+   "Droid",
+   "Rebel Alliance",
+   "Spectre"
+  ],
+  "stances": [
+   "\"Chopper\" (C1-10P), Spectre-3|A"
+  ],
+  "card": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc24629840283190042626482EB2411CE77C22078451C4BBCD4995DE1F077.png",
+  "cardBack": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc24629840283190045259BF0964FDE6823E6AA08A2CCD1FFFC2426C9EF58.png",
+  "stanceMatch": "chopper c1 10p spectre 3",
+  "cardMatch": "chopper spectre 3"
+ },
+ "Clan Kryze Mandalorians": {
+  "name": "Clan Kryze Mandalorians",
+  "stamina": 7,
+  "durability": 2,
+  "tags": [
+   "Mandalorian",
+   "Death Watch",
+   "Clan Kryze",
+   "Trooper"
+  ],
+  "stances": [
+   "Clan Kryze Mandalorians|A"
+  ],
+  "card": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc20655070293206594384C44883237A9B4B1CE60F6FBF271BD0B327FAD07.png",
+  "cardBack": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc2064379389818941088A03CE34FC33D78FA9017EE5035521B64B54C11DA.png",
+  "stanceMatch": "clan kryze mandalorians",
+  "cardMatch": "clan kryze mandalorians"
+ },
+ "Clone Sergeant Hunter": {
+  "name": "Clone Sergeant Hunter",
+  "stamina": 9,
+  "durability": 3,
+  "tags": [
+   "Bad Batch",
+   "Clone Trooper",
+   "Galactic Republic",
+   "Scoundrel"
+  ],
+  "stances": [
+   "Clone Sergeant Hunter|A",
+   "Clone Sergeant Hunter|B"
+  ],
+  "card": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc2431453040194103955FD129FB8FE54DD5925F5F50038BF126CC442D487.png",
+  "cardBack": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc24314530401941011163B53AFA2E262C4A7D22F85642DDA0F0121893EDE.png",
+  "stanceMatch": "clone sergeant hunter",
+  "cardMatch": "clone sergeant hunter"
+ },
+ "Commander Iden Versio": {
+  "name": "Commander Iden Versio",
+  "stamina": 9,
+  "durability": 3,
+  "tags": [
+   "Galactic Empire",
+   "Scout"
+  ],
+  "stances": [
+   "Commander Iden Versio|A",
+   "Commander Iden Versio|B"
+  ],
+  "card": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc2484374771507060346D942643F23F8A112B6E636D57C8AE350D9D7194F.png",
+  "cardBack": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc24843747715070606164CFEBA19EA74A7F8D05D64FD62D37C4CB20EDF73.png",
+  "stanceMatch": "commander iden versio",
+  "cardMatch": "commander iden versio"
+ },
+ "Count Dooku, Separatist Leader": {
+  "name": "Count Dooku, Separatist Leader",
+  "stamina": 10,
+  "durability": 3,
+  "tags": [
+   "Force User",
+   "Separatist Alliance",
+   "Sith"
+  ],
+  "stances": [
+   "Count Dooku, Separatist Leader|A",
+   "Count Dooku, Separatist Leader|B"
+  ],
+  "card": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc20587535324880349334CEB7EF7879FC0925E011B46DD998A677CD6D80C.png",
+  "cardBack": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc20587535324880353512F7729A310650766216647E9EE3F904CC1DF2385.png",
+  "stanceMatch": "count dooku separatist leader",
+  "cardMatch": "count dooku separatist leader"
+ },
+ "Covert Mandalorians": {
+  "name": "Covert Mandalorians",
+  "stamina": 7,
+  "durability": 2,
+  "tags": [
+   "Mandalorian",
+   "Mercenary",
+   "Scoundrel"
+  ],
+  "stances": [
+   "Covert Mandolorians|A"
+  ],
+  "card": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc2385306361451887266DFF0C0713518D64A4D0EA8F1E56A44198EAFF114.png",
+  "cardBack": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc2385306361451887514EF4A58E9B3BA5EA4CFF3694E66BFB296ED77ADCA.png",
+  "stanceMatch": "covert mandolorians",
+  "cardMatch": "covert mandolorians"
+ },
+ "Crosshair": {
+  "name": "Crosshair",
+  "stamina": 9,
+  "durability": 2,
+  "tags": [
+   "Bad Batch",
+   "Clone Trooper",
+   "Galactic Republic"
+  ],
+  "stances": [
+   "Crosshair|A"
+  ],
+  "card": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc24314535879542886202712979726BBB6315175F1599577680FF23A28B9.jpg",
+  "cardBack": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc2431453587954289055EC286AF0593C860BDA7858796B32FA530E90C481.jpg",
+  "stanceMatch": "crosshair",
+  "cardMatch": "crosshair"
+ },
+ "CC-3714 Clone Commander Fil": {
+  "name": "CC-3714 Clone Commander Fil",
+  "stamina": 8,
+  "durability": 2,
+  "tags": [
+   "Clone Trooper",
+   "Fil's Squad",
+   "Galactic Republic"
+  ],
+  "stances": [
+   "CC-3714 Clone Commander Fil|A"
+  ],
+  "card": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc17554177072634697B8CAD47B54F59BBFA2F7B19A5F77BE9C8163640C.png",
+  "cardBack": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc3331350883453951626BB658CBC4BBFF2EF9AFD3EB5418A281CED6DAE.png",
+  "stanceMatch": "ct 3714 clone commander fil",
+  "cardMatch": "ct 3714 clone commander fil"
+ },
+ "CT-411 Commander Ponds": {
+  "name": "CT-411 Commander Ponds",
+  "stamina": 7,
+  "durability": 2,
+  "tags": [
+   "Clone Commando",
+   "Clone Trooper",
+   "Galactic Republic"
+  ],
+  "stances": [
+   "CT-411 Commander Ponds|A"
+  ],
+  "card": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc93108707128715746974C7373CF6668F214B744F467BD0D2EA550D4A9FB.png",
+  "cardBack": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc204862550647245493880CF08614D0521BA706772A8EB548A78515C9DC7.png",
+  "stanceMatch": "ct 411 commander ponds",
+  "cardMatch": "ct 411 commander ponds"
+ },
+ "CT-9904, Elite Squad Leader": {
+  "name": "CT-9904, Elite Squad Leader",
+  "stamina": 9,
+  "durability": 3,
+  "tags": [
+   "Clone Trooper",
+   "Galactic Empire"
+  ],
+  "stances": [
+   "CT-9904, Elite Squad Leader|A",
+   "CT-9904, Elite Squad Leader|B"
+  ],
+  "card": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc2487759448012466091F388239DEC6E53FFFFFB32E63132A7DDB7655573.png",
+  "cardBack": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc2487759448013254026FD54B4FFC19EB11E43316DC88DE3D244A76EF491.png",
+  "stanceMatch": "ct 9904 elite squad leader",
+  "cardMatch": "ct 9904 elite squad leader"
+ },
+ "Dark Troopers": {
+  "name": "Dark Troopers",
+  "stamina": 7,
+  "durability": 2,
+  "tags": [
+   "Droid",
+   "Galactic Empire"
+  ],
+  "stances": [
+   "Dark Troopers|A"
+  ],
+  "card": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc170055231236423427253F7FB225C44D1ED6FC28A8DDAD1FA575A78A3BB4.png",
+  "cardBack": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc2431452406416574410CBBAD22045AE5E5900A8FACBF99C9DE1316D01B9.png",
+  "stanceMatch": "dark troopers",
+  "cardMatch": "dark troopers"
+ },
+ "Darth Vader, Fallen Master": {
+  "name": "Darth Vader, Fallen Master",
+  "stamina": 9,
+  "durability": 2,
+  "tags": [
+   "Force User",
+   "Galactic Empire",
+   "Inquisitorius",
+   "Sith"
+  ],
+  "stances": [
+   "Darth Vader, Fallen Master|A"
+  ],
+  "card": "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc17555350237502561EDABFEA7EEC44EEEA240C939F7EC5A0DFC19D9E6.png",
+  "cardBack": "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc569606728687043309CD0E085CE33CEA10D2E27DA93C0D0BEFEE83365.png",
+  "stanceMatch": "darth vader fallen master",
+  "cardMatch": "darth vader fallen master"
+ },
+ "Darth Vader, Jedi Hunter": {
+  "name": "Darth Vader, Jedi Hunter",
+  "stamina": 12,
+  "durability": 3,
+  "tags": [
+   "Force User",
+   "Galactic Empire",
+   "Galactic Republic",
+   "Inquisitorius",
+   "Sith"
+  ],
+  "stances": [
+   "Darth Vader, Jedi Hunter|A",
+   "Darth Vader, Jedi Hunter|B"
+  ],
+  "card": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc95103587476389201561662BED6FF34F83F78DA275BFA9A084159C0FC8B.png",
+  "cardBack": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc2048623604714114954F734F830FD05DC236BDD741DE591C3C088D37B95.png",
+  "stanceMatch": "darth vader jedi hunter",
+  "cardMatch": "darth vader jedi hunter"
+ },
+ "Darth Vader, The Emperor's Servant": {
+  "name": "Darth Vader, The Emperor's Servant",
+  "stamina": 12,
+  "durability": 3,
+  "tags": [
+   "Force User",
+   "Galactic Empire",
+   "Sith"
+  ],
+  "stances": [
+   "Darth Vader, The Emperor’s Servant|A",
+   "Darth Vader, The Emperor’s Servant|B"
+  ],
+  "card": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc22670634103623849616DB59F659CBC481B7B286F437437ACA5B3D18034.png",
+  "cardBack": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc2267063410362388820E1FFCD9F92311D3CBAA4A8B2F928F37EA8C00D1B.png",
+  "stanceMatch": "darth vader emperor s servant",
+  "cardMatch": "darth vader emperor s servant"
+ },
+ "Death Trooper Escort": {
+  "name": "Death Trooper Escort",
+  "stamina": 9,
+  "durability": 2,
+  "tags": [
+   "Death Trooper",
+   "Galactic Empire",
+   "Stormtrooper"
+  ],
+  "stances": [
+   "Death Trooper Escort|A"
+  ],
+  "card": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc2431452406416571287F3E92A5B89A3F8E201F235DC85EEC04E10A3279E.png",
+  "cardBack": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc243145240641657178083FEEAE7955262ED7597B0C04D2292AEBFE4AFAC.png",
+  "stanceMatch": "death trooper escort",
+  "cardMatch": "death trooper escort"
+ },
+ "Death Troopers": {
+  "name": "Death Troopers",
+  "stamina": 7,
+  "durability": 2,
+  "tags": [
+   "Death Trooper",
+   "Galactic Empire",
+   "Stormtrooper",
+   "Trooper"
+  ],
+  "stances": [
+   "Death Troopers|A"
+  ],
+  "card": "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc175559830895684002988C6E82D62D4C0EEC1D7F3D2E3B55E056852E3.png",
+  "cardBack": "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc17555983089568655C11ECC7C885C4D8B656DB38068243CC364D9B343.png",
+  "stanceMatch": "death troopers",
+  "cardMatch": "death troopers"
+ },
+ "Deathtrooper Specialist": {
+  "name": "Deathtrooper Specialist",
+  "stamina": 8,
+  "durability": 2,
+  "tags": [
+   "Death Trooper",
+   "Galactic Empire",
+   "Stormtrooper"
+  ],
+  "stances": [
+   "Deathtrooper Specialist|A",
+   "Deathtrooper Specialist|B"
+  ],
+  "card": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc17555983089570003599E7BF5C131355729CBA35699354582D181795A.png",
+  "cardBack": "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc17555983089570624462449BC498762372F400FA465DDFFB3DC08A050.png",
+  "stanceMatch": "deathtrooper specialist",
+  "cardMatch": "deathtrooper specialist"
+ },
+ "Del Meeko, Inferno Squad": {
+  "name": "Del Meeko, Inferno Squad",
+  "stamina": 8,
+  "durability": 2,
+  "tags": [
+   "Galactic Empire",
+   "Scout"
+  ],
+  "stances": [
+   "Del Meeko|A"
+  ],
+  "card": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc2484374771507070937D42FA5A3F7BE7B7C9A666A5F1A68020D47167FF4.png",
+  "cardBack": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc2484374771507071222E97EAB58A9116BA6BF791D48B55CA497C60E9D26.png",
+  "stanceMatch": "del meeko",
+  "cardMatch": "del meeko"
+ },
+ "Dengar, the Demolisher": {
+  "name": "Dengar, the Demolisher",
+  "stamina": 9,
+  "durability": 2,
+  "tags": [
+   "Bounty Hunter",
+   "Mercenary",
+   "Scoundrel"
+  ],
+  "stances": [
+   "Dengar, The Demolisher|A"
+  ],
+  "card": "ex/46ED4734743/httpscdnsvcasmodeenetproductionamgcomuploads20240909232024SWP25IG88BH1024x700png.png",
+  "cardBack": "ex/46ED4734743/httpscdnsvcasmodeenetproductionamgcomuploads20240909232024SWP25DengarVpng.png",
+  "stanceMatch": "dengar demolisher",
+  "cardMatch": "dengar demolisher"
+ },
+ "Director Krennic": {
+  "name": "Director Krennic",
+  "stamina": 9,
+  "durability": 3,
+  "tags": [
+   "Galactic Empire",
+   "Officer"
+  ],
+  "stances": [
+   "Director Krennic|A",
+   "Director Krennic|B"
+  ],
+  "card": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc175547150503020987F6C2360D824BE1CA4E31F8B94607F1879BE501B.png",
+  "cardBack": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc175547150503024686B8848FC8213D3E786E71D25CB15FD6E7BE0DE88.png",
+  "stanceMatch": "director krennic",
+  "cardMatch": "director krennic"
+ },
+ "Echo and Tech": {
+  "name": "Echo and Tech",
+  "stamina": 7,
+  "durability": 2,
+  "tags": [
+   "Bad Batch",
+   "Clone Trooper",
+   "Galactic Republic",
+   "Scoundrel"
+  ],
+  "stances": [
+   "Echo and Tech|A"
+  ],
+  "card": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc2431453587954296809C5360BF5B8A09713224584595D005D36BFF03086.jpg",
+  "cardBack": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc2431453587954297393AE0AE9544A5A5599B4FF68934855B59BCD2FFE1F.jpg",
+  "stanceMatch": "echo and tech",
+  "cardMatch": "echo and tech"
+ },
+ "Elite Squad Troopers": {
+  "name": "Elite Squad Troopers",
+  "stamina": 8,
+  "durability": 2,
+  "tags": [
+   "Galactic Empire",
+   "Trooper"
+  ],
+  "stances": [
+   "Elite Squad Troopers|A"
+  ],
+  "card": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc14320877749316758231B3A3845DE86CADD180AF994937E65E62274397DF.png",
+  "cardBack": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc23853063614440935464880E06CE3E11E1F8D2F98CE22D7AEF8413D18BB.png",
+  "stanceMatch": "elite squad troopers",
+  "cardMatch": "elite squad troopers"
+ },
+ "ES-04, Firebrand": {
+  "name": "ES-04, Firebrand",
+  "stamina": 8,
+  "durability": 2,
+  "tags": [
+   "Galactic Empire"
+  ],
+  "stances": [
+   "ES-04, Firebrand|A"
+  ],
+  "card": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc23853063614440898442C24DD6FB18087CDE714EBCF7EC8EB1FD57A754C.png",
+  "cardBack": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc2385306361444090338BE6DD431FBD32DCBFAA8C98697AE1C8CDBC0384D.png",
+  "stanceMatch": "es 04 firebrand",
+  "cardMatch": "es 04 firebrand"
+ },
+ "Ewok Hunters": {
+  "name": "Ewok Hunters",
+  "stamina": 8,
+  "durability": 2,
+  "tags": [
+   "Endor",
+   "Ewok",
+   "Warrior"
+  ],
+  "stances": [
+   "Ewok Hunters|A",
+   "Ewok Hunters|B"
+  ],
+  "card": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc22726973073008866185DFD1257123C9B47F1D0861221C513BC96B636BD.png",
+  "cardBack": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc22726973073008874294006BD05CD4ABEB9B7E7F0D03630D132788F5DE7.png",
+  "stanceMatch": "ewok hunters",
+  "cardMatch": "ewok hunters"
+ },
+ "Ewok Trappers": {
+  "name": "Ewok Trappers",
+  "stamina": 7,
+  "durability": 2,
+  "tags": [
+   "Endor",
+   "Ewok",
+   "Scout"
+  ],
+  "stances": [
+   "Ewok Trappers|A",
+   "Ewok Trappers|B"
+  ],
+  "card": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc22659400477216259996F80B8498CC2B333DCA2B1EB6B46D17440DB8D91.png",
+  "cardBack": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc226594004772162644455534C7AC9852368526879BA7E28FFB1DD83C95A.png",
+  "stanceMatch": "ewok trappers",
+  "cardMatch": "ewok trappers"
+ },
+ "Ezra Bridger, Spectre-6": {
+  "name": "Ezra Bridger, Spectre-6",
+  "stamina": 8,
+  "durability": 2,
+  "tags": [
+   "Force User",
+   "Padawan",
+   "Rebel Alliance",
+   "Scoundrel",
+   "Spectre"
+  ],
+  "stances": [
+   "Ezra Bridger, Spectre-6|A"
+  ],
+  "card": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc24843754071415699257DDB937E44EFA5D5422C8A80BAFC0D557898E80C.png",
+  "cardBack": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc24843754071415701622805D087BBEA21D5A38E01F8BEC7FAC91FB50464.png",
+  "stanceMatch": "ezra bridger spectre 6",
+  "cardMatch": "ezra bridger spectre 6"
+ },
+ "Fifth Brother": {
+  "name": "Fifth Brother",
+  "stamina": 9,
+  "durability": 2,
+  "tags": [
+   "Force User",
+   "Galactic Empire",
+   "Inquisitorius"
+  ],
+  "stances": [
+   "Fifth Brother|A"
+  ],
+  "card": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc2048623604714133841A7A1745C704334F13121B051B164D36A828E55A8.png",
+  "cardBack": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc2048623604714134062C6F7E4D4324E02D580E1363254CFCF507AA8AD39.png",
+  "stanceMatch": "fifth brother",
+  "cardMatch": "fifth brother"
+ },
+ "Fil's Clones": {
+  "name": "Fil's Clones",
+  "stamina": 8,
+  "durability": 2,
+  "tags": [
+   "Clone Trooper",
+   "Fil's Squad",
+   "Galactic Republic",
+   "Trooper"
+  ],
+  "stances": [
+   "Fil's Clones|A"
+  ],
+  "card": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc175541770726354168668D40D98D929AA4CF6AF0C3950C0468F9679E9.png",
+  "cardBack": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc2064379389818941088A03CE34FC33D78FA9017EE5035521B64B54C11DA.png",
+  "stanceMatch": "fil s clones",
+  "cardMatch": "fil s clones"
+ },
+ "Fourth Sister": {
+  "name": "Fourth Sister",
+  "stamina": 8,
+  "durability": 2,
+  "tags": [
+   "Force User",
+   "Galactic Empire",
+   "Inquisitorius"
+  ],
+  "stances": [
+   "Fourth Sister|A"
+  ],
+  "card": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc17880646717937896980D0F625D3A2913F8E9F0DB55C964FCE7962662B4A.png",
+  "cardBack": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc204862360471413247760312CAEFF8AC4AE75E7F340EB15511CD40C92CE.png",
+  "stanceMatch": "fourth sister",
+  "cardMatch": "fourth sister"
+ },
+ "Gar Saxon, Merciless Commander": {
+  "name": "Gar Saxon, Merciless Commander",
+  "stamina": 9,
+  "durability": 2,
+  "tags": [
+   "Mandalorian",
+   "Shadow Collective",
+   "Super Commando"
+  ],
+  "stances": [
+   "Gar Saxon, Merciless Commander|A"
+  ],
+  "card": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc20655070293207093803FA908990129DA7848C6AFC878368F7709D38749.png",
+  "cardBack": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc206550702931135759692BFACEF0320FA1F4EE312415FCAB24C6A0F82C0.jpg",
+  "stanceMatch": "gar saxon merciless commander",
+  "cardMatch": "gar saxon merciless commander"
+ },
+ "General Anakin Skywalker": {
+  "name": "General Anakin Skywalker",
+  "stamina": 11,
+  "durability": 3,
+  "tags": [
+   "501st",
+   "Force User",
+   "Galactic Republic",
+   "Jedi"
+  ],
+  "stances": [
+   "General Anakin Skywalker|A",
+   "General Anakin Skywalker|B"
+  ],
+  "card": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc12623279928095330647477CAC7CDF1B58550EA82564F5B00CA38EC6B4E2.png",
+  "cardBack": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc2064379228449335655080A36A1EBF0383810F065FBEC077767728FCAD2.jpg",
+  "stanceMatch": "general anakin skywalker",
+  "cardMatch": "general anakin skywalker"
+ },
+ "General Grievous": {
+  "name": "General Grievous",
+  "stamina": 11,
+  "durability": 3,
+  "tags": [
+   "Droid",
+   "Separatist Alliance"
+  ],
+  "stances": [
+   "General Grievous|A",
+   "General Grievous|B"
+  ],
+  "card": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc20587535325216012096E8C0A27FFCE52CFF96EF554D125F7FC2E549723.png",
+  "cardBack": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc205875353252160152313335F2C199B8174FC38FBA7D7B581510628DCDF.png",
+  "stanceMatch": "general grievous",
+  "cardMatch": "general grievous"
+ },
+ "General Obi-Wan Kenobi": {
+  "name": "General Obi-Wan Kenobi",
+  "stamina": 10,
+  "durability": 3,
+  "tags": [
+   "212th",
+   "Force User",
+   "Galactic Republic",
+   "Jedi"
+  ],
+  "stances": [
+   "General Obi-Wan Kenobi|A",
+   "General Obi-Wan Kenobi|B"
+  ],
+  "card": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc2065508297729601813A3E2BB832DD6298AD14959C1C8FAE504516AE9C0.png",
+  "cardBack": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc2065507029320575939C4FBFB164D3E58F2C1AB6F53850A1E17DDD63330.png",
+  "stanceMatch": "general obi wan kenobi",
+  "cardMatch": "general obi wan kenobi"
+ },
+ "General Solo": {
+  "name": "General Solo",
+  "stamina": 9,
+  "durability": 3,
+  "tags": [
+   "Rebel Alliance",
+   "Scoundrel",
+   "Scout"
+  ],
+  "stances": [
+   "General Solo|A",
+   "General Solo|B"
+  ],
+  "card": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc2484374771507057856B365C1D248D6D9C9B0D3847A1301FEF2199E0486.png",
+  "cardBack": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc2484374771507058301C7C75C9F38FEB34664E9EA018EA99E3FA71422BF.png",
+  "stanceMatch": "general solo",
+  "cardMatch": "general solo"
+ },
+ "General Veers, Tactical Genius": {
+  "name": "General Veers, Tactical Genius",
+  "stamina": 9,
+  "durability": 3,
+  "tags": [
+   "Galactic Empire",
+   "Officer"
+  ],
+  "stances": [
+   "General Veers, Tactical Genius|A",
+   "General Veers, Tactical Genius|B"
+  ],
+  "card": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc569580409982365447637150D7954F7963D561E8C9B82CD3DBB7B93D9.png",
+  "cardBack": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc56958040998236729F163F4A33710AD7BF58502052E9C875C23040B2D.png",
+  "stanceMatch": "general veers tactical genius",
+  "cardMatch": "general veers tactical genius"
+ },
+ "Gideon Hask, Inferno Squad": {
+  "name": "Gideon Hask, Inferno Squad",
+  "stamina": 8,
+  "durability": 2,
+  "tags": [
+   "Galactic Empire",
+   "Scout"
+  ],
+  "stances": [
+   "Gideon Hask|A"
+  ],
+  "card": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc13840687028182384915FBC6C4BBDABB48091C88D96B57E013B65E69F1F7.png",
+  "cardBack": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc24843747715070626438688AD5D75FBA650EF3F26C50BF544A6F8239669.png",
+  "stanceMatch": "gideon hask",
+  "cardMatch": "gideon hask"
+ },
+ "Grand Admiral Thrawn": {
+  "name": "Grand Admiral Thrawn",
+  "stamina": 9,
+  "durability": 3,
+  "tags": [
+   "Galactic Empire",
+   "Warrior",
+   "Officer"
+  ],
+  "stances": [
+   "Grand Admiral Thrawn|A",
+   "Grand Admiral Thrawn|B"
+  ],
+  "card": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc25181578018738504248E8385EEB1D2B107E7C4B5C9B7E6574DE2EA12DA.png",
+  "cardBack": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc251815780187385151041E941AD23C8E3AA83B3EF00E0272755B24ABB1B.png",
+  "stanceMatch": "grand admiral thrawn",
+  "cardMatch": "grand admiral thrawn"
+ },
+ "Grand Inquisitor, Fallen Jedi": {
+  "name": "Grand Inquisitor, Fallen Jedi",
+  "stamina": 9,
+  "durability": 3,
+  "tags": [
+   "Force User",
+   "Galactic Empire",
+   "Inquisitorius"
+  ],
+  "stances": [
+   "Grand Inquisitor, Fallen Jedi|A",
+   "Grand Inquisitor, Fallen Jedi|B"
+  ],
+  "card": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc1261444156736667720641A281722B1033E78312BECC800DFC382DB9D35B.png",
+  "cardBack": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc2048623604714127510454DBB7BD72CBB85619017074632D975786BF308.png",
+  "stanceMatch": "grand inquisitor fallen jedi",
+  "cardMatch": "grand inquisitor fallen jedi"
+ },
+ "Greef Karga": {
+  "name": "Greef Karga",
+  "stamina": 8,
+  "durability": 2,
+  "tags": [
+   "Mercenary",
+   "Scoundrel"
+  ],
+  "stances": [
+   "Greef Karga|A"
+  ],
+  "card": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc243145240641571153652D600A1E7DB12E7C97813AAB5571B8C1A3145B7.png",
+  "cardBack": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc243145240641571189401DCC26E3BEEA02D221900F492DC6387E6CF438F.png",
+  "stanceMatch": "greef karga",
+  "cardMatch": "greef karga"
+ },
+ "Gwarm": {
+  "name": "Gwarm",
+  "stamina": 8,
+  "durability": 2,
+  "tags": [
+   "Mercenary",
+   "Scoundrel",
+   "Weequay"
+  ],
+  "stances": [
+   "Gwarm|A"
+  ],
+  "card": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc165915504906272093393F294720B5ECD0103BF96D89B99231F538093286.png",
+  "cardBack": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc1303682447765408256155301A621FC3F4A6B758DD13E97ED6BAFFF47D69.png",
+  "stanceMatch": "gwarm",
+  "cardMatch": "gwarm"
+ },
+ "Han and Chewie, In It for the Money": {
+  "name": "Han and Chewie, In It for the Money",
+  "stamina": 10,
+  "durability": 2,
+  "tags": [
+   "Mercenary",
+   "Scoundrel",
+   "Spy"
+  ],
+  "stances": [
+   "Han and Chewie, In It For The Money|A"
+  ],
+  "card": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc2518157801865884812FCC9530F30DAE097F19FDF23D0FAE1621993D6EA.jpg",
+  "cardBack": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc2518157801865885121CB551486E7E0B0CD9557FCA080911547977B7F18.jpg",
+  "stanceMatch": "han and chewie in it for money",
+  "cardMatch": "han and chewie in it for money"
+ },
+ "Hera Syndulla, Spectre-2": {
+  "name": "Hera Syndulla, Spectre-2",
+  "stamina": 9,
+  "durability": 3,
+  "tags": [
+   "Rebel Alliance",
+   "Spectre"
+  ],
+  "stances": [
+   "Hera Syndulla, Spectre-2|A",
+   "Hera Syndulla, Spectre-2|B"
+  ],
+  "card": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc2462984028318998922ED3F5ABF2B62A7ABA9B79D64144BBCE964C7700A.png",
+  "cardBack": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc24629840283189991532921C6C4B0487A0D9ADBDE05B0FD672AFF449ACB.png",
+  "stanceMatch": "hera syndulla spectre 2",
+  "cardMatch": "hera syndulla spectre 2"
+ },
+ "HK-87 Assassin Droids": {
+  "name": "HK-87 Assassin Droids",
+  "stamina": 7,
+  "durability": 2,
+  "tags": [
+   "Droid",
+   "Mercenary",
+   "Trooper"
+  ],
+  "stances": [
+   "HK-87, Assassin Droids|A"
+  ],
+  "card": "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc103697259509085815963AF4EDE305329888612D7D587954AF377E07B601.png",
+  "cardBack": "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc17734960909871413046C5D1B70F907A4C10CDFC2D39FCD4930AE0359E85.png",
+  "stanceMatch": "hk 87 assassin droids",
+  "cardMatch": "hk 87 assassin droids"
+ },
+ "Hondo, Honest Businessman": {
+  "name": "Hondo, Honest Businessman",
+  "stamina": 9,
+  "durability": 3,
+  "tags": [
+   "Mercenary",
+   "Scoundrel",
+   "Weequay"
+  ],
+  "stances": [
+   "Hondo, Honest Businessman|A",
+   "Hondo, Honest Businessman|B"
+  ],
+  "card": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc24415848730595534528149A65EF6CE5182787E6425B9D7A32B44BCCD35.png",
+  "cardBack": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc17740211715181749077BF9AE9195C7AB610C7C98FE30EFAD10D484EDF56.png",
+  "stanceMatch": "hondo honest businessman",
+  "cardMatch": "hondo honest businessman"
+ },
+ "IG-11, Assassin Droid": {
+  "name": "IG-11, Assassin Droid",
+  "stamina": 9,
+  "durability": 3,
+  "tags": [
+   "Bounty Hunter",
+   "Mercenary",
+   "Scoundrel",
+   "Droid"
+  ],
+  "stances": [
+   "IG-11, Assassin Droid|A"
+  ],
+  "card": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc24314524064157142397FD4E57202A25734E44A34DCB1177E465258850D.png",
+  "cardBack": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc2431452406415715026FD2F50965942FAF2E596074B174C7B590548AA99.png",
+  "stanceMatch": "ig 11 assassin droid",
+  "cardMatch": "ig 11 assassin droid"
+ },
+ "IG-88B, Created to Succeed": {
+  "name": "IG-88B, Created to Succeed",
+  "stamina": 9,
+  "durability": 2,
+  "tags": [
+   "Bounty Hunter",
+   "Droid",
+   "Mercenary",
+   "Scoundrel"
+  ],
+  "stances": [
+   "IG-88B, Created To Succeed|A"
+  ],
+  "card": "ex/46ED4734743/httpscdnsvcasmodeenetproductionamgcomuploads20240909232024SWP25BobaFettH1024x700png.png",
+  "cardBack": "ex/46ED4734743/httpscdnsvcasmodeenetproductionamgcomuploads20240909232024SWP25IG88BVpng.png",
+  "stanceMatch": "ig 88b created to succeed",
+  "cardMatch": "ig 88b created to succeed"
+ },
+ "Imperial Special Forces": {
+  "name": "Imperial Special Forces",
+  "stamina": 8,
+  "durability": 2,
+  "tags": [
+   "Galactic Empire",
+   "Scout"
+  ],
+  "stances": [
+   "Imperial Special Forces|A"
+  ],
+  "card": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc2484374771507071873BB249098393C5B25F97350747F91E6803ACB7ECD.png",
+  "cardBack": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc2484374771507073811C84A200C2B452B52100CD707848F64B3B400BD2E.png",
+  "stanceMatch": "imperial special forces",
+  "cardMatch": "imperial special forces"
+ },
+ "ISB Agents": {
+  "name": "ISB Agents",
+  "stamina": 8,
+  "durability": 2,
+  "tags": [
+   "Galactic Empire",
+   "Trooper",
+   "Spy"
+  ],
+  "stances": [
+   "ISB Agents|A"
+  ],
+  "card": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc25181578018738484445C38A1E0619F64373CA4DBAE62D26FA2C3451E67.png",
+  "cardBack": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc25181578018738491368400BFF8923415C05BC34E33121D26EA3096B79A.png",
+  "stanceMatch": "isb agents",
+  "cardMatch": "isb agents"
+ },
+ "Jango Fett, Bounty Hunter": {
+  "name": "Jango Fett, Bounty Hunter",
+  "stamina": 9,
+  "durability": 2,
+  "tags": [
+   "Bounty Hunter",
+   "Mercenary",
+   "Scoundrel",
+   "Separatist Alliance"
+  ],
+  "stances": [
+   "Jango Fett, Bounty Hunter|A"
+  ],
+  "card": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc13836134113184959959E2353B5A5D0873C60C4BB0B3CE605912D152A8E0.png",
+  "cardBack": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc2058753532488036424316D8E6328B3E37D9651339021C048531CBE1708.png",
+  "stanceMatch": "jango fett bounty hunter",
+  "cardMatch": "jango fett bounty hunter"
+ },
+ "Jedi Knight Luke Skywalker": {
+  "name": "Jedi Knight Luke Skywalker",
+  "stamina": 11,
+  "durability": 3,
+  "tags": [
+   "Force User",
+   "Jedi",
+   "Rebel Alliance"
+  ],
+  "stances": [
+   "Jedi Knight Luke Skywalker|A",
+   "Jedi Knight Luke Skywalker|B"
+  ],
+  "card": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc93331756134922773763A632DFEFEEC564AFB73824046271DEE8A5D2F15.png",
+  "cardBack": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc226481288192941547327F09772E64C8145EF20A10AC6BB99F2CEF32512.png",
+  "stanceMatch": "jedi knight luke skywalker",
+  "cardMatch": "jedi knight luke skywalker"
+ },
+ "Jedi Master Ki-Adi-Mundi": {
+  "name": "Jedi Master Ki-Adi-Mundi",
+  "stamina": 10,
+  "durability": 3,
+  "tags": [
+   "Force User",
+   "Galactic Republic",
+   "Jedi"
+  ],
+  "stances": [
+   "Jedi Master Ki-Adi-Mundi|A",
+   "Jedi Master Ki-Adi-Mundi|B"
+  ],
+  "card": "ex/46ED4734743/httpscdnsvcasmodeenetproductionamgcomuploads202412SWP50KiAdiMundiH768x533png.png",
+  "cardBack": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc33313055663303105191D94CDF4BF716C39F0D80F616EEBDD713F9D6A.png",
+  "stanceMatch": "jedi master ki adi mundi",
+  "cardMatch": "jedi master ki adi mundi"
+ },
+ "Jedi Master Kit Fisto": {
+  "name": "Jedi Master Kit Fisto",
+  "stamina": 10,
+  "durability": 3,
+  "tags": [
+   "Aquatic",
+   "Force User",
+   "Galactic Republic",
+   "Jedi"
+  ],
+  "stances": [
+   "Jedi Master Kit Fisto|A",
+   "Jedi Master Kit Fisto|B"
+  ],
+  "card": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc17554177072633781090C6BC560CAD6DEBA89371E4F8992B31C15D02A.png",
+  "cardBack": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc2064377962738357962188405F2F4FB68436BDE463E86BCC9F0D1678E4F.png",
+  "stanceMatch": "jedi master kit fisto",
+  "cardMatch": "jedi master kit fisto"
+ },
+ "Jedi Master Luminara Unduli": {
+  "name": "Jedi Master Luminara Unduli",
+  "stamina": 9,
+  "durability": 3,
+  "tags": [
+   "Force User",
+   "Galactic Republic",
+   "Jedi"
+  ],
+  "stances": [
+   "Jedi Master Luminara Unduli|A",
+   "Jedi Master Luminara Unduli|B"
+  ],
+  "card": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc2058753532487990487C70E2EA36BE95818E735633BD9020794626E0BDB.png",
+  "cardBack": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc20587535324879912110011757647EC6895FF63F3CAF0FAF357478AC1CC.png",
+  "stanceMatch": "jedi master luminara unduli",
+  "cardMatch": "jedi master luminara unduli"
+ },
+ "Jedi Master Mace Windu": {
+  "name": "Jedi Master Mace Windu",
+  "stamina": 11,
+  "durability": 3,
+  "tags": [
+   "Force User",
+   "Galactic Republic",
+   "Jedi"
+  ],
+  "stances": [
+   "Jedi Master Mace Windu|A",
+   "Jedi Master Mace Windu|B"
+  ],
+  "card": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc12903803804933638675BAAB6D25DA942CAF9F7B9B4F42495E9D77C51CCA.png",
+  "cardBack": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc13949865395707929566068C9A33096D34AA34BB3AB916FD94A7965F952B.png",
+  "stanceMatch": "jedi master mace windu",
+  "cardMatch": "jedi master mace windu"
+ },
+ "Jedi Master Plo Koon": {
+  "name": "Jedi Master Plo Koon",
+  "stamina": 10,
+  "durability": 3,
+  "tags": [
+   "Force User",
+   "Galactic Republic",
+   "Jedi"
+  ],
+  "stances": [
+   "Jedi Master Plo Koon|A",
+   "Jedi Master Plo Koon|B"
+  ],
+  "card": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc2074527799713349979620925CD1D7A9A4EDEA9C7A3D9EAD5E3B1AD941E.png",
+  "cardBack": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc2100422066958147698F94ACAC51343B3BE6F8B900FCAC58B7BF0048B40.png",
+  "stanceMatch": "jedi master plo koon",
+  "cardMatch": "jedi master plo koon"
+ },
+ "Jedi Master Shaak Ti": {
+  "name": "Jedi Master Shaak Ti",
+  "stamina": 8,
+  "durability": 2,
+  "tags": [
+   "Force User",
+   "Galactic Republic",
+   "Jedi"
+  ],
+  "stances": [
+   "Jedi Master Shaak Ti|A"
+  ],
+  "card": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc333135088345393898B5D9C96F05BB3D8DA609452BB4E3D24430002E7.png",
+  "cardBack": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc3331350883453951626BB658CBC4BBFF2EF9AFD3EB5418A281CED6DAE.png",
+  "stanceMatch": "jedi master shaak ti",
+  "cardMatch": "jedi master shaak ti"
+ },
+ "Jyn Erso, Stardust": {
+  "name": "Jyn Erso, Stardust",
+  "stamina": 9,
+  "durability": 3,
+  "tags": [
+   "Rebel Alliance",
+   "Scoundrel",
+   "Spy"
+  ],
+  "stances": [
+   "Jyn Erso, Stardust|A",
+   "Jyn Erso, Stardust|B"
+  ],
+  "card": "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc108712658854273784764FC767D4404597FE28AB7B608830A0E1C0FBE936.png",
+  "cardBack": "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc1320434281542812430119185598DC40B2BB9A084FDC1F5362ECF684FDBD.png",
+  "stanceMatch": "jyn erso stardust",
+  "cardMatch": "jyn erso stardust"
+ },
+ "K-2SO, Outspoken Enforcer": {
+  "name": "K-2SO, Outspoken Enforcer",
+  "stamina": 9,
+  "durability": 2,
+  "tags": [
+   "Droid",
+   "Rebel Alliance",
+   "Spy"
+  ],
+  "stances": [
+   "K-250, Outspoken Enforcer|A"
+  ],
+  "card": "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc1755535023960334337E319362B87C39801F7E632E90F72ACA4F8AF9E.png",
+  "cardBack": "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc17555350239603550EA1E84B98FEF6AE183629D3E6F7CD5214001B9AB.png",
+  "stanceMatch": "k 250 outspoken enforcer",
+  "cardMatch": "k 250 outspoken enforcer"
+ },
+ "Kalani, Super Tactical Droid": {
+  "name": "Kalani, Super Tactical Droid",
+  "stamina": 10,
+  "durability": 2,
+  "tags": [
+   "Battle Droid",
+   "Droid",
+   "Separatist Alliance"
+  ],
+  "stances": [
+   "Kalani, Super Tactical Droid|A"
+  ],
+  "card": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc20655070293207121834DABE8ECBDF16C7937C10EC8954996AA0A1A6455.png",
+  "cardBack": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc206550585367639603396C07867403E4D77B11EC565A443196BA5487547.png",
+  "stanceMatch": "kalani super tactical droid",
+  "cardMatch": "kalani super tactical droid"
+ },
+ "Kanan Jarrus, Spectre-1": {
+  "name": "Kanan Jarrus, Spectre-1",
+  "stamina": 10,
+  "durability": 3,
+  "tags": [
+   "Force User",
+   "Jedi",
+   "Rebel Alliance",
+   "Scoundrel",
+   "Spectre"
+  ],
+  "stances": [
+   "Kanan Jarrus, Spectre-1|A",
+   "Kanan Jarrus, Spectre-1|B"
+  ],
+  "card": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc2484375407141567582A4D968D159927C2B9C1ACFACB74B79435DDAE138.png",
+  "cardBack": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc2484375407141567793499BCFAC28A95EDCAEC37A936F82B710C015E30B.png",
+  "stanceMatch": "kanan jarrus spectre 1",
+  "cardMatch": "kanan jarrus spectre 1"
+ },
+ "Kraken, Super Tactical Droid": {
+  "name": "Kraken, Super Tactical Droid",
+  "stamina": 10,
+  "durability": 2,
+  "tags": [
+   "Battle Droid",
+   "Droid",
+   "Separatist Alliance"
+  ],
+  "stances": [
+   "Kraken, Super Tactical Droid|A"
+  ],
+  "card": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc20486236047091293038748BCF35F792618BD55C0C17435205536C5267D.png",
+  "cardBack": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc2048623604709129786BD5BC42CD8832EE34422027260DF0C252EC43D35.png",
+  "stanceMatch": "kraken super tactical droid",
+  "cardMatch": "kraken super tactical droid"
+ },
+ "Lando and R2-D2, Inside Job": {
+  "name": "Lando and R2-D2, Inside Job",
+  "stamina": 7,
+  "durability": 2,
+  "tags": [
+   "Rebel Alliance",
+   "Scoundrel",
+   "Spy"
+  ],
+  "stances": [
+   "Lando and R2-D2, Inside Job|A"
+  ],
+  "card": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc2264812881891403149B640055F55B537D28DC57949E31F6E2FAC44A5B1.png",
+  "cardBack": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc2264812881891403579B3561A0A02DA4B82A92D6F0C1580B0621B535849.png",
+  "stanceMatch": "lando and r2 d2 inside job",
+  "cardMatch": "lando and r2 d2 inside job"
+ },
+ "Lando Calrissian, Galactic Entrepreneur": {
+  "name": "Lando Calrissian, Galactic Entrepreneur",
+  "stamina": 9,
+  "durability": 3,
+  "tags": [
+   "Bespin",
+   "Scoundrel"
+  ],
+  "stances": [
+   "Land Calrissian, Galactic Entrepeneur|A",
+   "Land Calrissian, Galactic Entrepeneur|B"
+  ],
+  "card": "ex/46ED4734743/httpscdnsvcasmodeenetproductionamgcomuploads202409SWP47LandoCalrissianH768x525jpeg.jpg",
+  "cardBack": "ex/46ED4734743/httpscdnsvcasmodeenetproductionamgcomuploads202409SWP47LandoCalrissianV600x915jpeg.jpg",
+  "stanceMatch": "land calrissian galactic entrepeneur",
+  "cardMatch": "land calrissian galactic entrepeneur"
+ },
+ "Leia Organa, Freedom Fighter": {
+  "name": "Leia Organa, Freedom Fighter",
+  "stamina": 10,
+  "durability": 3,
+  "tags": [
+   "Endor",
+   "Rebel Alliance",
+   "Scout",
+   "Warrior"
+  ],
+  "stances": [
+   "Leia Organa, Freedom Fighter|A",
+   "Leia Organa, Freedom Fighter|B"
+  ],
+  "card": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc2265940047721721832FAAA46CEAEF86BAC422832A83F4E765C34EAF4B9.png",
+  "cardBack": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc22659400477217222283C1368C34EA39D1D047EDCBB82BE6BF0DF39F5B3.png",
+  "stanceMatch": "leia organa freedom fighter",
+  "cardMatch": "leia organa freedom fighter"
+ },
+ "Lobot, Computer Liaison Officer": {
+  "name": "Lobot, Computer Liaison Officer",
+  "stamina": 8,
+  "durability": 2,
+  "tags": [
+   "Bespin",
+   "Scoundrel"
+  ],
+  "stances": [
+   "Lobot, Computer Liaison Officer|A"
+  ],
+  "card": "ex/46ED4734743/httpscdnsvcasmodeenetproductionamgcomuploads202409SWP47LobotH768x525jpeg.jpg",
+  "cardBack": "ex/46ED4734743/httpscdnsvcasmodeenetproductionamgcomuploads202409SWP47LobotV600x915jpeg.jpg",
+  "stanceMatch": "lobot computer liaison officer",
+  "cardMatch": "lobot computer liaison officer"
+ },
+ "Logray, Bright Tree Shaman": {
+  "name": "Logray, Bright Tree Shaman",
+  "stamina": 9,
+  "durability": 2,
+  "tags": [
+   "Endor",
+   "Ewok",
+   "Shaman"
+  ],
+  "stances": [
+   "Logray, Bright Tree Shaman|A",
+   "Logray, Bright Tree Shaman|B"
+  ],
+  "card": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc124015259717721510728A8E6A130668B85734B086F5EB2ABD8C6CE34EA0.png",
+  "cardBack": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc2265940047721560164FD3813F2D7388F52B6B11CEC565080DB7F892C86.png",
+  "stanceMatch": "logray bright tree shaman",
+  "cardMatch": "logray bright tree shaman"
+ },
+ "Lord Maul": {
+  "name": "Lord Maul",
+  "stamina": 11,
+  "durability": 2,
+  "tags": [
+   "Dathomirian",
+   "Force User",
+   "Scoundrel",
+   "Shadow Collective"
+  ],
+  "stances": [
+   "Lord Maul|A",
+   "Lord Maul|B"
+  ],
+  "card": "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc2065507029320707138580791A9907E8945ED4987409F1172F119B2FF99.png",
+  "cardBack": "ex/7E07B2A4542/httpssteamusercontentaakamaihdnetugc2064379228449351554957EF0D8387480E75685C5E6D75700E0F74313DD.jpg",
+  "stanceMatch": "lord maul",
+  "cardMatch": "lord maul"
+ },
+ "Luke Skywalker, Daring Hero": {
+  "name": "Luke Skywalker, Daring Hero",
+  "stamina": 7,
+  "durability": 2,
+  "tags": [
+   "Force User",
+   "Rebel Alliance",
+   "Spy"
+  ],
+  "stances": [
+   "Luke Skywalker, Daring Hero|A"
+  ],
+  "card": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc569580409982420350B016EB73DF306CE7BCFC0B5FF4028A107735AEE.png",
+  "cardBack": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc5695804099824213384CBA856676806F0198EBBF4EA31100731568569.png",
+  "stanceMatch": "luke skywalker daring hero",
+  "cardMatch": "luke skywalker daring hero"
+ },
+ "MagnaGuard": {
+  "name": "MagnaGuard",
+  "stamina": 9,
+  "durability": 2,
+  "tags": [
+   "Battle Droid",
+   "Droid",
+   "Separatist Alliance",
+   "Trooper"
+  ],
+  "stances": [
+   "MagnaGuard|A"
+  ],
+  "card": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc13076434291389071622C3B549E69E97D6DAF55280E6112028665B5209EE.png",
+  "cardBack": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc2058753532488037486ADBC13857A29AEBF53D21991B9E10680DC2A0F8A.png",
+  "stanceMatch": "magnaguard",
+  "cardMatch": "magnaguard"
+ },
+ "Mandalorian Super Commandos": {
+  "name": "Mandalorian Super Commandos",
+  "stamina": 8,
+  "durability": 2,
+  "tags": [
+   "Mandalorian",
+   "Shadow Collective",
+   "Super Commando",
+   "Trooper"
+  ],
+  "stances": [
+   "Mandalorian Super Commandos|A"
+  ],
+  "card": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc20655070293207101098B4C5FD8F87BAA7BF083CF4BB8434819A06712D7.png",
+  "cardBack": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc2065507029311359719BDC2F533B249D6A5130000FE7FE4A88F275153F0.jpg",
+  "stanceMatch": "mandalorian super commandos",
+  "cardMatch": "mandalorian super commandos"
+ },
+ "Moff Gideon": {
+  "name": "Moff Gideon",
+  "stamina": 10,
+  "durability": 3,
+  "tags": [
+   "Galactic Empire",
+   "Scoundrel"
+  ],
+  "stances": [
+   "Moff Gideon|A",
+   "Moff Gideon|B"
+  ],
+  "card": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc24415848730293527721FEF35C865D4DF9A7D26610BFA723CADAD6CCB32.png",
+  "cardBack": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc244158487302935342106F9E7CF696148743997DA07F0E8B98D9F673882.png",
+  "stanceMatch": "moff gideon",
+  "cardMatch": "moff gideon"
+ },
+ "Mother Talzin": {
+  "name": "Mother Talzin",
+  "stamina": 10,
+  "durability": 3,
+  "tags": [
+   "Dathomirian",
+   "Force User",
+   "Nightsister"
+  ],
+  "stances": [
+   "Mother Talzin|A",
+   "Mother Talzin|B"
+  ],
+  "card": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc20486236046690955190B209E7043BC523D421D445F5BB0576A74B9D3E1.png",
+  "cardBack": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc20486236046690958614EBA738395EAE19C6433CFA16087C15F4B264281.png",
+  "stanceMatch": "mother talzin",
+  "cardMatch": "mother talzin"
+ },
+ "Naboo Royal Handmaidens": {
+  "name": "Naboo Royal Handmaidens",
+  "stamina": 8,
+  "durability": 2,
+  "tags": [
+   "Galactic Republic",
+   "Handmaiden",
+   "Trooper"
+  ],
+  "stances": [
+   "Naboo Royal Handmaidens|A"
+  ],
+  "card": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc20486287674439201527AF7171314FEF1E05170DD76B1B44050671AE14B.png",
+  "cardBack": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc2048628767443920583E1D6AE28C4E44EF0CB2DA216682A404833CAD72A.png",
+  "stanceMatch": "naboo royal handmaidens",
+  "cardMatch": "naboo royal handmaidens"
+ },
+ "Nahdar Vebb, Jedi Knight": {
+  "name": "Nahdar Vebb, Jedi Knight",
+  "stamina": 8,
+  "durability": 2,
+  "tags": [
+   "Aquatic",
+   "Force User",
+   "Galactic Republic",
+   "Jedi"
+  ],
+  "stances": [
+   "Nahdar Vebb, Jedi Knight|A"
+  ],
+  "card": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc175541770726342781D6652FCA9B48E9129A902538CE528DF4DB817A3.png",
+  "cardBack": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc3331350883453951626BB658CBC4BBFF2EF9AFD3EB5418A281CED6DAE.png",
+  "stanceMatch": "nahdar vebb jedi knight",
+  "cardMatch": "nahdar vebb jedi knight"
+ },
+ "Nightsister Acolytes": {
+  "name": "Nightsister Acolytes",
+  "stamina": 7,
+  "durability": 2,
+  "tags": [
+   "Dathomirian",
+   "Nightsister",
+   "Trooper"
+  ],
+  "stances": [
+   "Nightsister Acolytes|A"
+  ],
+  "card": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc204862360466909924342F79565C5477F900019E83E2606BCDDE0628A39.png",
+  "cardBack": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc2048623604669099755E47B13D975501AA4A01931619030CBF109D48B23.png",
+  "stanceMatch": "nightsister acolytes",
+  "cardMatch": "nightsister acolytes"
+ },
+ "Nossor Ri": {
+  "name": "Nossor Ri",
+  "stamina": 7,
+  "durability": 2,
+  "tags": [
+   "Aquatic",
+   "Scoundrel",
+   "Separatist Alliance"
+  ],
+  "stances": [
+   "Nossor Ri|A",
+   "Nossor Ri|B"
+  ],
+  "card": "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc12624633113329474460E82CB01F6F957DBE4A393042CE5379453D7D7C98.png",
+  "cardBack": "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc15577151632479447724E24F275B99EE813631D0EAF14D8FCE4A40AEFBC7.png",
+  "stanceMatch": "nossor ri",
+  "cardMatch": "nossor ri"
+ },
+ "Obi-Wan Kenobi, Out of Hiding": {
+  "name": "Obi-Wan Kenobi, Out of Hiding",
+  "stamina": 8,
+  "durability": 2,
+  "tags": [
+   "Force User",
+   "Jedi"
+  ],
+  "stances": [
+   "Obi-Wan Kenobi, Out of Hiding|A"
+  ],
+  "card": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc1454273717438014837210868CA937B0347A7437C890F56B5B65F9B77747.png",
+  "cardBack": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc2048623604714117147E9C56FD2FC0222AAB0F00A010EA1BB0153D89C57.png",
+  "stanceMatch": "obi wan kenobi out of hiding",
+  "cardMatch": "obi wan kenobi out of hiding"
+ },
+ "Padawan Ahsoka Tano": {
+  "name": "Padawan Ahsoka Tano",
+  "stamina": 8,
+  "durability": 2,
+  "tags": [
+   "Force User",
+   "Galactic Republic",
+   "Jedi",
+   "Padawan"
+  ],
+  "stances": [
+   "Padawan Ahsoka Tano|A"
+  ],
+  "card": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc2058753532487972380C675C1E6AED3B0F43613664F5EFBB5F2069154EC.png",
+  "cardBack": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc2058753532487972968B4780D7F96D9DE09093950A34B3C44F1F2BFA739.png",
+  "stanceMatch": "padawan ahsoka tano",
+  "cardMatch": "padawan ahsoka tano"
+ },
+ "Padawan Learners": {
+  "name": "Padawan Learners",
+  "stamina": 7,
+  "durability": 2,
+  "tags": [
+   "Force User",
+   "Galactic Republic",
+   "Jedi",
+   "Padawan"
+  ],
+  "stances": [
+   "Padawan Learner|A"
+  ],
+  "card": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc569580409978490449E79979494B2845FECE4F558AB6B6B3F956158F6.png",
+  "cardBack": "ex/46ED4734743/httpscdnsvcasmodeenetproductionamgcomuploads202409SWP47WingGuardV600x915jpeg.jpg",
+  "stanceMatch": "padawan learner",
+  "cardMatch": "padawan learner"
+ },
+ "Paploo, Curious Creature": {
+  "name": "Paploo, Curious Creature",
+  "stamina": 9,
+  "durability": 2,
+  "tags": [
+   "Endor",
+   "Ewok",
+   "Scout"
+  ],
+  "stances": [
+   "Paploo, Curious Creature|A"
+  ],
+  "card": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc226594004772168540734C1715E0F9BE863BEC40590690A55D50FC9FB17.png",
+  "cardBack": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc22659400477216857963C00EBBAD4DC13265EAE9FC6DE7611FB201646ED.png",
+  "stanceMatch": "paploo curious creature",
+  "cardMatch": "paploo curious creature"
+ },
+ "Paz Vizsla": {
+  "name": "Paz Vizsla",
+  "stamina": 8,
+  "durability": 3,
+  "tags": [
+   "Mandalorian",
+   "Mercenary",
+   "Scoundrel"
+  ],
+  "stances": [
+   "Paz Vizla|A",
+   "Paz Vizla|B"
+  ],
+  "card": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc56958040998238681B7BFDFA18DA9285C3D809D75D34A554811DAE995.png",
+  "cardBack": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc5695804099823880081A7E19452EAF6BE481ADDE08C8EA9F51CC3A125.png",
+  "stanceMatch": "paz vizla",
+  "cardMatch": "paz vizla"
+ },
+ "Princess Leia, Charming to the Last": {
+  "name": "Princess Leia, Charming to the Last",
+  "stamina": 9,
+  "durability": 3,
+  "tags": [
+   "Rebel Alliance",
+   "Spy",
+   "Warrior"
+  ],
+  "stances": [
+   "Princess Leia, Charming to the Last|A",
+   "Princess Leia, Charming to the Last|B"
+  ],
+  "card": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc5695804099824456086F3A99135D4475A62007090D91C9DE0CCB5AD37.png",
+  "cardBack": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc5695804099824472493D86AE9744922FD62B27A4EFF7BE863BF98636F.png",
+  "stanceMatch": "princess leia charming to last",
+  "cardMatch": "princess leia charming to last"
+ },
+ "Queen Padmé Amidala": {
+  "name": "Queen Padmé Amidala",
+  "stamina": 9,
+  "durability": 3,
+  "tags": [
+   "Galactic Republic"
+  ],
+  "stances": [
+   "Queen Padme Amidala|A",
+   "Queen Padme Amidala|B"
+  ],
+  "card": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc20486274985356641288F4582AB06F394BC07BA8DCDB19761C89D3BC2A4.png",
+  "cardBack": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc2048627498535664490EF7569A92B28C1D075EAA9DF23201FA92CC97F81.png",
+  "stanceMatch": "queen padme amidala",
+  "cardMatch": "queen padme amidala"
+ },
+ "RC-1138 \"Boss\"": {
+  "name": "RC-1138 \"Boss\"",
+  "stamina": 10,
+  "durability": 3,
+  "tags": [
+   "Clone Commando",
+   "Clone Trooper",
+   "Delta Squad",
+   "Galactic Republic"
+  ],
+  "stances": [
+   "RC-1138 Boss|A",
+   "RC-1138 Boss|B"
+  ],
+  "card": "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc1438806989736990130394C677852C5D143D4977D728188D2D73C75C97D4.png",
+  "cardBack": "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc17734960909871413046C5D1B70F907A4C10CDFC2D39FCD4930AE0359E85.png",
+  "stanceMatch": "rc 1138 boss",
+  "cardMatch": "rc 1138 boss"
+ },
+ "RC-1140 \"Fixer\"": {
+  "name": "RC-1140 \"Fixer\"",
+  "stamina": 8,
+  "durability": 2,
+  "tags": [
+   "Clone Commando",
+   "Clone Trooper",
+   "Delta Squad",
+   "Galactic Republic"
+  ],
+  "stances": [
+   "RC-1140 Fixer|A",
+   "RC-1140 Fixer|B"
+  ],
+  "card": "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc10765259066272135282110C4A716D2BB34D0878DA9AE9389610881D4C44.png",
+  "cardBack": "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc17734960909871413046C5D1B70F907A4C10CDFC2D39FCD4930AE0359E85.png",
+  "stanceMatch": "rc 1140 fixer",
+  "cardMatch": "rc 1140 fixer"
+ },
+ "Rebel Commandos": {
+  "name": "Rebel Commandos",
+  "stamina": 8,
+  "durability": 2,
+  "tags": [
+   "Rebel Alliance",
+   "Scout",
+   "Trooper"
+  ],
+  "stances": [
+   "Rebel Commandos|A"
+  ],
+  "card": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc2484374771507067278D85B44D23BEBDDD2B7B122849C1F6C69AC0F7E0F.png",
+  "cardBack": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc2484374771507067697F82A53518B32E9B79C8C45CF197A16EE1C6B4327.png",
+  "stanceMatch": "rebel commandos",
+  "cardMatch": "rebel commandos"
+ },
+ "Rebel Pathfinders": {
+  "name": "Rebel Pathfinders",
+  "stamina": 8,
+  "durability": 2,
+  "tags": [
+   "Rebel Alliance",
+   "Scout",
+   "Spy",
+   "Trooper"
+  ],
+  "stances": [
+   "Rebel Pathfinders|A"
+  ],
+  "card": "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc17555350239604444B67BAE62BDCBCEB08B8F3EB7BE4A808509137278.png",
+  "cardBack": "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc17555350239604726F367BF1473E22E0A4B272B0AA090C18512940046.png",
+  "stanceMatch": "rebel pathfinders",
+  "cardMatch": "rebel pathfinders"
+ },
+ "Republic Clone Commandos": {
+  "name": "Republic Clone Commandos",
+  "stamina": 7,
+  "durability": 2,
+  "tags": [
+   "Clone Commando",
+   "Clone Trooper",
+   "Galactic Republic",
+   "Trooper"
+  ],
+  "stances": [
+   "Republic Clone Commandos|A"
+  ],
+  "card": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc18399198620802873754F615AFC40B2C33ED6EA0EC8FD2A1812DDA6A3EAD.png",
+  "cardBack": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc20576282672265617303182B481887CE5C25459C2632E0AACC1C076C1C5.png",
+  "stanceMatch": "republic clone commandos",
+  "cardMatch": "republic clone commandos"
+ },
+ "Riff Tamson": {
+  "name": "Riff Tamson",
+  "stamina": 9,
+  "durability": 3,
+  "tags": [
+   "Aquatic",
+   "Scoundrel",
+   "Separatist Alliance"
+  ],
+  "stances": [
+   "Riff Tamson|A",
+   "Riff Tamson|B"
+  ],
+  "card": "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc109869888675821759122EA2AF7CB2D95B17984E5151B1197709916FC6A2.png",
+  "cardBack": "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc15577151632479447724E24F275B99EE813631D0EAF14D8FCE4A40AEFBC7.png",
+  "stanceMatch": "riff tamson",
+  "cardMatch": "riff tamson"
+ },
+ "Sabé, Royal Bodyguard": {
+  "name": "Sabé, Royal Bodyguard",
+  "stamina": 9,
+  "durability": 2,
+  "tags": [
+   "Galactic Republic",
+   "Handmaiden"
+  ],
+  "stances": [
+   "Sabe, Royal Bodyguard|A"
+  ],
+  "card": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc20486287674439233335E0EB430B8DFF10B968242E240B98FF2CA5B1A64.png",
+  "cardBack": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc2048628767443923728E1A3D5459BF145C0358701C6E260DEB9DEB71135.png",
+  "stanceMatch": "sabe royal bodyguard",
+  "cardMatch": "sabe royal bodyguard"
+ },
+ "Sabine Wren, Spectre-5": {
+  "name": "Sabine Wren, Spectre-5",
+  "stamina": 8,
+  "durability": 2,
+  "tags": [
+   "Clan Wren",
+   "Mandalorian",
+   "Rebel Alliance",
+   "Spectre"
+  ],
+  "stances": [
+   "Sabine Wren, Spectre-5|A"
+  ],
+  "card": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc246298402831900173865BBF1D95E8E4133F91AF5CECD12F339D84D770E.png",
+  "cardBack": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc246298402831900206254128B5057857FBB57A98B975CA7278ED9457119.png",
+  "stanceMatch": "sabine wren spectre 5",
+  "cardMatch": "sabine wren spectre 5"
+ },
+ "Savage Opress": {
+  "name": "Savage Opress",
+  "stamina": 10,
+  "durability": 2,
+  "tags": [
+   "Dathomirian",
+   "Force User",
+   "Separatist Alliance",
+   "Sith"
+  ],
+  "stances": [
+   "Savage Opress|A"
+  ],
+  "card": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc20486236047141515840C4701BD949C837671ED7309CC8F933A331F9C3F.png",
+  "cardBack": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc2048623604714151867A4244A99BAB2C8913B2AEFA3DC93D22759320E4D.png",
+  "stanceMatch": "savage opress",
+  "cardMatch": "savage opress"
+ },
+ "\"Sev\" and \"Scorch\"": {
+  "name": "\"Sev\" and \"Scorch\"",
+  "stamina": 8,
+  "durability": 2,
+  "tags": [
+   "Clone Commando",
+   "Clone Trooper",
+   "Delta Squad",
+   "Galactic Republic"
+  ],
+  "stances": [
+   "Sev and Scorch|A",
+   "Sev and Scorch|B"
+  ],
+  "card": "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc1260333227634473695203273B43FD8C86F589C47ADEAB25E43B02CC820A.png",
+  "cardBack": "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc17734960909871413046C5D1B70F907A4C10CDFC2D39FCD4930AE0359E85.png",
+  "stanceMatch": "sev and scorch",
+  "cardMatch": "sev and scorch"
+ },
+ "Shin Hati, Eager Apprentice": {
+  "name": "Shin Hati, Eager Apprentice",
+  "stamina": 8,
+  "durability": 2,
+  "tags": [
+   "Force User",
+   "Mercenary",
+   "Scoundrel"
+  ],
+  "stances": [
+   "Shin Hati, Eager Apprentice|A"
+  ],
+  "card": "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc16310161845372353024E375D3C0DCFB79AE5D7152E165B68092816A31C8.png",
+  "cardBack": "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc1761653178152679518374DB8BC2EB4B1F616AFAA8FA059495BCACFFBF18.png",
+  "stanceMatch": "shin hati eager apprentice",
+  "cardMatch": "shin hati eager apprentice"
+ },
+ "Shoretroopers": {
+  "name": "Shoretroopers",
+  "stamina": 8,
+  "durability": 2,
+  "tags": [
+   "Galactic Empire",
+   "Stormtrooper",
+   "Trooper"
+  ],
+  "stances": [
+   "Shoretroopers|A"
+  ],
+  "card": "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc17554715050300256773A7D8DCF70ECFE967112A82557DECBA42AD6F5.png",
+  "cardBack": "ex/FB3DC08A050/httpssteamusercontentaakamaihdnetugc175547150503012941CC1B1358B8909764B1D6472CC752FDBCFB99C4C.png",
+  "stanceMatch": "shoretroopers",
+  "cardMatch": "shoretroopers"
+ },
+ "Snowtrooper Lieutenant": {
+  "name": "Snowtrooper Lieutenant",
+  "stamina": 9,
+  "durability": 2,
+  "tags": [
+   "Galactic Empire",
+   "Stormtrooper"
+  ],
+  "stances": [
+   "Snowtrooper Lieutenant|A"
+  ],
+  "card": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc56958040998229007E585FC139E4715024455C0F8D89E9D0BC82B5E98.png",
+  "cardBack": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc56958040998229256EFB06D12E1235CF40012E27FC9A3DA8EE689EE9D.png",
+  "stanceMatch": "snowtrooper lieutenant",
+  "cardMatch": "snowtrooper lieutenant"
+ },
+ "Snowtroopers": {
+  "name": "Snowtroopers",
+  "stamina": 8,
+  "durability": 2,
+  "tags": [
+   "Galactic Empire",
+   "Stormtrooper",
+   "Trooper"
+  ],
+  "stances": [
+   "Snowtroopers|A"
+  ],
+  "card": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc56958040998234611F8DF569FAC398A4420151748F0FE41FCA6CD9FCF.png",
+  "cardBack": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc56958040998234575DEB50B176A1BCBED758D1FB35D66CD9F3265254E.png",
+  "stanceMatch": "snowtroopers",
+  "cardMatch": "snowtroopers"
+ },
+ "Stormtrooper Sergeant": {
+  "name": "Stormtrooper Sergeant",
+  "stamina": 9,
+  "durability": 2,
+  "tags": [
+   "Galactic Empire",
+   "Stormtrooper"
+  ],
+  "stances": [
+   "Stormtrooper Sergeant|A"
+  ],
+  "card": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc2264812881891418817DFDEA71B74419AD0117E406BC6B0E6C495CDA7F7.png",
+  "cardBack": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc2264812881891419190867D39A9EA53B5AB8F1C5DF27B64CB7CAA0B7A16.png",
+  "stanceMatch": "stormtrooper sergeant",
+  "cardMatch": "stormtrooper sergeant"
+ },
+ "Stormtroopers": {
+  "name": "Stormtroopers",
+  "stamina": 9,
+  "durability": 2,
+  "tags": [
+   "Galactic Empire",
+   "Stormtrooper",
+   "Trooper"
+  ],
+  "stances": [
+   "Stormtroopers|A"
+  ],
+  "card": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc2264812881891413497E1B96286B98763BEBBB46845ADFF0F44DFB91D53.png",
+  "cardBack": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc226481288189141388451A1AEE7F72FB766DC6AC6BF294EA11A1262F63B.png",
+  "stanceMatch": "stormtroopers",
+  "cardMatch": "stormtroopers"
+ },
+ "The Armorer": {
+  "name": "The Armorer",
+  "stamina": 10,
+  "durability": 3,
+  "tags": [
+   "Mandalorian",
+   "Mercenary",
+   "Scoundrel"
+  ],
+  "stances": [
+   "The Armorer|A",
+   "The Armorer|B"
+  ],
+  "card": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc56958040998223757C42E28D9319FDA74D74578886A2331922CFACD1D.png",
+  "cardBack": "ex/46ED4734743/httpssteamusercontentaakamaihdnetugc5695804099822383965E5EDADB37331883A49133CCF329F4D3BAA2F4B.png",
+  "stanceMatch": "armorer",
+  "cardMatch": "armorer"
+ },
+ "The Mandalorian": {
+  "name": "The Mandalorian",
+  "stamina": 11,
+  "durability": 3,
+  "tags": [
+   "Bounty Hunter",
+   "Mandalorian",
+   "Mercenary",
+   "Scoundrel"
+  ],
+  "stances": [
+   "The Mandalorian|A",
+   "The Mandalorian|B"
+  ],
+  "card": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc2431453671042828921BBC1A55C494D75AAE191AEEFD06A0CB36585030E.png",
+  "cardBack": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc24314536710428293952C8D01CA3A112091CF07A005AF220BD3F71605D0.png",
+  "stanceMatch": "mandalorian",
+  "cardMatch": "mandalorian"
+ },
+ "Third Sister": {
+  "name": "Third Sister",
+  "stamina": 9,
+  "durability": 2,
+  "tags": [
+   "Force User",
+   "Galactic Empire",
+   "Inquisitorius"
+  ],
+  "stances": [
+   "Third Sister|A"
+  ],
+  "card": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc140380906531098822023F3F2FE04A015D28CE8EDA56E69799D6EEE0C192.png",
+  "cardBack": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc20486236047141304747C8971F8F275233984FB93E0B1B13619E1980014.png",
+  "stanceMatch": "third sister",
+  "cardMatch": "third sister"
+ },
+ "Weequay Pirates": {
+  "name": "Weequay Pirates",
+  "stamina": 9,
+  "durability": 2,
+  "tags": [
+   "Mercenary",
+   "Scoundrel",
+   "Trooper",
+   "Weequay"
+  ],
+  "stances": [
+   "Weequay Pirates|A"
+  ],
+  "card": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc11160225948333239677017E8C06ABFFD82050B89DEBDA119AE3ECA0BACE.png",
+  "cardBack": "ex/88A86D37BB0/httpssteamusercontentaakamaihdnetugc150229122436053570008FB1A0435145AD999A8E70A657E711FD79ADBA81.png",
+  "stanceMatch": "weequay pirates",
+  "cardMatch": "weequay pirates"
+ },
+ "Wicket, Intrepid Warrior": {
+  "name": "Wicket, Intrepid Warrior",
+  "stamina": 9,
+  "durability": 2,
+  "tags": [
+   "Endor",
+   "Ewok",
+   "Warrior"
+  ],
+  "stances": [
+   "Wicket, Intrepid Warrior|A"
+  ],
+  "card": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc227269730730071313945DE8D2598CBC7051B6AE82401B570BCBB646FFD.png",
+  "cardBack": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc227269730730071409604532AED4D49FD621D0E3194A0859916C47C7BD2.png",
+  "stanceMatch": "wicket intrepid warrior",
+  "cardMatch": "wicket intrepid warrior"
+ },
+ "Wing Guard": {
+  "name": "Wing Guard",
+  "stamina": 8,
+  "durability": 2,
+  "tags": [
+   "Bespin",
+   "Scoundrel",
+   "Trooper"
+  ],
+  "stances": [
+   "Wing Guard|A"
+  ],
+  "card": "ex/46ED4734743/httpscdnsvcasmodeenetproductionamgcomuploads202409SWP47WingGuardH768x525jpeg.jpg",
+  "cardBack": "ex/46ED4734743/httpscdnsvcasmodeenetproductionamgcomuploads202409SWP47WingGuardV600x915jpeg.jpg",
+  "stanceMatch": "wing guard",
+  "cardMatch": "wing guard"
+ },
+ "Wrecker and Omega": {
+  "name": "Wrecker and Omega",
+  "stamina": 10,
+  "durability": 2,
+  "tags": [
+   "Bad Batch",
+   "Clone Trooper",
+   "Galactic Republic",
+   "Scoundrel"
+  ],
+  "stances": [
+   "Wrecker and Omega|A",
+   "Wrecker and Omega|B"
+  ],
+  "card": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc2431453040194112862D7E9C2553C1105F247F5CCE89D30C51485041F68.png",
+  "cardBack": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc243145304019411329245B37950389D40CC624E0A8E320E7E376538614C.png",
+  "stanceMatch": "wrecker and omega",
+  "cardMatch": "wrecker and omega"
+ },
+ "\"Zeb\" Orrelios, Spectre-4": {
+  "name": "\"Zeb\" Orrelios, Spectre-4",
+  "stamina": 9,
+  "durability": 3,
+  "tags": [
+   "Rebel Alliance",
+   "Spectre",
+   "Warrior"
+  ],
+  "stances": [
+   "Zeb Orrelios, Spectre-4|A"
+  ],
+  "card": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc2484375407141572000F5EC988450509D69A78D9ABDF2B64C0A67959EE7.png",
+  "cardBack": "ex/75ED0BC43A4/httpssteamusercontentaakamaihdnetugc24843754071415722150F483BE2AF06B7CC3A5D1728963399ED4369541C.png",
+  "stanceMatch": "zeb orrelios spectre 4",
+  "cardMatch": "zeb orrelios spectre 4"
+ }
+}

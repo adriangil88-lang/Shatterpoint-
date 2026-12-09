@@ -1,0 +1,128 @@
+Composición de las cartas de Perfil de unidad
+
+1
+
+8 7
+
+6
+
+7PE
+
+GENERAL ANAKIN SKYWALKER
+
+4
+
+CON LA FUERZA v
+j SALTAR
+Cada personaje de esta unidad puede t.
+
+10
+
+i DESVÍO
+Después de que un ataque n efectuado contra un personaje de esta unidad sea resuelto,
+
+esta unidad puede usar esta capacidad. Si la tirada de ataque contenía uno o más resultados d,
+la unidad atacante sufre qq.
+
+A PONERLE FIN A ESTO vv
+i VOY
+Después de que esta unidad realice una acción de combate, puede usar esta capacidad. Uno de los
+
+personajes de esta unidad puede realizar un ataque contra uno de los mismos personajes enemigos
+dentro del g y de la línea de visión.
+
+VAMOS A DIVERTIRNOS
+m AHORA
+Cuando un personaje de esta unidad hiera a una unidad principal enemiga o una
+unidad secundaria enemiga, después de resolver el efecto, mueve la ﬁcha de
+Confrontación una casilla hacia tus ﬁchas de Predominio. Luego, si la
+unidad herida es una unidad principal, cada personaje
+REPÚBLICA GALÁCTICA aliado puede r.
+
+3
+
+11
+3
+
+JEDI • LA 501 • REPÚBLICA GALÁCTICA • USUARIO DE LA FUERZA
+
+4 5
+9
+
+GENERAL ANAKIN SKYWALKER
+Anakin Skywalker • Unidad principal (8)
+Chris Bjors
+
+© LFL © AMG
+
+1
+2
+
+11
+1
+
+Nombre de la unidad ─ El nombre de la unidad.
+
+2
+
+Tipo de unidad ─ El tipo de la unidad: principal, secundaria o
+de apoyo.
+
+3
+
+Calificativos ─ Los calificativos son palabras clave que definen
+a la unidad y son mencionados por algunas reglas y capacidades.
+
+4
+
+Resistencia (6)─ El número de fichas de Lesión que la unidad
+puede tener antes de ser derrotada.
+
+5
+
+Vigor (R) ─ El número de fichas de Daño que la unidad puede
+tener antes de ser herida.
+
+6
+
+Afinidad con la Fuerza (V) ─ Hasta qué punto la presencia
+de la unidad contribuye a influenciar la voluntad de la Fuerza. La
+suma total de todas las puntuaciones de Afinidad con la Fuerza
+(V) del equipo de asalto de un jugador al principio de la partida
+determina el número de fichas de Fuerza (V) que habrá en la
+reserva de Fuerza de ese jugador.
+
+7
+
+Época ─ El periodo de tiempo del que procede la unidad. Todas
+las unidades de una escuadra deben compartir la misma época,
+pero los equipos de asalto pueden estar formados por escuadras
+procedentes de distintas épocas.
+
+8
+
+Puntos de escuadra (PE) o coste en puntos (CP) ─ Esta
+valor se utiliza durante la formación de escuadras; las unidades
+principales tienen puntos de escuadra (PE), mientras que las
+otras unidades tienen un coste en puntos (CP).
+
+9
+
+Nombre único ─ Una unidad con un nombre único es una persona, droide o alguna otra entidad específica de la galaxia de
+Star Wars. Las unidades que comparten un nombre único no se
+pueden incluir en el mismo equipo de asalto: ¡sólo hay un Cad
+Bane! No todas las unidades poseen un nombre único.
+
+10 Capacidades ─ Una lista de todas las capacidades que la unidad puede utilizar.
+11 Número de personajes (8) ─ Aquí se indica el número de
+personajes que componen la unidad.
+
+A los personajes algunas veces se les menciona
+por su tipo de unidad. Un personaje de una
+unidad principal, secundaria o de apoyo puede
+ser mencionado como un personaje principal,
+secundario o de apoyo, respectivamente.
+
+9
+
+

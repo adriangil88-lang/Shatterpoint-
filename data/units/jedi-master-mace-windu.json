@@ -1,0 +1,36 @@
+{
+ "name": "Jedi Master Mace Windu",
+ "stamina": 11,
+ "durability": 3,
+ "tags": [
+  "Force User",
+  "Galactic Republic",
+  "Jedi"
+ ],
+ "abilities": [
+  {
+   "name": "Rush to Action",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's Activation, choose another allied Galactic Republic Unit. Each character in this Unit and each character in the chosen Unit may [DASH]."
+  },
+  {
+   "name": "Shatterpoint",
+   "kind": "I",
+   "force": 0,
+   "text": "When an allied Unit is chosen to activate with a Shatterpoint Card, before that Unit activates, resolve an effect based on this Unit's Active Stance. If this Unit's Active Stance is Form VII Vaapad, one character in this Unit may [DASH] and then may make a 5 dice attack. If its Active Stance is Jedi Master, refresh [FORCE]2 and one character in this Unit may [HEAL2?]."
+  },
+  {
+   "name": "Tempered Aggression",
+   "kind": "I",
+   "force": 0,
+   "text": "When a character in this Unit attacks or defends, before dice are rolled, this Unit may spend 1-3 [FORCE]. If it does, that character adds 1 die to its roll for each [FORCE] spent."
+  },
+  {
+   "name": "This Party's Over",
+   "kind": "U",
+   "force": 0,
+   "text": "While a character in this Unit is Engaged, allied Galactic Republic characters within [RANGE]5 have Steadfast and Protection."
+  }
+ ]
+}

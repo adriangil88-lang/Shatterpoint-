@@ -1,0 +1,31 @@
+{
+ "name": "MagnaGuard",
+ "stamina": 9,
+ "durability": 2,
+ "tags": [
+  "Battle Droid",
+  "Droid",
+  "Separatist Alliance",
+  "Trooper"
+ ],
+ "abilities": [
+  {
+   "name": "Protection Protocols",
+   "kind": "R",
+   "force": false,
+   "text": "After an allied Separatist Alliance Primary Unit makes a move action, this Unit may use this ability. Choose a character in the activating Primary Unit. One character in this Unit may [ADVANCE?] Toward the chosen character."
+  },
+  {
+   "name": "Bodyguard",
+   "kind": "I",
+   "force": false,
+   "text": "Allied Primary characters within [RANGE]2 and allied Secondary characters within [RANGE]2 of a character in this Unit have Cover [1]."
+  },
+  {
+   "name": "Intercede",
+   "kind": "I",
+   "force": false,
+   "text": "While this Unit is not Wounded, enemy characters Engaged with one or more characters in this Unit cannot target allied Primary characters or allied Secondary characters with attacks."
+  }
+ ]
+}

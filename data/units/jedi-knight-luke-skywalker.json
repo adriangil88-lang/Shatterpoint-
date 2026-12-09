@@ -1,0 +1,42 @@
+{
+ "name": "Jedi Knight Luke Skywalker",
+ "stamina": 11,
+ "durability": 3,
+ "tags": [
+  "Force User",
+  "Jedi",
+  "Rebel Alliance"
+ ],
+ "abilities": [
+  {
+   "name": "Return of the Jedi",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, one character in this Unit may [JUMP], then refresh [FORCE]1."
+  },
+  {
+   "name": "You Can Either Profit By This, or Be Destroyed",
+   "kind": "A",
+   "force": 1,
+   "text": "Choose an Active objective within [RANGE]2. Each enemy character contesting that objective may [DASH]. Then one character in this Unit may [DASH] Toward that objective and it may make a 5 dice [MELEE] attack."
+  },
+  {
+   "name": "Deflect",
+   "kind": "R",
+   "force": 0,
+   "text": "After a [RANGED] attack targeting a character in this Unit is resolved, this Unit may use this ability. If the attack roll contained one or more [BLOCK?] results, the attacking Unit suffers [DAMAGE]2."
+  },
+  {
+   "name": "I Will Not Fight You",
+   "kind": "R",
+   "force": 1,
+   "text": "When a character in this Unit is targeted with a [MELEE] attack, this Unit may use this ability. After the attack is resolved, if the attack roll contained one or more [BLOCK?] results, one character in this Unit may [HEAL2?] and [JUMP]."
+  },
+  {
+   "name": "I Am a Jedi, Like My Father Before Me",
+   "kind": "U",
+   "force": 0,
+   "text": "While this Unit's Order Card is in the Order Deck or in reserve, this Unit and allied Rebel Alliance Units within [RANGE]5 have Immunity [EXPOSE]. While this Unit's Order Card is not in the Order Deck, this Unit and allied Rebel Alliance Units within [RANGE]5 have Immunity [PIN]."
+  }
+ ]
+}

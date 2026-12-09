@@ -1,0 +1,37 @@
+{
+ "name": "The Mandalorian",
+ "stamina": 11,
+ "durability": 3,
+ "tags": [
+  "Bounty Hunter",
+  "Mandalorian",
+  "Mercenary",
+  "Scoundrel"
+ ],
+ "abilities": [
+  {
+   "name": "A Clan of Two",
+   "kind": "A",
+   "force": 1,
+   "text": "Each character in this Unit may [DASH]. Then, if all allied Units within [RANGE]2 are Bounty Hunter, Mandalorian, or Scoundrel Units, one character in this Unit may immediately make a 5 dice attack or may choose an enemy character within [RANGE]3 and Push it [RANGE]2 Away."
+  },
+  {
+   "name": "Fearless and Inventive",
+   "kind": "R",
+   "force": 1,
+   "text": "When a character in this Unit makes a [MELEE] attack as part of a combat action, before dice are rolled, this Unit may use this ability. Add 2 dice to the attack roll for each enemy character, other than the target, that is not Wounded and is Engaged with one or more characters in this Unit."
+  },
+  {
+   "name": "Do The Magic Hand Thing",
+   "kind": "R",
+   "force": 0,
+   "text": "After a [RANGED] attack targeting a character in this Unit is resolved, this Unit may use this ability. If the attack roll contained one or more [BLOCK?] results, the attacking Unit suffers [DAMAGE]2."
+  },
+  {
+   "name": "This Is The Way",
+   "kind": "U",
+   "force": 0,
+   "text": "When an enemy character Wounds another allied Unit, after the effect is resolved, one character in this Unit may [HEAL2?] and then may [REPOSITION]. Then, each other allied Bounty Hunter, Mandalorian, and Scoundrel Unit within [RANGE]4 may remove one condition from itself and then may gain [FOCUS]."
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "name": "Commander Iden Versio",
+ "stamina": 9,
+ "durability": 3,
+ "tags": [
+  "Galactic Empire",
+  "Scout"
+ ],
+ "abilities": [
+  {
+   "name": "Today, the Rebellion Dies",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, each other allied Galactic Empire Scout character within [RANGE]4 that is not Engaged may [DASH]. Then, one character in this Unit may [DASH]."
+  },
+  {
+   "name": "Covert Operations",
+   "kind": "A",
+   "force": 1,
+   "text": "Each character in this Unit may [DASH]. If one or more characters end this movement within [RANGE]4 of an enemy character, this Unit immediately makes a focus action and characters in this Unit have Sharpshooter [1] until the end of the Turn."
+  },
+  {
+   "name": "ID10 Seeker Droid",
+   "kind": "A",
+   "force": 1,
+   "text": "Choose an enemy Unit within [RANGE]3. The chosen Unit removes all its [FOCUS]. If no [FOCUS] were removed, the chosen Unit gains [EXPOSE]."
+  },
+  {
+   "name": "The Empire Sends its Regards",
+   "kind": "U",
+   "force": 0,
+   "text": "When an allied Galactic Empire character Wounds an enemy Unit with an attack, after the effect is resolved, that allied character may choose another enemy Unit within [RANGE]4. The chosen Unit gains [DISARM] or [STRAIN]. Then the allied character may [REPOSITION] and [DASH]."
+  }
+ ]
+}

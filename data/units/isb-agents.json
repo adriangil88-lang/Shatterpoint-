@@ -1,0 +1,30 @@
+{
+ "name": "ISB Agents",
+ "stamina": 8,
+ "durability": 2,
+ "tags": [
+  "Galactic Empire",
+  "Trooper",
+  "Spy"
+ ],
+ "abilities": [
+  {
+   "name": "Assault Tactics",
+   "kind": "A",
+   "force": 1,
+   "text": "Each character in this Unit may [DASH]. Then this Unit may suffer [DAMAGE]2 to immediately perform a focus action."
+  },
+  {
+   "name": "Imperial Detention",
+   "kind": "I",
+   "force": 0,
+   "text": "When an enemy character that is Engaged with one or more characters in this Unit [ADVANCE] or [DASH], after the move is resolved, the moving character's Unit suffers [DAMAGE]2 if the moving character is no longer Engaged with one or more characters in this Unit."
+  },
+  {
+   "name": "Brutal Suppression",
+   "kind": "I",
+   "force": 0,
+   "text": "Characters in this Unit have Impact [1]."
+  }
+ ]
+}

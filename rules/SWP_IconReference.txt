@@ -1,0 +1,72 @@
+                                                                                                       – Each Hunker (3) token a Unit has grants characters
+                                                                                            3 Hunker
+                                                                                              in that Unit Cover [1]. A Unit loses all its Hunker (3) tokens at
+                                                                                                       the start of its activation or when a character in that Unit becomes
+                                                                                                       Engaged. A Unit that is Engaged cannot gain or have Hunker (3)
+                                                                                                       tokens.
+
+                                                                                                       Condition Icons
+                      ICON REFERENCE                                                          5 Strained   – When a character in this Unit advances (x), climbs
+                                                                                                (u), dashes (h), jumps (t), or when this Unit makes an action,
+       Ability Icons                                                                                   makes an attack, or uses an Active (j) or Reactive (i) ability,
+                                                                                                       after the effect is resolved, this Unit suffers 3 damage (q). Then,
+J Active  – Active (J) abilities can be used at any time during a                                      this Unit loses the Strained (5) condition.
+  Unit’s activation. If their text begins with “Action:”, the Unit must
+       spend an action to use the ability. Active (J) abilities always have
+       a Force (V) cost. When this icon appears in a chosen Combat Tree
+                                                                                            9 Disarmed    – While attacking, characters in this Unit cannot use
+                                                                                              attack expertise (C) results. The next time a character in this Unit
+       Option, if it is the attacking Unit’s activation, it may use one of its                         makes an attack roll, remove any Attack Dice with attack expertise
+       Active (J) abilities without paying its Force (V) cost                                          (C) results from the roll before modifying the dice rolls. After
+                                                                                                       determining results, the Unit loses the Disarmed (9) condition.
+              – Reactive (I) abilities can only be used in response to
+I Reactive
+  a specific triggering event. Reactive (I) abilities state when they                                     – While defending, characters in this Unit cannot use
+       can be used in their rules text and always have a Force (V) cost.
+                                                                                               4 Exposed
+                                                                                                 defense expertise (F) results. The next time a character in this
+       Each player may only use one Reactive (I) ability in response to                                Unit makes a defense roll, remove any Defense Dice with defense
+       a single triggering event.                                                                      expertise (F) results from the roll before modifying the dice
+                                                                                                       rolls. After determining results, the Unit loses the Exposed (4)
+           – Innate (L) abilities are always in effect and never have                                  condition.
+L Innate
+  a Force (V) cost. In addition to normal Innate (L) abilities, some
+       Units have special Innate (L) abilities known as Tactic (K) and                      1 Pinned – The next time a character in this Unit would advance
+       Identity (M) Innate (L) abilities.                                                     (X), dash (H), climb (U), or jump (T), it does not move. Then,
+                                                                                                       this Unit loses the Pinned (1) condition.
+K Tactic — Tactic (K) abilities are special Innate (L) abilities that
+  allow Units to work together. The effects of Tactic (K) abilities are                                Movement Icons
+       resolved at the start of a Unit’s activation.
+
+           — Identity (M) abilities are special Innate (L) abilities                       X Advance – When a character advances (X), it moves using
+M Identity
+  unique to Primary Units. Each Identity (M) ability explains how
+                                                                                                       the Advance tool. The character must end this movement at the
+                                                                                                       same Elevation or lower than it began this move. If a character is
+       it is triggered and used. Note that while Identities are often                                  Engaged by a character in a Unit that is not Wounded and would
+       resolved in response to a triggering event, they are Innate                                     advance (X), it dashes (H) instead.
+       (L) abilities and do not preclude a player from using a single
+       Reactive (I) ability in response to the same event.
+                                                                                              U Climb  – When a character climbs (U), it moves using the
+                                                                                                Dash tool. During this movement, the Dash tool may overlap
+       Effect Icons                                                                                    Impassable terrain parts at any Elevation, and the character may
+                                                                                                       end its movement at any Elevation. If a character is Engaged by a
+Q Damage   – The affected Unit suffers 1 damage (Q).                                                   character in a Unit that is not Wounded, it may not climb (U).
+  When this icon appears in a Combat Tree Option or Attack
+       Expertise Chart, 1 Damage token is added to the attack’s Damage                             – When a character dashes (H), it moves using the
+       Pool before the attacking player chooses their next Option.
+                                                                                           H Dash
+                                                                                             Dash tool. The character must end this movement on the same
+                                                                                                       Elevation or lower than it began this move.
+         – The affected character may be Pushed away from the
+P Shove
+  shoving character Range (G) 1, then the shoving character may                             T Jump   – When a character jumps (T), it moves using the
+       immediately Pull itself toward the affected character Range (G) 1.                     Dash tool. During this movement, the Dash tool may overlap
+                                                                                                       Impassable terrain parts at any Elevation, and the character may
+       – The affected character may remove one condition or one                                        end its movement at any Elevation.
+R Heal
+  damage (q) from its Unit or another allied Unit within Range
+       (G) 2.                                                                                S Reposition   – The affected character may advance (X), even if
+                                                                                               it is Engaged with a character from a Unit that is not Wounded.
+                                                © & ™ Lucasfilm Ltd. Permission granted to print or photocopy for personal use only.
+

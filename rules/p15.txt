@@ -1,0 +1,372 @@
+Cuando un efecto añade resultados a una tirada,
+se añaden dados con esos resultados a la tirada.
+Cuando un efecto modifica un resultado, se
+manipula un dado de la tirada para que muestre
+el nuevo resultado. Una vez resuelto el ataque,
+pasan a resolverse todos los iconos de efectos,
+como los de saltar (T) o reposicionamiento (S)
+de las entradas de la tabla de pericia.
+
+Efectos
+
+Los efectos son causados por capacidades, ataques, reglas especiales
+o cartas de Misión. Cuando una regla especial mencione «efectos aliados» o «efectos enemigos», se está refiriendo a cualquier resultado de
+los efectos de una unidad o personaje aliado o enemigo, respectivaENERAL
+NAKIN
+KYWALKER
+mente.
+Los efectos de
+misiones, estados
+o reglas especiales que no
+estén bajo el control de ningún jugador no son efectos aliados ni
+CON LA FUERZA v
+enemigos.
+j SALTAR
+Cada personaje de esta unidad puede t.
+
+G
+
+A
+
+S
+
+i DESVÍO
+Después de que un ataque n efectuado contra un personaje de esta unidad sea resuelto,
+
+esta unidad puede usar esta capacidad. Si la tirada de ataque contenía uno o más resultados d,
+la unidad atacante sufre qq.
+
+VOY A PONERLE FIN A ESTO vv
+i
+Kalani,
+superdroide
+un ataque
+a distancia
+N
+Después
+de que esta unidadtáctico
+realice unaefectúa
+acción de combate,
+puede usar esta
+capacidad. Uno (de
+los)
+
+personajes de esta unidad puede realizar un ataque contra uno de los mismos personajes enemigos
+contra
+eldelGeneral
+Anakin
+de visión.Skywalker. Después de que el ataque
+dentro
+g y de la línea
+haya
+sido resuelto,
+el General Anakin Skywalker puede elegir
+VAMOS A DIVERTIRNOS
+m AHORA
+un personaje de esta unidad hiera a una unidad principal enemiga o una
+usar Cuando
+la capacidad
+Desvío
+dedesu
+carta
+demueve
+Perfil
+dedeunidad.
+unidad
+secundaria enemiga,
+después
+resolver
+el efecto,
+la ﬁcha
+
+MAGNAGUARDIAS
+
+Confrontación una casilla hacia tus ﬁchas de Predominio. Luego, si la
+unidad herida es una unidad principal, cada personaje
+REPÚBLICA GALÁCTICA aliado puede r.
+
+A veces
+un efecto tiene lugar después de que se haya resuelto alguna
+PROTOCOLOS DE PROTECCIÓN
+i
+JEDI •Esto
+LA 501significa
+• REPÚBLICA
+GALÁCTICA
+•ALIANZA
+USUARIO
+DE LA FUERZA
+cosa.
+que
+el efecto
+ocurre
+después
+quedeesa cosa haya
+Después
+de
+que una unidad
+principal
+SEPARATISTA
+aliada realice de
+una acción
+movimiento, esta unidad puede usar esta capacidad. Elige a un personaje de la unidad principal
+sido completada.
+que está activándose. Uno de los personajes de esta unidad puede x hacia el personaje elegido.
+GUARDAESPALDAS
+Al
+menos
+que un efecto diga lo contrario, el alcance (G) del efecto se
+Los personajes principales aliados y personajes secundarios aliados dentro de g2
+mide dedesde
+el objeto
+que
+está
+utilizando
+el efecto.
+un personaje
+de esta unidad
+tienen
+COBERTURA
+[1].
+
+l INTERCEDER
+Mientras esta unidad no esté herida, los personajes enemigos
+
+trabados con uno o más personajes de esta unidad no pueden
+elegir como blancos de sus ataques a personajes principales
+aliados ni a personajes secundarios aliados.
+
+Durante la activación de Asajj Ventress, asesina sith, ésta avanza
+(x) y se traba con el Conde Dooku, líder separatista y unos
+Magnaguardias. La capacidad innata (L) de los Magnaguardias,
+ALIANZA
+SEPARATISTA •dice
+DROIDE
+• DROIDE
+COMBATE • SOLDADO
+Interceder,
+que
+los DE
+personajes
+trabados con ellos no
+pueden elegir a personajes principales aliados como blancos
+de sus ataques. El texto de la capacidad de los Magnaguardias
+tiene precedencia sobre la regla general que permitiría a Asajj
+Ventress, asesina sith elegir al Conde Dooku, líder separatista
+como blanco para un ataque cuerpo a cuerpo (O) mientras
+están trabados.
+Algunos efectos dicen que un personaje o unidad puede hacer o hace
+alguna cosa, o que un efecto puede suceder o sucede. Otros efectos
+dicen que un personaje o unidad no puede hacer esa misma cosa o
+que ese mismo efecto no puede suceder. En toda ocasión en que estos
+efectos se apliquen simultáneamente al mismo personaje o unidad,
+los «no puede» tienen precedencia sobre los «puede».
+
+A
+
+T
+
+,
+
+HSOKA
+ANOa unOTRORA
+JEDI a la mitad una puntuaAlgunos
+efectos pedirán
+jugador que reduzca
+ción o el número de dados que se tiran. Siempre que algún número deba
+DE LAel
+FUERZA
+v siempre se redondeará hacia arriba.
+reducirse
+a la mitad,
+resultado
+j VELOCIDAD
+Cada personaje de esta unidad puede x.
+VOY DEMASIADO RÁPIDO PARA TI? vv
+i ¿ACASO
+Cuando un personaje de esta unidad vaya a sufrir q de un ataque o, esta unidad puede
+usar esta capacidad. Esta unidad sufre la mitad del q en la reserva de daño. La unidad
+atacante sufre el daño q restante.
+
+DESVÍO
+i
+LordDespués
+Maulde efectúa
+ataque
+contra
+Ahsoka
+Tano,
+otrora jedi que
+que un ataqueun
+contra
+un personaje
+de esta unidad
+sea resuelto,
+n efectuado
+esta unidad puede usar esta capacidad. Si la tirada de ataque contenía uno o más resultados d,
+inflige
+siete
+puntos
+de. daño (Q). Ahsoka Tano, otrora jedi elige
+la unidad
+atacante
+sufre qq
+usar
+su
+capacidad
+reactiva
+(I) ¿Acaso voy demasiado rápido
+FEROZ
+m PROTECTORA
+Cuando un personaje enemigo hiera a otra unidad aliada, después de resolver el efecto, uno
+parade ti?
+en respuesta.
+Ahsoka
+Tano,
+otrora
+jedi
+la mitad del
+el personaje
+enemigo
+que sufre
+causó el efecto.
+los personajes
+de esta unidad puede
+x hacia
+o, si ese personaje
+está trabado
+con elLord Maul
+el),
+personaje
+que se ha movido puede
+rrr
+dañoLuego,
+(
+Q
+redondeándolo
+hacia
+arriba,
+que
+es
+cuatro.
+personaje enemigo, puede realizar un ataque o de 5 dados contra ese personaje enemigo.
+sufre el resto del daño (Q) del ataque.
+
+9
+3
+
+REPÚBLICA GALÁCTICA • USUARIO DE LA FUERZA
+
+Efectos apilables
+
+Las unidades y los objetos pueden recibir y perder capacidades, efectos y reglas especiales en el transcurso de la partida. Normalmente,
+las capacidades, efectos y reglas especiales que permanecen en juego
+afectan a las unidades u objetos una sola vez; es decir, si una unidad o
+un objeto que ya tiene un efecto va a recibirlo de nuevo, no lo recibirá.
+
+GAR SAXON, COMANDANTE DESPIADADO
+
+Sin embargo, algunos efectos y reglas especiales están acompañados
+por un número entre corchetes. Estos efectos son efectos apilables, lo
+ORGULLO
+DEel
+MANDALORE
+que
+que
+valor del efecto es acumulativo. Cuando se recibe
+ksignifica
+Al principio de la activación de esta unidad, elige a otro personaje MANDALORIANO aliado.
+un efecto
+apilable,
+número
+t. entre corchetes se convierte en el valor
+El personaje
+elegidoel
+puede
+actual del
+efecto.
+Si
+una
+unidad
+MOCHILA PROPULSORA
+v va a recibir una nueva aplicación de
+Cadaapilable,
+personaje de esta
+puede entre
+t. corchetes de la nueva aplicación
+11
+unj
+efecto
+el unidad
+número
+del efecto
+se
+suma al valorJUNTOS
+actual.SON
+Si una
+MANDALORIANOS
+MÁSunidad
+FUERTESva a perder un efecto
+i3LOS
+Después
+de que esta unidad
+realice
+una acción de
+de movimiento,
+usar esta capacidad.
+apilable,
+el
+número
+entre
+corchetes
+la
+nuevapuede
+aplicación
+del efecto
+Si un personaje de esta unidad está dentro de g2 de otro personaje MANDALORIANO aliado,
+se restaesta
+delunidad
+valor
+actual.
+Si el valor
+actual
+de un efecto se reduce a cero,
+realiza
+inmediatamente
+una acción
+de concentración.
+el efecto
+se pierde
+por completo. El valor actual de un efecto nunca
+CAZADOR
+DE MANADA
+l
+Cuando un personaje de esta unidad realice un ataque o contra un personaje
+puede ser
+menor que cero.
+enemigo que esté trabado con otro personaje MANDALORIANO aliado,
+añade 2 dados a la tirada de ataque.
+
+TENGO EN LA MIRA
+l TELos personajes
+de esta unidad tienen TIRADOR DE PRIMERA [2]. Cuando un personaje
+de esta unidad realice un ataque n, el blanco no se beneﬁcia de la COBERTURA.
+Después de que esta unidad realice una acción de concentración, recibe 3.
+
+Gar Saxon, comandante despiadado tiene Tirador de
+10
+primera [2] otorgado por su capacidad innata (L) Te tengo
+COLECTIVO SOMBRA • MANDALORIANO • SUPERCOMANDO
+
+en la mira. Si otra capacidad fuera a otorgarle a Gar Saxon,
+2
+comandante
+despiadado Tirador de primera [1], los efectos
+se apilarían, dándole Tirador de primera [3].
+
+Las reglas especiales son reglas del juego que no
+se explican en las reglas básicas del juego.
+
+15
+
+

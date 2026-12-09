@@ -1,0 +1,70 @@
+ESTADOS
+
+Algunas opciones de árboles de combate, entradas de tablas de pericia y capacidades infligen estados. Cuando una regla diga que un
+personaje recibe un estado, la ficha correspondiente a ese estado se
+coloca sobre la carta de Perfil de la unidad del personaje. Los estados
+sobre una carta de Perfil de unidad afectan a todos los personajes de
+la unidad. Si una unidad va a recibir un estado que ya tiene asignado,
+en vez de eso sufre 1 punto de daño (Q). A continuación se enumeran
+todos los estados y sus efectos sobre las unidades:
+Extenuado ─ Cuando un personaje de esta unidad se
+mueva, ataque, realice una acción o utilice una capacidad
+activa (J) o reactiva (I), tras resolver el efecto, la unidad
+sufre 3 puntos de daño (Q). Luego, esta unidad pierde el estado Extenuado (5).
+
+Se considera que una parte de terreno se encuentra en un nivel de
+altura distinto del de otro objeto si la diferencia entre el punto más
+elevado de esa parte de terreno y el objeto para el que se está comprobando el nivel de altura es superior a alcance (G) 2, midiendo
+verticalmente. Para ello, la plantilla de alcance (G) 2 debe colocarse
+erguida sobre la misma superficie sobre la que se encuentra el objeto,
+y se compara la altura de la plantilla con la de la parte de terreno.
+Se considera que una parte de terreno se encuentra en un nivel de
+altura distinto del de otra parte de terreno si la diferencia entre los
+puntos más elevados de ambas partes de terreno es superior a alcance
+(G) 2, midiendo verticalmente. Para ello, la plantilla de alcance (G) 2
+debe colocarse erguida sobre la superficie del punto más elevado de
+la primera parte de terreno, y se compara la altura de la plantilla con la
+del punto más elevado de la segunda parte de terreno.
+
+Desarmado ─ Mientras efectúan ataques, los personajes
+de esta unidad no pueden utilizar resultados de pericia en
+ataque (C). La próxima vez que un personaje de esta unidad realice una tirada de ataque, retira todos los dados con resultados
+de pericia en ataque (C) de la tirada antes de modificar las tiradas de
+los dados. Tras determinar los resultados, la unidad pierde el estado
+Desarmado (9).
+Expuesto ─ Mientras se defienden, los personajes de esta
+unidad no pueden utilizar resultados de pericia en defensa
+(F). La próxima vez que un personaje de esta unidad realice
+una tirada de defensa, retira todos los dados con resultados de pericia
+en defensa (F) de la tirada antes de modificar las tiradas de los dados.
+Tras determinar los resultados, la unidad pierde el estado Expuesto (4).
+Inmovilizado ─ La próxima vez que un personaje de esta
+unidad vaya a avanzar (x), correr (H), trepar (U) o saltar
+(T), no se mueve. Luego, esta unidad pierde el estado
+Inmovilizado (1).
+Cuando una unidad o un personaje recibe un
+estado, pon la ficha pertinente sobre su carta de
+Perfil de unidad. Todos los personajes de una
+unidad resultan afectados por las fichas que haya
+sobre su correspondiente carta de Perfil de unidad.
+
+Las partes de terreno pueden tener distintas combinaciones
+de cualidades. En este ejemplo, la pasarela está despejada
+y es transitable, mientras que la escalera está despejada
+pero es infranqueable, los edificios están obstruidos y son
+infranqueables, y la torre de sensores tiene varios niveles
+de altura.
+
+TERRENO
+
+El campo de batalla sobre el que se juega Shatterpoint está compuesto por elementos de terreno y partes de terreno. A continuación
+encontrarás reglas para el uso de los elementos y partes de terreno
+más comunes, así como algunas orientaciones respecto a cómo evaluar los elementos de terreno.
+Las partes de los elementos de terreno están definidas por tres cualidades: su nivel de altura, si está despejada u obstruida, y si es transitable o infranqueable. Un elemento de terreno individual puede estar
+compuesto por varias partes, cada una de ellas con cualidades distintas de las otras. El único límite a la complejidad de los elementos
+de terreno es la imaginación de los jugadores, por lo que puede ser
+necesario establecer ciertos criterios respecto a qué cualidades tendrán cada parte de un terreno.
+
+35
+
+

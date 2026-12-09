@@ -1,0 +1,44 @@
+{
+ "name": "Aqua Droids",
+ "stamina": 8,
+ "durability": 2,
+ "tags": [
+  "Aquatic",
+  "Battle Droid",
+  "Droid",
+  "Separatist Alliance",
+  "Trooper"
+ ],
+ "abilities": [
+  {
+   "name": "Calculated Advance",
+   "kind": "A",
+   "force": 1,
+   "text": "Each character in this Unit may [DASH]. Then this Unit immediately makes a focus action."
+  },
+  {
+   "name": "Submerge",
+   "kind": "R",
+   "force": 0,
+   "text": "When you reveal this Unit's Order Card, if another allied Aquatic Unit's Order Card is in reserve, this Unit may use this ability. Put the Order Card in reserve on the top or bottom of your Order Deck. Then put this Unit's Order Card in reserve."
+  },
+  {
+   "name": "Augmented Power Servos",
+   "kind": "I",
+   "force": 0,
+   "text": "Characters in this Unit have Impact [1]."
+  },
+  {
+   "name": "Enhanced Blast Armor",
+   "kind": "I",
+   "force": 0,
+   "text": "Characters in this Unit have Protection."
+  },
+  {
+   "name": "Sonar Detection",
+   "kind": "I",
+   "force": 0,
+   "text": "While a character in this Unit makes a [RANGED] attack, the target of that attack reduces its Cover value by 1, to a minimum of 0."
+  }
+ ]
+}

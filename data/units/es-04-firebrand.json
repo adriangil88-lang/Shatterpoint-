@@ -1,0 +1,34 @@
+{
+ "name": "ES-04, Firebrand",
+ "stamina": 8,
+ "durability": 2,
+ "tags": [
+  "Galactic Empire"
+ ],
+ "abilities": [
+  {
+   "name": "Marching Orders",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, choose an allied Galactic Empire Supporting character. The chosen character and one character in this Unit may [DASH]."
+  },
+  {
+   "name": "Prescribed Fire",
+   "kind": "A",
+   "force": 1,
+   "text": "Choose an objective within [RANGE]3. Each character within [RANGE]2 of that objective may [DASH]. Then each Unit within [RANGE]2 of that objective suffers [DAMAGE]2 and removes all its [FOCUS]."
+  },
+  {
+   "name": "Obscuring Flames",
+   "kind": "A",
+   "force": 0,
+   "text": "Choose an allied Unit within [RANGE]3. The chosen Unit gains [FOCUS]."
+  },
+  {
+   "name": "Can't Stand the Heat",
+   "kind": "R",
+   "force": 0,
+   "text": "While this Unit is not Wounded, when one or more characters in an enemy Unit end a move action Engaged with one or more characters in this Unit, this Unit may use this ability. The enemy Unit gains [DISARM] and [STRAIN]."
+  }
+ ]
+}

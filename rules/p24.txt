@@ -1,0 +1,58 @@
+MOVIMIENTO
+
+Los objetos pueden moverse de muchas maneras en Shatterpoint:
+Avanzar x: Cuando un personaje avanza (x), utiliza la plantilla
+de avance para moverse. El personaje debe terminar este movimiento
+en un nivel de altura igual o inferior al que estaba en el momento de
+empezarlo. Si un personaje se dispone a avanzar mientras está trabado (ver página 29) con un personaje de una unidad que no está
+herida, correrá (H) en vez de avanzar.
+Trepar U: Cuando un personaje trepa (U), utiliza la plantilla de carrera
+para moverse. Durante este movimiento, la plantilla de carrera puede
+solaparse con partes de terreno infranqueable situadas en cualquier
+nivel de altura, y el personaje puede terminar su movimiento en cualquier nivel de altura. Si un personaje está trabado (ver página 29) con
+un personaje de una unidad que no está herida, no podrá trepar (U).
+
+• Cuando un objeto es colocado, se mueve utilizando la plantilla de
+alcance indicada en vez de una plantilla de movimiento.
+• A menos que el efecto diga lo contrario, se alcance (G) de los efectos de colocación se mide desde el objeto que está siendo colocado.
+• Al colocar un objeto, éste puede ponerse en cualquier sitio que se
+encuentre dentro del alcance (G) indicado.
+• Si no hay suficiente espacio físico para que un objeto pueda caber o
+conservar el equilibrio encima de una parte o elemento de terreno,
+el objeto no podrá colocarse allí.
+
+Correr H: Cuando un personaje corre (H), utiliza la plantilla de
+carrera para moverse. El personaje debe terminar su movimiento en
+un nivel de altura igual o inferior a la que estaba en el momento de
+empezarlo.
+Saltar T: Cuando un personaje salta (T), utiliza la plantilla de
+carrera para moverse. Durante este movimiento, la plantilla de carrera
+puede solaparse con partes de terreno infranqueable situadas en cualquier nivel de altura, y el personaje puede terminar su movimiento en
+cualquier nivel de altura.
+Empujar o atraer: Cuando un objeto es empujado o atraído, para
+moverlo se utiliza la plantilla de alcance indicada en vez de una plantilla de movimiento. El objeto se moverá toda la longitud de la plantilla
+empleada, manteniendo su peana centrada sobre la plantilla.
+• Si un objeto va a entrar en contacto con otro objeto o parte de
+terreno que está en un nivel de altura igual o superior al del objeto
+que está siendo empujado o atraído, el movimiento termina de
+inmediato.
+• Si un objeto que está encima de una parte de terreno es empujado o atraído y va a terminar ese movimiento solapándose parcialmente con el campo de batalla o con otra parte de terreno situada
+en un nivel de altura inferior, su movimiento a lo largo de la plantilla se detiene en la última posición donde no quede solapado parcialmente con esa parte de terreno.
+• Si un objeto que está encima de una parte de terreno es empujado o atraído y va a terminar ese movimiento solapándose parcialmente con un objeto situado a un nivel de altura inferior, su movimiento a lo largo de la plantilla se detiene en la última posición
+donde no quede solapado parcialmente con ese objeto.
+• Cuando un objeto está siendo empujado o atraído, no detendrá su
+movimiento si entra en contacto con una parte de un elemento de
+terreno sobre el que se encuentra que esté en el mismo nivel de
+altura que el objeto en movimiento.
+
+24
+
+El General Anakin Skywalker está avanzando (x) para ponerse
+a cubierto detrás de una pasarela. Para ello, el jugador que lo
+controla pone la plantilla de avance en contacto con su peana.
+El jugador puede a continuación mover el personaje a cualquier
+sitio donde pueda seguir en contacto con la plantilla y en el que
+su movimiento termine en un nivel de altura igual o inferior al
+que estaba donde lo empezó.
+
+

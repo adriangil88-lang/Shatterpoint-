@@ -1,0 +1,36 @@
+{
+ "name": "The Armorer",
+ "stamina": 10,
+ "durability": 3,
+ "tags": [
+  "Mandalorian",
+  "Mercenary",
+  "Scoundrel"
+ ],
+ "abilities": [
+  {
+   "name": "Wisdom of the Mandalore",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, choose another allied Mandalorian character. The chosen character and each character in this Unit may [JUMP]."
+  },
+  {
+   "name": "Both Hunter and Prey",
+   "kind": "A",
+   "force": 1,
+   "text": "Choose an enemy character. Each character in this Unit may [JUMP] or [ADVANCE] Toward the chosen character. After all moves are resolved, if one or more characters in this Unit are Engaged with the chosen character, this Unit and the chosen enemy character gain [EXPOSE]."
+  },
+  {
+   "name": "Just As We Shape Mandalorian Steel, We Shape Ourselves",
+   "kind": "I",
+   "force": 0,
+   "text": "For every 3 [DAMAGE] this Unit has, characters in this Unit add 1 die to their [MELEE] defense rolls. Additionally, for each Injured token this Unit has, characters in this Unit add 1 die to their [MELEE] defense rolls."
+  },
+  {
+   "name": "Our Survival Is Our Strength. This is the Way",
+   "kind": "U",
+   "force": 0,
+   "text": "Allied Mandalorian Units do not increase the cost of their [ACTIVE] and [REACTIVE] abilities due to having Wounded and Injured tokens."
+  }
+ ]
+}

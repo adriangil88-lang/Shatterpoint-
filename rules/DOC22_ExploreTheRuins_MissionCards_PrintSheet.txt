@@ -1,0 +1,235 @@
+                                                 EXPLORE THE RUINS
+                                                   MISSION CARDS
+
+                                                                      KEY OPERATION BRIEFING
+                                                                      A secret has laid at rest here for a long time. The Aggressor, following a lead, seeks
+              Key Operation: Explore the Ruins                        to find the ancient treasure and use it to aid their cause. The Sentinel is hot on
+                                                                      their heels with a singular focus; stop the Aggressor from stealing the treasure no
+                                                                      matter the cost.
+                                                                      KEY OPERATION SPECIAL RULES
+                                                                      Piece of the Cipher
+                                                                      At the start of the game, make an Operation Pool including the
+                            4      5
+                                                                      following tokens:
+
+                            2
+                                                                      A, C, D, B, E
+                  5                2                                  After making the Operation Pool, each player draws one Operation token,
+                                                                      starting with the Sentinel. Then each player chooses a Primary Unit and
+                                          5           4               places the Operation token face down on the chosen Unit’s Stat Card. Players
+                                                                      may look at Operation tokens on their Unit’s Stat Cards at any time.
+                4                                                     Additionally, if a Unit with one or more Operation tokens on its Unit Stat
+                                                                      Card is Wounded, return all Operation tokens on that Unit’s Stat Card to the
+                        4                                             Operation Pool.
+                                          5           4               Mysterious Workings
+                                                                       Mysterious Workings are unplanned for happenings of the ruins.
+                                                                       Mysterious Workings happen at certain times as detailed below:
+                        5          5                                   • A Unit is Wounded
+                                                                       • A E token is revealed on the Switch Sequence
+                                                                       • A special rule tells you to resolve a Mysterious Working.
+                                                                       Mysterious Workings can only be resolved once each Turn.
+          © LFL © AMG
+                                                                       To resolve Mysterious Workings, the Sentinel rolls one Attack Die and
+                                                                       each player resolves the effect indicated on the following chart,
+                                                                       starting with the Aggressor.
+
+
+
+
+                 Key Operation Special Rules
+
+
+
+                                   Ancient Traps:
+                      A            Choose an Active objective and roll 3 Attack Dice. For each A in the roll, each Unit with one or more characters
+                                   contesting that objective suffers Q. A player cannot choose an objective that has already been chosen for this
+                                   ability this Turn.
+
+
+                                   Collapse:
+                        C          Choose an enemy Unit. If the chosen Unit is 1, it suffers QQ. Otherwise, the opposing player may
+                                   choose for the chosen Unit to suffer QQ. If they do not, the chosen Unit may H. You control this move.
+
+
+                                   Collapse:
+                      D            Refresh V.
+
+
+                                   Collapse:
+                      B            Choose an objective token. Place the objective token within G2 of its current location, at any elevation. A
+                                   player cannot choose an objective that has already been chosen for this ability this Turn.
+
+
+
+              © LFL © AMG
+
+
+
+
+                                                  KEY OPERATIONS
+© LFL © AMG                     PERMISSION GRANTED TO PRINT OR PHOTOCOPY FOR PERSONAL USE ONLY.
+                                                                 EXPLORE THE RUINS
+                                                                   MISSION CARDS
+
+                                                                                     Overview
+                                                                                     The cipher has led both parties here. While the Aggressor races to piece
+                             Stage I: Complete the Cipher                            together the archaic clues and find the treasure, the Sentinel does
+                                                                                     everything in their power to put a stop to the Aggressor’s plot.
+                                                                                     SETUP
+                                                                                     Put the Key Operations: Explore the Depths Dashboard next to the
+                                                                                     Struggle Tracker.
+                                                                                     Archaic Clues
+                                                                                     Active objectives are Archaic Clues.
+                                                                                     Decoding the Cipher
+                                                                                     At the end of each player’s Turn after control of objectives is determined.
+                                                                                     The Active player may choose and resolve one of the following:
+                                                                                         • Research the Clue - Choose an Archaic Clue, you control. Place a
+                                                                                            Damage token covering the space on your Cipher that corresponds
+                                                                                            with that objective.
+                                                                                         • Sneak A Peek - Choose an Archaic Clue. If the Unit that just activated
+                                                                                            is contesting that Archaic Clue, roll 3 Attack Dice. If the roll contains
+                                                                                            one or more C results, place a Damage token covering the space on
+        © LFL © AMG
+
+
+
+
+                                                                                            your Cipher tracker that corresponds with the Archaic Clue. If the roll
+                                                                                            contains one or more D results, the Unit that just activated suffers
+                                                                                            QQ. Then, after the dice roll, resolve Mysterious Workings.
+                                                                                         • Use Secret Knowledge - Reveal an Operation token on an allied
+                                                                                            Unit’s Stat Card. If the Operation token matches an uncovered space
+                                                                                            on your Cipher, cover the matching space with the Operation token.
+                                                                                            Otherwise, return the Operation token to the Operation Pool.
+
+
+
+
+                             Stage I: Complete the Cipher
+
+
+                      Beat You to It
+                      At the end of each Turn, if the Sentinel has no uncovered spaces on their Cipher, put a Damage token on the Complete space near their Cipher.
+
+                      End of Stage
+                         • At the end of each of the Aggressor’s Turns, if all the spaces on their Cipher are covered, they have solved the Cipher and have
+                           Completed the Stage. If the Sentinel’s Complete space is uncovered, remove 2 Momentum from the Struggle Tracker and then resolve
+                           Mysterious Workings. Finally, proceed to Stage II: Throw the Switches.
+                         • At the end of the Aggressor's Turns, if all eligible spaces of the Struggle Tracker are filled with Momentum, the game ends and the
+                           Sentinel wins by Countdown, the Aggressor never finds the secrets the cipher holds.
+
+
+
+
+                          © LFL © AMG
+
+
+
+
+                                                                  KEY OPERATIONS
+© LFL © AMG                                   PERMISSION GRANTED TO PRINT OR PHOTOCOPY FOR PERSONAL USE ONLY.
+                                                                 EXPLORE THE RUINS
+                                                                   MISSION CARDS
+
+                                                                                     Overview
+                                                                                     The cipher has been decoded and only one barrier stands between the
+                            Stage II: Throw the Switches                             Aggressor and their victory. The Ancient Mechanisms must be manipulated
+                                                                                     in a specific order to allow access to the ancient treasure. Acting swiftly, the
+                                                                                     Aggressor aims to solve this last puzzle and retrieve their prize. The
+                                                                                     Sentinel, dismayed by the Aggressor’s progress, has pivoted to a tactic
+                                                                                     of last resort and seeks to destroy the mechanism and lock the ancient
+                                                                                     treasure away forever…
+                                                                                     SETUP
+                                                                                     Return all Operation tokens from Stat Cards and the Dashboard to the
+                                                                                     Operation Pool. Then randomize the Operation Pool and draw an Operation
+                                                                                     token, placing it on the Switch Sequence. Continue drawing Operation
+                                                                                     tokens and placing them on the Switch Sequence, until all Operation
+                                                                                     tokens have been drawn.
+                                                                                     Ancient Mechanisms
+                                                                                     Active objectives are Ancient Mechanisms.
+                                                                                     One Step Ahead
+                                                                                     At the start of this Stage, if the Complete space is covered by a Damage
+                                                                                     token. The Sentinel resolves the following effect:
+                                                                                         • One Step Ahead - One character in each allied Unit may RR. Then
+        © LFL © AMG
+
+
+
+
+                                                                                            each allied character may H.
+                                                                                     Throw the First One
+                                                                                     At the start of the first Turn of the second stage, reveal the Operation token on
+                                                                                     the left most space of the Switch Sequence.
+                                                                                     Something…Happened?
+                                                                                     Each time you reveal an Operation token on the Switch Sequence, if it is
+                                                                                     the E Operation token, resolve Mysterious Workings. Then reveal
+                                                                                     the next Operation token in the Switch Sequence.
+
+
+
+
+                            Stage II: Throw the Switches
+
+
+                      Throw the Switch
+                      At the end of each Turn, if the Sentinel has no uncovered spaces on their Cipher, put a Damage token on the Complete space near their Cipher.
+                          • Throw the Correct One - If the Aggressor controls the Ancient Mechanism that matches the revealed Operation token on the
+                             Switch Sequence, discard the revealed token from the Switch Sequence and reveal the next token.
+                          • Force It - The Aggressor rolls 1 Attack Die for each Ancient Mechanism they control. If the roll contains one or more A results,
+                             discard the revealed Operation token from the Switch Sequence and reveal the next token. Then resolve Mysterious Workings.
+
+                      Sabotage the Ancient Mechanisms
+                      At the end of each of the Sentinel’s Turns, the Sentinel rolls 1 Attack Die for each Ancient Mechanism they control. For each A or B result
+                      in the roll put one Damage token on the Damaged Mechanisms area of the Dashboard. After this effect is resolved if there are 5 or more
+                      Damage tokens on the Damaged Mechanisms, add one momentum to the Struggle Tracker, and resolve Mysterious Workings.
+
+                      End of Stage
+                         • At the end of each of the Aggressor’s Turns, if there are no Operation tokens on the Switch Sequence, the Aggressor’s strike team
+                           managed to use them to open the doorway and whatever treasures reside within are theirs for the taking. Victory!
+                         • At the end of each of the Aggressor's Turns, if all eligible spaces of the Struggle Tracker are filled with Momentum, the game ends
+                           and the Sentinel wins by Countdown. The Aggressor has run out of time to find the secret of the ruins.
+
+
+
+
+                          © LFL © AMG
+
+
+
+
+                                                                  KEY OPERATIONS
+© LFL © AMG                                   PERMISSION GRANTED TO PRINT OR PHOTOCOPY FOR PERSONAL USE ONLY.
+                                          EXPLORE THE RUINS
+                                            MISSION CARDS
+
+
+
+
+              © LFL © AMG
+
+
+
+
+                                      Key Operations: Explore the Ruins Dashboard
+                                               Stage I: Decoding the Cipher
+                                                                                               COMPLETE
+                 Aggressor’s Cipher                                    Sentinel’s Cipher
+
+
+
+
+                                               Stage II: Throw the Switches
+                                                     Switch Sequence
+
+
+
+
+                        1               2                 3                    4               5
+                                                  Damaged Mechanisms
+
+
+
+
+                                          KEY OPERATIONS
+© LFL © AMG                  PERMISSION GRANTED TO PRINT OR PHOTOCOPY FOR PERSONAL USE ONLY.
+

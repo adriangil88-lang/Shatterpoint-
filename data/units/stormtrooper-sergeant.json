@@ -1,0 +1,35 @@
+{
+ "name": "Stormtrooper Sergeant",
+ "stamina": 9,
+ "durability": 2,
+ "tags": [
+  "Galactic Empire",
+  "Stormtrooper"
+ ],
+ "abilities": [
+  {
+   "name": "Inexorable Advance",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, you may choose an allied Galactic Empire Supporting Unit. Each character in the chosen Unit may [ADVANCE]. Then, if any characters [ADVANCE], the chosen Unit suffers [DAMAGE]1."
+  },
+  {
+   "name": "Imperial Firepower",
+   "kind": "A",
+   "force": 1,
+   "text": "Choose an enemy character within [RANGE]4 of two or more allied Galactic Empire characters. The chosen character gains [PIN] or [DISARM]."
+  },
+  {
+   "name": "Coordinated Offensive",
+   "kind": "R",
+   "force": 0,
+   "text": "When a character in this Unit or another allied Stormtrooper character makes an attack as part of a combat action, before dice are rolled, this Unit may use this ability. Add 1 die to the attack roll for each allied Stormtrooper Unit, other than the attacking Unit, that is within [RANGE]5 and LOS of the target."
+  },
+  {
+   "name": "Only Imperial Stormtroopers Are So Precise",
+   "kind": "I",
+   "force": 0,
+   "text": "Characters in this Unit have Sharpshooter [1]."
+  }
+ ]
+}

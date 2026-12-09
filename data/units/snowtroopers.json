@@ -1,0 +1,30 @@
+{
+ "name": "Snowtroopers",
+ "stamina": 8,
+ "durability": 2,
+ "tags": [
+  "Galactic Empire",
+  "Stormtrooper",
+  "Trooper"
+ ],
+ "abilities": [
+  {
+   "name": "Forced March",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's Activation, it may suffer [DAMAGE]1. If it does, it removes one condition from itself."
+  },
+  {
+   "name": "Assault Tactics",
+   "kind": "A",
+   "force": 1,
+   "text": "Each character in this Unit may [DASH]. Then, this Unit may suffer [DAMAGE]2 to immediately perform a focus action."
+  },
+  {
+   "name": "Only Imperial Stormtroopers Are So Precise",
+   "kind": "I",
+   "force": 0,
+   "text": "Characters in this Unit have Sharpshooter [1]."
+  }
+ ]
+}

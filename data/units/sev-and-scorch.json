@@ -1,0 +1,37 @@
+{
+ "name": "\"Sev\" and \"Scorch\"",
+ "stamina": 8,
+ "durability": 2,
+ "tags": [
+  "Clone Commando",
+  "Clone Trooper",
+  "Delta Squad",
+  "Galactic Republic"
+ ],
+ "abilities": [
+  {
+   "name": "Point Me at the Enemy and Stay Out of My Way",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, each character in this Unit may [DASH] Toward an enemy character."
+  },
+  {
+   "name": "YES! More Explosives!",
+   "kind": "A",
+   "force": 1,
+   "text": "Choose an enemy Unit within [RANGE]3. Then roll 5 Attack Dice. The chosen Unit suffers [DAMAGE]1 for each [CRIT?] result in the roll. Then if the chosen Unit suffered one or more [DAMAGE], it gains [STRAIN]."
+  },
+  {
+   "name": "Rule 17: Always Make Sure They're Dead",
+   "kind": "R",
+   "force": 1,
+   "text": "After another allied Galactic Republic Unit within [RANGE]3 makes a combat action, this Unit may use this ability. Choose a character in this Unit. The chosen character may [DASH]. If it does, it may make a 5 dice attack targeting one of the same enemy characters within [RANGE] and LOS."
+  },
+  {
+   "name": "I Love My Job",
+   "kind": "I",
+   "force": 0,
+   "text": "While a character in this Unit is contesting one or more Active objectives, it has Protection and Steadfast."
+  }
+ ]
+}

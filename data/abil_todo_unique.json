@@ -1,0 +1,1906 @@
+[
+{
+"text": "After an attack targeting a character in this Unit is resolved, if this Unit is not Wounded, this Unit may use this ability. Each character in this Unit may [REPOSITION] Toward an Active objective. After the move is resolved, if no characters in this Unit are Engaged, this Unit gains [FOCUS].",
+"ids": [
+2
+]
+},
+{
+"text": "Choose an allied Stormtrooper Supporting character. The chosen character may [DASH] Toward an Active objective. Then it gains [FOCUS] and may make a 5 dice attack.",
+"ids": [
+4
+]
+},
+{
+"text": "When another allied Unit becomes Wounded, before the opposing player gains one or more Momentum, this Unit may use this ability if it is not Wounded. The opposing player gains one less Momentum.",
+"ids": [
+5
+]
+},
+{
+"text": "When an allied Primary or Secondary character Wounds an enemy Unit, after the effect is resolved, this Unit may use this ability. One character in this Unit may [DASH] and then may make a 5 dice attack.",
+"ids": [
+6
+]
+},
+{
+"text": "Choose an enemy Unit within [RANGE]2 and roll 3 Defense Dice. If there are any [DEFENSE-A?] results, the chosen Unit gains [STRAIN]. If there are any [DEFENSE-B?] results, it gains [DISARM]. If there are any [BLOCK?] results, it gains [EXPOSE].",
+"ids": [
+8,
+232
+]
+},
+{
+"text": "One character in this Unit may [JUMP].",
+"ids": [
+9
+]
+},
+{
+"text": "When a character in this Unit wounds an enemy Unit with an attack, after the effect is resolved, this Unit may use this ability. Choose an allied Rebel Alliance character within [RANGE]2. The chosen character may [DASH]. If the chosen character is a Spectre, it may instead [REPOSITION].",
+"ids": [
+10
+]
+},
+{
+"text": "While this Unit's Order card is in the Order Deck or in reserve, characters in this Unit cannot be targeted with [RANGED] attacks.",
+"ids": [
+12
+]
+},
+{
+"text": "When an enemy character makes an attack targeting an allied character within [RANGE]2, after the effect is resolved, this Unit may use this ability. If this Unit's Active Stance is Heavy Firepower, one character in this Unit may [JUMP] and then may make a 5 dice [RANGED] attack targeting the attacking character.",
+"ids": [
+14
+]
+},
+{
+"text": "When this Unit becomes Wounded by an enemy attack, after the effect is resolved, this Unit may use this ability. This Unit gains two Injured tokens. Then it removes one Wounded token, all [DAMAGE], and one condition from itself and may make a 5 dice attack targeting the character that Wounded it.",
+"ids": [
+15
+]
+},
+{
+"text": "While this Unit's Active Stance is Fearless, characters in this Unit have Steadfast. Additionally, while this Unit has one or more Injured tokens, its Order Card cannot be put in reserve.",
+"ids": [
+16
+]
+},
+{
+"text": "One character in this Unit may [DASH]. After the move is resolved, if that character is Engaged with one or more enemy characters, choose one of those enemy characters. The chosen character may [DASH]. After the enemy character's move is resolved, if it is no longer Engaged with any characters in this Unit, it gains [DISARM]. If the enemy character is still Engaged with a character in this Unit, it gains [EXPOSE].",
+"ids": [
+17
+]
+},
+{
+"text": "When this Unit makes a combat action, after all attacks have been resolved, this Unit may use this ability. One character in this Unit may [REPOSITION].",
+"ids": [
+18
+]
+},
+{
+"text": "Once per Turn, when a character in this Unit Wounds an enemy Unit, after the effect is resolved, one character in this Unit may [HEAL]. Then refresh [FORCE]1.",
+"ids": [
+20
+]
+},
+{
+"text": "One character in this Unit may [DASH]. Then choose an enemy character Engaged with one or more characters in this Unit. The chosen character gains [EXPOSE].",
+"ids": [
+21
+]
+},
+{
+"text": "After another allied Force User Unit makes a combat action, this Unit may use this ability. One character in this Unit may [HEAL?] or may gain [STATUS?]. Then that character may make a 5 dice attack targeting one of the same enemy characters within [RANGE]1 and LOS.",
+"ids": [
+22
+]
+},
+{
+"text": "This Unit's Order Card cannot be placed in reserve. Characters in this Unit have Immunity [DISARM?] and Immunity [STATUS?]. Additionally, when this Unit would spend one or more [FORCE] to use an ability, it may remove one or more [STATUS?] from itself. If it does, reduce the cost of that ability by [FORCE] for each [STATUS?] removed.",
+"ids": [
+24
+]
+},
+{
+"text": "Choose a character in this Unit and an enemy character within [RANGE]3 of that character. Pull the chosen enemy character [RANGE]2 Toward the chosen allied character. Then this Unit gains [FOCUS].",
+"ids": [
+25
+]
+},
+{
+"text": "At the start of another allied Unit's activation, when it would remove its [FOCUS], it may choose not to. If it chooses not to remove its [FOCUS], at the end of that Unit's activation, it removes all its [FOCUS]. Additionally, after Setup and each time an opposing player claims a Struggle Card, each allied Unit gains [FOCUS].",
+"ids": [
+27
+]
+},
+{
+"text": "Allied Units do not lose their [FOCUS] when characters in them become Engaged and can gain and have [FOCUS] while they have Engaged characters. When a character in an allied Unit makes an attack, during the Modify Dice Step, it may remove one or more of its [FOCUS]. If it does, add [CRIT?]1 to the attack roll for each [FOCUS] it removed.",
+"ids": [
+28
+]
+},
+{
+"text": "After this Unit makes a focus action, one character in this Unit may [DASH] and [HEAL?][HEAL?].",
+"ids": [
+32
+]
+},
+{
+"text": "Allied Mandalorian characters within [RANGE]3 of this Unit that are contesting one or more Active objectives have Protection and Steadfast.",
+"ids": [
+33
+]
+},
+{
+"text": "When another allied Stormtrooper Unit within [RANGE]4 makes a combat action, this Unit may use this ability. After all attacks have been resolved, the attacking Unit may immediately make a Take Cover action.",
+"ids": [
+35
+]
+},
+{
+"text": "When an allied Galactic Empire Trooper character within [RANGE]3 would gain a condition, it may instead suffer [DAMAGE]1.",
+"ids": [
+36
+]
+},
+{
+"text": "When this Unit makes a combat action, before dice are rolled, it may use this ability. Characters in this Unit add 2 dice to each attack roll made as part of this combat action. After each attack is resolved, if that attack roll contained 2 or more [BLOCK?] results, this Unit gains [EXPOSE].",
+"ids": [
+39
+]
+},
+{
+"text": "When an allied Primary Unit within [RANGE]4 or an allied Secondary Unit within [RANGE]4 starts its activation, this Unit may use this ability. The activating Unit may remove one condition from itself.",
+"ids": [
+40,
+549
+]
+},
+{
+"text": "While this Unit's Order Card is in the Order Deck or in reserve, characters in this Unit cannot be targeted with [RANGED] attacks.",
+"ids": [
+41
+]
+},
+{
+"text": "When a character in another allied Galactic Republic Unit makes an attack as part of a combat action, after the effect is resolved, this Unit may use this ability. If the attacking character is within [RANGE]5, that character may [REPOSITION].",
+"ids": [
+43
+]
+},
+{
+"text": "While this Unit has one or more [FOCUS], characters in this Unit have Steadfast.",
+"ids": [
+45,
+55,
+529
+]
+},
+{
+"text": "When a character in another allied Galactic Republic Unit makes an attack as part of a combat action, before dice are rolled, this Unit may use this ability. If the targeted character is within [RANGE]5 of a character in this Unit, the target Unit gains [STATUS2?].",
+"ids": [
+47
+]
+},
+{
+"text": "While this Unit has one or more [STATUS?], characters in this Unit have Steadfast.",
+"ids": [
+48,
+160,
+533
+]
+},
+{
+"text": "When a character in this Unit makes a [MELEE] attack targeting an enemy character that is Engaged with another allied Clone Trooper character, it adds 2 dice to the attack roll.",
+"ids": [
+51,
+90
+]
+},
+{
+"text": "While this Unit is not Wounded, when an allied Clone Trooper character makes an attack targeting an enemy character within [RANGE]5 of another allied Clone Trooper Unit, the attacker's [CRIT?] results cannot be modified by enemy effects.",
+"ids": [
+52
+]
+},
+{
+"text": "When a character in another allied Galactic Republic Unit makes an attack as part of a combat action, after the effect is resolved, this Unit may use this ability. If the attacking character is within [RANGE]5, that character may [DASH].",
+"ids": [
+54,
+141
+]
+},
+{
+"text": "When a character in this Unit rolls defense dice during a [RANGED] attack, if this Unit has one or more [FOCUS], add [DEFENSE-FACE?] to the roll.",
+"ids": [
+56
+]
+},
+{
+"text": "Choose an allied Scoundrel Unit within [RANGE]3. One character in the chosen Unit may [HEAL2?].",
+"ids": [
+58
+]
+},
+{
+"text": "Characters in this Unit can [CLIMB] even while they are Engaged.",
+"ids": [
+59,
+153
+]
+},
+{
+"text": "When a character in this Unit makes a [MELEE] attack targeting an enemy character that is Engaged with another allied Weequay character, it adds 2 dice to the attack roll.",
+"ids": [
+61,
+155
+]
+},
+{
+"text": "After a character in this Unit makes an attack as part of a combat action, this Unit may use this ability. One character in this Unit may [REPOSITION].",
+"ids": [
+63
+]
+},
+{
+"text": "After an allied Separatist Alliance Supporting Unit or an allied Scoundrel Supporting Unit makes a combat action, this Unit may use this ability. One character in this Unit may [JUMP], then may make a 5 dice [MELEE] attack targeting one of the same enemy characters within [RANGE] and LOS.",
+"ids": [
+64
+]
+},
+{
+"text": "When this character makes a [MELEE] attack, add one die to the attack roll for each enemy Unit within [RANGE]4 that has one or more Wounded and/or Injured tokens. Additionally, when an enemy Unit within [RANGE]4 becomes Wounded, after the effect is resolved, refresh [FORCE]1.",
+"ids": [
+65
+]
+},
+{
+"text": "Choose a character in this Unit and an enemy character within [RANGE]3 of that character. Pull the chosen enemy character [RANGE]2 Toward the chosen allied character.",
+"ids": [
+67
+]
+},
+{
+"text": "When a character in another allied Inquisitorius Unit makes an attack as part of a combat action, before dice are rolled, this Unit may use this ability. If the targeted character is within [RANGE]4 of a character in this Unit, the target Unit gains [PIN].",
+"ids": [
+68
+]
+},
+{
+"text": "When determining control of an Active objective that a character in this Unit is contesting, if there is a tie, this Unit's controlling player takes control of the objective.",
+"ids": [
+69,
+169,
+230,
+340,
+515
+]
+},
+{
+"text": "When a character in this Unit would [ADVANCE], it may instead [REPOSITION].",
+"ids": [
+70
+]
+},
+{
+"text": "Choose an enemy Unit within [RANGE]3. Then roll 5 Attack Dice. The chosen Unit suffers [DAMAGE]1 for each [CRIT?] result in the roll. Then if the chosen Unit suffered one or more [DAMAGE], it gains [STRAIN].",
+"ids": [
+72
+]
+},
+{
+"text": "After another allied Galactic Republic Unit within [RANGE]3 makes a combat action, this Unit may use this ability. Choose a character in this Unit. The chosen character may [DASH]. If it does, it may make a 5 dice attack targeting one of the same enemy characters within [RANGE] and LOS.",
+"ids": [
+73
+]
+},
+{
+"text": "While a character in this Unit is contesting one or more Active objectives, it has Protection and Steadfast.",
+"ids": [
+74,
+168,
+287
+]
+},
+{
+"text": "This Unit immediately makes a focus action. Additionally, characters in this Unit have Sharpshooter [2] and Impact [2] until the end of the Turn.",
+"ids": [
+76
+]
+},
+{
+"text": "When an allied character is attacking or defending, this Unit may use this ability during the Modify Dice Rolls step. That allied character may reroll one die for each Tag it shares with this Unit.",
+"ids": [
+77
+]
+},
+{
+"text": "This Unit may make a combat action up to two times during its activation instead of the normal one.",
+"ids": [
+82
+]
+},
+{
+"text": "Choose an enemy Unit within [RANGE]2 and roll 5 Attack Dice. The chosen Unit suffers [DAMAGE] for each [CRIT?] and [STRIKE?] result in the roll. If the chosen Unit is a Force User and suffers [DAMAGE] from this ability, that Unit gains [EXPOSE]. (cost 2 Force)",
+"ids": [
+83
+]
+},
+{
+"text": "When an allied Separatist Alliance Primary Unit or an allied Dathomirian Primary Unit starts its activation within [RANGE]3 of this Unit, one character in this Unit may [DASH].",
+"ids": [
+87
+]
+},
+{
+"text": "When a character in another allied Galactic Republic Unit makes an attack as part of a combat action, before dice are rolled, this Unit may use this ability. If the targeted character is within [RANGE]5 of a character in this Unit, the target Unit gains [STRAIN].",
+"ids": [
+89
+]
+},
+{
+"text": "Choose a character in this Unit. Push each other character within [RANGE]2 of the chosen character [RANGE]2 Away from it.",
+"ids": [
+92
+]
+},
+{
+"text": "When a character in this Unit makes a [MELEE] attack as part of a combat action, during the Modify Dice step, this Unit may use this ability. If there are one or more [EVADE?] results in the defense roll, change one [DEFENSE-FACE?] result in the defense roll to a [BLOCK?] result.",
+"ids": [
+93
+]
+},
+{
+"text": "Choose up to two enemy Units within [RANGE]3. Each chosen Unit suffers [DAMAGE]1.",
+"ids": [
+96
+]
+},
+{
+"text": "Choose an enemy Unit within [RANGE]3. The chosen Unit gains [PIN] and [DISARM].",
+"ids": [
+97
+]
+},
+{
+"text": "When an enemy Primary Unit ends its activation, this Unit may use this ability. One character in this Unit may [JUMP] Toward a character in enemy Primary Unit.",
+"ids": [
+98
+]
+},
+{
+"text": "When this Unit is Wounded by an attack, after the attack is resolved, it may use this ability. One character in this Unit may immediately [DASH] and make a 5 dice [MELEE?] attack targeting the character that Wounded it.",
+"ids": [
+102
+]
+},
+{
+"text": "When an allied Galactic Republic or Galactic Empire character makes a [MELEE?] attack as part of a combat action, after choosing a target, the attacking Unit may suffer [DAMAGE][DAMAGE]. If it does, the attacker adds 3 dice to the attack roll.",
+"ids": [
+103
+]
+},
+{
+"text": "Choose an allied Ewok Supporting character within [RANGE]4. The chosen character may [DASH], [HEAL2?], gain [FOCUS], or make a 5 dice attack. Then one character in this Unit may [DASH], [HEAL2?], gain [FOCUS], or make a 5 dice attack.",
+"ids": [
+104
+]
+},
+{
+"text": "When an allied Rebel Alliance Unit within [RANGE]4 or an Allied Ewok Unit within [RANGE]4 starts its activation, this Unit may use this ability. The activating Unit may remove one condition from itself.",
+"ids": [
+105
+]
+},
+{
+"text": "While this Unit's Active Stance is Against My Programming, allied Ewok Units within [RANGE]5 have Scale and allied Ewok characters within [RANGE]5 can [CLIMB] even while they are Engaged. While this Unit's Active Stance is Angry Trilling, allied Ewok characters within [RANGE]5 have Steadfast.",
+"ids": [
+106
+]
+},
+{
+"text": "While one or more allied Ewok Units that are not Wounded are within [RANGE]3, characters in this Unit cannot be targeted with [RANGED] attacks.",
+"ids": [
+107
+]
+},
+{
+"text": "When a character in another allied Galactic Republic Unit makes an attack as part of a combat action, before dice are rolled, this Unit may use this ability. If the targeted character is within [RANGE]5 of a character in this Unit, one character in this Unit may [DASH].",
+"ids": [
+110
+]
+},
+{
+"text": "Allied Primary characters within [RANGE]2 and allied Secondary characters within [RANGE]2 of a character in this Unit have Cover [1].",
+"ids": [
+111,
+310,
+439
+]
+},
+{
+"text": "Choose this Unit or an allied Galactic Empire Supporting Unit. One character in the chosen Unit may [DASH]. Then, if one or more characters in that Unit are Engaged, choose one of the enemy characters Engaged with that Unit. The chosen allied Unit gains [EXPOSE] and the chosen enemy character gains [EXPOSE].",
+"ids": [
+113
+]
+},
+{
+"text": "After a character in this Unit makes an attack as part of a combat action, this Unit may use this ability. One character in this Unit may make a 5 dice attack targeting a character in a different enemy Unit.",
+"ids": [
+114,
+120,
+212
+]
+},
+{
+"text": "(cost 2 Force) After this Unit makes a combat action, it may use this ability. This Unit may change its Active Stance. Then one character in this Unit may make a [MELEE?] attack.",
+"ids": [
+117
+]
+},
+{
+"text": "Each time a character in this Unit Wounds an enemy Unit, after the effect is resolved, refresh [FORCE]. Additionally, at the end of this Unit's activation, if it Wounded one or more Secondary or Primary Units during that activation, each allied Galactic Republic Secondary and each allied Galactic Republic Supporting character may [DASH]. Then, if this Unit Wounded one or more Primary Units during its activation, move the Struggle token one space toward your Momentum tokens.",
+"ids": [
+119
+]
+},
+{
+"text": "After a character in this Unit makes an attack as part of a combat action, this Unit may use this ability. One character in this Unit may [REPOSITION?].",
+"ids": [
+121
+]
+},
+{
+"text": "When a character in this Unit makes a [RANGED?] attack as part of a combat action, if the defender is Engaged with one or more allied characters in Units that are not Wounded, it may add 3 dice to its attack roll. If it does, choose one of those Engaged allied Units. The chosen Unit suffers [DAMAGE][DAMAGE].",
+"ids": [
+122
+]
+},
+{
+"text": "Choose an Active objective and an allied Galactic Empire Supporting Unit. One character in the chosen Unit may [REPOSITION] Toward that objective. Then the chosen Unit suffers [DAMAGE]2. If this effect Wounds the chosen Unit, that Unit may remove one Wounded token, all [DAMAGE], and one condition from itself. If it does, that Unit gains an Injured token.",
+"ids": [
+125,
+162
+]
+},
+{
+"text": "When an allied Galactic Empire Supporting character makes an attack as part of a combat action, if the target is within [RANGE]5 of a character in this Unit, the attacking character may change one [BLOCK?] result in the attack roll to a [IMPACT?] result.",
+"ids": [
+126
+]
+},
+{
+"text": "When this Unit is Wounded by an attack, after the effect is resolved, one character in this Unit may immediately [DASH] and make a 5 dice attack targeting the character that Wounded it.",
+"ids": [
+127
+]
+},
+{
+"text": "Choose a character in this Unit and an enemy character within [RANGE]3 of that character. Pull the chosen enemy character [RANGE]2 Toward the chosen allied character. Then the chosen enemy character gains [EXPOSE].",
+"ids": [
+129
+]
+},
+{
+"text": "After an allied Battle Droid Unit makes a combat action, choose one of the targeted characters that is within [RANGE]4 of all character in this Unit, if able. The chosen character gains [STATUS2?] or [EXPOSE].",
+"ids": [
+132
+]
+},
+{
+"text": "When this Unit's Order Card would be placed in reserve, its controlling player may place it on the bottom of their Order Deck instead.",
+"ids": [
+133
+]
+},
+{
+"text": "While a character in this Unit is contesting one or more Active objectives, it has Protection.",
+"ids": [
+134
+]
+},
+{
+"text": "Choose a character in this Unit and an enemy character within [RANGE]3 of that character. Push the chosen enemy character [RANGE]3 Away from the chosen allied character.",
+"ids": [
+135,
+509
+]
+},
+{
+"text": "When another allied Galactic Republic character targets an enemy character that is Engaged with one or more characters in this Unit with an attack, this Unit may use this ability. One character in this Unit that is Engaged with the target character may immediately [REPOSITION]. If it does, this Unit gains [FOCUS].",
+"ids": [
+137
+]
+},
+{
+"text": "While an enemy character is Engaged with a character in this Unit and a character in another allied Jedi Primary Unit, characters in this Unit and characters in that allied Jedi Primary Unit add 2 dice to [MELEE] attacks targeting that enemy character. After this Unit makes a recover action, each other allied Unit within [RANGE]3 may remove [DAMAGE]1 or one condition from itself.",
+"ids": [
+138
+]
+},
+{
+"text": "While this Unit's Active Stance is Form I Shii-Cho, characters in this Unit have Steadfast and add [DEFENSE-DIE-RESULT?] to their defense rolls. While this Unit's Active Stance is Form IV Ataru, characters in this Unit have Protection and Immunity: [PUSH?]. Additionally, when a character in this Unit would [ADVANCE], it may instead [REPOSITION].",
+"ids": [
+142
+]
+},
+{
+"text": "After an attack targeting a character in this Unit is resolved, this Unit may use this ability. This Unit removes all its [STATUS?]. Then, if one or more [STATUS?] were removed, each character in this Unit may [DASH].",
+"ids": [
+144
+]
+},
+{
+"text": "While a character in this Unit is Engaged with one or more enemy Primary characters, it has Protection and Steadfast.",
+"ids": [
+146
+]
+},
+{
+"text": "Choose a character in this Unit and an enemy character within [RANGE]3 of that character. Pull the chosen enemy character [RANGE]2 Toward the chosen allied character. Then the chosen enemy character gains [STATUS?].",
+"ids": [
+147
+]
+},
+{
+"text": "When an opposing player chooses to activate a Unit from reserve, this Unit may use this ability. One character in this Unit may immediately [DASH] then may make a 5 dice attack targeting a character in the Unit that was chosen to activate.",
+"ids": [
+149
+]
+},
+{
+"text": "When a character in this Unit Wounds an enemy Primary Unit or an enemy Secondary Unit, after the effect is resolved, refresh [FORCE] and one character in this Unit may [HEAL?].",
+"ids": [
+150
+]
+},
+{
+"text": "After this Unit makes a focus action, one character in this Unit may [JUMP].",
+"ids": [
+151
+]
+},
+{
+"text": "While a character in this Unit is contesting one or more Active objectives, it has Steadfast.",
+"ids": [
+154,
+387
+]
+},
+{
+"text": "If this Unit is not Wounded, after an allied Clone Trooper Supporting Unit within [RANGE]3 of this Unit makes a combat action, this Unit may use this ability. One character in this Unit may [DASH]. If it does, it may make a 5 dice [MELEE?] or [RANGED?] attack targeting one of the same enemy characters within [RANGE]1 and LOS.",
+"ids": [
+158
+]
+},
+{
+"text": "After an allied Clone Trooper Unit within [RANGE]3 of this Unit gains [STATUS?], one character in that Unit may [HEAL?].",
+"ids": [
+159
+]
+},
+{
+"text": "When an opposing player would spend [FORCE]1 to place a Unit's Order Card in reserve, they must spend 1 additional [FORCE].",
+"ids": [
+163
+]
+},
+{
+"text": "When an allied Galactic Empire character performs a [MELEE] attack as part of a combat action, if the defender is contesting an Active objective that you do not control, add one die to the attack roll. Additionally, when determining control of an Active objective that a character in this Unit is contesting, if there is a tie, this Unit's controlling player takes control of the objective.",
+"ids": [
+164
+]
+},
+{
+"text": "Choose a character in this Unit. Push each other character within [RANGE]2 of the chosen character [RANGE]2 away from it.",
+"ids": [
+165
+]
+},
+{
+"text": "When a character in another allied Inquisitorius Unit makes an attack as part of a combat action, before dice are rolled, this Unit may use this ability. If the targeted character is within [RANGE]4 of a character in this Unit, the target Unit gains [EXPOSE].",
+"ids": [
+167
+]
+},
+{
+"text": "Choose a character in this Unit and an enemy character within [RANGE]3 of that character. The chosen enemy character is Pushed [RANGE]3 Away from the chosen allied character.",
+"ids": [
+171,
+449
+]
+},
+{
+"text": "When a character in this Unit is targeted by an attack, this Unit may use this ability. After the attack is resolved, if the attack roll contained one or more [BLOCK?] results, the attacking character suffers [DAMAGE]3.",
+"ids": [
+172
+]
+},
+{
+"text": "When an allied Galactic Republic character Wounds an enemy Unit, after the effect is resolved, choose an allied Jedi Unit. One character in the chosen Unit may [REPOSITION] then [DASH]. Additionally, once per Turn, when an allied Jedi Unit uses an [ACTIVE] or [REACTIVE] ability, if it is within [RANGE]3 of a Wounded allied Unit, reduce the cost of that ability by [FORCE]1.",
+"ids": [
+173
+]
+},
+{
+"text": "At the start of this Unit's Activation, choose another allied Galactic Republic Unit. Each character in this Unit and each character in the chosen Unit may [DASH].",
+"ids": [
+174
+]
+},
+{
+"text": "When an allied Unit is chosen to activate with a Shatterpoint Card, before that Unit activates, resolve an effect based on this Unit's Active Stance. If this Unit's Active Stance is Form VII Vaapad, one character in this Unit may [DASH] and then may make a 5 dice attack. If its Active Stance is Jedi Master, refresh [FORCE]2 and one character in this Unit may [HEAL2?].",
+"ids": [
+175
+]
+},
+{
+"text": "When a character in this Unit attacks or defends, before dice are rolled, this Unit may spend 1-3 [FORCE]. If it does, that character adds 1 die to its roll for each [FORCE] spent.",
+"ids": [
+176
+]
+},
+{
+"text": "While a character in this Unit is Engaged, allied Galactic Republic characters within [RANGE]5 have Steadfast and Protection.",
+"ids": [
+177
+]
+},
+{
+"text": "Choose an objective within [RANGE]3. Each character within [RANGE]2 of that objective may [DASH]. Then each Unit within [RANGE]2 of that objective suffers [DAMAGE]2 and removes all its [FOCUS].",
+"ids": [
+179
+]
+},
+{
+"text": "Choose an allied Unit within [RANGE]3. The chosen Unit gains [FOCUS].",
+"ids": [
+180
+]
+},
+{
+"text": "While this Unit is not Wounded, when one or more characters in an enemy Unit end a move action Engaged with one or more characters in this Unit, this Unit may use this ability. The enemy Unit gains [DISARM] and [STRAIN].",
+"ids": [
+181
+]
+},
+{
+"text": "(cost 2 Force) Choose a character in this Unit and an enemy character within [RANGE]3 of that character. Push the chosen enemy character [RANGE]3 Away from the chosen allied character.",
+"ids": [
+183
+]
+},
+{
+"text": "When a character in this Unit would [ADVANCE?], it may instead [HEAL?].",
+"ids": [
+185
+]
+},
+{
+"text": "When a character in this Unit Wounds an enemy Unit, after the effect is resolved, refresh [FORCE]. Then, if it Wounded a Primary Unit or Secondary Unit, it may [HEAL?] or [JUMP]. Finally, if it Wounded a Primary Unit, refresh [FORCE].",
+"ids": [
+186
+]
+},
+{
+"text": "Choose an enemy Unit within [RANGE]3. The chosen Unit gains [PIN] or [EXPOSE].",
+"ids": [
+187
+]
+},
+{
+"text": "While this Unit is not Wounded, characters in other allied Ewok Units add 1 die to their attack rolls.",
+"ids": [
+189
+]
+},
+{
+"text": "When another allied Ewok Unit becomes Wounded by an attack, after the effect is resolved, roll an attack die. On a [CRIT?] or [IMPACT?] result, each character in this Unit may [REPOSITION] and make a 5 dice attack. On a [BLOCK?] or [?] result, each character in this Unit may [DASH] and [HEAL2?].",
+"ids": [
+191
+]
+},
+{
+"text": "Choose an allied Unit within [RANGE]3. The chosen Unit removes all [DAMAGE] and conditions from itself.",
+"ids": [
+192
+]
+},
+{
+"text": "After this Unit makes a combat action, it may use this ability. Choose an allied Galactic Republic Supporting Unit within [RANGE]3 of a character in this Unit. If the chosen Unit's Order Card is in the Order Deck, each character in that Unit may [DASH]. If the chosen Unit's Order Card is not in the Order Deck, one character in the chosen Unit may make a 5 dice attack.",
+"ids": [
+194
+]
+},
+{
+"text": "Once per Turn, when an enemy Unit becomes Wounded, after the effect is resolved, one allied character may [DASH]. When an enemy character Wounds an allied Unit, after the effect is resolved, a character in another allied Unit may [HEAL3?]. You may look at the top card of your Order Deck before revealing an Order Card or choosing to activate a Unit from reserve.",
+"ids": [
+195
+]
+},
+{
+"text": "One character in this Unit may [JUMP]. If it does, that character adds 3 dice to its next attack roll during this activation.",
+"ids": [
+196
+]
+},
+{
+"text": "When a character in this Unit is targeted by a [RANGED?] attack, this Unit may use this ability. This Unit gains [STATUS?]. After the attack is resolved, if the attack roll contained one or more [BLOCK?] results, the attacking Unit suffers [DAMAGE][DAMAGE][DAMAGE].",
+"ids": [
+197
+]
+},
+{
+"text": "When you reveal this Unit's Order Card, if you have an Order Card in reserve, you may put that card on the top or bottom of your Order Deck. If you do, put this Unit's Order Card in reserve. When this Unit's Order Card is put in reserve, one character in this Unit may [HEAL?][HEAL?][HEAL?] and [JUMP].",
+"ids": [
+198
+]
+},
+{
+"text": "Allied Units do not lose their [STATUS?] when they become Engaged and can gain and have [STATUS?] while they are Engaged. While an allied Galactic Republic Unit has one or more [STATUS?], it adds 1 die to its defense rolls against [MELEE?] attacks. After an attack targeting a character in an allied Galactic Republic Unit is resolved, that character's Unit may remove all its [STATUS?]. If it does, one character in that Unit may [HEAL?] for each [STATUS?] removed. Then each character that [HEAL?] may [DASH].",
+"ids": [
+199
+]
+},
+{
+"text": "When a character in another allied Galactic Republic Unit makes an attack as part of a combat action, before dice are rolled, this Unit may use this ability. If the targeted character is within [RANGE]5 of a character in this Unit, the target Unit gains [STATUS?].",
+"ids": [
+201,
+532
+]
+},
+{
+"text": "While this Unit is not Wounded, enemy characters Engaged with one or more characters in this Unit cannot target allied Primary characters or allied Secondary characters with attacks.",
+"ids": [
+202,
+311
+]
+},
+{
+"text": "Choose an enemy character within [RANGE]3 and an Active objective it is contesting. The chosen character may [DISPLACE] Away from that objective. Then, after any moves are resolved, if the chosen character is no longer contesting the chosen objective, it gains [STATUS?]. If the chosen character is still contesting the chosen objective, it gains [EXPOSE] and [STATUS?].",
+"ids": [
+203
+]
+},
+{
+"text": "After another allied Unit makes a combat action, if this Unit is not Engaged, it may use this ability. Choose one of the targeted characters within [RANGE]4. One character in this Unit deals [DAMAGE][DAMAGE] to the chosen character. If none of the targeted characters are within [RANGE]4, each character in this Unit may [JUMP] Toward one of the targeted characters.",
+"ids": [
+205
+]
+},
+{
+"text": "When an allied character Wounds an enemy Unit, after the effect is resolved, refresh [FORCE] and one character in this Unit may [HEAL?]. Then, if the allied character is a Bounty Hunter, refresh [FORCE].",
+"ids": [
+206
+]
+},
+{
+"text": "When you create your starting Order Deck, you may include up to one Primitive Artifice Battle Tactics Card. When you draw a Battle Tactics Card, resolve the effects of that card then draw another Order Card and continue your Turn as normal.",
+"ids": [
+208
+]
+},
+{
+"text": "When a character in this Unit makes an attack as part of a combat action, for each other allied Ewok character Engaged with the target that is not Wounded, add 1 attack die to the attack roll.",
+"ids": [
+210
+]
+},
+{
+"text": "When an allied Unit is Wounded by an enemy effect, after the effect is resolved, this Unit may use this ability. If your opponent has more Momentum than you, gain a Momentum.",
+"ids": [
+213
+]
+},
+{
+"text": "Once per Turn, when an enemy Unit becomes Wounded, after the effect is resolved, remove one condition from this Unit. Then, one character in this Unit may [DASH]. Once per Turn, when an allied Unit is Wounded by an enemy character, after the effect is resolved, one character in this Unit may make a 5 dice attack targeting the enemy character that caused the effect.",
+"ids": [
+214
+]
+},
+{
+"text": "When an allied Clone Trooper Supporting character within [RANGE]4 that has one or more [STATUS?] makes a [RANGED?] attack as part of a combat action, it may reroll up to two of its [BLOCK?] results.",
+"ids": [
+217
+]
+},
+{
+"text": "After a [MELEE] attack targeting a character in this Unit is resolved, this Unit may use this ability. If the attack roll contains one or more [BLOCK?] results, the attacking Unit suffers [DAMAGE]2.",
+"ids": [
+220
+]
+},
+{
+"text": "After this Unit makes a combat action, it may use this ability. One character in this Unit may make an attack targeting one of the same enemy characters within range and LOS.",
+"ids": [
+221
+]
+},
+{
+"text": "Once per Turn, when a character in this Unit Wounds an enemy Unit, after the effect is resolved, refresh [FORCE]1 and one character in this Unit may [JUMP]. Then if the enemy Unit was a Primary Unit or Secondary Unit you may refresh [FORCE]1 or one character in this Unit may make a 5 dice [MELEE] attack.",
+"ids": [
+222
+]
+},
+{
+"text": "Choose an objective within [RANGE]3 of an allied Clone Trooper character. Each allied character within [RANGE]2 of that objective may [DASH] and gain [FOCUS]. Then each Unit within [RANGE]2 of that objective suffers [DAMAGE]2 and removes any [FOCUS] it has.",
+"ids": [
+224
+]
+},
+{
+"text": "When a character in this Unit would [DASH], it may suffer [DAMAGE]1. If it does, it may instead [ADVANCE]. Additionally, when a character in this Unit would [ADVANCE], it may suffer [DAMAGE]2. If it does, it may instead [REPOSITION].",
+"ids": [
+225
+]
+},
+{
+"text": "For every 3 [DAMAGE] this Unit has, characters in this Unit add 1 die to their attack rolls. For each Injured token this Unit has, characters in this Unit add 3 dice to their attack rolls. Additionally, when a character in this Unit Wounds an enemy Unit, after the effect is resolved, refresh [FORCE]2.",
+"ids": [
+226
+]
+},
+{
+"text": "Each allied Bounty Hunter character within [RANGE]4 may [HEAL] and then may [DASH].",
+"ids": [
+227
+]
+},
+{
+"text": "When an opposing player chooses to activate a Unit from reserve, this Unit may use this ability. Choose an allied Bounty Hunter character. The chosen character may immediately [DASH] then may make a 5 dice attack targeting a character in the Unit that was chosen to activate.",
+"ids": [
+228
+]
+},
+{
+"text": "Before revealing the top card of the Mission Deck, choose an opposing player to reveal cards from the top of their Order Deck until a Unit Order Card is revealed. Then the chosen player marks the corresponding Unit with a Priority Objective token and shuffles their Order Deck. The first time an allied Bounty Hunter character Wounds the marked Unit, move the Struggle token one space toward your Momentum tokens. Then remove the Wounded Unit's Priority Objective token.",
+"ids": [
+229
+]
+},
+{
+"text": "When a character in this Unit makes an attack as part of a combat action, during the Modify Dice Rolls step, this Unit may use this ability. Reroll up to two [BLOCK-ICON?] or [CRIT?] results in the attack roll.",
+"ids": [
+233
+]
+},
+{
+"text": "When an allied Bounty Hunter character makes an attack as part of a combat action, if the target is contesting an Active objective that you do not control, this Unit may use this ability. Add 3 dice to the attack roll. If the defender is not Wounded by the attack, lose a Momentum.",
+"ids": [
+234
+]
+},
+{
+"text": "When an enemy character within [RANGE]5 targets an allied character with an attack, this Unit may use this ability. If the attacking character's Unit does not have [STATUS?], it gains [STATUS?].",
+"ids": [
+236
+]
+},
+{
+"text": "For each Injured token this Unit has, characters in this Unit add 2 dice to their attack and defense rolls.",
+"ids": [
+238
+]
+},
+{
+"text": "Choose one of the following effects: • Choose an enemy Unit within [RANGE]3. The chosen Unit gains [STATUS?]. • Characters in this Unit have Sharpshooter [2] and Impact [2] until the end of the Turn.",
+"ids": [
+240
+]
+},
+{
+"text": "Before you refresh your Order Deck, choose a Unit for each readied [FORCE] in your Force Pool. Each chosen allied Unit removes a condition from itself. Each chosen enemy Unit gains a condition of your choice.",
+"ids": [
+243
+]
+},
+{
+"text": "Once per Turn, when you reveal this Unit's Order Card, this Unit may gain a condition it does not have. If it does, refresh [FORCE]2 and shuffle this Unit's Order Card into your Order Deck. Then reveal the next card in your Order Deck. If a Unit Order Card is revealed, it cannot be put in reserve.",
+"ids": [
+244
+]
+},
+{
+"text": "When a character in this Unit or another allied Separatist Alliance character makes an attack as part of a combat action, before dice are rolled, this Unit may use this ability. Add 1 die to the attack roll for each allied Aquatic Unit, other than the attacking Unit, that is within [RANGE]5 and LOS of the target.",
+"ids": [
+247
+]
+},
+{
+"text": "When you reveal this Unit's Order Card, if you have an Order Card in reserve, you may put that card on the top or bottom of your Order Deck. If you do, put this Unit's Order Card in reserve. Additionally, while this Unit's Order Card is in the Order Deck or in reserve, characters in this Unit cannot be targeted by [RANGED] attacks.",
+"ids": [
+248
+]
+},
+{
+"text": "When a character in this Unit makes an attack as a combat action, before dice are rolled, this Unit may use this ability. If the attack is targeting a Supporting character, add 1 die to the attack roll. If the attack is targeting a Secondary character, add 2 dice to the attack roll. If the attack is targeting a Primary character, add 3 dice to the attack roll.",
+"ids": [
+250
+]
+},
+{
+"text": "When an enemy Primary Unit makes a move action, after all moves have been resolved, this Unit may use this ability. One character in this Unit may [DASH] Toward a character in that enemy Unit.",
+"ids": [
+251,
+519
+]
+},
+{
+"text": "When an enemy Primary character or an enemy Secondary character ends an [ADVANCE], [DASH], [JUMP], or [CLIMB] Engaged with one or more characters in this Unit, one character in this Unit may [REPOSITION2?]. Then refresh [FORCE]1.",
+"ids": [
+252
+]
+},
+{
+"text": "When a character in an allied Fil's Squad Unit makes an attack as part of a combat action, after the effect is resolved, this Unit may use this ability. If the defending character is within [RANGE]2 of an Active objective, one allied Jedi character may [ADVANCE] Toward that objective.",
+"ids": [
+255
+]
+},
+{
+"text": "When an allied Galactic Republic Trooper character within [RANGE]3 would gain a condition, it may instead suffer [DAMAGE]1.",
+"ids": [
+256
+]
+},
+{
+"text": "When this Unit is Wounded by a [MELEE] attack, after the effect is resolved, this Unit may use this ability. Roll 5 attack dice. The Unit that Wounded this Unit suffers [DAMAGE]1 for each [IMPACT?] and [CRIT?] result in the roll.",
+"ids": [
+259
+]
+},
+{
+"text": "When you spend [FORCE]1 to put an allied Bounty Hunter Unit's Order Card in reserve, spend 1 less [FORCE].",
+"ids": [
+260
+]
+},
+{
+"text": "When a character in another allied Ewok Unit makes an attack as part of a combat action, before dice are rolled, this Unit may use this ability. If the targeted character is within [RANGE]5 of a character in this Unit, the target Unit gains [PIN].",
+"ids": [
+263
+]
+},
+{
+"text": "When a character in this Unit makes an attack as part of a combat action, for each other allied Ewok character Engaged with the target that is not Wounded, add 1 die to the attack roll.",
+"ids": [
+265
+]
+},
+{
+"text": "At the start of this Unit's Activation, it may suffer [DAMAGE]1. If it does, it removes one condition from itself.",
+"ids": [
+266
+]
+},
+{
+"text": "When a character in this Unit makes a [RANGED] attack as part of a combat action, before dice are rolled, this Unit may use this ability. During this attack, each time the attacker would resolve a [HEAL], it may instead choose to remove one condition from an allied Unit that is Engaged with the defending character.",
+"ids": [
+271
+]
+},
+{
+"text": "Action: Choose an enemy character Engaged with one or more characters in this Unit and one of the allied characters it is Engaged with. Push the chosen enemy character [RANGE]2 Away from the chosen allied character. Then this Unit gains [EXPOSE].",
+"ids": [
+274,
+478
+]
+},
+{
+"text": "When a character in this Unit makes an attack outside of this Unit's activation, if this Unit has one or more [FOCUS], add 1 die to the attack roll. Additionally, while a character in this Unit is contesting one or more Active objectives, it has Steadfast and Protection.",
+"ids": [
+275
+]
+},
+{
+"text": "When an enemy character that is Engaged with one or more characters in this Unit [ADVANCE] or [DASH], after the move is resolved, the moving character's Unit suffers [DAMAGE]2 if the moving character is no longer Engaged with one or more characters in this Unit.",
+"ids": [
+278
+]
+},
+{
+"text": "Choose a character in this Unit and an enemy character it is Engaged with. Push the chosen enemy character [RANGE]2 Away from the chosen allied character. Then, Push the chosen allied character [RANGE]2 Toward the chosen enemy character. After all moves are resolved, this Unit may make a focus action.",
+"ids": [
+281
+]
+},
+{
+"text": "When a character in this Unit makes a [MELEE] attack as part of a combat action, before dice are rolled, this Unit may use this ability. Add 2 dice to the attack roll for each enemy character, other than the target, that is not Wounded and is Engaged with one or more characters in this Unit.",
+"ids": [
+282,
+394,
+493
+]
+},
+{
+"text": "When a character in this Unit Wounds an enemy Primary Unit, gain an additional Momentum token unless that Unit's controlling player spends [FORCE]1.",
+"ids": [
+283
+]
+},
+{
+"text": "At the start of this Unit's Activation, you may choose this Unit or an allied Battle Droid Supporting Unit. Each Character in the chosen unit may [DASH].",
+"ids": [
+284
+]
+},
+{
+"text": "Choose another allied Battle Droid character within [RANGE]4. The chosen character may [DASH], then may gain [STATUS?], remove one condition from itself, or make a 5 dice attack.",
+"ids": [
+285,
+334
+]
+},
+{
+"text": "When you spend [FORCE] to place this Unit's Order Card in reserve, spend one less [FORCE].",
+"ids": [
+286
+]
+},
+{
+"text": "One character in this Unit may [REPOSITION]. If it ends that movement contesting an Active objective, that character adds 3 dice to its next attack roll during this activation.",
+"ids": [
+288
+]
+},
+{
+"text": "When you create your starting Order Deck, you may include up to two Grand Strategy Battle Tactics Cards. When you draw a Battle Tactics Card, resolve the effects of that card then reveal another Order Card and continue your Turn as normal.",
+"ids": [
+289
+]
+},
+{
+"text": "When you spend [FORCE]1 to place an allied Galactic Empire Unit's Order Card in reserve, spend 1 less [FORCE]. Then, if there are one or more cards in your Order Deck, you may spend [FORCE]1. If you do, the reserved Unit may remove [DAMAGE]1 or one condition from itself and one character in that Unit may [REPOSITION].",
+"ids": [
+290
+]
+},
+{
+"text": "Characters in allied Galactic Empire Units that have one or more Injured tokens and that are Engaged with one or more enemy characters have Protection. Additionally, when an allied Primary Unit is Wounded by an enemy attack, after the effect is resolved, you may refresh your Order Deck.",
+"ids": [
+291
+]
+},
+{
+"text": "Choose an enemy character within [RANGE]5 and roll 5 Attack Dice. Each Unit within [RANGE]2 of the chosen character suffers [DAMAGE]1 for each [CRIT?] result in the roll. Then, one character in this Unit may [DASH].",
+"ids": [
+293
+]
+},
+{
+"text": "When another allied Bounty Hunter Unit is Wounded by an attack, after the effect is resolved, this Unit may use this ability. One character in this Unit may [DASH] Toward a character in that allied Unit and may make a 5 dice attack targeting the enemy character that caused the effect.",
+"ids": [
+295
+]
+},
+{
+"text": "(cost 2 Force) Choose an enemy character within [RANGE]4. The chosen character [DASH]. You resolve this move.",
+"ids": [
+297
+]
+},
+{
+"text": "After an allied Dathomirian character makes an attack, if the defender suffered one or more [DAMAGE], this Unit may use this ability. That allied Dathomirian character may [HEAL?].",
+"ids": [
+298
+]
+},
+{
+"text": "Once per Turn, when an enemy character Wounds another allied Unit, after the effect is resolved, one character in this Unit may [DASH] and then may make a 5 dice [RANGED?] attack targeting that enemy character.",
+"ids": [
+299
+]
+},
+{
+"text": "Choose an allied Ewok Supporting character within [RANGE]4. The chosen character may [DASH], then may gain [FOCUS], remove one condition from itself or make a 5 dice attack.",
+"ids": [
+301
+]
+},
+{
+"text": "While this Unit is not Wounded, characters in other allied Ewok Units add 1 die to their defense rolls.",
+"ids": [
+303
+]
+},
+{
+"text": "Each time an allied Ewok Unit Wounds an enemy Unit, after the effect is resolved, roll an attack die. On a [CRIT?] or a [IMPACT?] result, refresh [FORCE]1. On a [BLOCK?] or a [?] result, each character in that allied Unit may [DASH].",
+"ids": [
+304
+]
+},
+{
+"text": "Choose an enemy character. Each character in this Unit may [JUMP] or [ADVANCE] Toward the chosen character. After all moves are resolved, if one or more characters in this Unit are Engaged with the chosen character, this Unit and the chosen enemy character gain [EXPOSE].",
+"ids": [
+306
+]
+},
+{
+"text": "For every 3 [DAMAGE] this Unit has, characters in this Unit add 1 die to their [MELEE] defense rolls. Additionally, for each Injured token this Unit has, characters in this Unit add 1 die to their [MELEE] defense rolls.",
+"ids": [
+307
+]
+},
+{
+"text": "Allied Mandalorian Units do not increase the cost of their [ACTIVE] and [REACTIVE] abilities due to having Wounded and Injured tokens.",
+"ids": [
+308
+]
+},
+{
+"text": "After an allied Separatist Alliance Primary Unit makes a move action, this Unit may use this ability. Choose a character in the activating Primary Unit. One character in this Unit may [ADVANCE?] Toward the chosen character.",
+"ids": [
+309
+]
+},
+{
+"text": "Choose an Active objective within [RANGE]2. Each enemy character contesting that objective may [DASH]. Then one character in this Unit may [DASH] Toward that objective and it may make a 5 dice [MELEE] attack.",
+"ids": [
+313
+]
+},
+{
+"text": "When a character in this Unit is targeted with a [MELEE] attack, this Unit may use this ability. After the attack is resolved, if the attack roll contained one or more [BLOCK?] results, one character in this Unit may [HEAL2?] and [JUMP].",
+"ids": [
+315
+]
+},
+{
+"text": "While this Unit's Order Card is in the Order Deck or in reserve, this Unit and allied Rebel Alliance Units within [RANGE]5 have Immunity [EXPOSE]. While this Unit's Order Card is not in the Order Deck, this Unit and allied Rebel Alliance Units within [RANGE]5 have Immunity [PIN].",
+"ids": [
+316
+]
+},
+{
+"text": "When a character in this Unit makes a [MELEE] attack as part of a combat action, before dice are rolled, this Unit may use this ability. During this attack, when resolving a [HEAL] from one of its chosen Combat Tree Options, the attacker may choose another allied character within [RANGE]3, instead of the normal [RANGE]2, to remove a condition or [DAMAGE]1 from.",
+"ids": [
+320
+]
+},
+{
+"text": "Choose one of the following effects: Characters in this Unit have Sharpshooter [1] until the end of the Turn. / Characters in this Unit have Impact [1] until the end of the Turn.",
+"ids": [
+322
+]
+},
+{
+"text": "While this Unit's Order Card is in the Order Deck or in reserve, characters in this Unit have Protection.",
+"ids": [
+324
+]
+},
+{
+"text": "After a [RANGED] attack targeting a character in this Unit is resolved, it may use this ability. If the attack roll contained one or more [BLOCK?] results, the attacking Unit suffers [DAMAGE]2.",
+"ids": [
+327
+]
+},
+{
+"text": "After an allied Galactic Republic Supporting Unit within [RANGE]3 makes a combat action, this Unit may use this ability. One character in this Unit may [JUMP], then may make a 5 dice [MELEE] attack targeting one of the same enemy characters within [RANGE] and LOS.",
+"ids": [
+328
+]
+},
+{
+"text": "Choose an allied Rebel Alliance character. One character in this Unit may [DASH] Toward the chosen character. Then the chosen character may gain [FOCUS] or remove one condition from itself.",
+"ids": [
+329
+]
+},
+{
+"text": "When another allied Rebel Alliance Unit within [RANGE]4 becomes Wounded by an attack, after that effect is resolved, this Unit may use this ability. One character in this Unit may [DASH] Toward the enemy character that caused the effect and then may make a 5 dice attack targeting that character.",
+"ids": [
+330
+]
+},
+{
+"text": "When this Unit is Wounded by an enemy attack, after the effect is resolved, the attacking character gains [PUSH?] and [STRAIN]. Then choose an allied Spy character within [RANGE]3. The chosen character may [DASH]. Additionally, if this Unit has one or more Wounded or Injured tokens, you may spend up to 2 Momentum at the end of your Turn. If you do, move the Struggle token one space toward your Momentum tokens for each Momentum spent and this Unit becomes Defeated.",
+"ids": [
+331
+]
+},
+{
+"text": "While this Unit is not Wounded, your opponent cannot remove or replace your Control token from an objective that one or more characters in this Unit are contesting.",
+"ids": [
+332
+]
+},
+{
+"text": "When an allied Battle Droid character makes an attack, if the targeted character is within [RANGE]4 of one or more other allied Battle Droid characters, the attacking character adds 1 die to its attack roll.",
+"ids": [
+335
+]
+},
+{
+"text": "When you spend [FORCE] to place this Unit's Order Card in reserve, spend 1 less [FORCE].",
+"ids": [
+336
+]
+},
+{
+"text": "When another allied Clone Trooper Unit makes a move action, after all moves have been resolved, this Unit may use this ability. If one or more characters in the Unit that moved are within [RANGE]3, that Unit gains [FOCUS].",
+"ids": [
+338
+]
+},
+{
+"text": "When an allied Clone Trooper character makes an attack as part of a combat action, before dice are rolled, this Unit may use this ability. Add 1 die to the attack roll for each Delta Squad Unit, other than the attacking Unit, that is within [RANGE]5 and LOS of the target.",
+"ids": [
+339
+]
+},
+{
+"text": "Choose another allied Ewok character within [RANGE]3 and an enemy character that the chosen character is Engaged with. The chosen allied character may [REPOSITION] Away from the chosen enemy character and gain [FOCUS]. Then the chosen enemy character gains [EXPOSE] and may [DASH] Toward the chosen allied character.",
+"ids": [
+341
+]
+},
+{
+"text": "When a character in this Unit makes a [MELEE] attack as part of a combat action, before dice are rolled, this Unit may use this ability. Add 2 dice to the attack pool for each enemy character, other than the target, that is not Wounded and is Engaged with one or more characters in this Unit.",
+"ids": [
+343
+]
+},
+{
+"text": "When a character in this Unit makes a [MELEE] attack targeting an enemy character that has [EXPOSE] or [PIN-OR-DISARM?], the attacking character may use the target character's [MELEE] Expertise Chart during that attack, instead of its own.",
+"ids": [
+344
+]
+},
+{
+"text": "After this Unit makes an attack as part of a combat action, it may use this ability. One character in this Unit may make a 5 dice attack targeting a character in another enemy Unit within range and LOS.",
+"ids": [
+346
+]
+},
+{
+"text": "Each time a character in this Unit makes an attack targeting an enemy character that is contesting an Active Objective that you do not control, it may add 3 dice to the attack roll. If it does and the defender is not Wounded by the attack, lose a Momentum.",
+"ids": [
+347
+]
+},
+{
+"text": "While this Unit is Wounded, each time an opposing player gains a Momentum token, if there are more enemy characters than other allied characters within [RANGE]3, roll one Attack Die for each Wounded and Injured token this Unit has. If the roll contains any [BLOCK?] results, each character in this Unit may [DASH], then each character within [RANGE]3 suffers [DAMAGE]5. After this effect is resolved, this Unit is Defeated.",
+"ids": [
+348
+]
+},
+{
+"text": "Choose an allied Inquisitorius Supporting character. The chosen character may [DASH] and then may make a 5 dice attack.",
+"ids": [
+350
+]
+},
+{
+"text": "When a character in this Unit makes an attack, during the Modify Dice Rolls step, this Unit may use this ability. The attacking character may reroll a number of dice in the attack roll up to the number of Active objectives controlled by opposing players.",
+"ids": [
+352
+]
+},
+{
+"text": "When a character in another allied Rebel Alliance Unit makes an attack as part of a combat action, before dice are rolled, this Unit may use this ability. If the target character is within [RANGE]5 of a character in this Unit, the target Unit suffers [DAMAGE]1.",
+"ids": [
+354
+]
+},
+{
+"text": "When deploying characters in this Unit, characters may be placed within [RANGE]3 of the first placed character from that squad's Primary Unit, instead of the normal [RANGE]1.",
+"ids": [
+356,
+443
+]
+},
+{
+"text": "(cost 2 Force) Choose a character in this Unit and an enemy character within [RANGE]3 of that character. Pull the chosen enemy character [RANGE]2 Toward the chosen allied character. Then the chosen enemy character gains [EXPOSE].",
+"ids": [
+358
+]
+},
+{
+"text": "When this Unit is Wounded by a [MELEE?] attack, after the attack is resolved, one character in this Unit may immediately [DASH] and make a 5 dice [MELEE?] attack targeting the character that Wounded it.",
+"ids": [
+359
+]
+},
+{
+"text": "While this Unit is not Wounded, when it would spend [FORCE] to use an ability, it may suffer [DAMAGE] equal to the cost of the ability instead. For every 3 [DAMAGE] this Unit has, characters in this Unit add 1 die to their [MELEE?] attack rolls. For each Injured token this Unit has, characters in this Unit add 3 dice to their [MELEE?] attack rolls.",
+"ids": [
+360
+]
+},
+{
+"text": "When a character in another allied Galactic Empire Unit makes an attack as part of a combat action, before dice are rolled, this Unit may use this ability. If the targeted character is within [RANGE]5 of a character in this Unit, the target Unit gains [STRAIN].",
+"ids": [
+362
+]
+},
+{
+"text": "Characters in this Unit cannot be Pushed or Pulled by abilities.",
+"ids": [
+363
+]
+},
+{
+"text": "Choose an allied Unit. One character in this Unit and each character in the chosen Unit may [DASH].",
+"ids": [
+366
+]
+},
+{
+"text": "Choose an enemy Unit within [RANGE]2. The chosen Unit gains [PIN] and [STRAIN]. Then, if that Unit's Order Card is in reserve, you may spend [FORCE]1 to shuffle it into its controlling player's Order Deck.",
+"ids": [
+367
+]
+},
+{
+"text": "When another allied Unit within [RANGE]4 becomes Wounded, this Unit may use this ability. One character in this Unit may [REPOSITION]. That character may not end this movement Engaged.",
+"ids": [
+368
+]
+},
+{
+"text": "When an allied Scoundrel character makes an attack as part of a combat action, if the defender is Engaged with one or more characters in other allied Units that are not Wounded, it may add 2 dice to the attack roll. If it does, after the attack is resolved, each allied Unit within [RANGE]2 of the defender, except the attacking Unit, gains [STRAIN].",
+"ids": [
+369
+]
+},
+{
+"text": "Choose an allied Rebel Alliance Unit within [RANGE]4. One character in the chosen Unit may [DASH]. Then if the chosen Unit is a Spy, one character in this Unit may [DASH].",
+"ids": [
+370
+]
+},
+{
+"text": "If one or more characters in this Unit are contesting an Active objective that you control and if there are no enemy characters contesting that objective, roll 3 Attack Dice unless your opponent spends 1 Momentum. Then, if dice were rolled, gain 1 Momentum for each [CRIT?] result in the roll.",
+"ids": [
+371
+]
+},
+{
+"text": "Allied Rebel Alliance characters within [RANGE]3 that are contesting one or more Active objectives have Steadfast. Allied Spy characters within [RANGE]3 that are contesting one or more Active objectives have Immunity [EXPOSE].",
+"ids": [
+372
+]
+},
+{
+"text": "When a character in another allied Galactic Empire Unit makes an attack as part of a combat action, after the effect is resolved, this Unit may use this ability. If the attacking character is within [RANGE]5, that character may [DASH].",
+"ids": [
+374
+]
+},
+{
+"text": "Allied Galactic Empire Primary characters within [RANGE]2 have Cover [1].",
+"ids": [
+376
+]
+},
+{
+"text": "Action: One character in this Unit may make a [RANGED] attack.",
+"ids": [
+378
+]
+},
+{
+"text": "Choose an Active objective within [RANGE]3 that you do not control and an enemy Unit that is contesting that objective. Roll 5 Attack Dice. The chosen Unit suffers [DAMAGE]1 for each [CRIT?] and [IMPACT?] result in the roll. Then, if the chosen Unit was Wounded by this effect, gain an additional Momentum token.",
+"ids": [
+379
+]
+},
+{
+"text": "While this Unit is not Wounded, allied Bad Batch characters within [RANGE]3 have Steadfast. While this Unit is not Wounded, allied Clone Trooper characters within [RANGE]3 and allied Scoundrel characters within [RANGE]3 have Protection.",
+"ids": [
+380
+]
+},
+{
+"text": "One character in this Unit may [DASH] or [CLIMB]. Then choose an allied character within [RANGE]3. The chosen character may [DASH].",
+"ids": [
+381
+]
+},
+{
+"text": "When a character in this Unit makes a [RANGED] attack, before it chooses a target, this Unit may use this ability. Choose an allied character within [RANGE]4 and LOS. During this attack, measure range and LOS from the chosen allied character.",
+"ids": [
+382
+]
+},
+{
+"text": "When a character in this Unit makes a [RANGED] attack as part of a combat action, if the defender is Engaged with one or more allied characters in Units that are not Wounded, it may add 3 dice to its attack roll. If it does, choose one of those Engaged allied Units. The chosen Unit suffers [DAMAGE]2.",
+"ids": [
+383
+]
+},
+{
+"text": "When a character in this Unit Wounds an enemy Primary Unit or an enemy Secondary Unit with a [RANGED] attack as part of a combat action, after the effect is resolved, refresh [FORCE]2. Additionally, when a character in this Unit makes a [RANGED] attack, before dice are rolled, it may remove one or more conditions from the defending Unit. Add [IMPACT?]1 to the attack roll for each removed condition.",
+"ids": [
+384
+]
+},
+{
+"text": "When you spend [FORCE]1 to place this Unit's Order Card in reserve, spend 1 less [FORCE].",
+"ids": [
+386
+]
+},
+{
+"text": "(cost 2 Force) When a character in this Unit would suffer [DAMAGE] from a [MELEE?] attack, this Unit may use this ability. This Unit suffers half the [DAMAGE] in the Damage Pool. The attacking Unit suffers the remaining [DAMAGE].",
+"ids": [
+389
+]
+},
+{
+"text": "While this Unit is not Wounded, characters in this Unit and allied characters within [RANGE]2 add [DIE?] to their defense rolls.",
+"ids": [
+391
+]
+},
+{
+"text": "When another allied Unit is Wounded by an enemy attack, after the effect is resolved, choose a character in this Unit. The chosen character may [HEAL?][HEAL?][HEAL?]. Then the chosen character may [ADVANCE?] or [JUMP] and then may make a [MELEE?] attack targeting the enemy character that caused the effect.",
+"ids": [
+392
+]
+},
+{
+"text": "Choose this Unit or an allied Rebel Alliance Supporting Unit. One character in the chosen Unit may [DASH] or may make a 5 dice attack.",
+"ids": [
+393
+]
+},
+{
+"text": "When a character in this Unit makes an attack, after the effect is resolved, this Unit may use this ability. That character may [DASH]. This Unit may use this ability two times during its activation instead of the normal one.",
+"ids": [
+395
+]
+},
+{
+"text": "When an allied Rebel Alliance Unit would spend one or more [FORCE] to use an ability, if you do not have enough Ready [FORCE], it may instead spend 1 Momentum. Additionally, once per Turn, when an opposing player gains one or more Momentum, one character in this Unit may [HEAL2?].",
+"ids": [
+396
+]
+},
+{
+"text": "(cost 2 Force) After a [MELEE?] attack made by a character in this Unit is resolved, this Unit may use this ability. Each enemy Unit that has one or more characters Engaged with the attacker, except the defending Unit, suffers [DAMAGE][DAMAGE].",
+"ids": [
+399
+]
+},
+{
+"text": "After this Unit makes a combat action, choose an allied Battle Droid Supporting character within [RANGE]3. The chosen character may [DASH]. Then, that character may make a 5 dice attack targeting one of the same enemy characters within [RANGE]1 and LOS.",
+"ids": [
+400
+]
+},
+{
+"text": "When a character in this Unit Wounds an enemy Unit, after the effect is resolved, that character may [HEAL?]. Then, if the Wounded Unit was a Force User, refresh [FORCE][FORCE].",
+"ids": [
+401
+]
+},
+{
+"text": "Action: Each enemy unit within [RANGE]3 that is not Engaged gains [PIN]. Each enemy unit within [RANGE]3 that is Engaged gains [EXPOSE].",
+"ids": [
+403
+]
+},
+{
+"text": "When a character in this Unit targets an enemy character that is contesting one or more Active objectives with an attack, this Unit may use this ability. Add 2 dice to the attack roll.",
+"ids": [
+406
+]
+},
+{
+"text": "Choose a character in this Unit and another allied character. One of the chosen characters may [HEAL]. After the effect is resolved, the other chosen character may [DASH].",
+"ids": [
+409
+]
+},
+{
+"text": "When an enemy character Wounds another allied Unit, after the effect is resolved, one character in this Unit may [DASH] Toward the enemy character that caused the effect and then may make a 5 dice attack targeting that character. Then choose another allied Unit within [RANGE]3. The chosen Unit gains [FOCUS]. Additionally, characters in this Unit add 1 die to their defense rolls for each Wounded allied Unit within [RANGE]3.",
+"ids": [
+411
+]
+},
+{
+"text": "Allied Clone Trooper Units within [RANGE]3 that have one or more [FOCUS], have Immunity [EXPOSE].",
+"ids": [
+413
+]
+},
+{
+"text": "When deploying a squad that includes this Unit, after putting the first Primary character from that squad on the battlefield, put each character in this unit within [RANGE]2 of that character. Allied Clone Trooper Supporting characters in this Unit's squad may be deployed within [RANGE]1 of a character in this Unit, instead of within [RANGE]1 of the first Primary character deployed.",
+"ids": [
+414
+]
+},
+{
+"text": "When a character in this Unit makes a [MELEE?] attack targeting an enemy character that is Engaged with another allied Mandalorian character, it adds 2 dice to the attack roll.",
+"ids": [
+419
+]
+},
+{
+"text": "One character in this Unit may [DASH]. If it does, that character adds 3 dice to its next attack roll during this activation. If that attack roll contains one or more [BLOCK?] results, this Unit gains [EXPOSE] after the attack is resolved.",
+"ids": [
+421
+]
+},
+{
+"text": "When a character in this Unit is targeted by a [MELEE] attack, this Unit may use this ability. After the attack is resolved, if the attack roll contained one or more [BLOCK?] results, the attacking Unit suffers [DAMAGE]3.",
+"ids": [
+422
+]
+},
+{
+"text": "When a character in this Unit Wounds an enemy Unit, after the effect is resolved, another allied Galactic Empire character may [DASH].",
+"ids": [
+423
+]
+},
+{
+"text": "When this Unit makes a combat action, before any attacks are made, this Unit may use this ability. During the first attack of the combat action, add 3 dice to the attack roll. Before the Modify Dice Rolls step, if the target of the attack is a Primary character, add [DAMAGE]1 to the Damage Pool for each [CRIT] result in the roll. After the attack is resolved, the combat action ends.",
+"ids": [
+426
+]
+},
+{
+"text": "Choose an allied Rebel Alliance character in LOS. One character in this Unit may [DASH] Toward the chosen character. If the chosen character is a Spectre, one character in this Unit may instead [ADVANCE] Toward the chosen character. After the move is resolved, if one or more characters in this Unit are Engaged, this Unit immediately makes a focus action.",
+"ids": [
+429
+]
+},
+{
+"text": "When this Unit becomes Wounded, after the effect is resolved, this Unit may use this ability. This Unit gains two Injured tokens. Then it removes one Wounded token, all [DAMAGE], and one condition from itself.",
+"ids": [
+430
+]
+},
+{
+"text": "After a character in this Unit makes an attack as part of a combat action, this Unit may use this ability. One character in this Unit may make a 5 dice attack targeting a character in the same enemy Unit.",
+"ids": [
+431
+]
+},
+{
+"text": "While this Unit has one or more Injured tokens, its Order Card cannot be placed in reserve.",
+"ids": [
+432
+]
+},
+{
+"text": "Choose an allied Scoundrel character. The chosen character may [DASH]. Then choose an enemy character within [RANGE]3 of that allied character. The chosen character gains [PIN] or [DISARM].",
+"ids": [
+433
+]
+},
+{
+"text": "Choose another allied Scoundrel Secondary character within [RANGE]4 or another allied Scoundrel Supporting character within [RANGE]4. The chosen character may [DASH], then may make a 5 dice attack targeting an enemy character that is contesting an Active objective.",
+"ids": [
+434
+]
+},
+{
+"text": "When another allied character ends an [ADVANCE], [DASH], [JUMP] or [CLIMB] within [RANGE]2 of this character during its activation, this Unit may use this ability. The activating Unit immediately makes a focus action.",
+"ids": [
+435
+]
+},
+{
+"text": "While this Unit is not Wounded, your opponent cannot remove your Control token from an objective that one or more characters in this Unit are contesting.",
+"ids": [
+436
+]
+},
+{
+"text": "Choose an enemy Unit within [RANGE]3 and in LOS. Roll 5 Attack Dice. The chosen Unit suffers [DAMAGE]1 for each [CRIT?] and [IMPACT?] result in the roll.",
+"ids": [
+438
+]
+},
+{
+"text": "While this Unit is not Wounded, allied Rebel Alliance characters within [RANGE]2 add [DEFENSE-FACE?] to their defense rolls.",
+"ids": [
+440
+]
+},
+{
+"text": "Choose another allied Rebel Alliance Unit. One character in this Unit and one character in the chosen Unit may [DASH]. Then, if the chosen Unit is a Spy, this Unit and the chosen Unit gain [FOCUS].",
+"ids": [
+444
+]
+},
+{
+"text": "When a player claims a Struggle Card, this Unit may use this ability. Roll 3 Attack Dice. Each enemy Unit that is contesting one or more Active objectives suffers [DAMAGE]1 for each [?] and [CRIT?] result in the roll.",
+"ids": [
+445
+]
+},
+{
+"text": "When a character in this Unit makes a [RANGED] attack as part of a combat action, if the defender is Engaged with one or more allied characters in Units that are not Wounded, it may add 3 dice to its attack roll. If it does, choose one of those Engaged allied characters. The chosen character suffers [DAMAGE]2.",
+"ids": [
+446
+]
+},
+{
+"text": "Once per Turn, when an allied Unit becomes Wounded, after the effect is resolved, choose another allied Unit. One character in the chosen Unit may [ADVANCE]. If the chosen Unit is a Spy, that character may instead [REPOSITION]. Additionally, when an allied Rebel Alliance Unit is chosen to activate with a Shatterpoint Card, characters in that Unit have Impact [2] and Sharpshooter [2] until the end of the Turn.",
+"ids": [
+447
+]
+},
+{
+"text": "While this Unit is not Wounded, when another allied Galactic Republic character within [RANGE]3 is targeted by an attack, this Unit may gain [EXPOSE]. If it does, the defending character may use this Unit's [DEFENSE-EXPERTISE?] Expertise Chart during the attack. Then, after the attack is resolved, if the defending character was a Trooper or Padawan, one character in this Unit may [DASH] Toward the attacker.",
+"ids": [
+451
+]
+},
+{
+"text": "Choose an objective within [RANGE]3. Each allied character within [RANGE]2 of that objective may [DASH] and gain [FOCUS]. Then, each Unit within [RANGE]2 of that objective suffers [DAMAGE]2 and removes any [FOCUS] it has.",
+"ids": [
+454
+]
+},
+{
+"text": "When a character in another allied Rebel Alliance Unit makes an attack as part of a combat action, before dice are rolled, this Unit may use this ability. If the targeted character is within [RANGE]5 of a character in this Unit, the target Unit gains [EXPOSE].",
+"ids": [
+455
+]
+},
+{
+"text": "Allied Rebel Alliance Units have the Ewok Tag. Allied Ewok Units have the Rebel Alliance Tag.",
+"ids": [
+456
+]
+},
+{
+"text": "When you reveal this Unit's Order Card, if another allied Aquatic Unit's Order Card is in reserve, this Unit may use this ability. Put the Order Card in reserve on the top or bottom of your Order Deck. Then put this Unit's Order Card in reserve.",
+"ids": [
+458
+]
+},
+{
+"text": "While a character in this Unit makes a [RANGED] attack, the target of that attack reduces its Cover value by 1, to a minimum of 0.",
+"ids": [
+461
+]
+},
+{
+"text": "Choose an allied Rebel Alliance Unit and an Active objective. The chosen Unit may remove one Wounded token, all [DAMAGE], and one condition from itself. Then the chosen Unit gains an Injured token and one character in the chosen Unit may [REPOSITION] Toward the chosen Active objective.",
+"ids": [
+466
+]
+},
+{
+"text": "Allied Rebel Alliance characters within [RANGE]4 have Cover [1].",
+"ids": [
+467
+]
+},
+{
+"text": "At the start of this Unit's Activation, choose an allied Inquisitorius Secondary character or an allied Inquisitorius Supporting character. One character in this Unit and the chosen character may [DASH].",
+"ids": [
+469
+]
+},
+{
+"text": "Choose an Active objective that is controlled by an opposing player. Remove the opposing player's Control token from the chosen objective.",
+"ids": [
+470
+]
+},
+{
+"text": "When a character in this Unit is targeted with a [MELEE] attack, this Unit may use this ability. This Unit may change its Active Stance. Additionally, if the attacker is a Force User, add 2 dice to the defense roll.",
+"ids": [
+471
+]
+},
+{
+"text": "When an allied Galactic Empire character Wounds an enemy Unit, after the effect is resolved, refresh [FORCE]1 and one allied Inquisitorius character may [HEAL]. Then, if the Wounded Unit was a Force User, refresh [FORCE]1 and one allied Inquisitorius character may [HEAL].",
+"ids": [
+472
+]
+},
+{
+"text": "When a character in this Unit is targeted with an attack, this Unit may spend 1-3 [FORCE] to use this ability. While modifying the attack roll, change one [STRIKE?] result to a [BLOCK?] for each [FORCE] spent.",
+"ids": [
+474
+]
+},
+{
+"text": "After a [MELEE?] attack targeting an allied character within [RANGE]2 is resolved, this Unit may use this ability. If the attack roll contained no [STRIKE?] results, one character in this Unit may [DASH] and then may make a 5 dice [MELEE?] attack targeting the attacking character.",
+"ids": [
+475
+]
+},
+{
+"text": "Once per turn, when an allied Primary Unit or allied Secondary Unit is Wounded by an enemy effect, after the effect is resolved, refresh [FORCE][FORCE]. Then, choose an allied Separatist Alliance Supporting Unit. One character in the chosen Unit may [DASH] or make a 5 dice attack.",
+"ids": [
+476
+]
+},
+{
+"text": "When a character in another allied Galactic Empire Unit makes an attack as part of a combat action, after the effect is resolved, this Unit may use this ability. If the attacking character is within [RANGE]5, the attacking Unit may gain [FOCUS].",
+"ids": [
+481
+]
+},
+{
+"text": "When a character in another allied Galactic Empire Unit makes an attack as part of a combat action, after the effect is resolved, this Unit may use this ability. If the attacking character is within [RANGE]5, it may [REPOSITION?].",
+"ids": [
+482
+]
+},
+{
+"text": "Choose an allied Galactic Republic Unit. Each character in the chosen Unit may [ADVANCE?].",
+"ids": [
+484
+]
+},
+{
+"text": "When a character in an allied Handmaiden Unit makes an attack as part of a combat action, before dice are rolled, this Unit may use this ability. If the targeted character is within [RANGE]5 of a character in this Unit, the target Unit suffers [DAMAGE][DAMAGE].",
+"ids": [
+485
+]
+},
+{
+"text": "While this Unit is not Wounded and while one or more characters in this Unit are contesting an Active objective, if this Unit's Active Stance is Faith in Diplomacy, allied Galactic Republic Supporting characters can contest the same Active objective, even while they are Wounded. While this Unit is not Wounded, if this Unit's Active Stance is Aggressive Negotiations, allied Galactic Republic Supporting characters within [RANGE]4 add 1 die to their attack rolls.",
+"ids": [
+487
+]
+},
+{
+"text": "When an enemy character that is Engaged with one or more characters in this Unit [ADVANCE?] or [DASH], after the move is resolved, the moving character's Unit suffers [DAMAGE][DAMAGE] if the moving character is no longer Engaged with one or more characters in this Unit.",
+"ids": [
+490
+]
+},
+{
+"text": "When an enemy character Wounds another allied Unit, after the effect is resolved, one character in this Unit may [HEAL2?] and then may [REPOSITION]. Then, each other allied Bounty Hunter, Mandalorian, and Scoundrel Unit within [RANGE]4 may remove one condition from itself and then may gain [FOCUS].",
+"ids": [
+495
+]
+},
+{
+"text": "If this Unit's Active Stance is I Am One With the Force, each character in this Unit may [DASH]. If its Active Stance is The Force Is With Me, one character in this Unit may [REPOSITION].",
+"ids": [
+497
+]
+},
+{
+"text": "While this Unit's Active Stance is I Am One With the Force, characters in this Unit have Cover [1] and Sharpshooter [1]. While this Unit's Active Stance is The Force Is With Me, characters in this Unit have Steadfast and Impact [1]. Additionally, after this Unit changes its Active Stance, it may immediately make a focus action.",
+"ids": [
+498
+]
+},
+{
+"text": "When determining control of an Active objective that all characters in this Unit contest, if there is a tie, you may spend [FORCE]1. If you do, remove an opponent's Control token from that objective. Then, if you spent [FORCE]1 and if you did not remove an opponent's Control token, gain a Momentum.",
+"ids": [
+499
+]
+},
+{
+"text": "When an allied Rebel Alliance character within [RANGE]3 or an allied Spy character within [RANGE]3 makes a [RANGED] attack as part of a combat action, if it has one or more [FOCUS], it may reroll up to two of its [BLOCK?] results.",
+"ids": [
+502
+]
+},
+{
+"text": "This Unit does not lose its [FOCUS] when it becomes Engaged and can gain and have [FOCUS] while it is Engaged.",
+"ids": [
+503
+]
+},
+{
+"text": "One character in this Unit may choose an objective within [RANGE]4 and roll 5 Attack Dice. Each Unit within [RANGE]2 of that objective suffers [DAMAGE]1 for each [CRIT?] result in the roll. Then one character in this Unit may [JUMP].",
+"ids": [
+505
+]
+},
+{
+"text": "When an allied Rebel Alliance Unit is Wounded by an enemy attack, after the effect is resolved, one character in this Unit may [HEAL2?] and then [JUMP]. Then, if the Wounded Unit is a Spectre, one character in this Unit may make a 5 dice attack.",
+"ids": [
+511
+]
+},
+{
+"text": "Choose an enemy Supporting character within [RANGE]3 and roll a Defense Die. On a [EVADE?] result, the chosen character may [DASH]. You resolve this move. On a [DEFENSE-A?] or [BLOCK?] result, the chosen character gains [PIN].",
+"ids": [
+513
+]
+},
+{
+"text": "When an allied Force User Primary character ends a move action within [RANGE]2, this Unit may use this ability. One character in this Unit may [JUMP].",
+"ids": [
+514
+]
+},
+{
+"text": "When a character in this Unit wounds an enemy Supporting Unit with an attack, after the effect is resolved, gain an additional Momentum.",
+"ids": [
+516
+]
+},
+{
+"text": "One character in this Unit may [DASH] and then may make a 5 dice [MELEE] attack.",
+"ids": [
+518
+]
+},
+{
+"text": "When a character in this Unit defends against an attack, it may reroll up to two of its [BLOCK?] results. If this Unit has [EXPOSE], it may instead reroll all its [BLOCK?] results.",
+"ids": [
+520
+]
+},
+{
+"text": "When an allied Clone Trooper character makes an attack as part of a combat action, it may change one [BLOCK?] result to a [IMPACT?]. If the character is Bad Batch, it may instead change one [BLOCK?] result to a [IMPACT?] or [CRIT?].",
+"ids": [
+521
+]
+},
+{
+"text": "Choose an enemy character within [RANGE]4 of two or more allied Galactic Empire characters. The chosen character gains [PIN] or [DISARM].",
+"ids": [
+523
+]
+},
+{
+"text": "When a character in this Unit or another allied Stormtrooper character makes an attack as part of a combat action, before dice are rolled, this Unit may use this ability. Add 1 die to the attack roll for each allied Stormtrooper Unit, other than the attacking Unit, that is within [RANGE]5 and LOS of the target.",
+"ids": [
+524
+]
+},
+{
+"text": "When a character in another allied Galactic Republic Unit makes an attack as part of a combat action, before dice are rolled, this Unit may use this ability. If the targeted character is within [RANGE]5 of a character in this Unit, the target Unit suffers [DAMAGE]1.",
+"ids": [
+527
+]
+},
+{
+"text": "When a character in another allied Dathomirian Unit makes an attack as part of a combat action, before dice are rolled, this Unit may use this ability. If the targeted character is within [RANGE]5 of a character in this Unit, the target Unit gains [EXPOSE].",
+"ids": [
+536
+]
+},
+{
+"text": "While this Unit has one or more [STATUS?], characters in this Unit add 1 die to their defense rolls against [RANGED?] attacks.",
+"ids": [
+537
+]
+},
+{
+"text": "When a character in this Unit makes a [RANGED?] attack as part of a combat action, if it targets an enemy character that is Engaged with another allied Dathomirian character, it adds 2 dice to the attack roll.",
+"ids": [
+538
+]
+},
+{
+"text": "Choose an allied Stormtrooper Supporting character within [RANGE]4. The chosen character may [DASH], then may gain [FOCUS], remove one condition from itself, or make a 5 dice attack.",
+"ids": [
+540
+]
+},
+{
+"text": "Choose an enemy Unit within [RANGE]3. The chosen Unit removes all its [FOCUS]. If no [FOCUS] were removed, the chosen Unit gains [EXPOSE].",
+"ids": [
+545
+]
+},
+{
+"text": "When an allied Galactic Empire character Wounds an enemy Unit with an attack, after the effect is resolved, that allied character may choose another enemy Unit within [RANGE]4. The chosen Unit gains [DISARM] or [STRAIN]. Then the allied character may [REPOSITION] and [DASH].",
+"ids": [
+546
+]
+},
+{
+"text": "Choose an Active objective within [RANGE]3 that is controlled by an opposing player and remove one of this Unit's [FOCUS]. If any [FOCUS] were removed, remove the opposing player's Control token from the chosen objective.",
+"ids": [
+547
+]
+},
+{
+"text": "While this Unit has one or more [FOCUS], characters in this Unit add 1 die to their attack and defense rolls.",
+"ids": [
+550
+]
+}
+]

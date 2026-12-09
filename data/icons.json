@@ -1,0 +1,8 @@
+{
+ "_fuente": "Reglamento ES p.31-32 (confirmado visualmente)",
+ "directed": {"D":"Daño (chispa roja; D<n> = n puntos al pool de daño)","DISPLACE":"Desplazamiento (empujar/atraer dist. alcance 1)","STRAIN":"Extenuado (5) - icono gota/llama","DISARM":"Desarmado (9) - arma rota","EXPOSE":"Expuesto (4) - '!'","PIN":"Inmovilizado (1) - flecha con barra"},
+ "personal": {"ADVANCE":"Avanzar (flecha simple)","CLIMB":"Trepar (flecha arriba)","DASH":"Correr (flecha con puntos)","JUMP":"Saltar (flecha curva)","REPOSITION":"Reposicionamiento (cruz de flechas; avanzar aunque trabado)","HEAL":"Curación (+; quita estado o 1 daño; unidad aliada o propia en alcance 2)","ACTIVE":"Capacidad activa (flecha circular abajo; usar activa sin pagar Fuerza)"},
+ "dice": {"CRIT":"Crítico (no cancelable por bloqueo)","HIT":"Impacto","XP":"Pericia de ataque","BLOCK":"Bloqueo","DXP":"Pericia de defensa"},
+ "map_tokens": {"?drop":"STRAIN","?weapon":"DISARM","DROP":"ACTIVE","MOVE":"REPOSITION","JUMP?":"JUMP","HEAL?":"HEAL","EXPOSE":"EXPOSE","HEAL?x3":"HEAL+HEAL+HEAL","DASH":"ARROW?","MOVE?":"REPOSITION?","DASH?":"ARROW?","D1":"D1","D2":"D2","D3":"D3"},
+ "_pendiente": "'ARROW?' = flecha naranja de nodo/tabla: ADVANCE vs DISPLACE vs DASH vs PIN no distinguibles en la transcripción rápida; verificar nodo a nodo a mayor resolución. En nodos de árbol las flechas con rayas suelen ser Desplazamiento (dirigido) y la flecha simple Avanzar; la '?' de tablas = icono sin resolver."
+}

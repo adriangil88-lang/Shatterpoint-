@@ -1,0 +1,36 @@
+{
+ "name": "Riff Tamson",
+ "stamina": 9,
+ "durability": 3,
+ "tags": [
+  "Aquatic",
+  "Scoundrel",
+  "Separatist Alliance"
+ ],
+ "abilities": [
+  {
+   "name": "Death From Below",
+   "kind": "A",
+   "force": 1,
+   "text": "Each character in this Unit may [JUMP]. During the next [MELEE] attack made by a character in this Unit during this activation, after all dice rolls have been modified, add [DAMAGE]2 to the Damage Pool."
+  },
+  {
+   "name": "Hit and Run",
+   "kind": "R",
+   "force": 1,
+   "text": "After a character in this Unit makes an attack as part of a combat action, this Unit may use this ability. One character in this Unit may [REPOSITION]."
+  },
+  {
+   "name": "Blood in the Water",
+   "kind": "R",
+   "force": 0,
+   "text": "After an allied Separatist Alliance Supporting Unit or an allied Scoundrel Supporting Unit makes a combat action, this Unit may use this ability. One character in this Unit may [JUMP], then may make a 5 dice [MELEE] attack targeting one of the same enemy characters within [RANGE] and LOS."
+  },
+  {
+   "name": "There's Plenty of Suffering to Go Around",
+   "kind": "U",
+   "force": 0,
+   "text": "When this character makes a [MELEE] attack, add one die to the attack roll for each enemy Unit within [RANGE]4 that has one or more Wounded and/or Injured tokens. Additionally, when an enemy Unit within [RANGE]4 becomes Wounded, after the effect is resolved, refresh [FORCE]1."
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+8. El atacante tendrá tantos éxitos como el número de resultados
+críticos (B) y de impacto (A) que queden en la tirada de ataque. Empezando por una de las opciones de color naranja en el
+extremo izquierdo del árbol de combate del personaje atacante,
+el atacante elige tantas opciones como la cantidad de éxitos que
+tiene, aplicando todos los efectos de la opción elegida antes de
+elegir la siguiente. Ver la página 31 para información sobre el
+uso de los árboles de combate.
+9. Aplicar todo el daño (Q) de la reserva de daño al personaje
+defensor.
+10. Resolver todos los efectos que ocurren después de que el ataque
+sea resuelto.
+A. El atacante resuelve todos los efectos restantes de su tabla de
+pericia en ataque.
+B. El defensor resuelve todos los efectos restantes de su tabla de
+pericia en defensa.
+C. El atacante resuelve todas sus capacidades y reglas especiales
+en el orden que prefiera.
+D. El defensor resuelve todas sus capacidades y reglas especiales en el orden que prefiera.
+E. Resolver todas las reglas especiales y capacidades que no son
+de ningún jugador en el orden elegido por el jugador atacante.
+
+Ejemplo de ataque
+
+Andrés decide usar a Ahsoka Tano, otrora jedi para atacar a Lord Maul
+con sus sables de luz. Primero, Andrés comprueba si Lord Maul se
+halla dentro del alcance (G) del ataque. Puesto que Ahsoka Tano,
+otrora jedi está realizando un ataque cuerpo a cuerpo (O) y Lord Maul
+está en el mismo nivel de altura y a una distancia de Ahsoka Tano,
+otrora jedi no superior a la longitud de la plantilla de alcance (G) 2,
+Lord Maul puede ser blanco del ataque. No hay nada entre los personajes, por lo que Ahsoka Tano, otrora jedi tiene línea de visión hasta
+Lord Maul.
+A continuación, Andrés consulta la puntuación de Ataque cuerpo a
+cuerpo (O) que figura en Jar’kai, la postura activa de Ahsoka Tano,
+otrora jedi, quien tiene una puntuación de «7», por lo que Andrés
+coge 7 dados de ataque y los pone en su reserva de ataque. Además,
+Ahsoka Tano, otrora jedi realizó una acción de concentración durante
+su activación, lo que le otorga 1 dado adicional para su siguiente ataque durante su activación. Andrés pone 1 dado más en su reserva, lo
+que le proporciona una reserva final de 8 dados.
+Verónica consulta entonces la puntuación de Defensa cuerpo a cuerpo
+(O de la Postura activa de Lord Maul, Furia oscura. Como la puntuación de Defensa cuerpo a cuerpo O de Lord Maul es «5», Verónica coge
+5 dados de defensa y los pone en su reserva de defensa.
+
+Verónica tira sus dados y saca un bloqueo (E), tres resultados de pericia en defensa (F) y un fallo (D).
+Ahora los jugadores modifican los resultados, empezando por la
+tirada de ataque. Andrés consulta la tabla de pericia de Ahsoka Tano,
+otrora jedi correspondiente a sus sables de luz. Por haber obtenido
+dos resultados de pericia en ataque (C), Andrés añade dos resultados de impacto (A) a su tirada. Verónica consulta la tabla de pericia
+en defensa de Lord Maul y comprueba que ninguna de sus entradas
+modifica la tirada de ataque. Por consiguiente, los resultados finales
+de Ahsoka Tano, otrora jedi son cinco impactos (A), un crítico (B) y
+dos fallos (D).
+Acto seguido, los jugadores modifican los resultados de la tirada de
+defensa. Andrés consulta la tabla de pericia en ataque de Ahsoka
+Tano, otrora jedi y comprueba que ninguna de sus entradas modifica la tirada de defensa. Verónica consulta luego la tabla de pericia
+en defensa de Lord Maul y añade un resultado de bloqueo (E) a su
+tirada. La tabla de pericia en defensa de Lord Maul también tiene
+entradas para dos efectos personales: curación (R) y saltar (T), que
+se resolverán después. Los resultados finales de Summer son por lo
+tanto dos bloqueos (E) y un fallo (D).
+Con todas las reservas de dados modificadas, Andrés y Verónica proceden a determinar los resultados del ataque. Los dos resultados de bloqueo (E) de Lord Maul anulan dos de los resultados de impacto (A)
+de Ahsoka Tano, otrora jedi, dejando un crítico (B) y tres impactos (A).
+El ataque tiene éxito.
+Andrés consulta el árbol de combate de Ahsoka Tano, otrora jedi para
+resolver el ataque. Al quedarle un total de cuatro éxitos, puede elegir
+cuatro opciones del árbol de combate para resolver, siguiendo los caminos del árbol de combate. La primera opción añade dos puntos de daño
+(Q) a la reserva de daño. La segunda opción añade otro punto de daño
+(Q) a la reserva de daño y le asigna a Lord Maul el estado Expuesto (4).
+Verónica coloca una ficha de Expuesto sobre la carta de Lord Maul. La tercera opción añade tres puntos de daño (Q) a la reserva de daño, incrementándola a seis. En la bifurcación del árbol de Ahsoka Tano, otrora
+jedi, Andrés decide moverse por el camino superior, eligiendo la opción
+que añade otro punto de daño (Q) a la reserva de daño y le asigna la
+condición Extenuado (5) a Lord Maul. Verónica coloca una ficha de Extenuado (5) sobre la carta de Lord Maul y añade otra ficha de Daño (Q) a
+la reserva de daño para un total de siete.
+Después de que Andrés haya terminado de elegir opciones, la reserva
+de daño se aplica a Lord Maul. Verónica mueve todas las fichas de
+Daño que se han puesto en la reserva de daño a la carta de Perfil de
+unidad de Lord Maul, cuya puntuación de Vigor (R) es «11», y que
+no había sufrido ningún daño (Q) hasta este ataque, por lo que no
+queda herido.
+
+Con ambas reservas de dados establecidas, los jugadores tiran sus
+dados. Andrés saca tres impactos (A), un crítico (B), dos resultados
+de pericia en ataque (C) y dos fallos (D).
+
+33
+
+

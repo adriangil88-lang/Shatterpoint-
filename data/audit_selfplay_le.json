@@ -1,0 +1,1803 @@
+{
+ "fecha": "2026-12-07T13:05:37.483Z",
+ "modo": "le",
+ "ntrain": 40,
+ "naud": 12,
+ "secciones": [
+  {
+   "label": "le",
+   "games": 12,
+   "steps": 27013,
+   "attacks": 579,
+   "seen": {
+    "force-rango": 54026,
+    "herida-umbral": 269718,
+    "lesiones-derrota": 243117,
+    "tablero": 296676,
+    "peanas-no-solapan": 23316,
+    "mazo-conservado": 54002,
+    "acciones-max": 21680,
+    "condiciones-validas": 7015,
+    "orden-ataque": 579,
+    "herida-sin-dano": 1818,
+    "ganador-fase": 12
+   },
+   "violaciones": {},
+   "traza": {
+    "completo": 579
+   },
+   "mensajes": [
+    [
+     "Turno del cadre #.",
+     1624
+    ],
+    [
+     "Ronda #: los jugadores del cadre eligen qué cadre juega prim",
+     812
+    ],
+    [
+     "#st Clone Veteran resuelve su capacidad táctica «»: Each cha",
+     805
+    ],
+    [
+     "El Galactic Legend usa «».",
+     608
+    ],
+    [
+     "[object Object]",
+     579
+    ],
+    [
+     "«»: este Turno, cuando un personaje Legend hace Jump, usa la",
+     356
+    ],
+    [
+     "Anakin Skywalker, Tempted by the Dark Side usa la capacidad ",
+     344
+    ],
+    [
+     "Elegido: #:anakin:#.",
+     343
+    ],
+    [
+     "Jugador # renueva su mazo de Orden y su reserva de Fuerza.",
+     327
+    ],
+    [
+     "Elegido: #:v#:#.",
+     300
+    ],
+    [
+     "Wrench in the Gears: el cadre controla # Power Junctions; ca",
+     241
+    ],
+    [
+     "Anakin Skywalker, General of the Republic usa la capacidad «",
+     238
+    ],
+    [
+     "«»: no hay objetivo válido.",
+     222
+    ],
+    [
+     "Un personaje de la Unidad que acaba de activarse puede ataca",
+     221
+    ],
+    [
+     "#st Clone Veteran: Concentración ().",
+     212
+    ],
+    [
+     "Wicket, Intrepid Warrior resuelve su capacidad táctica «»: A",
+     211
+    ],
+    [
+     "El Galactic Legend usa «» junto con su Shatterpoint ().",
+     204
+    ],
+    [
+     "Nossor Ri resuelve su capacidad táctica «»: At the start of ",
+     200
+    ],
+    [
+     "Anakin Skywalker, Tempted by the Dark Side resuelve su capac",
+     140
+    ],
+    [
+     "Anakin Skywalker, Tempted by the Dark Side: Concentración ()",
+     140
+    ],
+    [
+     "#st Clone Veteran () gana una ficha de Resguardo ().",
+     135
+    ],
+    [
+     "«»: se elige «».",
+     120
+    ],
+    [
+     "Jedi Master Kit Fisto da la vuelta a su carta de Postura: nu",
+     119
+    ],
+    [
+     "Elegido: Nossor Ri.",
+     117
+    ],
+    [
+     "Wrench in the Gears: el cadre controla # Power Junction; cad",
+     117
+    ],
+    [
+     "#st Clone Veteran deja de avanzar por el árbol: renuncia a #",
+     110
+    ],
+    [
+     "General Obi-Wan Kenobi da la vuelta a su carta de Postura: n",
+     101
+    ],
+    [
+     "Anakin Skywalker, General of the Republic: Concentración ().",
+     94
+    ],
+    [
+     "Turno del Galactic Legend: revela Rally to Me! y Into the Fr",
+     94
+    ],
+    [
+     "Turno del Galactic Legend: revela Into the Fray y On the Off",
+     92
+    ],
+    [
+     "No se ataca el Exposed Shield Generator.",
+     92
+    ],
+    [
+     "Anakin Skywalker, General of the Republic resuelve su capaci",
+     90
+    ],
+    [
+     "Cadre controla el objetivo t#_#: se retira un Momentum del S",
+     90
+    ],
+    [
+     "Turno del Galactic Legend: revela Into the Fray y Rally to M",
+     86
+    ],
+    [
+     "Elegido: B# Battle Droids.",
+     83
+    ],
+    [
+     "Rebel Commandos () gana una ficha de Resguardo ().",
+     81
+    ],
+    [
+     "Turno del Galactic Legend: revela On the Offensive y Into th",
+     80
+    ],
+    [
+     "Rebel Commandos usa la capacidad «» (): Each character in th",
+     80
+    ],
+    [
+     "Turno del Galactic Legend: revela Into the Fray y Into the F",
+     80
+    ],
+    [
+     "General Obi-Wan Kenobi usa la capacidad «» (): One character",
+     77
+    ],
+    [
+     "#st Clone Veteran (): está Enzarzada y no puede recibir Resg",
+     77
+    ],
+    [
+     "#st Clone Veteran sufre # de daño ().",
+     76
+    ],
+    [
+     "Wicket, Intrepid Warrior usa la capacidad «» (): Each charac",
+     74
+    ],
+    [
+     "Wicket, Intrepid Warrior: puede ganar una ficha de Resguardo",
+     74
+    ],
+    [
+     "Jugador # controla el objetivo pj#.",
+     74
+    ],
+    [
+     "«»: no hay personaje válido.",
+     72
+    ],
+    [
+     "Stormtroopers usa la capacidad «» (): Each character in this",
+     72
+    ],
+    [
+     "Shoretroopers usa la capacidad «» (): Each character in this",
+     72
+    ],
+    [
+     "General Obi-Wan Kenobi: el personaje añade # dados a su próx",
+     72
+    ],
+    [
+     "Jugador # controla el objetivo t#_#.",
+     71
+    ],
+    [
+     "Anakin Skywalker, Tempted by the Dark Side () gana una ficha",
+     71
+    ],
+    [
+     "Shoretroopers gana una ficha de Resguardo ().",
+     70
+    ],
+    [
+     "«»: Anakin Skywalker, Tempted by the Dark Side gana # Anger.",
+     68
+    ],
+    [
+     "Jedi Master Kit Fisto usa la capacidad «» (): Each character",
+     67
+    ],
+    [
+     "Anakin Skywalker, General of the Republic recibe Extenuado.",
+     67
+    ],
+    [
+     "Anakin Skywalker, General of the Republic sufre # de daño ()",
+     65
+    ],
+    [
+     "Anakin Skywalker, Tempted by the Dark Side deja de avanzar p",
+     63
+    ],
+    [
+     "Stormtroopers sufre # de daño ().",
+     61
+    ],
+    [
+     "Anakin Skywalker, General of the Republic () sufre # de daño",
+     61
+    ],
+    [
+     "Jedi Master Kit Fisto: Concentración ().",
+     60
+    ],
+    [
+     "General Obi-Wan Kenobi: Concentración ().",
+     60
+    ],
+    [
+     "Turno del Galactic Legend: revela Rally to Me! y On the Offe",
+     60
+    ],
+    [
+     "Wrench in the Gears: Damage token en la siguiente casilla de",
+     60
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de Sh",
+     59
+    ],
+    [
+     "Stormtroopers: puede sufrir # de daño para realizar inmediat",
+     58
+    ],
+    [
+     "Turno del Galactic Legend: revela On the Offensive y Rally t",
+     58
+    ],
+    [
+     "Has revelado una carta de Orden: efectos de las unidades.",
+     58
+    ],
+    [
+     "Legend Ability: la Legend gana # Anger y sustituye «» por «»",
+     57
+    ],
+    [
+     "Turno del Galactic Legend: revela Into the Fray y Shatterpoi",
+     56
+    ],
+    [
+     "Cadre #: Yellow Alert, refresca # de Fuerza antes de revelar",
+     56
+    ],
+    [
+     "Nossor Ri: Concentración ().",
+     54
+    ],
+    [
+     "Anakin Skywalker, General of the Republic () gana una ficha ",
+     54
+    ],
+    [
+     "Security Tier # neutralizado: se retiran sus objetivos.",
+     54
+    ],
+    [
+     "#st Clone Veteran se cura # de daño.",
+     54
+    ],
+    [
+     "General Obi-Wan Kenobi (): un personaje hace JUMP.",
+     54
+    ],
+    [
+     "«»: ningún personaje enemigo está Enzarzado con esta Unidad.",
+     53
+    ],
+    [
+     "General Obi-Wan Kenobi () gana una ficha de Resguardo ().",
+     53
+    ],
+    [
+     "«»: Anakin Skywalker, Tempted by the Dark Side gasta # Anger",
+     53
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de Re",
+     52
+    ],
+    [
+     "Wicket, Intrepid Warrior: Concentración ().",
+     52
+    ],
+    [
+     "Exposed Shield Generator #: se cubre la casilla #/# del Dama",
+     52
+    ],
+    [
+     "Shoretroopers () gana una ficha de Resguardo ().",
+     51
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de St",
+     50
+    ],
+    [
+     "Anakin Skywalker, Tempted by the Dark Side (): está Enzarzad",
+     50
+    ],
+    [
+     "Anakin Skywalker, Tempted by the Dark Side se cura # de daño",
+     50
+    ],
+    [
+     "Rebel Commandos: Concentración ().",
+     50
+    ],
+    [
+     "Wrench in the Gears: Damage token sobre el Shield Generator ",
+     50
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de Je",
+     48
+    ],
+    [
+     "La carta de Orden en reserva se baraja en el nuevo Mazo de Ó",
+     48
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de Wi",
+     47
+    ],
+    [
+     "Wicket, Intrepid Warrior () gana una ficha de Resguardo ().",
+     47
+    ],
+    [
+     "Jedi Master Kit Fisto () gana una ficha de Resguardo ().",
+     46
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de No",
+     46
+    ],
+    [
+     "La opción elegida no coincide con ninguna imagen de la sigui",
+     46
+    ],
+    [
+     "Shoretroopers: Concentración ().",
+     45
+    ],
+    [
+     "Shoretroopers usa la capacidad «» (): Action: Choose an enem",
+     45
+    ],
+    [
+     "B# Battle Droids: Concentración ().",
+     44
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de Ge",
+     44
+    ],
+    [
+     "B# Battle Droids () gana una ficha de Resguardo ().",
+     43
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone al fondo de su mazo de Ór",
+     43
+    ],
+    [
+     "Nossor Ri () gana una ficha de Resguardo ().",
+     43
+    ],
+    [
+     "#st Clone Veteran ataca a Wicket, Intrepid Warrior ().",
+     42
+    ],
+    [
+     "Rebel Commandos deja de avanzar por el árbol: renuncia a # é",
+     42
+    ],
+    [
+     "Stormtroopers: Concentración ().",
+     41
+    ],
+    [
+     "Shoretroopers deja de avanzar por el árbol: renuncia a # éxi",
+     40
+    ],
+    [
+     "Turno del Galactic Legend: revela Shatterpoint y Into the Fr",
+     39
+    ],
+    [
+     "Wicket, Intrepid Warrior sufre # de daño ().",
+     37
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de B#",
+     36
+    ],
+    [
+     "Anakin Skywalker, General of the Republic se cura # de daño.",
+     35
+    ],
+    [
+     "Wicket, Intrepid Warrior usa la capacidad «» (): Action: Eac",
+     35
+    ],
+    [
+     "#st Clone Veteran recibe Inmovilizado.",
+     35
+    ],
+    [
+     "Stormtroopers usa la capacidad «» (): Action: Choose an enem",
+     34
+    ],
+    [
+     "Wicket, Intrepid Warrior: su tabla de pericia cambia un resu",
+     34
+    ],
+    [
+     "Wicket, Intrepid Warrior deja de avanzar por el árbol: renun",
+     34
+    ],
+    [
+     "Stormtroopers () gana una ficha de Resguardo ().",
+     34
+    ],
+    [
+     "Stormtroopers sufre # de daño y realiza inmediatamente una a",
+     32
+    ],
+    [
+     "#st Clone Veteran está Inmovilizado: no se mueve y pierde el",
+     32
+    ],
+    [
+     "#st Clone Veteran ataca a B# Battle Droids ().",
+     32
+    ],
+    [
+     "B# Battle Droids sufre # de daño ().",
+     32
+    ],
+    [
+     "B# Battle Droids deja de avanzar por el árbol: renuncia a # ",
+     32
+    ],
+    [
+     "Rebel Commandos sufre # de daño ().",
+     31
+    ],
+    [
+     "Jedi Master Kit Fisto sufre # de daño ().",
+     31
+    ],
+    [
+     "Shoretroopers ataca a Exposed Shield Generator # ().",
+     31
+    ],
+    [
+     "#st Clone Veteran ataca a Rebel Commandos ().",
+     30
+    ],
+    [
+     "Turno del Galactic Legend: revela Shatterpoint y On the Offe",
+     30
+    ],
+    [
+     "Rebel Commandos ataca a Exposed Shield Generator # ().",
+     30
+    ],
+    [
+     "#st Clone Veteran () retira # daño de la reserva.",
+     29
+    ],
+    [
+     "Wicket, Intrepid Warrior no gana Resguardo ni hace la acción",
+     29
+    ],
+    [
+     "Turno del Galactic Legend: revela Rally to Me! y Rally to Me",
+     29
+    ],
+    [
+     "Turno del Galactic Legend: revela On the Offensive y On the ",
+     29
+    ],
+    [
+     "#st Clone Veteran ataca a Jedi Master Kit Fisto ().",
+     28
+    ],
+    [
+     "Jugador # controla el objetivo gen#.",
+     28
+    ],
+    [
+     "«»: #st Clone Veteran elige el objetivo pj# que disputa el d",
+     28
+    ],
+    [
+     "Jedi Master Kit Fisto (): Once per Turn, when an enemy chara",
+     27
+    ],
+    [
+     "Turno del Galactic Legend: revela On the Offensive y Shatter",
+     27
+    ],
+    [
+     "#st Clone Veteran ataca a Stormtroopers ().",
+     27
+    ],
+    [
+     "Turno del Galactic Legend: revela Shatterpoint y Rally to Me",
+     27
+    ],
+    [
+     "Stormtroopers no sufre el daño: no hace la acción de Concent",
+     26
+    ],
+    [
+     "Turno del Galactic Legend: revela Rally to Me! y Shatterpoin",
+     25
+    ],
+    [
+     "Wicket, Intrepid Warrior gana una ficha de Resguardo ().",
+     25
+    ],
+    [
+     "Rebel Commandos: termina el movimiento a Alcance # de un ene",
+     25
+    ],
+    [
+     "#st Clone Veteran ataca a Shoretroopers ().",
+     25
+    ],
+    [
+     "Stormtroopers ataca a Exposed Shield Generator # ().",
+     25
+    ],
+    [
+     "Una Unidad del cadre queda Herida: la ficha de Struggle avan",
+     24
+    ],
+    [
+     "Shoretroopers sufre # de daño ().",
+     24
+    ],
+    [
+     "Stormtroopers deja de avanzar por el árbol: renuncia a # éxi",
+     24
+    ],
+    [
+     "Wicket, Intrepid Warrior ataca a Exposed Shield Generator # ",
+     23
+    ],
+    [
+     "B# Battle Droids ataca a #st Clone Veteran ().",
+     22
+    ],
+    [
+     "B# Battle Droids (): se activa tras la acción de combate de ",
+     21
+    ],
+    [
+     "Rebel Commandos ataca a #st Clone Veteran ().",
+     20
+    ],
+    [
+     "Wicket, Intrepid Warrior: realiza inmediatamente una acción ",
+     20
+    ],
+    [
+     "Shoretroopers ataca a #st Clone Veteran ().",
+     19
+    ],
+    [
+     "Stormtroopers ataca a #st Clone Veteran ().",
+     19
+    ],
+    [
+     "Anakin Skywalker, Tempted by the Dark Side sufre # de daño (",
+     18
+    ],
+    [
+     "Jedi Master Kit Fisto: su tabla de pericia cambia un resulta",
+     18
+    ],
+    [
+     "¡Shield Generator # destruido! Se retiran sus fichas de daño",
+     18
+    ],
+    [
+     "Stormtroopers se cura # de daño.",
+     17
+    ],
+    [
+     "Wicket, Intrepid Warrior ataca a #st Clone Veteran ().",
+     17
+    ],
+    [
+     "Wicket, Intrepid Warrior: no hay ningún dado CRIT que cambia",
+     17
+    ],
+    [
+     "B# Battle Droids ataca a Exposed Shield Generator # ().",
+     17
+    ],
+    [
+     "#st Clone Veteran ataca a Nossor Ri ().",
+     17
+    ],
+    [
+     "#st Clone Veteran ataca a General Obi-Wan Kenobi ().",
+     17
+    ],
+    [
+     "Elegido: #:c#:Rebel Commandos:#.",
+     16
+    ],
+    [
+     "«»: Rebel Commandos es atraído # de alcance.",
+     16
+    ],
+    [
+     "General Obi-Wan Kenobi sufre # de daño ().",
+     16
+    ],
+    [
+     "#st Clone Veteran es empujado.",
+     16
+    ],
+    [
+     "#st Clone Veteran recibe Expuesto.",
+     16
+    ],
+    [
+     "#st Clone Veteran se traba con un enemigo: pierde sus fichas",
+     16
+    ],
+    [
+     "Elegido: #:c#:Wicket, Intrepid Warrior:#.",
+     16
+    ],
+    [
+     "«»: Wicket, Intrepid Warrior es atraído # de alcance.",
+     16
+    ],
+    [
+     "Anakin Skywalker, General of the Republic deja de avanzar po",
+     15
+    ],
+    [
+     "Anakin Skywalker, Tempted by the Dark Side ataca a Jedi Mast",
+     15
+    ],
+    [
+     "General Obi-Wan Kenobi: su tabla de pericia cambia un result",
+     15
+    ],
+    [
+     "Elegido: #:c#:Jedi Master Kit Fisto:#.",
+     14
+    ],
+    [
+     "«»: Jedi Master Kit Fisto es atraído # de alcance.",
+     14
+    ],
+    [
+     "«»: personaje enemigo elegido.",
+     14
+    ],
+    [
+     "Anakin Skywalker, Tempted by the Dark Side se traba con un e",
+     14
+    ],
+    [
+     "Jugador # activa obligatoriamente Jedi Master Kit Fisto.",
+     13
+    ],
+    [
+     "Jugador # activa obligatoriamente General Obi-Wan Kenobi.",
+     13
+    ],
+    [
+     "Nossor Ri sufre # de daño ().",
+     13
+    ],
+    [
+     "Nossor Ri ataca a #st Clone Veteran ().",
+     13
+    ],
+    [
+     "Nossor Ri usa «» (): +# dados a la tirada de ataque.",
+     13
+    ],
+    [
+     "Elegido: #:c#:B# Battle Droids:#.",
+     13
+    ],
+    [
+     "«»: B# Battle Droids es atraído # de alcance.",
+     13
+    ],
+    [
+     "Anakin tiene # Anger: se voltea su carta de Unidad ().",
+     12
+    ],
+    [
+     "Nossor Ri deja de avanzar por el árbol: renuncia a # éxitos.",
+     12
+    ],
+    [
+     "Jugador # activa obligatoriamente Rebel Commandos.",
+     12
+    ],
+    [
+     "«»: #st Clone Veteran añade # dados a la tirada de ataque.",
+     12
+    ],
+    [
+     "Jugador # activa obligatoriamente Nossor Ri.",
+     11
+    ],
+    [
+     "Anakin Skywalker, Tempted by the Dark Side ataca a Stormtroo",
+     11
+    ],
+    [
+     "Anakin Skywalker, Tempted by the Dark Side ataca a Wicket, I",
+     11
+    ],
+    [
+     "#st Clone Veteran recibe Desarmado.",
+     10
+    ],
+    [
+     "Anakin Skywalker, Tempted by the Dark Side ataca a B# Battle",
+     10
+    ],
+    [
+     "«»: #st Clone Veteran gana Expuesto.",
+     10
+    ],
+    [
+     "Cadre #: Red Alert, refresca # de Fuerza antes de revelar su",
+     10
+    ],
+    [
+     "Jugador # activa obligatoriamente B# Battle Droids.",
+     9
+    ],
+    [
+     "#st Clone Veteran queda Herida.",
+     9
+    ],
+    [
+     "#st Clone Veteran (): queda Derrotada y se retira del campo.",
+     9
+    ],
+    [
+     "#st Clone Veteran se redespliega a G# del Galactic Legend.",
+     9
+    ],
+    [
+     "General Obi-Wan Kenobi (): su carta pasa a la reserva y se c",
+     9
+    ],
+    [
+     "Elegido: #:c#:Stormtroopers:#.",
+     9
+    ],
+    [
+     "«»: Stormtroopers es atraído # de alcance.",
+     9
+    ],
+    [
+     "#st Clone Veteran recibe Extenuado.",
+     9
+    ],
+    [
+     "#st Clone Veteran () sufre # de daño.",
+     9
+    ],
+    [
+     "Wicket, Intrepid Warrior se cura # de daño.",
+     9
+    ],
+    [
+     "Nossor Ri (): la carta en reserva de General Obi-Wan Kenobi ",
+     8
+    ],
+    [
+     "Jedi Master Kit Fisto se cura # de daño.",
+     8
+    ],
+    [
+     "General Obi-Wan Kenobi (): la carta en reserva de Stormtroop",
+     8
+    ],
+    [
+     "Shoretroopers se cura # de daño.",
+     8
+    ],
+    [
+     "#st Clone Veteran retira EXPOSE.",
+     8
+    ],
+    [
+     "Jugador # activa obligatoriamente Wicket, Intrepid Warrior.",
+     8
+    ],
+    [
+     "Anakin Skywalker, Tempted by the Dark Side ataca a Shoretroo",
+     8
+    ],
+    [
+     "Jugador # activa obligatoriamente Stormtroopers.",
+     8
+    ],
+    [
+     "Anakin Skywalker, Tempted by the Dark Side ataca a Rebel Com",
+     7
+    ],
+    [
+     "General Obi-Wan Kenobi (): la carta en reserva de Nossor Ri ",
+     7
+    ],
+    [
+     "Elegido: #:c#:Shoretroopers:#.",
+     7
+    ],
+    [
+     "«»: Shoretroopers es atraído # de alcance.",
+     7
+    ],
+    [
+     "«»: #st Clone Veteran gana Extenuado.",
+     7
+    ],
+    [
+     "«»: #st Clone Veteran elige el objetivo gen# que disputa el ",
+     7
+    ],
+    [
+     "Anakin Skywalker, General of the Republic ataca a Wicket, In",
+     6
+    ],
+    [
+     "Anakin Skywalker, Tempted by the Dark Side ataca a General O",
+     6
+    ],
+    [
+     "Elegido: #:c#:Nossor Ri:#.",
+     6
+    ],
+    [
+     "«»: Nossor Ri es atraído # de alcance.",
+     6
+    ],
+    [
+     "Los cadres han retirado todo el Momentum del Encounter Dashb",
+     6
+    ],
+    [
+     "Primera Turno del Legend: la carta Shatterpoint se aparta, s",
+     6
+    ],
+    [
+     "Nossor Ri (): la carta en reserva de Shoretroopers va abajo ",
+     6
+    ],
+    [
+     "Anakin Skywalker, Tempted by the Dark Side () sufre # de dañ",
+     6
+    ],
+    [
+     "Anakin Skywalker, Tempted by the Dark Side recibe Expuesto.",
+     6
+    ],
+    [
+     "Los cadres han destruido todos los Shield Generators: ganan ",
+     6
+    ],
+    [
+     "Jedi Master Kit Fisto ataca a #st Clone Veteran ().",
+     6
+    ],
+    [
+     "Jedi Master Kit Fisto deja de avanzar por el árbol: renuncia",
+     6
+    ],
+    [
+     "«»: #st Clone Veteran es empujado # de alcance.",
+     6
+    ],
+    [
+     "Anakin Skywalker, Tempted by the Dark Side: efecto ACTIVE de",
+     6
+    ],
+    [
+     "Anakin Skywalker, General of the Republic recibe Inmovilizad",
+     5
+    ],
+    [
+     "Anakin Skywalker, General of the Republic está Inmovilizado:",
+     5
+    ],
+    [
+     "General Obi-Wan Kenobi (): la carta en reserva de B# Battle ",
+     5
+    ],
+    [
+     "General Obi-Wan Kenobi (): la carta en reserva de Wicket, In",
+     5
+    ],
+    [
+     "Jugador # activa obligatoriamente Shoretroopers.",
+     5
+    ],
+    [
+     "Anakin Skywalker, Tempted by the Dark Side recibe Inmoviliza",
+     5
+    ],
+    [
+     "Anakin Skywalker, Tempted by the Dark Side está Inmovilizado",
+     5
+    ],
+    [
+     "Nossor Ri (): la carta en reserva de B# Battle Droids va aba",
+     5
+    ],
+    [
+     "Anakin Skywalker, General of the Republic ataca a Stormtroop",
+     5
+    ],
+    [
+     "Anakin Skywalker, General of the Republic (): está Enzarzada",
+     5
+    ],
+    [
+     "Anakin Skywalker, General of the Republic queda Herida.",
+     5
+    ],
+    [
+     "El Galactic Legend queda Herido: la ficha de Struggle retroc",
+     5
+    ],
+    [
+     "Stormtroopers queda Herida.",
+     5
+    ],
+    [
+     "Stormtroopers: la ficha de Herida pasa a Lesión y se retira ",
+     5
+    ],
+    [
+     "Wicket, Intrepid Warrior queda Herida.",
+     5
+    ],
+    [
+     "Wicket, Intrepid Warrior: la ficha de Herida pasa a Lesión y",
+     5
+    ],
+    [
+     "Nossor Ri se cura # de daño.",
+     5
+    ],
+    [
+     "«»: #st Clone Veteran elige el objetivo t#_# que disputa el ",
+     4
+    ],
+    [
+     "General Obi-Wan Kenobi no hace JUMP.",
+     4
+    ],
+    [
+     "Rebel Commandos se cura # de daño.",
+     4
+    ],
+    [
+     "Nossor Ri ataca a Anakin Skywalker, Tempted by the Dark Side",
+     4
+    ],
+    [
+     "Anakin Skywalker, General of the Republic retira STRAIN.",
+     4
+    ],
+    [
+     "«»: #st Clone Veteran está Enzarzada y recibe Expuesto.",
+     4
+    ],
+    [
+     "General Obi-Wan Kenobi recibe Extenuado.",
+     4
+    ],
+    [
+     "General Obi-Wan Kenobi deja de avanzar por el árbol: renunci",
+     4
+    ],
+    [
+     "General Obi-Wan Kenobi () sufre # de daño.",
+     4
+    ],
+    [
+     "Nossor Ri deja de avanzar por el árbol: renuncia a # éxito.",
+     4
+    ],
+    [
+     "Elegido: #:c#:General Obi-Wan Kenobi:#.",
+     4
+    ],
+    [
+     "«»: General Obi-Wan Kenobi es atraído # de alcance.",
+     4
+    ],
+    [
+     "B# Battle Droids ataca a Anakin Skywalker, Tempted by the Da",
+     4
+    ],
+    [
+     "Anakin Skywalker, Tempted by the Dark Side recibe Extenuado.",
+     4
+    ],
+    [
+     "Nossor Ri (): la carta en reserva de Jedi Master Kit Fisto v",
+     4
+    ],
+    [
+     "Shoretroopers () retira # daño de la reserva.",
+     4
+    ],
+    [
+     "Shoretroopers ataca a Anakin Skywalker, Tempted by the Dark ",
+     4
+    ],
+    [
+     "Nossor Ri (): la carta en reserva de Stormtroopers va abajo ",
+     4
+    ],
+    [
+     "Rebel Commandos es atraído hacia #st Clone Veteran.",
+     4
+    ],
+    [
+     "#st Clone Veteran es empujado por Jedi Master Kit Fisto.",
+     4
+    ],
+    [
+     "Jedi Master Kit Fisto es atraído hacia #st Clone Veteran.",
+     4
+    ],
+    [
+     "«»: Anakin Skywalker, Tempted by the Dark Side está Enzarzad",
+     4
+    ],
+    [
+     "Anakin Skywalker, Tempted by the Dark Side retira EXPOSE.",
+     4
+    ],
+    [
+     "B# Battle Droids queda Herida.",
+     4
+    ],
+    [
+     "B# Battle Droids: la ficha de Herida pasa a Lesión y se reti",
+     4
+    ],
+    [
+     "B# Battle Droids () retira # daño de la reserva.",
+     4
+    ],
+    [
+     "Shoretroopers recibe Expuesto.",
+     4
+    ],
+    [
+     "Rebel Commandos queda Herida.",
+     4
+    ],
+    [
+     "Rebel Commandos: la ficha de Herida pasa a Lesión y se retir",
+     4
+    ],
+    [
+     "Wicket, Intrepid Warrior ataca a Anakin Skywalker, Tempted b",
+     4
+    ],
+    [
+     "El árbol no tiene salida: los éxitos restantes se pierden.",
+     4
+    ],
+    [
+     "General Obi-Wan Kenobi usa «» ().",
+     4
+    ],
+    [
+     "General Obi-Wan Kenobi gana una ficha de Resguardo ().",
+     4
+    ],
+    [
+     "Jugador #: ya usó una Reactiva en respuesta a este evento; n",
+     4
+    ],
+    [
+     "La tirada de ataque contiene resultados de FALLO: #st Clone ",
+     4
+    ],
+    [
+     "B# Battle Droids se cura # de daño.",
+     4
+    ],
+    [
+     "General Obi-Wan Kenobi (): la carta en reserva de Rebel Comm",
+     4
+    ],
+    [
+     "«»: Anakin Skywalker, General of the Republic no está Enzarz",
+     3
+    ],
+    [
+     "Nossor Ri (): la carta en reserva de Shoretroopers va arriba",
+     3
+    ],
+    [
+     "General Obi-Wan Kenobi (): quita # Resguardo y un personaje ",
+     3
+    ],
+    [
+     "Anakin Skywalker, Tempted by the Dark Side recibe Desarmado.",
+     3
+    ],
+    [
+     "Shoretroopers es atraído hacia #st Clone Veteran.",
+     3
+    ],
+    [
+     "Rebel Commandos ataca a Anakin Skywalker, Tempted by the Dar",
+     3
+    ],
+    [
+     "Anakin Skywalker, Tempted by the Dark Side: su tabla de peri",
+     3
+    ],
+    [
+     "«»: #st Clone Veteran no está Enzarzada y recibe Inmovilizad",
+     3
+    ],
+    [
+     "Anakin Skywalker, General of the Republic: su tabla de peric",
+     3
+    ],
+    [
+     "La Unidad ya ha realizado la acción de Concentración en esta",
+     3
+    ],
+    [
+     "Jedi Master Kit Fisto (): quita # Resguardo y un personaje p",
+     3
+    ],
+    [
+     "#st Clone Veteran retira DISARM.",
+     3
+    ],
+    [
+     "General Obi-Wan Kenobi se cura # de daño.",
+     3
+    ],
+    [
+     "«»: Anakin Skywalker, Tempted by the Dark Side no está Enzar",
+     3
+    ],
+    [
+     "General Obi-Wan Kenobi: no hay ningún dado CRIT que cambiar ",
+     3
+    ],
+    [
+     "Stormtroopers recibe Expuesto.",
+     3
+    ],
+    [
+     "Jedi Master Kit Fisto queda Herida.",
+     3
+    ],
+    [
+     "Jedi Master Kit Fisto: la ficha de Herida pasa a Lesión y se",
+     3
+    ],
+    [
+     "General Obi-Wan Kenobi ataca a #st Clone Veteran ().",
+     3
+    ],
+    [
+     "Wicket, Intrepid Warrior recibe Extenuado.",
+     3
+    ],
+    [
+     "Wicket, Intrepid Warrior () sufre # de daño.",
+     3
+    ],
+    [
+     "Anakin Skywalker, Tempted by the Dark Side: la ficha de Heri",
+     3
+    ],
+    [
+     "Anakin Skywalker, General of the Republic ataca a Jedi Maste",
+     2
+    ],
+    [
+     "«»: tirada de # dados de ataque → MISS, XP, HIT, XP, MISS ()",
+     2
+    ],
+    [
+     "Anakin Skywalker, Tempted by the Dark Side es empujado.",
+     2
+    ],
+    [
+     "Anakin Skywalker, Tempted by the Dark Side retira DISARM.",
+     2
+    ],
+    [
+     "Anakin Skywalker, Tempted by the Dark Side ataca a Nossor Ri",
+     2
+    ],
+    [
+     "«»: tirada de # dados de ataque → HIT, HIT, HIT, HIT, HIT ()",
+     2
+    ],
+    [
+     "Jedi Master Kit Fisto: no hay ningún dado CRIT que cambiar a",
+     2
+    ],
+    [
+     "B# Battle Droids recibe Extenuado.",
+     2
+    ],
+    [
+     "Anakin Skywalker, General of the Republic ataca a General Ob",
+     2
+    ],
+    [
+     "Anakin Skywalker, Tempted by the Dark Side es empujado por J",
+     2
+    ],
+    [
+     "«»: Anakin Skywalker, Tempted by the Dark Side gana Extenuad",
+     2
+    ],
+    [
+     "Shoretroopers queda Herida.",
+     2
+    ],
+    [
+     "«»: Anakin Skywalker, Tempted by the Dark Side gana Expuesto",
+     2
+    ],
+    [
+     "Shoretroopers: la ficha de Herida pasa a Lesión y se retira ",
+     2
+    ],
+    [
+     "«»: tirada de # dados de ataque → HIT, HIT, XP, HIT, MISS ()",
+     2
+    ],
+    [
+     "Stormtroopers ataca a Anakin Skywalker, General of the Repub",
+     2
+    ],
+    [
+     "Nossor Ri (): la carta en reserva de B# Battle Droids va arr",
+     2
+    ],
+    [
+     "Stormtroopers recibe Extenuado.",
+     2
+    ],
+    [
+     "Anakin Skywalker, General of the Republic: la ficha de Herid",
+     2
+    ],
+    [
+     "Stormtroopers () sufre # de daño.",
+     2
+    ],
+    [
+     "Nossor Ri (): la carta en reserva de Wicket, Intrepid Warrio",
+     2
+    ],
+    [
+     "Nossor Ri ataca a Exposed Shield Generator # ().",
+     2
+    ],
+    [
+     "«»: tirada de # dados de ataque → MISS, HIT, XP, XP, HIT ().",
+     2
+    ],
+    [
+     "General Obi-Wan Kenobi (): la carta en reserva de Jedi Maste",
+     2
+    ],
+    [
+     "«»: tirada de # dados de ataque → HIT, XP, HIT, HIT, HIT ().",
+     2
+    ],
+    [
+     "Anakin Skywalker, Tempted by the Dark Side () retira # daño ",
+     2
+    ],
+    [
+     "«»: tirada de # dados de ataque → HIT, MISS, CRIT, HIT, XP (",
+     2
+    ],
+    [
+     "Wicket, Intrepid Warrior es derrotada.",
+     2
+    ],
+    [
+     "Jedi Master Kit Fisto (): el resultado BLOCK de la tirada de",
+     2
+    ],
+    [
+     "«»: tirada de # dados de ataque → HIT, MISS, MISS, XP, XP ()",
+     2
+    ],
+    [
+     "General Obi-Wan Kenobi (): la carta en reserva de Shoretroop",
+     2
+    ],
+    [
+     "«»: tirada de # dados de ataque → CRIT, XP, XP, MISS, CRIT (",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → HIT, XP, XP, XP, XP ().",
+     1
+    ],
+    [
+     "B# Battle Droids es atraído hacia #st Clone Veteran.",
+     1
+    ],
+    [
+     "Nossor Ri queda Herida.",
+     1
+    ],
+    [
+     "Nossor Ri: la ficha de Herida pasa a Lesión y se retira todo",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → CRIT, MISS, CRIT, CRIT, MI",
+     1
+    ],
+    [
+     "General Obi-Wan Kenobi ataca a Anakin Skywalker, General of ",
+     1
+    ],
+    [
+     "B# Battle Droids retira STRAIN.",
+     1
+    ],
+    [
+     "B# Battle Droids ataca a Anakin Skywalker, General of the Re",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → CRIT, HIT, MISS, HIT, MISS",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → XP, CRIT, HIT, MISS, HIT (",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → XP, HIT, XP, XP, HIT ().",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → MISS, CRIT, XP, MISS, XP (",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → HIT, HIT, HIT, HIT, MISS (",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → XP, HIT, MISS, CRIT, HIT (",
+     1
+    ],
+    [
+     "Anakin Skywalker, General of the Republic se traba con un en",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → HIT, HIT, MISS, HIT, XP ()",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → XP, HIT, HIT, XP, MISS ().",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → HIT, HIT, HIT, MISS, XP ()",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → MISS, CRIT, HIT, XP, HIT (",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → HIT, HIT, CRIT, HIT, HIT (",
+     1
+    ],
+    [
+     "Nossor Ri: su tabla de pericia cambia un resultado BLOCK a M",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → HIT, XP, CRIT, CRIT, XP ()",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → MISS, MISS, HIT, MISS, MIS",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → XP, HIT, HIT, MISS, HIT ()",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → XP, MISS, HIT, CRIT, XP ()",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → HIT, CRIT, XP, MISS, MISS ",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → HIT, XP, HIT, HIT, MISS ()",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → HIT, HIT, MISS, XP, CRIT (",
+     1
+    ],
+    [
+     "Nossor Ri (): la carta en reserva de Stormtroopers va arriba",
+     1
+    ],
+    [
+     "Wicket, Intrepid Warrior ataca a Anakin Skywalker, General o",
+     1
+    ],
+    [
+     "Anakin Skywalker, General of the Republic () retira # daño d",
+     1
+    ],
+    [
+     "Anakin Skywalker, General of the Republic ataca a B# Battle ",
+     1
+    ],
+    [
+     "B# Battle Droids () sufre # de daño.",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → HIT, HIT, HIT, HIT, XP ().",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → XP, HIT, CRIT, HIT, XP ().",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → XP, HIT, CRIT, CRIT, CRIT ",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → HIT, XP, XP, CRIT, HIT ().",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → HIT, HIT, XP, MISS, HIT ()",
+     1
+    ],
+    [
+     "#st Clone Veteran ya tiene Expuesto: sufre # de daño en su l",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → HIT, XP, CRIT, CRIT, HIT (",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → XP, HIT, MISS, XP, MISS ()",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → MISS, MISS, HIT, XP, HIT (",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → HIT, XP, HIT, CRIT, CRIT (",
+     1
+    ],
+    [
+     "Stormtroopers ataca a Anakin Skywalker, Tempted by the Dark ",
+     1
+    ],
+    [
+     "#st Clone Veteran ya tiene Extenuado: sufre # de daño en su ",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → MISS, MISS, MISS, HIT, MIS",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → HIT, XP, HIT, MISS, MISS (",
+     1
+    ],
+    [
+     "#st Clone Veteran ya tiene Inmovilizado: sufre # de daño en ",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → HIT, XP, MISS, CRIT, MISS ",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → HIT, XP, HIT, CRIT, MISS (",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → XP, HIT, CRIT, MISS, HIT (",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → HIT, HIT, XP, XP, MISS ().",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → HIT, HIT, CRIT, XP, HIT ()",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → XP, XP, XP, CRIT, XP ().",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → HIT, XP, MISS, XP, MISS ()",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → CRIT, XP, HIT, XP, XP ().",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → CRIT, HIT, XP, CRIT, MISS ",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → MISS, HIT, MISS, CRIT, XP ",
+     1
+    ],
+    [
+     "Nossor Ri (): la carta en reserva de Rebel Commandos va abaj",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → HIT, HIT, HIT, MISS, HIT (",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → MISS, HIT, HIT, HIT, XP ()",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → XP, HIT, XP, XP, MISS ().",
+     1
+    ],
+    [
+     "Anakin Skywalker, General of the Republic ataca a Shoretroop",
+     1
+    ],
+    [
+     "Shoretroopers recibe Extenuado.",
+     1
+    ],
+    [
+     "Shoretroopers ya tiene Extenuado: sufre # de daño en su luga",
+     1
+    ],
+    [
+     "Shoretroopers () sufre # de daño.",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → XP, HIT, MISS, HIT, MISS (",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → MISS, XP, CRIT, MISS, HIT ",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → HIT, MISS, XP, CRIT, XP ()",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → XP, HIT, CRIT, XP, HIT ().",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → XP, CRIT, HIT, MISS, MISS ",
+     1
+    ],
+    [
+     "Wicket, Intrepid Warrior ya tiene Extenuado: sufre # de daño",
+     1
+    ],
+    [
+     "«»: Anakin Skywalker, Tempted by the Dark Side es empujado #",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → XP, XP, XP, HIT, HIT ().",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → XP, HIT, HIT, HIT, CRIT ()",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → HIT, XP, HIT, MISS, XP ().",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → XP, CRIT, MISS, XP, MISS (",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → MISS, MISS, XP, MISS, XP (",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → HIT, HIT, MISS, XP, MISS (",
+     1
+    ],
+    [
+     "Rebel Commandos ataca a Anakin Skywalker, General of the Rep",
+     1
+    ],
+    [
+     "Anakin Skywalker, General of the Republic recibe Desarmado.",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → CRIT, MISS, MISS, HIT, MIS",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → MISS, HIT, HIT, XP, HIT ()",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → MISS, CRIT, XP, MISS, HIT ",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → MISS, HIT, HIT, MISS, XP (",
+     1
+    ],
+    [
+     "Jedi Master Kit Fisto ataca a Exposed Shield Generator # ().",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → XP, HIT, HIT, HIT, XP ().",
+     1
+    ],
+    [
+     "Nossor Ri: no hay ningún dado BLOCK que cambiar a MISS.",
+     1
+    ],
+    [
+     "General Obi-Wan Kenobi es atraído hacia #st Clone Veteran.",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → HIT, HIT, XP, HIT, XP ().",
+     1
+    ],
+    [
+     "Wicket, Intrepid Warrior es atraído hacia #st Clone Veteran.",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → HIT, HIT, MISS, HIT, MISS ",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → HIT, MISS, HIT, MISS, HIT ",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → HIT, MISS, CRIT, CRIT, XP ",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → HIT, XP, MISS, HIT, HIT ()",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → HIT, XP, CRIT, HIT, CRIT (",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → XP, HIT, HIT, HIT, MISS ()",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → MISS, CRIT, HIT, HIT, HIT ",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → XP, XP, XP, MISS, MISS ().",
+     1
+    ],
+    [
+     "«»: tirada de # dados de ataque → HIT, HIT, XP, XP, HIT ().",
+     1
+    ]
+   ],
+   "resultados": {
+    "cadres": 12,
+    "legend": 0,
+    "sinFin": 0
+   },
+   "excepciones": 0
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "name": "Sabine Wren, Spectre-5",
+ "stamina": 8,
+ "durability": 2,
+ "tags": [
+  "Clan Wren",
+  "Mandalorian",
+  "Rebel Alliance",
+  "Spectre"
+ ],
+ "abilities": [
+  {
+   "name": "My Friends Make the Impossible Possible",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, choose another allied Rebel Alliance character. The chosen character may [DASH]. Then, if the chosen character is a Spectre, it may gain [FOCUS]."
+  },
+  {
+   "name": "I'm Gonna go Add Some Fireworks To The Celebration",
+   "kind": "A",
+   "force": 1,
+   "text": "One character in this Unit may choose an objective within [RANGE]4 and roll 5 Attack Dice. Each Unit within [RANGE]2 of that objective suffers [DAMAGE]1 for each [CRIT?] result in the roll. Then one character in this Unit may [JUMP]."
+  },
+  {
+   "name": "I Forged This Armor With my Family",
+   "kind": "R",
+   "force": 0,
+   "text": "After this Unit makes a move action, it may use this ability. If a character in this Unit is within [RANGE]2 of another allied Mandalorian character or another allied Spectre character, this Unit immediately makes a focus action."
+  },
+  {
+   "name": "Daughter of Mandalore",
+   "kind": "I",
+   "force": 0,
+   "text": "Characters in this Unit have Protection and Sharpshooter [2]. Additionally, when a character in this Unit would [DASH], [ADVANCE], [CLIMB] or [REPOSITION], it may instead [JUMP]."
+  }
+ ]
+}

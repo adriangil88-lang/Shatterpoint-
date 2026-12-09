@@ -1,0 +1,81 @@
+{
+ "RC-1138 Boss|A": {
+  "ranged": {
+   "range": 5,
+   "atk": 6,
+   "def": 5,
+   "weapon": "DC-17 Blaster Pistols",
+   "table": [
+    [
+     "1-2",
+     "HIT"
+    ],
+    [
+     "3",
+     "HIT,HIT,HIT"
+    ],
+    [
+     "4+",
+     "CRIT,CRIT,HIT"
+    ]
+   ],
+   "exact": true
+  }
+ },
+ "RC-1138 Boss|B": {
+  "ranged": {
+   "range": 5,
+   "atk": 7,
+   "def": 5,
+   "weapon": "DC-17 Blaster Pistols",
+   "table": [
+    [
+     "1",
+     "CRIT"
+    ],
+    [
+     "2-3",
+     "CRIT,HIT"
+    ],
+    [
+     "4+",
+     "CRIT,CRIT,HIT"
+    ]
+   ],
+   "exact": true
+  }
+ },
+ "B1 Battle Droids|A": {
+  "tree_nodes": {
+   "z": "D3"
+  }
+ },
+ "Naboo Royal Handmaidens|A": {
+  "melee_table": [
+   [
+    "1",
+    "HIT,D1"
+   ],
+   [
+    "2+",
+    "CRIT,DISARM,D1"
+   ]
+  ],
+  "tree_nodes": {
+   "a": "DISPLACE+D1",
+   "c": "REPOSITION+DISPLACE"
+  }
+ },
+ "Snowtrooper Lieutenant|A": {
+  "tree_nodes": {
+   "z": "D2"
+  },
+  "tree_edges_add": [
+   [
+    "f",
+    "z",
+    "="
+   ]
+  ]
+ }
+}

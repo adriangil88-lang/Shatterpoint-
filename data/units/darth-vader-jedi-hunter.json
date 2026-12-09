@@ -1,0 +1,38 @@
+{
+ "name": "Darth Vader, Jedi Hunter",
+ "stamina": 12,
+ "durability": 3,
+ "tags": [
+  "Force User",
+  "Galactic Empire",
+  "Galactic Republic",
+  "Inquisitorius",
+  "Sith"
+ ],
+ "abilities": [
+  {
+   "name": "Vader's Fury",
+   "kind": "A",
+   "force": true,
+   "text": "Each character in this Unit may [ADVANCE?]. During the next attack made by a character in this Unit during this activation, after all dice rolls have been modified, add [DAMAGE][DAMAGE] to the Damage Pool."
+  },
+  {
+   "name": "Riposte",
+   "kind": "R",
+   "force": false,
+   "text": "After a [MELEE?] attack targeting a character in this Unit is resolved, this Unit may use this ability. If the attack roll contained one or more [BLOCK?] results, the attacking Unit suffers [DAMAGE][DAMAGE]."
+  },
+  {
+   "name": "The Sith Lord Strikes Back",
+   "kind": "R",
+   "force": false,
+   "text": "When this Unit is Wounded by an attack, after the attack is resolved, it may use this ability. One character in this Unit may immediately [DASH] and make a 5 dice [MELEE?] attack targeting the character that Wounded it."
+  },
+  {
+   "name": "Your Hatred Makes You Powerful",
+   "kind": "U",
+   "force": false,
+   "text": "When an allied Galactic Republic or Galactic Empire character makes a [MELEE?] attack as part of a combat action, after choosing a target, the attacking Unit may suffer [DAMAGE][DAMAGE]. If it does, the attacker adds 3 dice to the attack roll."
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "name": "Third Sister",
+ "stamina": 9,
+ "durability": 2,
+ "tags": [
+  "Force User",
+  "Galactic Empire",
+  "Inquisitorius"
+ ],
+ "abilities": [
+  {
+   "name": "Force Jump",
+   "kind": "A",
+   "force": 1,
+   "text": "Each character in this Unit may [JUMP]."
+  },
+  {
+   "name": "Call the Hunt",
+   "kind": "A",
+   "force": 0,
+   "text": "Choose an allied Inquisitorius Supporting character. The chosen character may [DASH] and then may make a 5 dice attack."
+  },
+  {
+   "name": "Deflect",
+   "kind": "R",
+   "force": 0,
+   "text": "After a [RANGED] attack targeting a character in this Unit is resolved, this Unit may use this ability. If the attack roll contained one or more [BLOCK?] results, the attacking Unit suffers [DAMAGE]2."
+  },
+  {
+   "name": "Your Fear Betrays You",
+   "kind": "R",
+   "force": 0,
+   "text": "When a character in this Unit makes an attack, during the Modify Dice Rolls step, this Unit may use this ability. The attacking character may reroll a number of dice in the attack roll up to the number of Active objectives controlled by opposing players."
+  }
+ ]
+}

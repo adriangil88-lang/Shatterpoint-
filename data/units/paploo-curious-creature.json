@@ -1,0 +1,36 @@
+{
+ "name": "Paploo, Curious Creature",
+ "stamina": 9,
+ "durability": 2,
+ "tags": [
+  "Endor",
+  "Ewok",
+  "Scout"
+ ],
+ "abilities": [
+  {
+   "name": "Feigned Retreat",
+   "kind": "A",
+   "force": 1,
+   "text": "Choose another allied Ewok character within [RANGE]3 and an enemy character that the chosen character is Engaged with. The chosen allied character may [REPOSITION] Away from the chosen enemy character and gain [FOCUS]. Then the chosen enemy character gains [EXPOSE] and may [DASH] Toward the chosen allied character."
+  },
+  {
+   "name": "Stealthy Approach",
+   "kind": "A",
+   "force": 1,
+   "text": "Each character in this Unit may [DASH]. Then this Unit may gain [FOCUS] or immediately make a focus action."
+  },
+  {
+   "name": "Fearless and Inventive",
+   "kind": "R",
+   "force": 1,
+   "text": "When a character in this Unit makes a [MELEE] attack as part of a combat action, before dice are rolled, this Unit may use this ability. Add 2 dice to the attack pool for each enemy character, other than the target, that is not Wounded and is Engaged with one or more characters in this Unit."
+  },
+  {
+   "name": "What Does This Do?",
+   "kind": "I",
+   "force": 0,
+   "text": "When a character in this Unit makes a [MELEE] attack targeting an enemy character that has [EXPOSE] or [PIN-OR-DISARM?], the attacking character may use the target character's [MELEE] Expertise Chart during that attack, instead of its own."
+  }
+ ]
+}

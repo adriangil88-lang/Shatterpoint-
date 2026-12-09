@@ -1,0 +1,42 @@
+{
+ "name": "Fourth Sister",
+ "stamina": 8,
+ "durability": 2,
+ "tags": [
+  "Force User",
+  "Galactic Empire",
+  "Inquisitorius"
+ ],
+ "abilities": [
+  {
+   "name": "Force Jump",
+   "kind": "A",
+   "force": 1,
+   "text": "Each character in this Unit may [JUMP]."
+  },
+  {
+   "name": "Force Pull",
+   "kind": "A",
+   "force": 1,
+   "text": "Choose a character in this Unit and an enemy character within [RANGE]3 of that character. Pull the chosen enemy character [RANGE]2 Toward the chosen allied character."
+  },
+  {
+   "name": "Enfeeble: [PIN]",
+   "kind": "R",
+   "force": 0,
+   "text": "When a character in another allied Inquisitorius Unit makes an attack as part of a combat action, before dice are rolled, this Unit may use this ability. If the targeted character is within [RANGE]4 of a character in this Unit, the target Unit gains [PIN]."
+  },
+  {
+   "name": "Inquisitorial Mandate",
+   "kind": "I",
+   "force": 0,
+   "text": "When determining control of an Active objective that a character in this Unit is contesting, if there is a tie, this Unit's controlling player takes control of the objective."
+  },
+  {
+   "name": "Swift Retreat",
+   "kind": "I",
+   "force": 0,
+   "text": "When a character in this Unit would [ADVANCE], it may instead [REPOSITION]."
+  }
+ ]
+}

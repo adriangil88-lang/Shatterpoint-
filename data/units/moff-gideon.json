@@ -1,0 +1,35 @@
+{
+ "name": "Moff Gideon",
+ "stamina": 10,
+ "durability": 3,
+ "tags": [
+  "Galactic Empire",
+  "Scoundrel"
+ ],
+ "abilities": [
+  {
+   "name": "Smug Determination",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, choose an allied Galactic Empire character within [RANGE]4. Each character in this Unit and the chosen character may [DASH]."
+  },
+  {
+   "name": "Long Live the Empire",
+   "kind": "A",
+   "force": 1,
+   "text": "Choose an Active objective and an allied Galactic Empire Supporting Unit. One character in the chosen Unit may [REPOSITION] Toward that objective. Then the chosen Unit suffers [DAMAGE]2. If this effect Wounds the chosen Unit, that Unit may remove one Wounded token, all [DAMAGE], and one condition from itself. If it does, that Unit gains an Injured token."
+  },
+  {
+   "name": "Assume That I Know Everything",
+   "kind": "I",
+   "force": 0,
+   "text": "When an opposing player would spend [FORCE]1 to place a Unit's Order Card in reserve, they must spend 1 additional [FORCE]."
+  },
+  {
+   "name": "You Have Something I Want",
+   "kind": "U",
+   "force": 0,
+   "text": "When an allied Galactic Empire character performs a [MELEE] attack as part of a combat action, if the defender is contesting an Active objective that you do not control, add one die to the attack roll. Additionally, when determining control of an Active objective that a character in this Unit is contesting, if there is a tie, this Unit's controlling player takes control of the objective."
+  }
+ ]
+}

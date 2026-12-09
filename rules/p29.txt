@@ -1,0 +1,75 @@
+Colocar
+
+Algunos efectos pueden hacer que un objeto sea colocado dentro
+de un alcance (G) concreto. A menos que el efecto diga lo contrario, el alcance (G) indicado se mide desde el objeto que está siendo
+colocado. El objeto puede ser colocado en cualquier sitio dentro del
+alcance (G) indicado. Cuando una regla diga que un objeto debe
+colocado dentro de un alcance (G) concreto de un objeto distinto, la
+distancia a la que el objeto es colocado se mide desde el objeto especificado. Si no se menciona ningún nivel de altura necesario, el objeto
+puede moverse a un nivel de altura superior o inferior al actual.
+
+REALIZACIÓN DE ATAQUES
+
+En Shatterpoint los ataques se representan mediante tiradas de dados
+enfrentadas. Cuando un personaje efectúa un ataque, elige como
+blanco a un personaje enemigo. El personaje que está atacando se
+denomina atacante o personaje atacante, y el personaje que es blanco
+del ataque se denomina defensor o personaje defensor. Los jugadores
+crean reservas de dados para el ataque y la defensa, tiran los dados,
+modifican los resultados, y por último comparan los resultados. Si el
+atacante tiene más éxitos que el defensor, avanzará por el árbol de
+combate de izquierda a derecha tantas opciones como el número de
+éxitos que le quedan en su tirada, aplicando los efectos por orden.
+Si un jugador no desea aplicar una opción
+de su árbol de combate, puede elegir dejar
+de avanzar por su árbol de combate incluso
+aunque todavía le queden éxitos de su
+ataque. Detenerse de esta manera implica
+renunciar al resto de sus éxitos.
+
+Cuando un personaje efectúa un ataque a distancia (N), utiliza su puntuación de Ataque a distancia (N) y el defensor utiliza su puntuación de
+Defensa a distancia (N) para la creación de las reservas de dados. Un personaje no puede realizar ataques a distancia (N) mientras está trabado
+con uno o más personajes enemigos de unidades que no están heridas.
+No todos los personajes disponen de armas a distancia (N).
+
+Ataques cuerpos a cuerpo
+
+Para poder realizar un ataque cuerpo a cuerpo (O), el personaje debe
+estar trabado con su blanco. Cuando un personaje efectúa un ataque cuerpo a cuerpo (O), utiliza su puntuación de Ataque cuerpo a
+cuerpo (O) y el defensor utiliza su puntuación de Defensa cuerpo a
+cuerpo (O) para la creación de las reservas de dados.
+
+Trabarse con enemigos
+
+Un personaje se considera trabado con los personajes enemigos que
+se encuentren dentro de alcance (G) 2 de él, en su mismo nivel de
+altura, y dentro de su línea de visión.
+Si un personaje que está trabado con un personaje enemigo de una
+unidad que no está herida se dispone a avanzar (x), en vez de eso
+correrá (H). Un personaje que está trabado con un personaje enemigo de una unidad que está herida no puede trepar (U). Un personaje que está trabado con un personaje enemigo de una unidad que
+no está herida no puede realizar ataques a distancia (N).
+
+Una vez que el jugador haya elegido
+aplicar una opción de su árbol de combate,
+deberá aplicar todos los efectos indicados
+en esa opción.
+Si una unidad tiene un guión ( - ) en su puntuación de Ataque cuerpo
+a cuerpo (o) o Ataque a distancia (n), los personajes de esa unidad
+no pueden efectuar ese tipo de ataque.
+
+Alcance de ataque
+
+En Shatterpoint existen dos tipos de ataque: cuerpo a cuerpo (O) y
+a distancia (N). Los personajes sólo pueden realizar ataques cuerpo
+a cuerpo (O) contra personajes con los que estén trabados (ver
+página 29). Los personajes sólo pueden realizar ataques a distancia
+(N) contra personajes situados dentro del alcance (G) indicado para
+el ataque a distancia (N) utilizado.
+
+Ataques a distancia
+
+Para poder realizar un ataque a distancia (N), tiene que haber un personaje enemigo situado dentro del alcance (G) indicado para el ataque a distancia (N) utilizado y dentro de la línea de visión del atacante (se explican más cosas sobre la línea de visión en la página 37).
+
+29
+
+

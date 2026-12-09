@@ -1,0 +1,98 @@
+PUNTUACIONES DE ATAQUE
+Y DEFENSA
+
+Las cartas de Postura de cada unidad muestran las puntuaciones
+cuerpo a cuerpo (O) y a distancia (N) de esa unidad. Cada una de
+estas puntuaciones se compone de dos números, uno con un triángulo gris (Ataque) y otro con cuadrado azul (Defensa). Las puntuaciones de Ataque cuerpo a cuerpo (O) y Ataque a distancia (N) indican la cantidad inicial de dados de ataque que se añaden a la reserva
+de dados cuando se efectúa ese tipo de ataque. Las puntuaciones de
+Defensa cuerpo a cuerpo (O) y Defensa a distancia (N) indican la cantidad inicial de dados de defensa que se añaden a la reserva de dados
+cuando se está defendiendo contra ese tipo de ataque.
+
+ÁRBOL DE COMBATE
+
+Cada unidad tiene un árbol de combate que aparece en su carta de
+Postura. Cada árbol de combate posee una serie de columnas y filas
+que contienen opciones. Cada opción está conectada con una o más
+otras opciones por unas líneas denominadas caminos.
+Al efectuar un ataque, si al personaje atacante aún le queda algún
+éxito en su tirada de ataque después de que se hayan modificado
+todas las tiradas, el atacante elige una opción por cada éxito que le
+quede, empezando por cualquiera de las opciones de color naranja
+en el extremo izquierdo del árbol de combate de la unidad. El jugador podrá elegir cualquier opción conectada por un camino que esté
+encima, debajo o a la derecha de la opción actual, aplicando todos
+los efectos de la opción actual antes de elegir otra. El jugador nunca
+podrá elegir la misma opción dos veces, ni tampoco elegir una opción
+situada a la izquierda de la opción actual.
+Cuando apliquen los efectos de opciones al personaje defensor, los
+jugadores deberán hacerlo en el orden en que esas opciones aparecen en el árbol, pero podrán aplicar los efectos de cada opción individual en el orden que prefieran antes de pasar a la siguiente.
+El daño (Q) de las opciones se añade a la reserva
+de daño antes de que el jugador atacante elija su
+siguiente opción y se aplican más tarde a la unidad
+del personaje defensor.
+Cuando un árbol de combate ofrece más de un camino, el jugador
+debe elegir por cuál de ellos avanzar. El jugador sólo podrá elegir una
+opción si ésta se halla conectada por un camino a la última opción
+elegida.
+Algunos árboles de combate tienen caminos que se saltan una
+columna; si se elige uno de estos caminos, se omiten las columnas
+que se salte y se prosigue con normalidad desde la nueva opción.
+Si de la última opción elegida no sale ningún camino, la resolución
+del árbol de combate se da por concluida. Si a un personaje todavía le
+quedan éxitos en su tirada de ataque tras haber alcanzado el final de
+su árbol de combate, todos esos éxitos restantes se pierden.
+
+Las opciones de los árboles de combate pueden mostrar dos tipos de
+efectos: efectos dirigidos y efectos personales. Durante un ataque, los
+efectos dirigidos del atacante se aplican al personaje defensor, mientras que sus efectos personales se aplican al personaje atacante.
+Los iconos pueden aparecer en muchos
+lugares: textos de reglas, árboles de
+combate, e incluso en tablas de pericia.
+Cuando en un texto de reglas aparezcan
+iconos de efectos dirigidos o personales,
+el propio texto explicará cómo aplicar
+esos efectos. Cuando aparezcan iconos
+de efectos dirigidos en los árboles de
+combate o las tablas de pericia de una
+unidad, esos efectos siempre afectarán
+al personaje o unidad enemiga tal
+como se explica en el efecto. Cuando
+aparezcan iconos de efectos personales
+en los árboles de combate o las tablas
+de pericia de una unidad, siempre
+afectarán al personaje o a la unidad
+que tiene el icono tal como se
+explica en el efecto.
+
+Iconos de efectos dirigidos
+─La unidad afectada sufre 1 punto de daño (Q).
+Q Daño
+Cuando este icono aparece en la opción de un árbol de com-
+
+bate o en la tabla de pericia de un ataque, se añade una ficha de
+1 punto de Daño a la reserva de daño del ataque antes de que el jugador atacante elija su siguiente opción.
+─ El personaje afectado puede ser empuP Desplazamiento
+jado alejándolo del personaje que lo desplaza una distancia
+
+de alcance (G) 1, y luego el personaje que lo ha desplazado puede
+ser atraído inmediatamente hacia el personaje afectado una distancia
+de alcance (G) 1.
+Extenuado ─ La unidad afectada recibe el estado
+
+5 Extenuado (5).
+
+Desarmado ─ La unidad afectada recibe el estado
+
+9 Desarmado (9).
+4
+
+Expuesto ─ La unidad afectada recibe el estado
+Expuesto (4).
+Inmovilizado ─ La unidad afectada recibe el estado
+
+1 Inmovilizado (1).
+
+Las reglas para los estados se encuentran en la página 35.
+
+31
+
+

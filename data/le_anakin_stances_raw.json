@@ -1,0 +1,11 @@
+{"source":"DOC37 p13 @300dpi, lectura visual confirmada. Ataque: estrella-circulo=CRIT, estrella-4pt=HIT(impacto), diana=BLOCK(escudo), XP naranja▸X=experto convierte. Iconos nodo: ▶▶=Advance, ➜ roto=Reposition?, curva=Jump, gota=Strain?, '+'roto=Disarm/Pin?, flecha-circulo=Force/Personal; picos=daño",
+ "Form V Djem So":{"ranged":{"range":null,"def":4},"melee":{"range":8,"def":4},
+  "tree":{"nodes":{"A":{"start":true,"dmg":2},"B":{"start":true,"fx":"Advance","dmg":1},"C":{"fx":"Advance","dmg":1},"D":{"fx":"ForceIcon","dmg":1},"E":{"fx":"Jump","dmg":1},"F":{"fx":"Strain","dmg":1},"G":{"dmg":2},"H":{"dmg":2}},
+   "edges":[["A","C"],["B","C"],["C","D"],["D","E"],["D","H"],["E","F"],["F","H"],["E","G"],["G","H"],["F","G"]],"nota_aristas":"G=nodo derecho dmg2; H=nodo inferior dmg2; F=gota central; conexiones vertical doble E-F-H y horizontal doble F-G; diagonales D-E, D-H, E-G, H-G"},
+  "attack_chart":{"1-2":["HIT","HIT"],"3":["CRIT","HIT","HIT"],"4+":["CRIT","CRIT","CRIT"]},
+  "defense_chart":{"1":["BLOCK"],"2-3":["BLOCK","BLOCK","XP>HIT"],"4+":["BLOCK","BLOCK","XP>HIT","XP>(glifo especial: destello/daño evitado)"]}},
+ "Form V Shien":{"ranged":{"range":null,"def":5},"melee":{"range":7,"def":5},
+  "tree":{"nodes":{"S":{"start":true,"fx":"Advance","dmg":2},"T1":{"fx":"Advance","dmg":1},"T2":{"fx":"Reposition?","dmg":1},"M":{"fx":"Jump","dmg":2},"R":{"fx":"Disarm?","dmg":1},"B1":{"fx":"Disarm?","dmg":1},"B2":{"fx":"Disarm?","dmg":2}},
+   "edges":[["S","T1"],["T1","T2"],["T2","M"],["S","M"],["S","B1"],["B1","B2"],["B2","M"],["M","R"]]},
+  "attack_chart":{"1":["CRIT"],"2":["CRIT","CRIT"],"3+":["CRIT","CRIT","CRIT"]},
+  "defense_chart":{"1":["BLOCK","BLOCK"],"2-3":["BLOCK","BLOCK","EVADE-glifo"],"4+":["BLOCK","BLOCK","EVADE-glifo","XP>(destello)"]}}}

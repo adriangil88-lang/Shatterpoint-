@@ -1,0 +1,107 @@
+Iconos de efectos personales
+
+Avanzar ─ El personaje afectado puede avanzar (x)
+
+X (página 24).
+U
+
+Trepar ─ El personaje afectado puede trepar (U)
+(página 24).
+Correr ─ El personaje afectado puede correr (H)
+
+H (página 24).
+
+Saltar ─ El personaje afectado puede saltar (T)
+
+T (página 24).
+
+Reposicionamiento ─ El personaje afectado puede avanzar
+
+S (x), incluso aunque esté trabajado con un personaje de
+una unidad que no está herida (página 24).
+
+Curación ─ El personaje afectado puede retirar un estado o
+
+R un punto de daño (Q) de su unidad o de otra unidad aliada
+que esté dentro de alcance (G) 2.
+
+Capacidad activa ─ Si la activación actual es la de esta uni-
+
+J dad, la unidad afectada puede usar una de sus capacidades
+
+activas (J) sin pagar su coste en Fuerza (V). Recuerda que
+las unidades sólo pueden usar cada una de sus capacidades activas
+(J) un máximo de una vez por turno. Cuando en la opción elegida de
+un árbol de combate aparecen efectos activos (J), estos se resuelven
+después de que todos los efectos dirigidos hayan sido resueltos y la
+reserva de daño haya sido aplicada al personaje defensor.
+
+La reserva de daño
+
+Cuando la opción elegida de un árbol de combate o la entrada de
+una tabla de pericia tiene iconos de daño (Q) en ella, la unidad del
+personaje defensor no sufre ese daño (Q) de inmediato, sino que se
+pone 1 ficha de Daño junto a la carta de Perfil de unidad del personaje
+defensor por cada icono de daño (Q) que aparezca, formando de este
+modo la reserva de daño. Después de que el ataque haya sido resuelto
+por completo, todo el daño (Q) en la reserva de daño se aplica a la
+unidad del personaje defensor. La reserva de daño puede verse modificada o afectada por reglas especiales antes de que el daño (Q) sea
+aplicado a la unidad del personaje defensor. El daño (Q) de las tablas
+de pericia en ataque se añade a la reserva de daño antes de que el
+jugador atacante elija su primera opción. El daño (Q) de opciones de
+un árbol de combate se añade a la reserva de daño antes de que el
+jugador atacante elija su siguiente opción.
+
+32
+
+REALIZACIÓN DE
+UN ATAQUE
+
+1. Declarar un tipo de ataque: a distancia (N) o cuerpo a cuerpo (O).
+2. Buscar blancos válidos: dentro del alcance (G) para los ataques
+a distancia (N) o trabado con ellos para los ataques cuerpo a
+cuerpo (O) y dentro de la línea de visión.
+
+3. Elegir un blanco válido (dentro del alcance (G) o trabado con él).
+A. El personaje que está realizando el ataque será el atacante. El
+blanco del ataque será el defensor.
+B. Resolver los efectos que se inician cuando un personaje
+se convierte en el blanco de un ataque, empezando por
+el atacante.
+4. Formar las reservas de dados iniciales.
+A. El atacante añade tantos dados de ataque como su puntuación de Ataque.
+I. Resolver todos los efectos que añaden dados a la tirada
+de ataque.
+II. Resolver todos los efectos que retiran dados de la
+tirada de ataque,
+B. El defensor añade tantos dados de defensa como su puntuación de Defensa.
+I. Resolver todos los efectos que añaden dados a la tirada
+de defensa.
+II. Resolver todas los efectos que retiran dados de la
+tirada de defensa.
+5. Tirar los dados iniciales.
+A. La tirada de los dados es la reserva de ataque o de defensa
+actual.
+6. Modificar las tiradas de los dados.
+A. Modificar la tirada de ataque.
+I. El atacante añade o retira resultados de los dados,
+modifica resultados de los dados, y vuelve a tirar dados
+en la tirada de ataque.
+II. El defensor añade o retira resultados de los dados,
+modifica resultados de los dados y vuelve a tirar dados
+en la tirada de ataque.
+B. Modificar la tirada de defensa.
+I. El atacante añade o retira resultados de los dados,
+modifica resultados de los dados, y vuelve a tirar dados
+en la tirada de defensa.
+II. El defensor añade o retira resultados de los dados,
+modifica resultados de los dados y vuelve a tirar dados
+en la tirada de defensa.
+7. Determinar los resultados.
+A. Retirar 1 resultado de impacto (A) de la tirada de ataque por
+cada resultado de bloqueo (E) en la tirada de defensa.
+B. Si queda algún crítico (B) o impacto (A) en la tirada de ataque, proseguir con el paso 8. Si no queda ningún crítico (B)
+ni tampoco ningún impacto (A), omitir el paso 8 y proseguir
+con el paso 9.
+
+

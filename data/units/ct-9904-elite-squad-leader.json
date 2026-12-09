@@ -1,0 +1,35 @@
+{
+ "name": "CT-9904, Elite Squad Leader",
+ "stamina": 9,
+ "durability": 3,
+ "tags": [
+  "Clone Trooper",
+  "Galactic Empire"
+ ],
+ "abilities": [
+  {
+   "name": "Move to Position",
+   "kind": "A",
+   "force": 1,
+   "text": "One character in this Unit may [DASH] or [CLIMB]. Then choose an allied character within [RANGE]3. The chosen character may [DASH]."
+  },
+  {
+   "name": "Reflector Discs",
+   "kind": "R",
+   "force": 1,
+   "text": "When a character in this Unit makes a [RANGED] attack, before it chooses a target, this Unit may use this ability. Choose an allied character within [RANGE]4 and LOS. During this attack, measure range and LOS from the chosen allied character."
+  },
+  {
+   "name": "Expendable Distraction",
+   "kind": "I",
+   "force": 0,
+   "text": "When a character in this Unit makes a [RANGED] attack as part of a combat action, if the defender is Engaged with one or more allied characters in Units that are not Wounded, it may add 3 dice to its attack roll. If it does, choose one of those Engaged allied Units. The chosen Unit suffers [DAMAGE]2."
+  },
+  {
+   "name": "Genetically Bred Deadeye",
+   "kind": "U",
+   "force": 0,
+   "text": "When a character in this Unit Wounds an enemy Primary Unit or an enemy Secondary Unit with a [RANGED] attack as part of a combat action, after the effect is resolved, refresh [FORCE]2. Additionally, when a character in this Unit makes a [RANGED] attack, before dice are rolled, it may remove one or more conditions from the defending Unit. Add [IMPACT?]1 to the attack roll for each removed condition."
+  }
+ ]
+}

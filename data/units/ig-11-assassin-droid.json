@@ -1,0 +1,37 @@
+{
+ "name": "IG-11, Assassin Droid",
+ "stamina": 9,
+ "durability": 3,
+ "tags": [
+  "Bounty Hunter",
+  "Mercenary",
+  "Scoundrel",
+  "Droid"
+ ],
+ "abilities": [
+  {
+   "name": "On the Hunt",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, this Unit may remove one condition from itself. Then one character in this Unit may [DASH]."
+  },
+  {
+   "name": "Multithread Targeting Protocol",
+   "kind": "R",
+   "force": 0,
+   "text": "After this Unit makes an attack as part of a combat action, it may use this ability. One character in this Unit may make a 5 dice attack targeting a character in another enemy Unit within range and LOS."
+  },
+  {
+   "name": "Are You Refusing My Request?",
+   "kind": "I",
+   "force": 0,
+   "text": "Each time a character in this Unit makes an attack targeting an enemy character that is contesting an Active Objective that you do not control, it may add 3 dice to the attack roll. If it does and the defender is not Wounded by the attack, lose a Momentum."
+  },
+  {
+   "name": "Victory Through Combat is Impossible...",
+   "kind": "I",
+   "force": 0,
+   "text": "While this Unit is Wounded, each time an opposing player gains a Momentum token, if there are more enemy characters than other allied characters within [RANGE]3, roll one Attack Die for each Wounded and Injured token this Unit has. If the roll contains any [BLOCK?] results, each character in this Unit may [DASH], then each character within [RANGE]3 suffers [DAMAGE]5. After this effect is resolved, this Unit is Defeated."
+  }
+ ]
+}

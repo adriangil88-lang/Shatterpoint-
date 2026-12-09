@@ -1,0 +1,36 @@
+{
+ "name": "Kraken, Super Tactical Droid",
+ "stamina": 10,
+ "durability": 2,
+ "tags": [
+  "Battle Droid",
+  "Droid",
+  "Separatist Alliance"
+ ],
+ "abilities": [
+  {
+   "name": "Do Not Let Them Escape",
+   "kind": "T",
+   "force": false,
+   "text": "At the start of this Unit's Activation, you may choose this Unit or an allied Battle Droid Supporting Unit. Each Character in the chosen unit may [DASH]."
+  },
+  {
+   "name": "Tactical Network",
+   "kind": "A",
+   "force": true,
+   "text": "Choose another allied Battle Droid character within [RANGE]4. The chosen character may [DASH], then may gain [STATUS?], remove one condition from itself, or make a 5 dice attack."
+  },
+  {
+   "name": "Complete Analysis",
+   "kind": "I",
+   "force": false,
+   "text": "When you spend [FORCE] to place this Unit's Order Card in reserve, spend one less [FORCE]."
+  },
+  {
+   "name": "Conqueror's Resolve",
+   "kind": "I",
+   "force": false,
+   "text": "While a character in this Unit is contesting one or more Active objectives, it has Protection and Steadfast."
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "name": "Rebel Commandos",
+ "stamina": 8,
+ "durability": 2,
+ "tags": [
+  "Rebel Alliance",
+  "Scout",
+  "Trooper"
+ ],
+ "abilities": [
+  {
+   "name": "Commando Doctrines",
+   "kind": "A",
+   "force": 1,
+   "text": "Each character in this Unit may [DASH]. If one or more characters end this movement within [RANGE]4 of an enemy character, this Unit immediately makes a focus action and gains [FOCUS]."
+  },
+  {
+   "name": "Coordinated Fire: [DAMAGE]",
+   "kind": "R",
+   "force": 0,
+   "text": "When a character in another allied Rebel Alliance Unit makes an attack as part of a combat action, before dice are rolled, this Unit may use this ability. If the target character is within [RANGE]5 of a character in this Unit, the target Unit suffers [DAMAGE]1."
+  },
+  {
+   "name": "Camouflage",
+   "kind": "I",
+   "force": 0,
+   "text": "At the end of Setup, this Unit may gain [FOCUS]."
+  },
+  {
+   "name": "Infiltration",
+   "kind": "I",
+   "force": 0,
+   "text": "When deploying characters in this Unit, characters may be placed within [RANGE]3 of the first placed character from that squad's Primary Unit, instead of the normal [RANGE]1."
+  }
+ ]
+}

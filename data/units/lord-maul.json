@@ -1,0 +1,37 @@
+{
+ "name": "Lord Maul",
+ "stamina": 11,
+ "durability": 2,
+ "tags": [
+  "Dathomirian",
+  "Force User",
+  "Scoundrel",
+  "Shadow Collective"
+ ],
+ "abilities": [
+  {
+   "name": "Force Speed",
+   "kind": "A",
+   "force": true,
+   "text": "Each character in this Unit may [ADVANCE?]."
+  },
+  {
+   "name": "There is No Place to Run",
+   "kind": "A",
+   "force": true,
+   "text": "(cost 2 Force) Choose a character in this Unit and an enemy character within [RANGE]3 of that character. Pull the chosen enemy character [RANGE]2 Toward the chosen allied character. Then the chosen enemy character gains [EXPOSE]."
+  },
+  {
+   "name": "Revenge, I Must Have Revenge",
+   "kind": "I",
+   "force": false,
+   "text": "When this Unit is Wounded by a [MELEE?] attack, after the attack is resolved, one character in this Unit may immediately [DASH] and make a 5 dice [MELEE?] attack targeting the character that Wounded it."
+  },
+  {
+   "name": "Sustained By Rage",
+   "kind": "U",
+   "force": false,
+   "text": "While this Unit is not Wounded, when it would spend [FORCE] to use an ability, it may suffer [DAMAGE] equal to the cost of the ability instead.\nFor every 3 [DAMAGE] this Unit has, characters in this Unit add 1 die to their [MELEE?] attack rolls.\nFor each Injured token this Unit has, characters in this Unit add 3 dice to their [MELEE?] attack rolls."
+  }
+ ]
+}

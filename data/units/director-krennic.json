@@ -1,0 +1,35 @@
+{
+ "name": "Director Krennic",
+ "stamina": 9,
+ "durability": 3,
+ "tags": [
+  "Galactic Empire",
+  "Officer"
+ ],
+ "abilities": [
+  {
+   "name": "Deploy the Garrison",
+   "kind": "A",
+   "force": 1,
+   "text": "Choose an allied Stormtrooper Supporting character. The chosen character may [DASH] Toward an Active objective. Then it gains [FOCUS] and may make a 5 dice attack."
+  },
+  {
+   "name": "Your Concerns Are Hardly Warranted",
+   "kind": "R",
+   "force": 2,
+   "text": "When another allied Unit becomes Wounded, before the opposing player gains one or more Momentum, this Unit may use this ability if it is not Wounded. The opposing player gains one less Momentum."
+  },
+  {
+   "name": "We Stand Here Amidst My Achievement",
+   "kind": "R",
+   "force": 1,
+   "text": "When an allied Primary or Secondary character Wounds an enemy Unit, after the effect is resolved, this Unit may use this ability. One character in this Unit may [DASH] and then may make a 5 dice attack."
+  },
+  {
+   "name": "Peace and Security for the Galaxy",
+   "kind": "U",
+   "force": 0,
+   "text": "At the end of this Unit's activation, if its Active Stance is High Aspirations, choose an Active objective it is contesting and take control of it. You cannot lose control of that objective until next Turn. While this Unit is not Wounded, if its Active Stance is Arrogance, reduce the cost of the first [ACTIVE] or [REACTIVE] ability it uses each Turn by [FORCE]1."
+  }
+ ]
+}

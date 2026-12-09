@@ -1,0 +1,31 @@
+{
+ "name": "Clan Kryze Mandalorians",
+ "stamina": 7,
+ "durability": 2,
+ "tags": [
+  "Mandalorian",
+  "Death Watch",
+  "Clan Kryze",
+  "Trooper"
+ ],
+ "abilities": [
+  {
+   "name": "Jet Pack",
+   "kind": "A",
+   "force": true,
+   "text": "Each character in this Unit may [JUMP]."
+  },
+  {
+   "name": "Mandalorians are Stronger Together",
+   "kind": "R",
+   "force": false,
+   "text": "After this Unit makes a move action, it may use this ability. If a character in this Unit is within [RANGE]2 of another allied Mandalorian character, this Unit immediately makes a focus action."
+  },
+  {
+   "name": "Helmet Visor",
+   "kind": "I",
+   "force": false,
+   "text": "Characters in this Unit have Sharpshooter [1]."
+  }
+ ]
+}

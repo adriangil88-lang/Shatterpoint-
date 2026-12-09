@@ -1,0 +1,76 @@
+{
+ "n": 20025,
+ "byKey": {
+  "LE_CADRE_PICK": {
+   "dec": 812,
+   "indist": 0,
+   "tipos": {}
+  },
+  "REVEALED_UNIT": {
+   "dec": 877,
+   "indist": 0,
+   "tipos": {}
+  },
+  "SHATTERPOINT": {
+   "dec": 409,
+   "indist": 0,
+   "tipos": {}
+  },
+  "ACTIVATION": {
+   "dec": 16201,
+   "indist": 17,
+   "tipos": {
+    "TACTIC_CHOOSE": 17
+   }
+  },
+  "ORDER_CHOICE": {
+   "dec": 467,
+   "indist": 0,
+   "tipos": {}
+  },
+  "LE_ORDER": {
+   "dec": 608,
+   "indist": 0,
+   "tipos": {}
+  },
+  "EFFECT_OPT": {
+   "dec": 58,
+   "indist": 0,
+   "tipos": {}
+  },
+  "LE_GENATK": {
+   "dec": 420,
+   "indist": 0,
+   "tipos": {}
+  },
+  "LE_WRENCH": {
+   "dec": 173,
+   "indist": 0,
+   "tipos": {}
+  }
+ },
+ "ej": {
+  "TACTIC_CHOOSE": [
+   [
+    {
+     "type": "TACTIC_CHOOSE",
+     "id": "0:c1:Rebel Commandos:0"
+    },
+    {
+     "type": "TACTIC_CHOOSE",
+     "id": "0:c1:Jedi Master Kit Fisto:0"
+    }
+   ],
+   [
+    {
+     "type": "TACTIC_CHOOSE",
+     "id": "0:c1:Rebel Commandos:0"
+    },
+    {
+     "type": "TACTIC_CHOOSE",
+     "id": "0:c1:Jedi Master Kit Fisto:0"
+    }
+   ]
+  ]
+ }
+}

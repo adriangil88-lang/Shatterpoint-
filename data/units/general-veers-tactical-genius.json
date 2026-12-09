@@ -1,0 +1,35 @@
+{
+ "name": "General Veers, Tactical Genius",
+ "stamina": 9,
+ "durability": 3,
+ "tags": [
+  "Galactic Empire",
+  "Officer"
+ ],
+ "abilities": [
+  {
+   "name": "You Have Your Orders",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, choose an allied Galactic Empire Secondary Unit or an allied Stormtrooper Unit. One character in the chosen Unit may [DASH]."
+  },
+  {
+   "name": "I Will Have Results",
+   "kind": "A",
+   "force": 1,
+   "text": "Choose an allied Stormtrooper Supporting character within [RANGE]4. The chosen character may [DASH], then may gain [FOCUS], remove one condition from itself, or make a 5 dice attack."
+  },
+  {
+   "name": "Prepare For a Surface Attack",
+   "kind": "I",
+   "force": 0,
+   "text": "At the end of Setup, before shuffling your Order Deck, choose an allied Stormtrooper Unit. Place the chosen Unit's Order Card in reserve. Then each character in the chosen Unit may [DASH]. Additionally, when an allied Stormtrooper Unit's Order Card is in reserve, characters in that Unit add 1 die to their defense rolls."
+  },
+  {
+   "name": "We Are The Storm",
+   "kind": "U",
+   "force": 0,
+   "text": "At the end of this Unit's activation, choose an objective. Each enemy character within [RANGE]2 of the chosen objective may [DASH]. Then each enemy Unit within [RANGE]2 of the chosen objective suffers [DAMAGE]3 and each allied Unit within [RANGE]2 of the chosen objective suffers [DAMAGE]1."
+  }
+ ]
+}

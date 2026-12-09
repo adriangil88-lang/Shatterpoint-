@@ -1,0 +1,35 @@
+{
+ "name": "Obi-Wan Kenobi, Out of Hiding",
+ "stamina": 8,
+ "durability": 2,
+ "tags": [
+  "Force User",
+  "Jedi"
+ ],
+ "abilities": [
+  {
+   "name": "Run",
+   "kind": "T",
+   "force": false,
+   "text": "At the start of this Unit's activation, choose a character in this Unit or another allied character that is Engaged with an enemy character. The chosen character may [HEAL?] and [REPOSITION?]."
+  },
+  {
+   "name": "Mind Trick",
+   "kind": "R",
+   "force": true,
+   "text": "When an enemy character within [RANGE]5 targets an allied character with an attack, this Unit may use this ability. If the attacking character's Unit does not have [STATUS?], it gains [STATUS?]."
+  },
+  {
+   "name": "Greater Purpose",
+   "kind": "I",
+   "force": false,
+   "text": "This Unit has Immunity [EXPOSE]. When this Unit would gain [EXPOSE], one character in this Unit may [HEAL?] instead."
+  },
+  {
+   "name": "Last Stand of the Jedi",
+   "kind": "I",
+   "force": false,
+   "text": "For each Injured token this Unit has, characters in this Unit add 2 dice to their attack and defense rolls."
+  }
+ ]
+}

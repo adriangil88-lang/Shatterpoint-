@@ -1,0 +1,22 @@
+import * as Geo from './geometry.js';
+// Empujar/atraer (§16): el objeto se mueve TODA la longitud de la plantilla (n alcances) en línea recta alejándose/acercándose al origen;
+// se detiene al tocar terreno de nivel ≥, otro objeto de nivel ≥ o el borde del campo (último punto permitido).
+export function pushChar(g,ch,origin,n,mode){ // mode 'away'|'toward'
+  if(ch.frozen)return{x:ch.x,y:ch.y}; // Captured / Off Duty: no pueden ser movidos
+  const L=Geo.rangeMM(n);let dx=ch.x-origin.x,dy=ch.y-origin.y;const m=Math.hypot(dx,dy)||1;dx/=m;dy/=m;if(mode==='toward'){dx=-dx;dy=-dy;}
+  const others=Object.values(g.chars).filter(o=>o.id!==ch.id);
+  let last={x:ch.x,y:ch.y};const step=1;
+  for(let d=step;d<=L+step-1e-9;d+=step){if(d>L)d=L; // última iteración exactamente en la longitud completa de la plantilla
+   
+    const t={...ch,x:ch.x+dx*d,y:ch.y+dy*d};
+    if(!Geo.inField(t))break;
+    if(others.some(o=>o.z>=ch.z-Geo.rangeMM(Geo.CFG.levelDiff)&&Math.hypot(o.x-t.x,o.y-t.y)<o.r+t.r))break;
+    let blocked=false;
+    for(const te of g.terrain||[]){if(te.top<ch.z-Geo.rangeMM(Geo.CFG.levelDiff)-1e-9)continue;if(te.impassable||te.obstructed||te.top>ch.z+Geo.rangeMM(Geo.CFG.levelDiff)){const inT=Geo.overlapsT(t,te,true);
+      const wasIn=Geo.overlapsT(ch,te,true);
+      if(inT&&!wasIn&&te.top>=ch.z-Geo.rangeMM(Geo.CFG.levelDiff)){blocked=true;break;}}}
+    if(blocked)break;
+    last={x:t.x,y:t.y};if(d>=L)break;
+  }
+  ch.x=last.x;ch.y=last.y;return last;
+}

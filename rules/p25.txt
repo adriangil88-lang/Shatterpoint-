@@ -1,0 +1,35 @@
+Kalani, superdroide táctico está trepando (U) para llegar a una
+posición más alta y disputar el objetivo activo. Para ello, el
+jugador que lo controla pone la plantilla de carrera en contacto
+con su peana. El jugador puede a continuación mover el personaje a cualquier sitio donde pueda seguir en contacto con la
+plantilla. Los movimientos de trepar (U) pueden terminar en
+cualquier nivel de altura.
+
+Esta unidad de Soldados clon de la 501 utiliza la capacidad
+Maniobra defensiva, que permite a los personajes de la unidad correr (H). Para ello, el jugador que los controla pone la
+plantilla de carrera en contacto con la peana de un personaje. El
+jugador puede a continuación mover ese personaje a cualquier
+sitio donde pueda seguir en contacto con la plantilla y en el que
+su movimiento termine en un nivel de altura igual o inferior al
+que estaba donde lo empezó.
+
+Si no hay suficiente espacio físico para que la
+miniatura de un personaje pueda caber dentro
+o debajo de un elemento de terreno o conservar
+el equilibrio encima de él, el personaje no
+puede terminar un movimiento en ese lugar.
+Un personaje tampoco puede terminar un
+movimiento solapándose parcialmente con una
+parte de terreno o del campo de batalla que
+este en un nivel de altura distinto al que ocupa
+actualmente el personaje.
+
+Cuando un objeto empieza un movimiento, debe
+determinarse cuál es su nivel de altura al principio
+del movimiento. El objeto se considerará que se
+encuentra en ese nivel de altura hasta el final de
+ese movimiento.
+
+25
+
+

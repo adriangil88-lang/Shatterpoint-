@@ -1,0 +1,56 @@
+{
+ "1153": {
+  "name": "Questionable Heroics",
+  "phase": "I",
+  "maps": 1,
+  "img": "data/confrontation/1153.png"
+ },
+ "1154": {
+  "name": "Daring Gamble",
+  "phase": "I",
+  "maps": 1,
+  "img": "data/confrontation/1154.png"
+ },
+ "1162": {
+  "name": "Desperate Measures",
+  "phase": "I",
+  "maps": 1,
+  "img": "data/confrontation/1162.png"
+ },
+ "1155": {
+  "name": "I Have a Bad Feeling About This",
+  "phase": "II",
+  "maps": 2,
+  "img": "data/confrontation/1155.png"
+ },
+ "1156": {
+  "name": "It Could Be Worse",
+  "phase": "II",
+  "maps": 2,
+  "img": "data/confrontation/1156.png"
+ },
+ "1157": {
+  "name": "It's Worse",
+  "phase": "II",
+  "maps": 2,
+  "img": "data/confrontation/1157.png"
+ },
+ "1158": {
+  "name": "One in a Million",
+  "phase": "III",
+  "maps": 2,
+  "img": "data/confrontation/1158.png"
+ },
+ "1159": {
+  "name": "Noble Sacrifice",
+  "phase": "III",
+  "maps": 2,
+  "img": "data/confrontation/1159.png"
+ },
+ "1160": {
+  "name": "No Such Thing as Luck",
+  "phase": "III",
+  "maps": 2,
+  "img": "data/confrontation/1160.png"
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "name": "Bodhi Rook",
+ "stamina": 8,
+ "durability": 2,
+ "tags": [
+  "Rebel Alliance",
+  "Scoundrel",
+  "Spy"
+ ],
+ "abilities": [
+  {
+   "name": "Rogue One, Pulling Away",
+   "kind": "A",
+   "force": 1,
+   "text": "Choose an allied Rebel Alliance Unit within [RANGE]4. One character in the chosen Unit may [DASH]. Then if the chosen Unit is a Spy, one character in this Unit may [DASH]."
+  },
+  {
+   "name": "I Just Need an Open Line",
+   "kind": "A",
+   "force": 0,
+   "text": "If one or more characters in this Unit are contesting an Active objective that you control and if there are no enemy characters contesting that objective, roll 3 Attack Dice unless your opponent spends 1 Momentum. Then, if dice were rolled, gain 1 Momentum for each [CRIT?] result in the roll."
+  },
+  {
+   "name": "Galen Said I Could Get Right By Myself, If I Was Brave Enough",
+   "kind": "I",
+   "force": 0,
+   "text": "Allied Rebel Alliance characters within [RANGE]3 that are contesting one or more Active objectives have Steadfast. Allied Spy characters within [RANGE]3 that are contesting one or more Active objectives have Immunity [EXPOSE]."
+  }
+ ]
+}

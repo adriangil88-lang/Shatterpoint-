@@ -1,0 +1,223 @@
+{
+ "n": 16968,
+ "byKey": {
+  "DEPLOY": {
+   "dec": 1154,
+   "indist": 31,
+   "tipos": {
+    "DEPLOY": 31
+   }
+  },
+  "REVEALED_UNIT": {
+   "dec": 534,
+   "indist": 0,
+   "tipos": {}
+  },
+  "ACTIVATION": {
+   "dec": 14267,
+   "indist": 16,
+   "tipos": {
+    "TREE_PICK": 6,
+    "TACTIC_CHOOSE": 9,
+    "PERSONAL_HEAL": 1
+   }
+  },
+  "ORDER_CHOICE": {
+   "dec": 227,
+   "indist": 0,
+   "tipos": {}
+  },
+  "END_EFFECT": {
+   "dec": 75,
+   "indist": 22,
+   "tipos": {
+    "END_PICK": 22
+   }
+  },
+  "SHATTERPOINT": {
+   "dec": 235,
+   "indist": 0,
+   "tipos": {}
+  },
+  "CHALLENGE": {
+   "dec": 2,
+   "indist": 0,
+   "tipos": {}
+  },
+  "MAP_CHOICE": {
+   "dec": 72,
+   "indist": 0,
+   "tipos": {}
+  },
+  "EFFECT_OPT": {
+   "dec": 259,
+   "indist": 40,
+   "tipos": {
+    "EFFECT_PICK": 40
+   }
+  },
+  "PLOY": {
+   "dec": 101,
+   "indist": 0,
+   "tipos": {}
+  },
+  "STRUGGLE_REVEAL": {
+   "dec": 5,
+   "indist": 0,
+   "tipos": {}
+  },
+  "REMOVE_STATUS": {
+   "dec": 25,
+   "indist": 0,
+   "tipos": {}
+  },
+  "PRIO_PICK": {
+   "dec": 2,
+   "indist": 0,
+   "tipos": {}
+  },
+  "KEEPCOVER": {
+   "dec": 10,
+   "indist": 0,
+   "tipos": {}
+  }
+ },
+ "ej": {
+  "END_PICK": [
+   [
+    {
+     "type": "END_PICK",
+     "obj": "I"
+    },
+    {
+     "type": "END_PICK",
+     "obj": "G"
+    }
+   ],
+   [
+    {
+     "type": "END_PICK",
+     "obj": "I"
+    },
+    {
+     "type": "END_PICK",
+     "obj": "G"
+    }
+   ]
+  ],
+  "DEPLOY": [
+   [
+    {
+     "type": "DEPLOY",
+     "char": "0:The Armorer:0",
+     "x": 460,
+     "y": 23
+    },
+    {
+     "type": "DEPLOY",
+     "char": "0:The Armorer:0",
+     "x": 440,
+     "y": 23
+    }
+   ],
+   [
+    {
+     "type": "DEPLOY",
+     "char": "1:Lord Maul:0",
+     "x": 460,
+     "y": 23
+    },
+    {
+     "type": "DEPLOY",
+     "char": "1:Lord Maul:0",
+     "x": 440,
+     "y": 23
+    }
+   ]
+  ],
+  "EFFECT_PICK": [
+   [
+    {
+     "type": "EFFECT_PICK",
+     "tag": "Officer",
+     "label": "Officer"
+    },
+    {
+     "type": "EFFECT_PICK",
+     "tag": "Clone Trooper",
+     "label": "Clone Trooper"
+    }
+   ],
+   [
+    {
+     "type": "EFFECT_PICK",
+     "tag": "Officer",
+     "label": "Officer"
+    },
+    {
+     "type": "EFFECT_PICK",
+     "tag": "Clone Trooper",
+     "label": "Clone Trooper"
+    }
+   ]
+  ],
+  "TREE_PICK": [
+   [
+    {
+     "type": "TREE_PICK",
+     "id": "b0"
+    },
+    {
+     "type": "TREE_PICK",
+     "id": "t0"
+    }
+   ],
+   [
+    {
+     "type": "TREE_PICK",
+     "id": "b0"
+    },
+    {
+     "type": "TREE_PICK",
+     "id": "t0"
+    }
+   ]
+  ],
+  "TACTIC_CHOOSE": [
+   [
+    {
+     "type": "TACTIC_CHOOSE",
+     "id": "obj:H"
+    },
+    {
+     "type": "TACTIC_CHOOSE",
+     "id": "obj:F"
+    }
+   ],
+   [
+    {
+     "type": "TACTIC_CHOOSE",
+     "id": "0:Fil's Clones:0"
+    },
+    {
+     "type": "TACTIC_CHOOSE",
+     "id": "0:ARF Clone Troopers:1"
+    }
+   ]
+  ],
+  "PERSONAL_HEAL": [
+   [
+    {
+     "type": "PERSONAL_HEAL",
+     "what": "PIN",
+     "char": "0:Bounty Hunters:1"
+    },
+    {
+     "type": "PERSONAL_HEAL",
+     "what": "PIN",
+     "char": "0:Bounty Hunters:0"
+    }
+   ]
+  ]
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "name": "Leia Organa, Freedom Fighter",
+ "stamina": 10,
+ "durability": 3,
+ "tags": [
+  "Endor",
+  "Rebel Alliance",
+  "Scout",
+  "Warrior"
+ ],
+ "abilities": [
+  {
+   "name": "Infiltrate",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, one allied Rebel Alliance character may [ADVANCE]."
+  },
+  {
+   "name": "Defensive Maneuver",
+   "kind": "A",
+   "force": 1,
+   "text": "Each character in this Unit may [DASH]. If any characters [DASH], this Unit gains [FOCUS]."
+  },
+  {
+   "name": "Explosive Charge",
+   "kind": "A",
+   "force": 2,
+   "text": "Choose an objective within [RANGE]3. Each allied character within [RANGE]2 of that objective may [DASH] and gain [FOCUS]. Then, each Unit within [RANGE]2 of that objective suffers [DAMAGE]2 and removes any [FOCUS] it has."
+  },
+  {
+   "name": "Coordinated Fire: [EXPOSE]",
+   "kind": "R",
+   "force": 0,
+   "text": "When a character in another allied Rebel Alliance Unit makes an attack as part of a combat action, before dice are rolled, this Unit may use this ability. If the targeted character is within [RANGE]5 of a character in this Unit, the target Unit gains [EXPOSE]."
+  },
+  {
+   "name": "Unexpected Allies",
+   "kind": "U",
+   "force": 0,
+   "text": "Allied Rebel Alliance Units have the Ewok Tag. Allied Ewok Units have the Rebel Alliance Tag."
+  }
+ ]
+}

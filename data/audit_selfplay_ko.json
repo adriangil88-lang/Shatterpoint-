@@ -1,0 +1,5325 @@
+{
+ "fecha": "2026-12-07T13:05:31.640Z",
+ "modo": "ko",
+ "ntrain": 40,
+ "naud": 12,
+ "secciones": [
+  {
+   "label": "ko",
+   "games": 36,
+   "steps": 8376,
+   "attacks": 105,
+   "seen": {
+    "force-rango": 16752,
+    "herida-umbral": 48342,
+    "lesiones-derrota": 50256,
+    "tablero": 60559,
+    "carta-derrotada": 16752,
+    "ko-momentum": 16752,
+    "peanas-no-solapan": 5542,
+    "mazo-conservado": 15992,
+    "acciones-max": 4648,
+    "condiciones-validas": 2736,
+    "orden-ataque": 105,
+    "ganador-fase": 36,
+    "herida-sin-dano": 2
+   },
+   "violaciones": {},
+   "traza": {
+    "completo": 105
+   },
+   "mensajes": [
+    [
+     "[object Object]",
+     1214
+    ],
+    [
+     "Jugador # añade un Momentum a su lado.",
+     744
+    ],
+    [
+     "Strength of Purpose: antes de activar la Unidad, elige quita",
+     418
+    ],
+    [
+     "Morale Boost: un personaje de la Unidad puede Reposicionarse",
+     262
+    ],
+    [
+     "«»: no hay objetivo válido.",
+     262
+    ],
+    [
+     "Jugador # renueva su mazo de Orden y su reserva de Fuerza.",
+     193
+    ],
+    [
+     "Strength of Purpose: se retira un Momentum del lado del juga",
+     162
+    ],
+    [
+     "Sound the Alarm: # dados de ataque ().",
+     145
+    ],
+    [
+     "Core Shield: se cubre la casilla #/# del Damage Tracker.",
+     109
+    ],
+    [
+     "El Agente se mueve.",
+     93
+    ],
+    [
+     "Jugador # controla el objetivo O#.",
+     88
+    ],
+    [
+     "Moving the Agent: nadie controla al Agente; resuelve el juga",
+     81
+    ],
+    [
+     "El Aggressor hace # de Noise: # ficha() de Operación pasan b",
+     74
+    ],
+    [
+     "Sound the Alarm: un personaje aliado puede Correr hacia un S",
+     73
+    ],
+    [
+     "Destroy the Core Shield: un personaje de la Unidad que acaba",
+     69
+    ],
+    [
+     "Jugador # tiene su lado lleno: añade un Momentum al lado del",
+     69
+    ],
+    [
+     "Has revelado una carta de Orden: efectos de las unidades.",
+     59
+    ],
+    [
+     "La tirada de ataque contiene un MISS: la Unidad atacante eli",
+     54
+    ],
+    [
+     "Jugador # controla el objetivo J#.",
+     51
+    ],
+    [
+     "Sound the Alarm (): el Sentinel retira un Momentum de su lad",
+     49
+    ],
+    [
+     "La opción elegida no coincide con ninguna imagen de la sigui",
+     49
+    ],
+    [
+     "Jugador # despliega su escuadra (): primero un personaje de ",
+     46
+    ],
+    [
+     "El Sentinel gana # de Suspicion (): #/# casillas cubiertas.",
+     46
+    ],
+    [
+     "Break Free: # dados de defensa (); # ficha() de Daño sobre e",
+     45
+    ],
+    [
+     "Disabling the Docking Clamps: el Aggressor puede intentar de",
+     41
+    ],
+    [
+     "Docking Clamp n#: # dados de ataque ().",
+     40
+    ],
+    [
+     "Jugador # controla el objetivo n#.",
+     37
+    ],
+    [
+     "Coloca una ficha de Daño del Security Level en una casilla v",
+     37
+    ],
+    [
+     "Se coloca una ficha de Daño en Secuencia #, casilla # ().",
+     37
+    ],
+    [
+     "Cada jugador elige la Postura activa de sus unidades con car",
+     36
+    ],
+    [
+     "Despliegue terminado. Empieza el jugador #.",
+     36
+    ],
+    [
+     "Sound the Alarm (): el Sentinel retira una ficha de Daño de ",
+     36
+    ],
+    [
+     "La Unidad atacante sufre # de daño.",
+     35
+    ],
+    [
+     "Se retira un Momentum del lado del jugador #.",
+     35
+    ],
+    [
+     "Countdown: el Aggressor no ha ganado y todas las casillas es",
+     34
+    ],
+    [
+     "El Containment Field J# tiene # fichas de Daño: queda Releas",
+     30
+    ],
+    [
+     "Se retiran todas las fichas de Daño de J# y el objetivo pasa",
+     30
+    ],
+    [
+     "El Aggressor puede retirar # Momentum del Struggle Tracker.",
+     30
+    ],
+    [
+     "«»: se elige «».",
+     29
+    ],
+    [
+     "No hay Crítico: el Docking Clamp sigue activo.",
+     29
+    ],
+    [
+     "General Veers, Tactical Genius resuelve su capacidad táctica",
+     26
+    ],
+    [
+     "No hay casillas elegibles: no se añade Momentum.",
+     25
+    ],
+    [
+     "Hera Syndulla, Spectre-# resuelve su capacidad táctica «»: A",
+     25
+    ],
+    [
+     "IG-#, Assassin Droid resuelve su capacidad táctica «»: At th",
+     25
+    ],
+    [
+     "Hera Syndulla, Spectre-# da la vuelta a su carta de Postura:",
+     24
+    ],
+    [
+     "Jugador # añade un Momentum al lado del jugador #.",
+     23
+    ],
+    [
+     "Grand Inquisitor, Fallen Jedi resuelve su capacidad táctica ",
+     22
+    ],
+    [
+     "Padawan Learners resuelve su capacidad táctica «»: At the st",
+     22
+    ],
+    [
+     "Key Operations: el jugador # debe añadir # Momentum a cualqu",
+     22
+    ],
+    [
+     "Moving the Agent: controla el jugador #; resuelve el jugador",
+     22
+    ],
+    [
+     "Leia Organa, Freedom Fighter resuelve su capacidad táctica «",
+     21
+    ],
+    [
+     "La carta de Orden en reserva se baraja en el nuevo Mazo de Ó",
+     21
+    ],
+    [
+     "Leia Organa, Freedom Fighter da la vuelta a su carta de Post",
+     20
+    ],
+    [
+     "«»: no hay personaje enemigo válido.",
+     20
+    ],
+    [
+     "Grand Inquisitor, Fallen Jedi da la vuelta a su carta de Pos",
+     20
+    ],
+    [
+     "Bossk, Single-Minded Slayer no usa «».",
+     20
+    ],
+    [
+     "Jedi Master Luminara Unduli (): el jugador # mira la carta s",
+     20
+    ],
+    [
+     "Lord Maul (): sufre # de daño en lugar de gastar # de Fuerza",
+     20
+    ],
+    [
+     "Lord Maul sufre # de daño ().",
+     20
+    ],
+    [
+     "Reporting for Duty: el Sentinel pone todos los personajes de",
+     20
+    ],
+    [
+     "La Unidad atacante gana Desarme.",
+     19
+    ],
+    [
+     "Hondo, Honest Businessman usa la capacidad «» (): Choose an ",
+     19
+    ],
+    [
+     "Jedi Master Shaak Ti resuelve su capacidad táctica «»: At th",
+     19
+    ],
+    [
+     "Reporting for Duty: cada personaje de la Unidad elegida pued",
+     19
+    ],
+    [
+     "Jyn Erso, Stardust resuelve su capacidad táctica «»: Choose ",
+     18
+    ],
+    [
+     "Elegido: Jyn Erso, Stardust.",
+     18
+    ],
+    [
+     "Todas las casillas de Momentum están llenas: la ficha de Str",
+     18
+    ],
+    [
+     "Se cubre una casilla de la Secuencia # ().",
+     16
+    ],
+    [
+     "Jugador # controla el objetivo agent.",
+     15
+    ],
+    [
+     "Jyn Erso, Stardust da la vuelta a su carta de Postura: nueva",
+     14
+    ],
+    [
+     "Fin de la preparación: efectos de las unidades.",
+     14
+    ],
+    [
+     "Grand Inquisitor, Fallen Jedi Avanza.",
+     14
+    ],
+    [
+     "\"Sev\" and \"Scorch\" resuelve su capacidad táctica «»: At the ",
+     14
+    ],
+    [
+     "Power Surge: dado de defensa Fallo; los Dataports O# y O# re",
+     14
+    ],
+    [
+     "CC-# Captain Rex resuelve su capacidad táctica «»: At the st",
+     14
+    ],
+    [
+     "Elegido: #:CC-# Captain Rex:#.",
+     14
+    ],
+    [
+     "CC-# Captain Rex () gana una ficha de Resguardo ().",
+     14
+    ],
+    [
+     "Distract the Guards: mueves a los personajes de la Unidad el",
+     14
+    ],
+    [
+     "Princess Leia, Charming to the Last resuelve su capacidad tá",
+     13
+    ],
+    [
+     "Elegido: Luke Skywalker, Daring Hero.",
+     13
+    ],
+    [
+     "Luke Skywalker, Daring Hero () gana una ficha de Resguardo (",
+     13
+    ],
+    [
+     "Hera Syndulla, Spectre-# no usa «».",
+     13
+    ],
+    [
+     "Elegido: #:Princess Leia, Charming to the Last:#.",
+     13
+    ],
+    [
+     "Morale Boost: Grand Inquisitor, Fallen Jedi retira todo su D",
+     13
+    ],
+    [
+     "Jedi Master Ki-Adi-Mundi da la vuelta a su carta de Postura:",
+     13
+    ],
+    [
+     "Jedi Master Ki-Adi-Mundi resuelve su capacidad táctica «»: A",
+     13
+    ],
+    [
+     "Empate por el control del Agente: se retiran todas las ficha",
+     13
+    ],
+    [
+     "Access Denial: el Sentinel controla más objetivos Activos y ",
+     13
+    ],
+    [
+     "General Veers, Tactical Genius da la vuelta a su carta de Po",
+     12
+    ],
+    [
+     "Luke Skywalker, Daring Hero resuelve su capacidad táctica «»",
+     12
+    ],
+    [
+     "Grand Inquisitor, Fallen Jedi es la Unidad Veterana del juga",
+     12
+    ],
+    [
+     "Lord Maul usa la capacidad «» (): Each character in this Uni",
+     12
+    ],
+    [
+     "CT-# Commander Ponds resuelve su capacidad táctica «»: At th",
+     12
+    ],
+    [
+     "Elegido: CT-# Commander Ponds.",
+     12
+    ],
+    [
+     "Nossor Ri resuelve su capacidad táctica «»: At the start of ",
+     12
+    ],
+    [
+     "Off Duty: esas Unidades no se despliegan; sus personajes no ",
+     12
+    ],
+    [
+     "Setup de la Etapa I: el Sentinel elige una Unidad Captured y",
+     12
+    ],
+    [
+     "Etapa I – Breakout: el Suspicion Tracker está en #, el Secur",
+     12
+    ],
+    [
+     "Leia Organa, Freedom Fighter usa la capacidad «» (): Choose ",
+     11
+    ],
+    [
+     "Moff Gideon resuelve su capacidad táctica «»: At the start o",
+     11
+    ],
+    [
+     "Elegido: #:Moff Gideon:#.",
+     11
+    ],
+    [
+     "Elegido: obj:O#.",
+     11
+    ],
+    [
+     "Hera Syndulla, Spectre-# usa «» (): cada Unidad aliada Rebel",
+     11
+    ],
+    [
+     "Power Surge: dado de defensa Bloqueo; los Dataports O# y O# ",
+     11
+    ],
+    [
+     "Hondo, Honest Businessman resuelve su capacidad táctica «»: ",
+     11
+    ],
+    [
+     "Hondo, Honest Businessman: recupera # de Fuerza ().",
+     11
+    ],
+    [
+     "Kanan Jarrus, Spectre-# da la vuelta a su carta de Postura: ",
+     11
+    ],
+    [
+     "Kanan Jarrus, Spectre-# resuelve su capacidad táctica «»: At",
+     11
+    ],
+    [
+     "Lord Maul usa la capacidad «» (): () Choose a character in t",
+     11
+    ],
+    [
+     "Lord Maul da la vuelta a su carta de Postura: nueva Postura ",
+     11
+    ],
+    [
+     "Darth Vader, Fallen Master resuelve su capacidad táctica «»:",
+     11
+    ],
+    [
+     "Jedi Master Shaak Ti usa la capacidad «» (): Choose a charac",
+     11
+    ],
+    [
+     "ES-#, Firebrand resuelve su capacidad táctica «»: At the sta",
+     11
+    ],
+    [
+     "Morale Boost: Jedi Master Shaak Ti retira todo su Daño y tod",
+     11
+    ],
+    [
+     "Jedi Master Shaak Ti Avanza.",
+     11
+    ],
+    [
+     "Naboo Royal Handmaidens usa la capacidad «» (): Each charact",
+     11
+    ],
+    [
+     "El Docking Clamp n# pasa a su cara Inactiva.",
+     11
+    ],
+    [
+     "Lockdown Tracker: el Sentinel controla # Security Console; f",
+     11
+    ],
+    [
+     "El Sentinel despliega sus personajes que no están Off Duty a",
+     11
+    ],
+    [
+     "Access Denial: se retira la ficha de Secuencia #, casilla # ",
+     11
+    ],
+    [
+     "IG-#B, Created to Succeed resuelve su capacidad táctica «»: ",
+     10
+    ],
+    [
+     "Morale Boost: Padawan Learners retira todo su Daño y todas s",
+     10
+    ],
+    [
+     "Padawan Learners Avanza.",
+     10
+    ],
+    [
+     "Sabé, Royal Bodyguard resuelve su capacidad táctica «»: At t",
+     10
+    ],
+    [
+     "Han and Chewie, In It for the Money usa «» (): gana una Etiq",
+     10
+    ],
+    [
+     "K-#SO, Outspoken Enforcer () gana una ficha de Resguardo ().",
+     10
+    ],
+    [
+     "Morale Boost: ARF Clone Troopers retira todo su Daño y todas",
+     10
+    ],
+    [
+     "#th Wolfpack Troopers Corre hacia un Shield Generator.",
+     10
+    ],
+    [
+     "Bossk, Single-Minded Slayer resuelve su capacidad táctica «»",
+     10
+    ],
+    [
+     "Bossk, Single-Minded Slayer retira todo su daño y todas sus ",
+     10
+    ],
+    [
+     "Morale Boost: Bo-Katan Kryze retira todo su Daño y todas sus",
+     10
+    ],
+    [
+     "Bo-Katan Kryze Avanza.",
+     10
+    ],
+    [
+     "Bo-Katan Kryze resuelve su capacidad táctica «»: At the star",
+     10
+    ],
+    [
+     "Leia Organa, Freedom Fighter usa la capacidad «» (): Each ch",
+     10
+    ],
+    [
+     "Jedi Master Luminara Unduli da la vuelta a su carta de Postu",
+     10
+    ],
+    [
+     "Count Dooku, Separatist Leader resuelve su capacidad táctica",
+     10
+    ],
+    [
+     "Lando Calrissian, Galactic Entrepreneur da la vuelta a su ca",
+     10
+    ],
+    [
+     "Lando Calrissian, Galactic Entrepreneur resuelve su capacida",
+     10
+    ],
+    [
+     "Elegido: Lando Calrissian, Galactic Entrepreneur.",
+     10
+    ],
+    [
+     "General Solo resuelve su capacidad táctica «»: At the start ",
+     10
+    ],
+    [
+     "El Agente no se mueve.",
+     10
+    ],
+    [
+     "El Sentinel hace # de Noise: # ficha() de Operación pasan bo",
+     10
+    ],
+    [
+     "Etapa II: «». Las fichas de Daño del Security Level pasan al",
+     10
+    ],
+    [
+     "Red Alert: el Sentinel hizo sonar la alarma y puede retirar ",
+     10
+    ],
+    [
+     "Los Guard Stations () y el Access Core están activos; los Co",
+     10
+    ],
+    [
+     "Accessing the Blast Doors: # dados de ataque ().",
+     10
+    ],
+    [
+     "Morale Boost: Leia Organa, Freedom Fighter retira todo su Da",
+     9
+    ],
+    [
+     "Leia Organa, Freedom Fighter Avanza.",
+     9
+    ],
+    [
+     "General Grievous resuelve su capacidad táctica «»: At the st",
+     9
+    ],
+    [
+     "General Grievous da la vuelta a su carta de Postura: nueva P",
+     9
+    ],
+    [
+     "Morale Boost: IG-#, Assassin Droid retira todo su Daño y tod",
+     9
+    ],
+    [
+     "Jedi Master Kit Fisto da la vuelta a su carta de Postura: nu",
+     9
+    ],
+    [
+     "Jugador # activa obligatoriamente Padawan Learners.",
+     9
+    ],
+    [
+     "Slicing Spikes: ningún personaje aliado disputa un Dataport ",
+     9
+    ],
+    [
+     "Slicing Spikes: # dados de ataque ().",
+     9
+    ],
+    [
+     "Han and Chewie, In It for the Money es la Unidad Veterana de",
+     9
+    ],
+    [
+     "Jedi Master Plo Koon resuelve su capacidad táctica «»: At th",
+     9
+    ],
+    [
+     "Elegido: Jedi Master Plo Koon.",
+     9
+    ],
+    [
+     "Jedi Master Plo Koon da la vuelta a su carta de Postura: nue",
+     9
+    ],
+    [
+     "Hondo, Honest Businessman da la vuelta a su carta de Postura",
+     9
+    ],
+    [
+     "ARF Clone Troopers Avanza.",
+     9
+    ],
+    [
+     "Imperial Special Forces es la Unidad Veterana del jugador #:",
+     9
+    ],
+    [
+     "Kraken, Super Tactical Droid resuelve su capacidad táctica «",
+     9
+    ],
+    [
+     "Elegido: Kraken, Super Tactical Droid.",
+     9
+    ],
+    [
+     "Kraken, Super Tactical Droid usa la capacidad «» (): Choose ",
+     9
+    ],
+    [
+     "Jedi Master Mace Windu resuelve su capacidad táctica «»: At ",
+     9
+    ],
+    [
+     "Jedi Master Mace Windu da la vuelta a su carta de Postura: n",
+     9
+    ],
+    [
+     "Imperial Special Forces resuelve su capacidad táctica «»: At",
+     9
+    ],
+    [
+     "Imperial Special Forces usa la capacidad «» (): Each charact",
+     9
+    ],
+    [
+     "Leia Organa, Freedom Fighter gana una ficha de Resguardo ().",
+     9
+    ],
+    [
+     "Darth Vader, Fallen Master: recupera # de Fuerza.",
+     9
+    ],
+    [
+     "Death Troopers Avanza.",
+     9
+    ],
+    [
+     "Logray, Bright Tree Shaman da la vuelta a su carta de Postur",
+     9
+    ],
+    [
+     "Logray, Bright Tree Shaman resuelve su capacidad táctica «»:",
+     9
+    ],
+    [
+     "Kalani, Super Tactical Droid resuelve su capacidad táctica «",
+     9
+    ],
+    [
+     "Lando and R#-D#, Inside Job usa la capacidad «» (): Each cha",
+     9
+    ],
+    [
+     "Mother Talzin da la vuelta a su carta de Postura: nueva Post",
+     9
+    ],
+    [
+     "Mother Talzin resuelve su capacidad táctica «»: At the start",
+     9
+    ],
+    [
+     "Lobot, Computer Liaison Officer resuelve su capacidad táctic",
+     9
+    ],
+    [
+     "Elegido: #:Lobot, Computer Liaison Officer:#.",
+     9
+    ],
+    [
+     "Morale Boost: IG-#B, Created to Succeed retira todo su Daño ",
+     8
+    ],
+    [
+     "IG-#B, Created to Succeed Avanza.",
+     8
+    ],
+    [
+     "Morale Boost: Jyn Erso, Stardust retira todo su Daño y todas",
+     8
+    ],
+    [
+     "Morale Boost: Luke Skywalker, Daring Hero retira todo su Dañ",
+     8
+    ],
+    [
+     "General Veers, Tactical Genius () elige el objetivo O#.",
+     8
+    ],
+    [
+     "Morale Boost: Nightsister Acolytes retira todo su Daño y tod",
+     8
+    ],
+    [
+     "Nightsister Acolytes Avanza.",
+     8
+    ],
+    [
+     "IG-#, Assassin Droid Avanza.",
+     8
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de Je",
+     8
+    ],
+    [
+     "Damage Control: ningún personaje aliado disputa un Dataport ",
+     8
+    ],
+    [
+     "Se llena una casilla de Impacto del Rastreador de Reacción e",
+     8
+    ],
+    [
+     "Wicket, Intrepid Warrior resuelve su capacidad táctica «»: A",
+     8
+    ],
+    [
+     "Hondo, Honest Businessman es la Unidad Veterana del jugador ",
+     8
+    ],
+    [
+     "K-#SO, Outspoken Enforcer usa la capacidad «» (): Choose an ",
+     8
+    ],
+    [
+     "Elegido: #:K-#SO, Outspoken Enforcer:#.",
+     8
+    ],
+    [
+     "Imperial Special Forces () gana una ficha de Resguardo ().",
+     8
+    ],
+    [
+     "Count Dooku, Separatist Leader da la vuelta a su carta de Po",
+     8
+    ],
+    [
+     "Kanan Jarrus, Spectre-#: recupera # de Fuerza.",
+     8
+    ],
+    [
+     "Morale Boost: Kanan Jarrus, Spectre-# retira todo su Daño y ",
+     8
+    ],
+    [
+     "Kanan Jarrus, Spectre-# Avanza.",
+     8
+    ],
+    [
+     "Morale Boost: CC-# Captain Rex retira todo su Daño y todas s",
+     8
+    ],
+    [
+     "CC-# Captain Rex Avanza.",
+     8
+    ],
+    [
+     "«»: # personajes empujados # de alcance.",
+     8
+    ],
+    [
+     "Morale Boost: Death Troopers retira todo su Daño y todas sus",
+     8
+    ],
+    [
+     "Morale Boost: General Solo retira todo su Daño y todas sus c",
+     8
+    ],
+    [
+     "El Aggressor retira Momentum del Struggle Tracker ().",
+     8
+    ],
+    [
+     "Jyn Erso, Stardust Avanza.",
+     7
+    ],
+    [
+     "Luke Skywalker, Daring Hero Avanza.",
+     7
+    ],
+    [
+     "Jango Fett, Bounty Hunter usa la capacidad «» (): Choose a c",
+     7
+    ],
+    [
+     "Jango Fett, Bounty Hunter usa la capacidad «» (): Each chara",
+     7
+    ],
+    [
+     "Hera Syndulla, Spectre-# () gana una ficha de Resguardo ().",
+     7
+    ],
+    [
+     "Morale Boost: \"Sev\" and \"Scorch\" retira todo su Daño y todas",
+     7
+    ],
+    [
+     "\"Sev\" and \"Scorch\" Avanza.",
+     7
+    ],
+    [
+     "Damage Control: # dados de ataque ().",
+     7
+    ],
+    [
+     "Se llena una casilla de Pericia del Rastreador de Reacción e",
+     7
+    ],
+    [
+     "Morale Boost: ISB Agents retira todo su Daño y todas sus con",
+     7
+    ],
+    [
+     "ISB Agents Avanza.",
+     7
+    ],
+    [
+     "Snowtroopers resuelve su capacidad táctica «»: At the start ",
+     7
+    ],
+    [
+     "#th Wolfpack Troopers es la Unidad Veterana del jugador #: V",
+     7
+    ],
+    [
+     "Morale Boost: The Mandalorian retira todo su Daño y todas su",
+     7
+    ],
+    [
+     "The Mandalorian Avanza.",
+     7
+    ],
+    [
+     "Bossk, Single-Minded Slayer usa «» (): gana una Etiqueta a e",
+     7
+    ],
+    [
+     "Jedi Knight Luke Skywalker es la Unidad Veterana del jugador",
+     7
+    ],
+    [
+     "Jedi Knight Luke Skywalker resuelve su capacidad táctica «»:",
+     7
+    ],
+    [
+     "Jedi Knight Luke Skywalker: recupera # de Fuerza.",
+     7
+    ],
+    [
+     "Jedi Knight Luke Skywalker da la vuelta a su carta de Postur",
+     7
+    ],
+    [
+     "Leia Organa, Freedom Fighter: no tiene Fuerza suficiente y g",
+     7
+    ],
+    [
+     "Jedi Master Shaak Ti es la Unidad Veterana del jugador #: Ve",
+     7
+    ],
+    [
+     "Mandalorian Super Commandos usa la capacidad «» (): Each cha",
+     7
+    ],
+    [
+     "Kalani, Super Tactical Droid es la Unidad Veterana del jugad",
+     7
+    ],
+    [
+     "General Solo Avanza.",
+     7
+    ],
+    [
+     "IG-#, Assassin Droid Corre hacia un Shield Generator.",
+     7
+    ],
+    [
+     "Jugador # activa obligatoriamente MagnaGuard.",
+     7
+    ],
+    [
+     "Padawan Learners usa la capacidad «» (): Each character in t",
+     7
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de He",
+     7
+    ],
+    [
+     "Jyn Erso, Stardust: Postura activa Jyn Erso, Stardust|B.",
+     6
+    ],
+    [
+     "Leia Organa, Freedom Fighter: Postura activa Leia Organa, Fr",
+     6
+    ],
+    [
+     "Jugador # activa obligatoriamente Greef Karga.",
+     6
+    ],
+    [
+     "Greef Karga usa la capacidad «» (): Each allied Bounty Hunte",
+     6
+    ],
+    [
+     "Moff Gideon da la vuelta a su carta de Postura: nueva Postur",
+     6
+    ],
+    [
+     "Hera Syndulla, Spectre-#: Postura activa Hera Syndulla, Spec",
+     6
+    ],
+    [
+     "Princess Leia, Charming to the Last da la vuelta a su carta ",
+     6
+    ],
+    [
+     "General Veers, Tactical Genius usa la capacidad «» (): Choos",
+     6
+    ],
+    [
+     "Jugador # activa obligatoriamente General Veers, Tactical Ge",
+     6
+    ],
+    [
+     "General Veers, Tactical Genius () gana una ficha de Resguard",
+     6
+    ],
+    [
+     "Nightsister Acolytes Corre hacia un Shield Generator.",
+     6
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de Ja",
+     6
+    ],
+    [
+     "Rebel Commandos es la Unidad Veterana del jugador #: Ventaja",
+     6
+    ],
+    [
+     "Grand Inquisitor, Fallen Jedi: Postura activa Grand Inquisit",
+     6
+    ],
+    [
+     "Grand Inquisitor, Fallen Jedi usa la capacidad «» (): Elige ",
+     6
+    ],
+    [
+     "Grand Inquisitor, Fallen Jedi usa la capacidad «» (): Choose",
+     6
+    ],
+    [
+     "No se ataca el Core Shield.",
+     6
+    ],
+    [
+     "Morale Boost: elige una Unidad aliada.",
+     6
+    ],
+    [
+     "Snowtroopers sufre # de daño ().",
+     6
+    ],
+    [
+     "Elegido: K-#SO, Outspoken Enforcer.",
+     6
+    ],
+    [
+     "Morale Boost: Ahsoka Tano, Fulcrum retira todo su Daño y tod",
+     6
+    ],
+    [
+     "Ahsoka Tano, Fulcrum Avanza.",
+     6
+    ],
+    [
+     "Cad Bane, Notorious Hunter es la Unidad Veterana del jugador",
+     6
+    ],
+    [
+     "Jedi Knight Luke Skywalker usa la capacidad «» (): Choose an",
+     6
+    ],
+    [
+     "Logray, Bright Tree Shaman () gana una ficha de Resguardo ()",
+     6
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de Ge",
+     6
+    ],
+    [
+     "Lando and R#-D#, Inside Job: se cumple la condición; puede h",
+     6
+    ],
+    [
+     "Nossor Ri () gana una ficha de Resguardo ().",
+     6
+    ],
+    [
+     "Lobot, Computer Liaison Officer usa la capacidad «» (): Choo",
+     6
+    ],
+    [
+     "El Suspicion Tracker está completo: el Sentinel hace sonar l",
+     6
+    ],
+    [
+     "Red Alert: se retira la ficha de Secuencia #, casilla # ().",
+     6
+    ],
+    [
+     "Leia Organa, Freedom Fighter es la Unidad Veterana del jugad",
+     5
+    ],
+    [
+     "IG-#B, Created to Succeed usa la capacidad «» (): Choose an ",
+     5
+    ],
+    [
+     "Jugador # activa obligatoriamente Jyn Erso, Stardust.",
+     5
+    ],
+    [
+     "General Grievous usa la capacidad «» (): Characters in this ",
+     5
+    ],
+    [
+     "Los personajes de General Grievous tienen Scale hasta el fin",
+     5
+    ],
+    [
+     "Jugador # activa obligatoriamente Nightsister Acolytes.",
+     5
+    ],
+    [
+     "Jango Fett, Bounty Hunter Avanza.",
+     5
+    ],
+    [
+     "Elegido: #:Luke Skywalker, Daring Hero:#.",
+     5
+    ],
+    [
+     "Jugador # activa obligatoriamente Jedi Master Kit Fisto.",
+     5
+    ],
+    [
+     "Jedi Master Kit Fisto usa la capacidad «» (): Each character",
+     5
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de \"S",
+     5
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de Gr",
+     5
+    ],
+    [
+     "Power Surge: dado de defensa Pericia; los Dataports O# y O# ",
+     5
+    ],
+    [
+     "Han and Chewie, In It for the Money () gana una ficha de Res",
+     5
+    ],
+    [
+     "ISB Agents sufre # de daño ().",
+     5
+    ],
+    [
+     "Morale Boost: Wicket, Intrepid Warrior retira todo su Daño y",
+     5
+    ],
+    [
+     "Wicket, Intrepid Warrior Avanza.",
+     5
+    ],
+    [
+     "Jugador # activa obligatoriamente K-#SO, Outspoken Enforcer.",
+     5
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de AR",
+     5
+    ],
+    [
+     "Jugador # activa obligatoriamente #th Wolfpack Troopers.",
+     5
+    ],
+    [
+     "Jedi Master Ki-Adi-Mundi usa la capacidad «» (): Choose a ch",
+     5
+    ],
+    [
+     "B# Battle Droids es la Unidad Veterana del jugador #: Ventaj",
+     5
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de Bo",
+     5
+    ],
+    [
+     "Jugador # activa obligatoriamente Jedi Master Mace Windu.",
+     5
+    ],
+    [
+     "Morale Boost: B# Battle Droids retira todo su Daño y todas s",
+     5
+    ],
+    [
+     "Jyn Erso, Stardust () gana una ficha de Resguardo ().",
+     5
+    ],
+    [
+     "«»: cada personaje a alcance # del objetivo puede hacer [DAS",
+     5
+    ],
+    [
+     "Leia Organa, Freedom Fighter () gana una ficha de Resguardo ",
+     5
+    ],
+    [
+     "Count Dooku, Separatist Leader es la Unidad Veterana del jug",
+     5
+    ],
+    [
+     "Jedi Master Luminara Unduli es la Unidad Veterana del jugado",
+     5
+    ],
+    [
+     "Jedi Master Luminara Unduli usa la capacidad «» (): Elige un",
+     5
+    ],
+    [
+     "Morale Boost: Count Dooku, Separatist Leader retira todo su ",
+     5
+    ],
+    [
+     "Count Dooku, Separatist Leader Avanza.",
+     5
+    ],
+    [
+     "Death Troopers es la Unidad Veterana del jugador #: Ventaja ",
+     5
+    ],
+    [
+     "«»: la Unidad elegida es la propia; sin efecto.",
+     5
+    ],
+    [
+     "Kalani, Super Tactical Droid Avanza.",
+     5
+    ],
+    [
+     "General Solo da la vuelta a su carta de Postura: nueva Postu",
+     5
+    ],
+    [
+     "Morale Boost: Fifth Brother retira todo su Daño y todas sus ",
+     5
+    ],
+    [
+     "Fifth Brother Avanza.",
+     5
+    ],
+    [
+     "Logray, Bright Tree Shaman usa la capacidad «» (): Choose an",
+     5
+    ],
+    [
+     "Fifth Brother Corre hacia un Shield Generator.",
+     5
+    ],
+    [
+     "Kalani, Super Tactical Droid usa la capacidad «» (): Choose ",
+     5
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de Fi",
+     5
+    ],
+    [
+     "Jugador # activa obligatoriamente Logray, Bright Tree Shaman",
+     5
+    ],
+    [
+     "Lando and R#-D#, Inside Job es la Unidad Veterana del jugado",
+     5
+    ],
+    [
+     "Morale Boost: General Anakin Skywalker retira todo su Daño y",
+     5
+    ],
+    [
+     "General Anakin Skywalker Avanza.",
+     5
+    ],
+    [
+     "Lando and R#-D#, Inside Job () gana una ficha de Resguardo (",
+     5
+    ],
+    [
+     "Nossor Ri ataca a Core Shield ().",
+     5
+    ],
+    [
+     "Elegido: MagnaGuard.",
+     5
+    ],
+    [
+     "Jango Fett, Bounty Hunter es la Unidad Veterana del jugador ",
+     5
+    ],
+    [
+     "Lobot, Computer Liaison Officer es la Unidad Veterana del ju",
+     5
+    ],
+    [
+     "Jugador # activa obligatoriamente Mother Talzin.",
+     5
+    ],
+    [
+     "Mother Talzin ataca a Core Shield ().",
+     5
+    ],
+    [
+     "«»: quita # dado a la tirada de la Carta de Misión ().",
+     5
+    ],
+    [
+     "Se revelan las fichas de Noise: Impacto ().",
+     5
+    ],
+    [
+     "No quedan Unidades Captured: la Etapa I termina. El Sentinel",
+     5
+    ],
+    [
+     "Leia Organa, Freedom Fighter: Concentración ().",
+     4
+    ],
+    [
+     "IG-#B, Created to Succeed () gana una ficha de Resguardo ().",
+     4
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de Mo",
+     4
+    ],
+    [
+     "IG-#B, Created to Succeed: hay enemigos a Alcance #; realiza",
+     4
+    ],
+    [
+     "Leia Organa, Freedom Fighter sufre # de daño ().",
+     4
+    ],
+    [
+     "Nightsister Acolytes es la Unidad Veterana del jugador #: Ve",
+     4
+    ],
+    [
+     "General Veers, Tactical Genius es la Unidad Veterana del jug",
+     4
+    ],
+    [
+     "Morale Boost: Princess Leia, Charming to the Last retira tod",
+     4
+    ],
+    [
+     "Morale Boost: Jango Fett, Bounty Hunter retira todo su Daño ",
+     4
+    ],
+    [
+     "Luke Skywalker, Daring Hero recibe Inmovilizado.",
+     4
+    ],
+    [
+     "Hera Syndulla, Spectre-# Avanza.",
+     4
+    ],
+    [
+     "IG-#, Assassin Droid ataca a \"Sev\" and \"Scorch\" ().",
+     4
+    ],
+    [
+     "\"Sev\" and \"Scorch\": su tabla de pericia cambia un resultado ",
+     4
+    ],
+    [
+     "Padawan Learners Corre hacia un Shield Generator.",
+     4
+    ],
+    [
+     "Padawan Learners sufre # de daño ().",
+     4
+    ],
+    [
+     "Grand Inquisitor, Fallen Jedi sufre # de daño ().",
+     4
+    ],
+    [
+     "Jugador # activa obligatoriamente Grand Inquisitor, Fallen J",
+     4
+    ],
+    [
+     "\"Sev\" and \"Scorch\" sufre # de daño ().",
+     4
+    ],
+    [
+     "Han and Chewie, In It for the Money usa la capacidad «» (): ",
+     4
+    ],
+    [
+     "«»: el personaje no está Enzarzado con ningún personaje enem",
+     4
+    ],
+    [
+     "Jugador # activa obligatoriamente Sabé, Royal Bodyguard.",
+     4
+    ],
+    [
+     "ISB Agents usa la capacidad «» (): Each character in this Un",
+     4
+    ],
+    [
+     "ISB Agents: puede sufrir # de daño para realizar inmediatame",
+     4
+    ],
+    [
+     "ISB Agents sufre # de daño y realiza inmediatamente una acci",
+     4
+    ],
+    [
+     "Snowtroopers sufre # de daño.",
+     4
+    ],
+    [
+     "Snowtroopers gana un token de Lesión.",
+     4
+    ],
+    [
+     "Elegido: #:ISB Agents:#.",
+     4
+    ],
+    [
+     "Morale Boost: #th Wolfpack Troopers retira todo su Daño y to",
+     4
+    ],
+    [
+     "#th Wolfpack Troopers Avanza.",
+     4
+    ],
+    [
+     "Morale Boost: Hondo, Honest Businessman retira todo su Daño ",
+     4
+    ],
+    [
+     "Hondo, Honest Businessman Avanza.",
+     4
+    ],
+    [
+     "Jedi Master Ki-Adi-Mundi () gana una ficha de Resguardo ().",
+     4
+    ],
+    [
+     "ARF Clone Troopers Corre hacia un Shield Generator.",
+     4
+    ],
+    [
+     "Jugador # activa obligatoriamente Jedi Master Ki-Adi-Mundi.",
+     4
+    ],
+    [
+     "Una unidad quedó Herida: el jugador # puede añadir o retirar",
+     4
+    ],
+    [
+     "Morale Boost: Imperial Special Forces retira todo su Daño y ",
+     4
+    ],
+    [
+     "Imperial Special Forces Avanza.",
+     4
+    ],
+    [
+     "Imperial Special Forces (): añade un Momentum al Struggle Tr",
+     4
+    ],
+    [
+     "B# Battle Droids Avanza.",
+     4
+    ],
+    [
+     "Jugador # activa obligatoriamente Bo-Katan Kryze.",
+     4
+    ],
+    [
+     "Jugador # activa obligatoriamente Leia Organa, Freedom Fight",
+     4
+    ],
+    [
+     "Jedi Master Luminara Unduli usa la capacidad «» (): Each cha",
+     4
+    ],
+    [
+     "Jedi Master Luminara Unduli usa la capacidad «» (): After th",
+     4
+    ],
+    [
+     "Lord Maul () gana una ficha de Resguardo ().",
+     4
+    ],
+    [
+     "Jedi Master Luminara Unduli usa la capacidad «» (): Choose a",
+     4
+    ],
+    [
+     "Darth Vader, Fallen Master Corre hacia un Shield Generator.",
+     4
+    ],
+    [
+     "Jedi Master Luminara Unduli sufre # de daño ().",
+     4
+    ],
+    [
+     "Kanan Jarrus, Spectre-# usa la capacidad «» (): Choose a cha",
+     4
+    ],
+    [
+     "Jedi Master Shaak Ti () gana una ficha de Resguardo ().",
+     4
+    ],
+    [
+     "Lando Calrissian, Galactic Entrepreneur recibe Desarmado.",
+     4
+    ],
+    [
+     "Lando Calrissian, Galactic Entrepreneur (): antes de renovar",
+     4
+    ],
+    [
+     "Fifth Brother es la Unidad Veterana del jugador #: Ventaja A",
+     4
+    ],
+    [
+     "Morale Boost: Kalani, Super Tactical Droid retira todo su Da",
+     4
+    ],
+    [
+     "Naboo Royal Handmaidens () gana una ficha de Resguardo ().",
+     4
+    ],
+    [
+     "Elegido: Nossor Ri.",
+     4
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de IG",
+     4
+    ],
+    [
+     "Lando and R#-D#, Inside Job ataca a Core Shield ().",
+     4
+    ],
+    [
+     "Lando and R#-D#, Inside Job ataca a Grand Inquisitor, Fallen",
+     4
+    ],
+    [
+     "MagnaGuard () gana una ficha de Resguardo ().",
+     4
+    ],
+    [
+     "Jugador # activa obligatoriamente IG-#, Assassin Droid.",
+     4
+    ],
+    [
+     "Mother Talzin () gana una ficha de Resguardo ().",
+     4
+    ],
+    [
+     "Lobot, Computer Liaison Officer () gana una ficha de Resguar",
+     4
+    ],
+    [
+     "Hera Syndulla, Spectre-# se activa con una carta de Punto de",
+     4
+    ],
+    [
+     "Jugador # activa obligatoriamente Lando Calrissian, Galactic",
+     4
+    ],
+    [
+     "Se revelan las fichas de Noise: Fallo (), Pericia ().",
+     4
+    ],
+    [
+     "El Sentinel añade # Momentum al Struggle Tracker ().",
+     4
+    ],
+    [
+     "Morale Boost: elige qué quitar.",
+     4
+    ],
+    [
+     "Nightsister Acolytes se Reposiciona.",
+     4
+    ],
+    [
+     "Requesting Heightened Security Level: una Unidad enemiga dis",
+     4
+    ],
+    [
+     "Quedan casillas vacías en el Suspicion Tracker: el Aggressor",
+     4
+    ],
+    [
+     "Rebel Commandos Corre.",
+     4
+    ],
+    [
+     "Se revelan las fichas de Noise: Fallo ().",
+     4
+    ],
+    [
+     "Se revelan las fichas de Noise: Pericia ().",
+     4
+    ],
+    [
+     "Off Duty: el Sentinel elige una Unidad Secundaria aliada; es",
+     4
+    ],
+    [
+     "General Grievous es la Unidad Veterana del jugador #: Ventaj",
+     3
+    ],
+    [
+     "Greef Karga (): el jugador # revela cartas de su Mazo de Órd",
+     3
+    ],
+    [
+     "Jyn Erso, Stardust recibe una ficha de Objetivo Prioritario ",
+     3
+    ],
+    [
+     "Moff Gideon: Postura activa Moff Gideon|A.",
+     3
+    ],
+    [
+     "Greef Karga () gana una ficha de Resguardo ().",
+     3
+    ],
+    [
+     "General Grievous usa la capacidad «» (): After this Unit mak",
+     3
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de Le",
+     3
+    ],
+    [
+     "General Veers, Tactical Genius: Postura activa General Veers",
+     3
+    ],
+    [
+     "Princess Leia, Charming to the Last: Postura activa Princess",
+     3
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de Lu",
+     3
+    ],
+    [
+     "Morale Boost: General Veers, Tactical Genius retira todo su ",
+     3
+    ],
+    [
+     "General Veers, Tactical Genius Avanza.",
+     3
+    ],
+    [
+     "Princess Leia, Charming to the Last Avanza.",
+     3
+    ],
+    [
+     "Jango Fett, Bounty Hunter sufre # de daño ().",
+     3
+    ],
+    [
+     "Princess Leia, Charming to the Last Corre hacia un Shield Ge",
+     3
+    ],
+    [
+     "Luke Skywalker, Daring Hero sufre # de daño ().",
+     3
+    ],
+    [
+     "Princess Leia, Charming to the Last sufre # de daño ().",
+     3
+    ],
+    [
+     "«»: Luke Skywalker, Daring Hero es atraído # de alcance.",
+     3
+    ],
+    [
+     "«»: Luke Skywalker, Daring Hero gana Inmovilizado.",
+     3
+    ],
+    [
+     "«»: se retira la ficha de Control del objetivo O#.",
+     3
+    ],
+    [
+     "Jango Fett, Bounty Hunter () gana una ficha de Resguardo ().",
+     3
+    ],
+    [
+     "Elegido: #:Nightsister Acolytes:#.",
+     3
+    ],
+    [
+     "Jedi Master Kit Fisto: Postura activa Jedi Master Kit Fisto|",
+     3
+    ],
+    [
+     "Jedi Master Kit Fisto: Concentración ().",
+     3
+    ],
+    [
+     "IG-#, Assassin Droid () gana una ficha de Resguardo ().",
+     3
+    ],
+    [
+     "IG-#, Assassin Droid ataca a Core Shield ().",
+     3
+    ],
+    [
+     "IG-#, Assassin Droid sufre # de daño ().",
+     3
+    ],
+    [
+     "¡Core Shield destruido! Fin de la Etapa I: cada jugador elig",
+     3
+    ],
+    [
+     "Etapa II: «». Los Dataports quedan activos; el Aggressor int",
+     3
+    ],
+    [
+     "Rebel Commandos Avanza.",
+     3
+    ],
+    [
+     "\"Sev\" and \"Scorch\" () retira # daño de la reserva.",
+     3
+    ],
+    [
+     "El árbol no tiene salida: los éxitos restantes se pierden.",
+     3
+    ],
+    [
+     "Snowtroopers es la Unidad Veterana del jugador #: Ventaja Ac",
+     3
+    ],
+    [
+     "Han and Chewie, In It for the Money Avanza.",
+     3
+    ],
+    [
+     "Elegido: #:Han and Chewie, In It for the Money:#.",
+     3
+    ],
+    [
+     "Morale Boost: Sabé, Royal Bodyguard retira todo su Daño y to",
+     3
+    ],
+    [
+     "Sabé, Royal Bodyguard Avanza.",
+     3
+    ],
+    [
+     "ISB Agents () gana una ficha de Resguardo ().",
+     3
+    ],
+    [
+     "ISB Agents ataca a Core Shield ().",
+     3
+    ],
+    [
+     "Han and Chewie, In It for the Money: Concentración ().",
+     3
+    ],
+    [
+     "Han and Chewie, In It for the Money gana la Etiqueta Force U",
+     3
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de Wi",
+     3
+    ],
+    [
+     "Hondo, Honest Businessman: Postura activa Hondo, Honest Busi",
+     3
+    ],
+    [
+     "Jedi Master Ki-Adi-Mundi: Postura activa Jedi Master Ki-Adi-",
+     3
+    ],
+    [
+     "Hondo, Honest Businessman () gana una ficha de Resguardo ().",
+     3
+    ],
+    [
+     "Morale Boost: Jedi Master Ki-Adi-Mundi retira todo su Daño y",
+     3
+    ],
+    [
+     "Jedi Master Ki-Adi-Mundi Avanza.",
+     3
+    ],
+    [
+     "Hondo, Honest Businessman (): pone una ficha de Fuerza en su",
+     3
+    ],
+    [
+     "Jedi Master Ki-Adi-Mundi ataca a Core Shield ().",
+     3
+    ],
+    [
+     "K-#SO, Outspoken Enforcer ataca a Core Shield ().",
+     3
+    ],
+    [
+     "Sound the Alarm (): el Sentinel puede elegir una Unidad alia",
+     3
+    ],
+    [
+     "Sound the Alarm: no se quita ninguna condición.",
+     3
+    ],
+    [
+     "Jedi Master Mace Windu: Postura activa Jedi Master Mace Wind",
+     3
+    ],
+    [
+     "Jugador # activa obligatoriamente Kraken, Super Tactical Dro",
+     3
+    ],
+    [
+     "Jedi Master Mace Windu () gana una ficha de Resguardo ().",
+     3
+    ],
+    [
+     "Morale Boost: Jedi Master Mace Windu retira todo su Daño y t",
+     3
+    ],
+    [
+     "Jedi Master Mace Windu Avanza.",
+     3
+    ],
+    [
+     "Jedi Knight Luke Skywalker: Postura activa Jedi Knight Luke ",
+     3
+    ],
+    [
+     "Cad Bane, Notorious Hunter: Postura activa Cad Bane, Notorio",
+     3
+    ],
+    [
+     "Jyn Erso, Stardust sufre # de daño ().",
+     3
+    ],
+    [
+     "«»: ningún personaje enemigo disputa el objetivo.",
+     3
+    ],
+    [
+     "Leia Organa, Freedom Fighter ataca a Core Shield ().",
+     3
+    ],
+    [
+     "Jedi Master Luminara Unduli: Postura activa Jedi Master Lumi",
+     3
+    ],
+    [
+     "Kanan Jarrus, Spectre-#: Postura activa Kanan Jarrus, Spectr",
+     3
+    ],
+    [
+     "Lord Maul: Postura activa Lord Maul|A.",
+     3
+    ],
+    [
+     "Count Dooku, Separatist Leader: Postura activa Count Dooku, ",
+     3
+    ],
+    [
+     "Jugador # activa obligatoriamente Jedi Master Luminara Undul",
+     3
+    ],
+    [
+     "Jugador # activa obligatoriamente CC-# Captain Rex.",
+     3
+    ],
+    [
+     "Jugador # activa obligatoriamente Count Dooku, Separatist Le",
+     3
+    ],
+    [
+     "Kanan Jarrus, Spectre-# ataca a Core Shield ().",
+     3
+    ],
+    [
+     "Jedi Master Luminara Unduli ataca a Core Shield ().",
+     3
+    ],
+    [
+     "Elegido: #:Kanan Jarrus, Spectre-#:#.",
+     3
+    ],
+    [
+     "Jedi Master Luminara Unduli () gana una ficha de Resguardo (",
+     3
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de Co",
+     3
+    ],
+    [
+     "Jugador # no modifica el Momentum.",
+     3
+    ],
+    [
+     "Lando Calrissian, Galactic Entrepreneur: Postura activa Land",
+     3
+    ],
+    [
+     "Lando Calrissian, Galactic Entrepreneur (): elige «» y tiene",
+     3
+    ],
+    [
+     "Lando Calrissian, Galactic Entrepreneur recibe Extenuado.",
+     3
+    ],
+    [
+     "Lando Calrissian, Galactic Entrepreneur (): gana Extenuado, ",
+     3
+    ],
+    [
+     "Lando Calrissian, Galactic Entrepreneur sufre # de daño ().",
+     3
+    ],
+    [
+     "Jugador # activa obligatoriamente Mandalorian Super Commando",
+     3
+    ],
+    [
+     "Jugador # activa obligatoriamente Jedi Master Shaak Ti.",
+     3
+    ],
+    [
+     "Jedi Master Shaak Ti (): añade un Momentum al Struggle Track",
+     3
+    ],
+    [
+     "«»: # personaje empujado # de alcance.",
+     3
+    ],
+    [
+     "Lando Calrissian, Galactic Entrepreneur recibe Inmovilizado.",
+     3
+    ],
+    [
+     "Lando Calrissian, Galactic Entrepreneur (): gana Inmovilizad",
+     3
+    ],
+    [
+     "Lando Calrissian, Galactic Entrepreneur ataca a Core Shield ",
+     3
+    ],
+    [
+     "CT-# Commander Ponds Corre hacia un Shield Generator.",
+     3
+    ],
+    [
+     "Mandalorian Super Commandos () gana una ficha de Resguardo (",
+     3
+    ],
+    [
+     "ES-#, Firebrand () gana una ficha de Resguardo ().",
+     3
+    ],
+    [
+     "Lando Calrissian, Galactic Entrepreneur recibe Expuesto.",
+     3
+    ],
+    [
+     "Lando Calrissian, Galactic Entrepreneur (): gana Expuesto, r",
+     3
+    ],
+    [
+     "Logray, Bright Tree Shaman: Postura activa Logray, Bright Tr",
+     3
+    ],
+    [
+     "Director Krennic: Postura activa Director Krennic|A.",
+     3
+    ],
+    [
+     "Morale Boost: Logray, Bright Tree Shaman retira todo su Daño",
+     3
+    ],
+    [
+     "Logray, Bright Tree Shaman Avanza.",
+     3
+    ],
+    [
+     "Kalani, Super Tactical Droid sufre # de daño ().",
+     3
+    ],
+    [
+     "Jugador # activa obligatoriamente General Solo.",
+     3
+    ],
+    [
+     "Logray, Bright Tree Shaman usa la capacidad «» (): Each char",
+     3
+    ],
+    [
+     "Logray, Bright Tree Shaman: puede ganar una ficha de Resguar",
+     3
+    ],
+    [
+     "General Anakin Skywalker: Postura activa General Anakin Skyw",
+     3
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de No",
+     3
+    ],
+    [
+     "Jugador # activa obligatoriamente Lando and R#-D#, Inside Jo",
+     3
+    ],
+    [
+     "Nossor Ri sufre # de daño ().",
+     3
+    ],
+    [
+     "Grand Inquisitor, Fallen Jedi Corre hacia un Shield Generato",
+     3
+    ],
+    [
+     "Lando and R#-D#, Inside Job sufre # de daño ().",
+     3
+    ],
+    [
+     "Elegido: Lando and R#-D#, Inside Job.",
+     3
+    ],
+    [
+     "Grand Inquisitor, Fallen Jedi: no hay ningún dado CRIT que c",
+     3
+    ],
+    [
+     "Morale Boost: Mother Talzin retira todo su Daño y todas sus ",
+     3
+    ],
+    [
+     "Mother Talzin Avanza.",
+     3
+    ],
+    [
+     "Morale Boost: Lobot, Computer Liaison Officer retira todo su",
+     3
+    ],
+    [
+     "Lobot, Computer Liaison Officer Avanza.",
+     3
+    ],
+    [
+     "Mother Talzin sufre # de daño ().",
+     3
+    ],
+    [
+     "Hera Syndulla, Spectre-# sufre # de daño ().",
+     3
+    ],
+    [
+     "Hera Syndulla, Spectre-# es empujado.",
+     3
+    ],
+    [
+     "Jugador # activa obligatoriamente Jango Fett, Bounty Hunter.",
+     3
+    ],
+    [
+     "Lobot, Computer Liaison Officer (): pone una ficha de Fuerza",
+     3
+    ],
+    [
+     "General Veers, Tactical Genius usa la capacidad «» (): Elige",
+     3
+    ],
+    [
+     "Key Operations: el jugador # debe retirar # Momentum de cual",
+     3
+    ],
+    [
+     "Jugador # retira un Momentum del lado del jugador #.",
+     3
+    ],
+    [
+     "Han and Chewie, In It for the Money (): ha gastado # de Fuer",
+     3
+    ],
+    [
+     "Han and Chewie, In It for the Money (): no se usa.",
+     3
+    ],
+    [
+     "Han and Chewie, In It for the Money (): añade un Momentum al",
+     3
+    ],
+    [
+     "Jugador # activa obligatoriamente Imperial Special Forces.",
+     3
+    ],
+    [
+     "Elegido: obj:n#.",
+     3
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de Da",
+     3
+    ],
+    [
+     "Darth Vader, Fallen Master usa «» (): At the end of this Uni",
+     3
+    ],
+    [
+     "Darth Vader, Fallen Master recibe Extenuado.",
+     3
+    ],
+    [
+     "Kalani, Super Tactical Droid (): pone una ficha de Fuerza en",
+     3
+    ],
+    [
+     "Kalani, Super Tactical Droid (): añade un Momentum al Strugg",
+     3
+    ],
+    [
+     "Se revelan las fichas de Noise: Pericia (), Impacto (), Impa",
+     3
+    ],
+    [
+     "Se revelan las fichas de Noise: Pericia (), Impacto (), Bloq",
+     3
+    ],
+    [
+     "Hay # resultado() de Pericia: se retira una ficha de Daño de",
+     3
+    ],
+    [
+     "Se revelan las fichas de Noise: Fallo (), Pericia (), Impact",
+     3
+    ],
+    [
+     "Jedi Master Kit Fisto está Captured: no se activa como norma",
+     3
+    ],
+    [
+     "Grand Inquisitor, Fallen Jedi está Captured: no se activa co",
+     3
+    ],
+    [
+     "Naboo Royal Handmaidens ataca a General Solo ().",
+     3
+    ],
+    [
+     "General Solo: su tabla de pericia cambia un resultado HIT a ",
+     3
+    ],
+    [
+     "General Solo sufre # de daño ().",
+     3
+    ],
+    [
+     "Padawan Learners está Captured: no se activa como normal. El",
+     3
+    ],
+    [
+     "Mother Talzin está Captured: no se activa como normal. Elige",
+     3
+    ],
+    [
+     "General Grievous: Postura activa General Grievous|B.",
+     2
+    ],
+    [
+     "Morale Boost: Moff Gideon retira todo su Daño y todas sus co",
+     2
+    ],
+    [
+     "Moff Gideon Avanza.",
+     2
+    ],
+    [
+     "Leia Organa, Freedom Fighter Corre hacia un Shield Generator",
+     2
+    ],
+    [
+     "Jugador # activa obligatoriamente IG-#B, Created to Succeed.",
+     2
+    ],
+    [
+     "Jugador # activa obligatoriamente Moff Gideon.",
+     2
+    ],
+    [
+     "General Grievous: Concentración ().",
+     2
+    ],
+    [
+     "General Grievous () gana una ficha de Resguardo ().",
+     2
+    ],
+    [
+     "General Grievous ataca a Core Shield ().",
+     2
+    ],
+    [
+     "General Grievous sufre # de daño ().",
+     2
+    ],
+    [
+     "Jyn Erso, Stardust Corre hacia un Shield Generator.",
+     2
+    ],
+    [
+     "Hera Syndulla, Spectre-# usa la capacidad «» (): Choose an a",
+     2
+    ],
+    [
+     "Elegido: Hera Syndulla, Spectre-#.",
+     2
+    ],
+    [
+     "Hera Syndulla, Spectre-# gana un token de Lesión.",
+     2
+    ],
+    [
+     "Jugador # activa obligatoriamente Luke Skywalker, Daring Her",
+     2
+    ],
+    [
+     "Jango Fett, Bounty Hunter ataca a Luke Skywalker, Daring Her",
+     2
+    ],
+    [
+     "Jango Fett, Bounty Hunter (): está Enzarzada y no puede reci",
+     2
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de Pr",
+     2
+    ],
+    [
+     "General Veers, Tactical Genius sufre # de daño ().",
+     2
+    ],
+    [
+     "Nightsister Acolytes usa la capacidad «» (): Each character ",
+     2
+    ],
+    [
+     "Nightsister Acolytes gana una ficha de Resguardo ().",
+     2
+    ],
+    [
+     "Morale Boost: Hera Syndulla, Spectre-# pierde una ficha de L",
+     2
+    ],
+    [
+     "Princess Leia, Charming to the Last usa la capacidad «» (): ",
+     2
+    ],
+    [
+     "Grand Inquisitor, Fallen Jedi (): su Carta de Orden se pone ",
+     2
+    ],
+    [
+     "Rebel Commandos no usa su efecto de fin de preparación.",
+     2
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de Re",
+     2
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de Pa",
+     2
+    ],
+    [
+     "«»: se retira la ficha de Control del rival del objetivo O#.",
+     2
+    ],
+    [
+     "Grand Inquisitor, Fallen Jedi ataca a Core Shield ().",
+     2
+    ],
+    [
+     "Jugador # activa obligatoriamente Rebel Commandos.",
+     2
+    ],
+    [
+     "IG-#, Assassin Droid usa la capacidad «» (): After this Unit",
+     2
+    ],
+    [
+     "«»: el personaje elegido hace DASH y tú resuelves ese movimi",
+     2
+    ],
+    [
+     "IG-#, Assassin Droid usa «» (): +# dados a la tirada de ataq",
+     2
+    ],
+    [
+     "El defensor no quedó Herido: el jugador # pierde un Momentum",
+     2
+    ],
+    [
+     "\"Sev\" and \"Scorch\" recibe Extenuado.",
+     2
+    ],
+    [
+     "Se retira la ficha de una casilla de Impacto del Rastreador ",
+     2
+    ],
+    [
+     "Elegido: #:Padawan Learners:#.",
+     2
+    ],
+    [
+     "Padawan Learners recibe Desarmado.",
+     2
+    ],
+    [
+     "Jedi Master Plo Koon: Postura activa Jedi Master Plo Koon|B.",
+     2
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de Sn",
+     2
+    ],
+    [
+     "ISB Agents se traba con un enemigo: pierde sus fichas de Res",
+     2
+    ],
+    [
+     "ISB Agents recibe Desarmado.",
+     2
+    ],
+    [
+     "Han and Chewie, In It for the Money ataca a Core Shield ().",
+     2
+    ],
+    [
+     "Han and Chewie, In It for the Money sufre # de daño ().",
+     2
+    ],
+    [
+     "Snowtroopers Avanza.",
+     2
+    ],
+    [
+     "Han and Chewie, In It for the Money gana la Etiqueta Trooper",
+     2
+    ],
+    [
+     "Morale Boost: Han and Chewie, In It for the Money retira tod",
+     2
+    ],
+    [
+     "El Rastreador de Reacción en Cadena está completo: el Aggres",
+     2
+    ],
+    [
+     "The Mandalorian Corre hacia un Shield Generator.",
+     2
+    ],
+    [
+     "Elegido: Jedi Master Ki-Adi-Mundi.",
+     2
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de #t",
+     2
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de Ho",
+     2
+    ],
+    [
+     "Jugador # activa obligatoriamente The Mandalorian.",
+     2
+    ],
+    [
+     "Jugador # activa obligatoriamente Hondo, Honest Businessman.",
+     2
+    ],
+    [
+     "Elegido: Hondo, Honest Businessman.",
+     2
+    ],
+    [
+     "#th Wolfpack Troopers sufre # de daño ().",
+     2
+    ],
+    [
+     "#th Wolfpack Troopers recibe Inmovilizado.",
+     2
+    ],
+    [
+     "The Mandalorian usa la capacidad «» (): Each character in th",
+     2
+    ],
+    [
+     "«»: hay Unidades aliadas a Alcance # que no son Bounty Hunte",
+     2
+    ],
+    [
+     "Jugador # activa obligatoriamente ARF Clone Troopers.",
+     2
+    ],
+    [
+     "ARF Clone Troopers es empujado.",
+     2
+    ],
+    [
+     "K-#SO, Outspoken Enforcer sufre # de daño ().",
+     2
+    ],
+    [
+     "Jedi Master Ki-Adi-Mundi recibe Desarmado.",
+     2
+    ],
+    [
+     "ARF Clone Troopers: Concentración ().",
+     2
+    ],
+    [
+     "Ahsoka Tano, Fulcrum: Postura activa Ahsoka Tano, Fulcrum|B.",
+     2
+    ],
+    [
+     "Kraken, Super Tactical Droid () gana una ficha de Resguardo ",
+     2
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de Kr",
+     2
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de B#",
+     2
+    ],
+    [
+     "Bossk, Single-Minded Slayer gana la Etiqueta Battle Droid ha",
+     2
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de Ah",
+     2
+    ],
+    [
+     "Imperial Special Forces ataca a Core Shield ().",
+     2
+    ],
+    [
+     "«»: Jyn Erso, Stardust sufre # de daño y pierde todo su Resg",
+     2
+    ],
+    [
+     "Jyn Erso, Stardust retira su ficha de Resguardo.",
+     2
+    ],
+    [
+     "Jyn Erso, Stardust (): el rival gana Momentum; un personaje ",
+     2
+    ],
+    [
+     "Jedi Knight Luke Skywalker () gana una ficha de Resguardo ()",
+     2
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de \"C",
+     2
+    ],
+    [
+     "Morale Boost: \"Chopper\" (), Spectre-# retira todo su Daño y ",
+     2
+    ],
+    [
+     "\"Chopper\" (), Spectre-# Avanza.",
+     2
+    ],
+    [
+     "Jyn Erso, Stardust: Concentración ().",
+     2
+    ],
+    [
+     "«»: Leia Organa, Freedom Fighter sufre # de daño y pierde to",
+     2
+    ],
+    [
+     "Leia Organa, Freedom Fighter retira # fichas de Resguardo.",
+     2
+    ],
+    [
+     "Cad Bane, Notorious Hunter da la vuelta a su carta de Postur",
+     2
+    ],
+    [
+     "Leia Organa, Freedom Fighter (): está Enzarzada y no puede r",
+     2
+    ],
+    [
+     "Lord Maul ataca a Core Shield ().",
+     2
+    ],
+    [
+     "Jugador # activa obligatoriamente Darth Vader, Fallen Master",
+     2
+    ],
+    [
+     "Count Dooku, Separatist Leader: Concentración ().",
+     2
+    ],
+    [
+     "Count Dooku, Separatist Leader Corre hacia un Shield Generat",
+     2
+    ],
+    [
+     "Kanan Jarrus, Spectre-# sufre # de daño ().",
+     2
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de Ka",
+     2
+    ],
+    [
+     "Kanan Jarrus, Spectre-# () gana una ficha de Resguardo ().",
+     2
+    ],
+    [
+     "Kanan Jarrus, Spectre-# se traba con un enemigo: pierde sus ",
+     2
+    ],
+    [
+     "Jugador # activa obligatoriamente Kanan Jarrus, Spectre-#.",
+     2
+    ],
+    [
+     "Jedi Master Luminara Unduli (): sufre # de daño y añade # da",
+     2
+    ],
+    [
+     "CC-# Captain Rex usa la capacidad «» (): Each character in t",
+     2
+    ],
+    [
+     "CC-# Captain Rex gana una ficha de Resguardo ().",
+     2
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de CC",
+     2
+    ],
+    [
+     "Lando Calrissian, Galactic Entrepreneur (): gana Desarmado, ",
+     2
+    ],
+    [
+     "Lando Calrissian, Galactic Entrepreneur () sufre # de daño.",
+     2
+    ],
+    [
+     "Lando Calrissian, Galactic Entrepreneur () gana una ficha de",
+     2
+    ],
+    [
+     "Morale Boost: ES-#, Firebrand retira todo su Daño y todas su",
+     2
+    ],
+    [
+     "ES-#, Firebrand Avanza.",
+     2
+    ],
+    [
+     "ES-#, Firebrand Corre hacia un Shield Generator.",
+     2
+    ],
+    [
+     "Morale Boost: CT-# Commander Ponds retira todo su Daño y tod",
+     2
+    ],
+    [
+     "CT-# Commander Ponds Avanza.",
+     2
+    ],
+    [
+     "Morale Boost: Mandalorian Super Commandos retira todo su Dañ",
+     2
+    ],
+    [
+     "Mandalorian Super Commandos Avanza.",
+     2
+    ],
+    [
+     "Lando Calrissian, Galactic Entrepreneur está Inmovilizado: n",
+     2
+    ],
+    [
+     "Jugador # activa obligatoriamente CT-# Commander Ponds.",
+     2
+    ],
+    [
+     "ES-#, Firebrand usa la capacidad «» (): Choose an allied Uni",
+     2
+    ],
+    [
+     "Elegido: ES-#, Firebrand.",
+     2
+    ],
+    [
+     "Death Troopers recibe Extenuado.",
+     2
+    ],
+    [
+     "Death Troopers recibe Desarmado.",
+     2
+    ],
+    [
+     "Death Troopers gana Desarmado ().",
+     2
+    ],
+    [
+     "General Solo: Postura activa General Solo|B.",
+     2
+    ],
+    [
+     "Naboo Royal Handmaidens: Concentración ().",
+     2
+    ],
+    [
+     "Jugador # activa obligatoriamente Kalani, Super Tactical Dro",
+     2
+    ],
+    [
+     "Kalani, Super Tactical Droid: Concentración ().",
+     2
+    ],
+    [
+     "Kalani, Super Tactical Droid ataca a Core Shield ().",
+     2
+    ],
+    [
+     "Morale Boost: Naboo Royal Handmaidens retira todo su Daño y ",
+     2
+    ],
+    [
+     "Naboo Royal Handmaidens Avanza.",
+     2
+    ],
+    [
+     "Naboo Royal Handmaidens ataca a Core Shield ().",
+     2
+    ],
+    [
+     "Logray, Bright Tree Shaman no gana Resguardo ni hace la acci",
+     2
+    ],
+    [
+     "Director Krennic () toma el control del objetivo O#; no pued",
+     2
+    ],
+    [
+     "Morale Boost: Nossor Ri retira todo su Daño y todas sus cond",
+     2
+    ],
+    [
+     "Nossor Ri Avanza.",
+     2
+    ],
+    [
+     "General Anakin Skywalker Corre hacia un Shield Generator.",
+     2
+    ],
+    [
+     "Morale Boost: MagnaGuard retira todo su Daño y todas sus con",
+     2
+    ],
+    [
+     "MagnaGuard Avanza.",
+     2
+    ],
+    [
+     "Jugador # activa obligatoriamente Nossor Ri.",
+     2
+    ],
+    [
+     "General Anakin Skywalker da la vuelta a su carta de Postura:",
+     2
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de La",
+     2
+    ],
+    [
+     "Mother Talzin: Postura activa Mother Talzin|B.",
+     2
+    ],
+    [
+     "Lobot, Computer Liaison Officer usa «» (): Mother Talzin hac",
+     2
+    ],
+    [
+     "Mother Talzin: realiza inmediatamente una acción de Concentr",
+     2
+    ],
+    [
+     "Padawan Learners ataca a Core Shield ().",
+     2
+    ],
+    [
+     "Elegido: #:Jedi Master Shaak Ti:#.",
+     2
+    ],
+    [
+     "«»: Jedi Master Shaak Ti recibe Inmovilizado.",
+     2
+    ],
+    [
+     "Jedi Master Shaak Ti recibe Inmovilizado.",
+     2
+    ],
+    [
+     "Morale Boost: Hera Syndulla, Spectre-# retira todo su Daño y",
+     2
+    ],
+    [
+     "Mother Talzin se traba con un enemigo: pierde sus fichas de ",
+     2
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de Lo",
+     2
+    ],
+    [
+     "Mother Talzin es atraído hacia Hera Syndulla, Spectre-#.",
+     2
+    ],
+    [
+     "Mother Talzin usa la capacidad «» (): () Choose an enemy cha",
+     2
+    ],
+    [
+     "Hera Syndulla, Spectre-# usa «»: cada Unidad aliada Rebel Al",
+     2
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de Ni",
+     2
+    ],
+    [
+     "General Veers, Tactical Genius () elige el objetivo n#.",
+     2
+    ],
+    [
+     "IG-#, Assassin Droid: Concentración ().",
+     2
+    ],
+    [
+     "Grand Inquisitor, Fallen Jedi () gana una ficha de Resguardo",
+     2
+    ],
+    [
+     "Han and Chewie, In It for the Money gana la Etiqueta Ewok ha",
+     2
+    ],
+    [
+     "Jedi Master Plo Koon () gana una ficha de Resguardo ().",
+     2
+    ],
+    [
+     "The Mandalorian: Postura activa The Mandalorian|A.",
+     2
+    ],
+    [
+     "Hondo, Honest Businessman (): ficha de Ventaja puesta en ():",
+     2
+    ],
+    [
+     "Jedi Master Mace Windu (): antes de activar a Kraken, Super ",
+     2
+    ],
+    [
+     "Imperial Special Forces usa la capacidad «» (): Elige un per",
+     2
+    ],
+    [
+     "B# Battle Droids: Concentración ().",
+     2
+    ],
+    [
+     "Jedi Knight Luke Skywalker (): su Carta de Orden se pone en ",
+     2
+    ],
+    [
+     "Elegido: Kanan Jarrus, Spectre-#.",
+     2
+    ],
+    [
+     "«»: Kanan Jarrus, Spectre-# retira todo su daño y todas sus ",
+     2
+    ],
+    [
+     "Darth Vader, Fallen Master tiene Extenuado: no recupera Fuer",
+     2
+    ],
+    [
+     "Darth Vader, Fallen Master () gana una ficha de Resguardo ()",
+     2
+    ],
+    [
+     "Jugador # activa obligatoriamente Fifth Brother.",
+     2
+    ],
+    [
+     "Kalani, Super Tactical Droid () gana una ficha de Resguardo ",
+     2
+    ],
+    [
+     "Lando and R#-D#, Inside Job usa la reactiva «» (): When this",
+     2
+    ],
+    [
+     "Lobot, Computer Liaison Officer (): añade un Momentum al Str",
+     2
+    ],
+    [
+     "Greef Karga está Captured: no se activa como normal. Elige B",
+     2
+    ],
+    [
+     "IG-#B, Created to Succeed está Captured: no se activa como n",
+     2
+    ],
+    [
+     "Leia Organa, Freedom Fighter se Reposiciona.",
+     2
+    ],
+    [
+     "General Grievous está Captured: no se activa como normal. El",
+     2
+    ],
+    [
+     "Distract the Guards: cada personaje de Leia Organa, Freedom ",
+     2
+    ],
+    [
+     "Jugador # activa obligatoriamente General Grievous.",
+     2
+    ],
+    [
+     "Un personaje enemigo termina un movimiento a alcance # de Ge",
+     2
+    ],
+    [
+     "Se revelan las fichas de Noise: Impacto (), Bloqueo ().",
+     2
+    ],
+    [
+     "General Veers, Tactical Genius está Captured: no se activa c",
+     2
+    ],
+    [
+     "Hera Syndulla, Spectre-# está Captured: no se activa como no",
+     2
+    ],
+    [
+     "«»: Nightsister Acolytes es atraído # de alcance.",
+     2
+    ],
+    [
+     "«»: Nightsister Acolytes gana Inmovilizado.",
+     2
+    ],
+    [
+     "Se revelan las fichas de Noise: Bloqueo (), Impacto (), Peri",
+     2
+    ],
+    [
+     "General Veers, Tactical Genius () elige el objetivo J#.",
+     2
+    ],
+    [
+     "IG-#, Assassin Droid está Captured: no se activa como normal",
+     2
+    ],
+    [
+     "Distract the Guards: cada personaje de Rebel Commandos Corre",
+     2
+    ],
+    [
+     "Se revelan las fichas de Noise: Bloqueo ().",
+     2
+    ],
+    [
+     "Un personaje enemigo termina un movimiento a alcance # de IG",
+     2
+    ],
+    [
+     "\"Sev\" and \"Scorch\" ataca a IG-#, Assassin Droid ().",
+     2
+    ],
+    [
+     "ARF Clone Troopers se Reposiciona.",
+     2
+    ],
+    [
+     "Hondo, Honest Businessman está Captured: no se activa como n",
+     2
+    ],
+    [
+     "Kraken, Super Tactical Droid está Captured: no se activa com",
+     2
+    ],
+    [
+     "B# Battle Droids se Reposiciona.",
+     2
+    ],
+    [
+     "Bossk, Single-Minded Slayer: Concentración ().",
+     2
+    ],
+    [
+     "Jedi Master Mace Windu está Captured: no se activa como norm",
+     2
+    ],
+    [
+     "Bossk, Single-Minded Slayer gana la Etiqueta Galactic Empire",
+     2
+    ],
+    [
+     "Imperial Special Forces está Captured: no se activa como nor",
+     2
+    ],
+    [
+     "Jugador # activa obligatoriamente Bossk, Single-Minded Slaye",
+     2
+    ],
+    [
+     "Elegido: obj:J#.",
+     2
+    ],
+    [
+     "Lord Maul está Captured: no se activa como normal. Elige Bre",
+     2
+    ],
+    [
+     "Mandalorian Super Commandos está Captured: no se activa como",
+     2
+    ],
+    [
+     "Jedi Master Shaak Ti está Captured: no se activa como normal",
+     2
+    ],
+    [
+     "Death Troopers se Reposiciona.",
+     2
+    ],
+    [
+     "Lando Calrissian, Galactic Entrepreneur está Captured: no se",
+     2
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de De",
+     2
+    ],
+    [
+     "Mandalorian Super Commandos ataca a Death Troopers ().",
+     2
+    ],
+    [
+     "Death Troopers () retira # daño de la reserva.",
+     2
+    ],
+    [
+     "Death Troopers sufre # de daño ().",
+     2
+    ],
+    [
+     "IG-#, Assassin Droid se Reposiciona.",
+     2
+    ],
+    [
+     "Lando and R#-D#, Inside Job está Captured: no se activa como",
+     2
+    ],
+    [
+     "Distract the Guards: cada personaje de Jango Fett, Bounty Hu",
+     2
+    ],
+    [
+     "Jango Fett, Bounty Hunter Corre.",
+     2
+    ],
+    [
+     "Jango Fett, Bounty Hunter se Reposiciona.",
+     2
+    ],
+    [
+     "Distract the Guards: cada personaje de Hera Syndulla, Spectr",
+     2
+    ],
+    [
+     "Hera Syndulla, Spectre-# Corre.",
+     2
+    ],
+    [
+     "Lobot, Computer Liaison Officer usa la capacidad «» (): Elig",
+     2
+    ],
+    [
+     "IG-#B, Created to Succeed ataca a Core Shield ().",
+     1
+    ],
+    [
+     "IG-#B, Created to Succeed se traba con un enemigo: pierde su",
+     1
+    ],
+    [
+     "IG-#B, Created to Succeed recibe Desarmado.",
+     1
+    ],
+    [
+     "General Grievous se cura # de daño.",
+     1
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de Jy",
+     1
+    ],
+    [
+     "IG-#B, Created to Succeed (): está Enzarzada y no puede reci",
+     1
+    ],
+    [
+     "IG-#B, Created to Succeed ataca a Leia Organa, Freedom Fight",
+     1
+    ],
+    [
+     "Leia Organa, Freedom Fighter: su tabla de pericia cambia un ",
+     1
+    ],
+    [
+     "Leia Organa, Freedom Fighter recibe Inmovilizado.",
+     1
+    ],
+    [
+     "Leia Organa, Freedom Fighter está Inmovilizado: no se mueve ",
+     1
+    ],
+    [
+     "Luke Skywalker, Daring Hero ataca a Jango Fett, Bounty Hunte",
+     1
+    ],
+    [
+     "Luke Skywalker, Daring Hero deja de avanzar por el árbol: re",
+     1
+    ],
+    [
+     "Luke Skywalker, Daring Hero: su tabla de pericia cambia un r",
+     1
+    ],
+    [
+     "Luke Skywalker, Daring Hero recibe Extenuado.",
+     1
+    ],
+    [
+     "Luke Skywalker, Daring Hero () sufre # de daño.",
+     1
+    ],
+    [
+     "Luke Skywalker, Daring Hero Corre hacia un Shield Generator.",
+     1
+    ],
+    [
+     "Jango Fett, Bounty Hunter ataca a Princess Leia, Charming to",
+     1
+    ],
+    [
+     "Princess Leia, Charming to the Last recibe Extenuado.",
+     1
+    ],
+    [
+     "«»: Jango Fett, Bounty Hunter sufre # de daño.",
+     1
+    ],
+    [
+     "General Veers, Tactical Genius ataca a Core Shield ().",
+     1
+    ],
+    [
+     "Princess Leia, Charming to the Last () sufre # de daño.",
+     1
+    ],
+    [
+     "Jango Fett, Bounty Hunter ataca a Core Shield ().",
+     1
+    ],
+    [
+     "General Veers, Tactical Genius ataca a Princess Leia, Charmi",
+     1
+    ],
+    [
+     "Princess Leia, Charming to the Last es empujado.",
+     1
+    ],
+    [
+     "General Veers, Tactical Genius es atraído hacia Princess Lei",
+     1
+    ],
+    [
+     "Nightsister Acolytes () gana una ficha de Resguardo ().",
+     1
+    ],
+    [
+     "Nightsister Acolytes se traba con un enemigo: pierde sus fic",
+     1
+    ],
+    [
+     "Jango Fett, Bounty Hunter se cura # de daño.",
+     1
+    ],
+    [
+     "General Veers, Tactical Genius: Concentración ().",
+     1
+    ],
+    [
+     "Grand Inquisitor, Fallen Jedi (): al final de la Preparación",
+     1
+    ],
+    [
+     "\"Sev\" and \"Scorch\" Corre hacia un Shield Generator.",
+     1
+    ],
+    [
+     "Rebel Commandos Corre hacia un Shield Generator.",
+     1
+    ],
+    [
+     "IG-#, Assassin Droid se traba con un enemigo: pierde sus fic",
+     1
+    ],
+    [
+     "IG-#, Assassin Droid recibe Desarmado.",
+     1
+    ],
+    [
+     "\"Sev\" and \"Scorch\": Concentración ().",
+     1
+    ],
+    [
+     "Jedi Master Kit Fisto ataca a Core Shield ().",
+     1
+    ],
+    [
+     "Jedi Master Kit Fisto sufre # de daño ().",
+     1
+    ],
+    [
+     "IG-#, Assassin Droid ataca a Padawan Learners ().",
+     1
+    ],
+    [
+     "Padawan Learners usa la reactiva «» (): After a [RANGED] att",
+     1
+    ],
+    [
+     "IG-#, Assassin Droid sufre # de daño.",
+     1
+    ],
+    [
+     "Elegido: #:\"Sev\" and \"Scorch\":#.",
+     1
+    ],
+    [
+     "«»: tirada de # dado de ataque → HIT.",
+     1
+    ],
+    [
+     "Padawan Learners recibe Extenuado.",
+     1
+    ],
+    [
+     "Padawan Learners disputa un Dataport con sobretensión y gana",
+     1
+    ],
+    [
+     "Rebel Commandos recibe Extenuado.",
+     1
+    ],
+    [
+     "Rebel Commandos disputa un Dataport con sobretensión y gana ",
+     1
+    ],
+    [
+     "Morale Boost: Rebel Commandos retira todo su Daño y todas su",
+     1
+    ],
+    [
+     "Padawan Learners retira STRAIN.",
+     1
+    ],
+    [
+     "Grand Inquisitor, Fallen Jedi recibe Extenuado.",
+     1
+    ],
+    [
+     "Grand Inquisitor, Fallen Jedi disputa un Dataport con sobret",
+     1
+    ],
+    [
+     "\"Sev\" and \"Scorch\" recibe Inmovilizado.",
+     1
+    ],
+    [
+     "\"Sev\" and \"Scorch\" () no es movido por el primer desplazamie",
+     1
+    ],
+    [
+     "\"Sev\" and \"Scorch\" disputa un Dataport con sobretensión y ga",
+     1
+    ],
+    [
+     "Jedi Master Kit Fisto (): está Enzarzada y no puede recibir ",
+     1
+    ],
+    [
+     "Jugador # activa obligatoriamente \"Sev\" and \"Scorch\".",
+     1
+    ],
+    [
+     "IG-#, Assassin Droid deja de avanzar por el árbol: renuncia ",
+     1
+    ],
+    [
+     "«»: tirada de # dado de ataque → CRIT.",
+     1
+    ],
+    [
+     "Grand Inquisitor, Fallen Jedi ataca a Padawan Learners ().",
+     1
+    ],
+    [
+     "Grand Inquisitor, Fallen Jedi deja de avanzar por el árbol: ",
+     1
+    ],
+    [
+     "Se retira la ficha de una casilla de Pericia del Rastreador ",
+     1
+    ],
+    [
+     "Grand Inquisitor, Fallen Jedi (): está Enzarzada y no puede ",
+     1
+    ],
+    [
+     "«»: tirada de # dado de ataque → MISS.",
+     1
+    ],
+    [
+     "«»: Padawan Learners recibe Desarmado.",
+     1
+    ],
+    [
+     "Jedi Master Kit Fisto se cura # de daño.",
+     1
+    ],
+    [
+     "Jedi Master Kit Fisto ataca a \"Sev\" and \"Scorch\" ().",
+     1
+    ],
+    [
+     "Han and Chewie, In It for the Money (): su Carta de Orden se",
+     1
+    ],
+    [
+     "Han and Chewie, In It for the Money (): al final de la Prepa",
+     1
+    ],
+    [
+     "Sabé, Royal Bodyguard: Concentración ().",
+     1
+    ],
+    [
+     "Han and Chewie, In It for the Money gana la Etiqueta Jedi ha",
+     1
+    ],
+    [
+     "Jugador # activa obligatoriamente Wicket, Intrepid Warrior.",
+     1
+    ],
+    [
+     "Jedi Master Plo Koon: Concentración ().",
+     1
+    ],
+    [
+     "ISB Agents deja de avanzar por el árbol: renuncia a # éxitos",
+     1
+    ],
+    [
+     "Snowtroopers () gana una ficha de Resguardo ().",
+     1
+    ],
+    [
+     "Han and Chewie, In It for the Money gana la Etiqueta Naboo h",
+     1
+    ],
+    [
+     "Morale Boost: Snowtroopers retira todo su Daño y todas sus c",
+     1
+    ],
+    [
+     "Elegido: #:Jedi Master Plo Koon:#.",
+     1
+    ],
+    [
+     "Morale Boost: Snowtroopers pierde una ficha de Lesionado.",
+     1
+    ],
+    [
+     "Morale Boost: Snowtroopers retira # de Daño.",
+     1
+    ],
+    [
+     "Jugador # activa obligatoriamente Han and Chewie, In It for ",
+     1
+    ],
+    [
+     "Morale Boost: Jedi Master Plo Koon retira todo su Daño y tod",
+     1
+    ],
+    [
+     "Jedi Master Plo Koon Avanza.",
+     1
+    ],
+    [
+     "ISB Agents recibe Extenuado.",
+     1
+    ],
+    [
+     "ISB Agents disputa un Dataport con sobretensión y gana Exten",
+     1
+    ],
+    [
+     "Han and Chewie, In It for the Money recibe Extenuado.",
+     1
+    ],
+    [
+     "Han and Chewie, In It for the Money disputa un Dataport con ",
+     1
+    ],
+    [
+     "The Mandalorian: Postura activa The Mandalorian|B.",
+     1
+    ],
+    [
+     "K-#SO, Outspoken Enforcer: Concentración ().",
+     1
+    ],
+    [
+     "K-#SO, Outspoken Enforcer ataca a #th Wolfpack Troopers ().",
+     1
+    ],
+    [
+     "#th Wolfpack Troopers es empujado.",
+     1
+    ],
+    [
+     "K-#SO, Outspoken Enforcer es atraído hacia #th Wolfpack Troo",
+     1
+    ],
+    [
+     "Hondo, Honest Businessman (): retira las fichas y el jugador",
+     1
+    ],
+    [
+     "Hondo, Honest Businessman: Concentración ().",
+     1
+    ],
+    [
+     "Jedi Master Ki-Adi-Mundi sufre # de daño ().",
+     1
+    ],
+    [
+     "K-#SO, Outspoken Enforcer ataca a ARF Clone Troopers ().",
+     1
+    ],
+    [
+     "ARF Clone Troopers sufre # de daño ().",
+     1
+    ],
+    [
+     "ARF Clone Troopers recibe Inmovilizado.",
+     1
+    ],
+    [
+     "ARF Clone Troopers recibe Extenuado.",
+     1
+    ],
+    [
+     "K-#SO, Outspoken Enforcer es atraído hacia ARF Clone Trooper",
+     1
+    ],
+    [
+     "Elegido: #th Wolfpack Troopers.",
+     1
+    ],
+    [
+     "«»: #th Wolfpack Troopers gana Inmovilizado.",
+     1
+    ],
+    [
+     "#th Wolfpack Troopers recibe Extenuado.",
+     1
+    ],
+    [
+     "«»: #th Wolfpack Troopers gana Extenuado.",
+     1
+    ],
+    [
+     "Hondo, Honest Businessman ataca a #th Wolfpack Troopers ().",
+     1
+    ],
+    [
+     "#th Wolfpack Troopers ya tiene Inmovilizado: sufre # de daño",
+     1
+    ],
+    [
+     "The Mandalorian da la vuelta a su carta de Postura: nueva Po",
+     1
+    ],
+    [
+     "K-#SO, Outspoken Enforcer recibe Desarmado.",
+     1
+    ],
+    [
+     "Elegido: #:ARF Clone Troopers:#.",
+     1
+    ],
+    [
+     "«»: ARF Clone Troopers es empujado # de alcance.",
+     1
+    ],
+    [
+     "Ahsoka Tano, Fulcrum da la vuelta a su carta de Postura: nue",
+     1
+    ],
+    [
+     "Morale Boost: Bossk, Single-Minded Slayer retira todo su Dañ",
+     1
+    ],
+    [
+     "Bossk, Single-Minded Slayer Avanza.",
+     1
+    ],
+    [
+     "Jugador # activa obligatoriamente Ahsoka Tano, Fulcrum.",
+     1
+    ],
+    [
+     "Ahsoka Tano, Fulcrum: Concentración ().",
+     1
+    ],
+    [
+     "Bossk, Single-Minded Slayer gana la Etiqueta Scout hasta el ",
+     1
+    ],
+    [
+     "Ahsoka Tano, Fulcrum Corre hacia un Shield Generator.",
+     1
+    ],
+    [
+     "Jedi Master Mace Windu se traba con un enemigo: pierde sus f",
+     1
+    ],
+    [
+     "Imperial Special Forces (): añade # dados; Jedi Master Mace ",
+     1
+    ],
+    [
+     "Jedi Master Mace Windu sufre # de daño ().",
+     1
+    ],
+    [
+     "Imperial Special Forces recibe Desarmado.",
+     1
+    ],
+    [
+     "Imperial Special Forces retira DISARM.",
+     1
+    ],
+    [
+     "Imperial Special Forces: termina el movimiento a Alcance # d",
+     1
+    ],
+    [
+     "Los personajes de Imperial Special Forces tienen Sharpshoote",
+     1
+    ],
+    [
+     "Imperial Special Forces (): está Enzarzada y no puede recibi",
+     1
+    ],
+    [
+     "Imperial Special Forces sufre # de daño ().",
+     1
+    ],
+    [
+     "Kraken, Super Tactical Droid ataca a Core Shield ().",
+     1
+    ],
+    [
+     "Kraken, Super Tactical Droid sufre # de daño ().",
+     1
+    ],
+    [
+     "«»: el atributo de Fuerza de Jedi Knight Luke Skywalker aume",
+     1
+    ],
+    [
+     "Jugador # despliega su escuadra (), Spectre-#, Core Shield):",
+     1
+    ],
+    [
+     "Jedi Knight Luke Skywalker (): al final del primer Turno del",
+     1
+    ],
+    [
+     "Jedi Knight Luke Skywalker ataca a Core Shield ().",
+     1
+    ],
+    [
+     "Jedi Knight Luke Skywalker se traba con un enemigo: pierde s",
+     1
+    ],
+    [
+     "\"Chopper\" (), Spectre-# () gana una ficha de Resguardo ().",
+     1
+    ],
+    [
+     "Jugador # activa obligatoriamente Jedi Knight Luke Skywalker",
+     1
+    ],
+    [
+     "Cad Bane, Notorious Hunter Corre hacia un Shield Generator.",
+     1
+    ],
+    [
+     "Leia Organa, Freedom Fighter se cura # de daño.",
+     1
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de Ca",
+     1
+    ],
+    [
+     "Leia Organa, Freedom Fighter recibe Desarmado.",
+     1
+    ],
+    [
+     "Cad Bane, Notorious Hunter () gana una ficha de Resguardo ()",
+     1
+    ],
+    [
+     "Bo-Katan Kryze Corre hacia un Shield Generator.",
+     1
+    ],
+    [
+     "\"Chopper\" (), Spectre-#: Concentración ().",
+     1
+    ],
+    [
+     "\"Chopper\" (), Spectre-# Corre hacia un Shield Generator.",
+     1
+    ],
+    [
+     "Cad Bane, Notorious Hunter usa la capacidad «» (): Each char",
+     1
+    ],
+    [
+     "Leia Organa, Freedom Fighter: está Enzarzada y no puede reci",
+     1
+    ],
+    [
+     "Morale Boost: Darth Vader, Fallen Master retira todo su Daño",
+     1
+    ],
+    [
+     "Darth Vader, Fallen Master Avanza.",
+     1
+    ],
+    [
+     "Lord Maul se cura # de daño.",
+     1
+    ],
+    [
+     "Elegido: Lord Maul.",
+     1
+    ],
+    [
+     "«»: Lord Maul retira todo su daño y todas sus condiciones.",
+     1
+    ],
+    [
+     "Lord Maul deja de avanzar por el árbol: renuncia a # éxito.",
+     1
+    ],
+    [
+     "Lord Maul recibe Desarmado.",
+     1
+    ],
+    [
+     "Darth Vader, Fallen Master: Concentración ().",
+     1
+    ],
+    [
+     "Lord Maul retira DISARM.",
+     1
+    ],
+    [
+     "Kanan Jarrus, Spectre-# recibe Desarmado.",
+     1
+    ],
+    [
+     "CC-# Captain Rex Corre hacia un Shield Generator.",
+     1
+    ],
+    [
+     "CC-# Captain Rex se traba con un enemigo: pierde sus fichas ",
+     1
+    ],
+    [
+     "Jedi Master Luminara Unduli recibe Desarmado.",
+     1
+    ],
+    [
+     "CC-# Captain Rex (): está Enzarzada y no puede recibir Resgu",
+     1
+    ],
+    [
+     "CC-# Captain Rex ataca a Kanan Jarrus, Spectre-# ().",
+     1
+    ],
+    [
+     "CC-# Captain Rex deja de avanzar por el árbol: renuncia a # ",
+     1
+    ],
+    [
+     "Kanan Jarrus, Spectre-# usa la reactiva «» (): After a [RANG",
+     1
+    ],
+    [
+     "CC-# Captain Rex sufre # de daño.",
+     1
+    ],
+    [
+     "CC-# Captain Rex sufre # de daño ().",
+     1
+    ],
+    [
+     "Lord Maul se traba con un enemigo: pierde sus fichas de Resg",
+     1
+    ],
+    [
+     "Elegido: #:Count Dooku, Separatist Leader:#.",
+     1
+    ],
+    [
+     "«»: Count Dooku, Separatist Leader es atraído # de alcance.",
+     1
+    ],
+    [
+     "Count Dooku, Separatist Leader recibe Expuesto.",
+     1
+    ],
+    [
+     "«»: Count Dooku, Separatist Leader gana Expuesto.",
+     1
+    ],
+    [
+     "Kanan Jarrus, Spectre-#: Concentración ().",
+     1
+    ],
+    [
+     "Elegido: Jedi Master Luminara Unduli.",
+     1
+    ],
+    [
+     "«»: Jedi Master Luminara Unduli retira todo su daño y todas ",
+     1
+    ],
+    [
+     "Jedi Master Luminara Unduli se traba con un enemigo: pierde ",
+     1
+    ],
+    [
+     "Jedi Master Luminara Unduli deja de avanzar por el árbol: re",
+     1
+    ],
+    [
+     "Kanan Jarrus, Spectre-# (): está Enzarzada y no puede recibi",
+     1
+    ],
+    [
+     "Lord Maul queda Herida.",
+     1
+    ],
+    [
+     "«»: el atributo de Fuerza de Death Troopers aumenta en # ().",
+     1
+    ],
+    [
+     "Jedi Master Shaak Ti (): primera ficha de Ventaja en ().",
+     1
+    ],
+    [
+     "Jedi Master Shaak Ti (): las dos fichas son Escape Lines y q",
+     1
+    ],
+    [
+     "CT-# Commander Ponds () gana una ficha de Resguardo ().",
+     1
+    ],
+    [
+     "Lando Calrissian, Galactic Entrepreneur deja de avanzar por ",
+     1
+    ],
+    [
+     "CT-# Commander Ponds recibe Extenuado.",
+     1
+    ],
+    [
+     "CT-# Commander Ponds gana Extenuado ().",
+     1
+    ],
+    [
+     "CT-# Commander Ponds recibe Inmovilizado.",
+     1
+    ],
+    [
+     "CT-# Commander Ponds gana Inmovilizado ().",
+     1
+    ],
+    [
+     "ES-#, Firebrand recibe Expuesto.",
+     1
+    ],
+    [
+     "ES-#, Firebrand gana Expuesto ().",
+     1
+    ],
+    [
+     "CT-# Commander Ponds está Inmovilizado: no se mueve y pierde",
+     1
+    ],
+    [
+     "ES-#, Firebrand retira EXPOSE.",
+     1
+    ],
+    [
+     "Death Troopers Corre hacia un Shield Generator.",
+     1
+    ],
+    [
+     "Jedi Master Shaak Ti ataca a Core Shield ().",
+     1
+    ],
+    [
+     "Jedi Master Shaak Ti: su tabla de pericia cambia un resultad",
+     1
+    ],
+    [
+     "Lando Calrissian, Galactic Entrepreneur ataca a CT-# Command",
+     1
+    ],
+    [
+     "CT-# Commander Ponds sufre # de daño ().",
+     1
+    ],
+    [
+     "CT-# Commander Ponds es empujado.",
+     1
+    ],
+    [
+     "Lando Calrissian, Galactic Entrepreneur es atraído hacia CT-",
+     1
+    ],
+    [
+     "Death Troopers gana Extenuado ().",
+     1
+    ],
+    [
+     "CT-# Commander Ponds recibe Desarmado.",
+     1
+    ],
+    [
+     "CT-# Commander Ponds gana Desarmado ().",
+     1
+    ],
+    [
+     "ES-#, Firebrand se traba con un enemigo: pierde sus fichas d",
+     1
+    ],
+    [
+     "«»: el atributo de Fuerza de Fifth Brother aumenta en # ().",
+     1
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de Di",
+     1
+    ],
+    [
+     "Naboo Royal Handmaidens se traba con un enemigo: pierde sus ",
+     1
+    ],
+    [
+     "Director Krennic Corre hacia un Shield Generator.",
+     1
+    ],
+    [
+     "Fifth Brother usa la capacidad «» (): Each character in this",
+     1
+    ],
+    [
+     "Director Krennic ataca a Kalani, Super Tactical Droid ().",
+     1
+    ],
+    [
+     "Director Krennic da la vuelta a su carta de Postura: nueva P",
+     1
+    ],
+    [
+     "Director Krennic usa la capacidad «» (): Choose an allied St",
+     1
+    ],
+    [
+     "Naboo Royal Handmaidens sufre # de daño ().",
+     1
+    ],
+    [
+     "Logray, Bright Tree Shaman se traba con un enemigo: pierde s",
+     1
+    ],
+    [
+     "Morale Boost: Director Krennic retira todo su Daño y todas s",
+     1
+    ],
+    [
+     "Director Krennic Avanza.",
+     1
+    ],
+    [
+     "Kalani, Super Tactical Droid ataca a Director Krennic ().",
+     1
+    ],
+    [
+     "Director Krennic: su tabla de pericia cambia un resultado CR",
+     1
+    ],
+    [
+     "Director Krennic sufre # de daño ().",
+     1
+    ],
+    [
+     "Naboo Royal Handmaidens recibe Desarmado.",
+     1
+    ],
+    [
+     "General Solo Corre hacia un Shield Generator.",
+     1
+    ],
+    [
+     "Lando and R#-D#, Inside Job se traba con un enemigo: pierde ",
+     1
+    ],
+    [
+     "Lando and R#-D#, Inside Job recibe Desarmado.",
+     1
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de Ma",
+     1
+    ],
+    [
+     "MagnaGuard ataca a Core Shield ().",
+     1
+    ],
+    [
+     "Nossor Ri usa «» (): +# dados a la tirada de ataque.",
+     1
+    ],
+    [
+     "MagnaGuard sufre # de daño ().",
+     1
+    ],
+    [
+     "Nossor Ri (): la carta en reserva de Lando and R#-D#, Inside",
+     1
+    ],
+    [
+     "Grand Inquisitor, Fallen Jedi es empujado.",
+     1
+    ],
+    [
+     "Nossor Ri se traba con un enemigo: pierde sus fichas de Resg",
+     1
+    ],
+    [
+     "Nossor Ri recibe Desarmado.",
+     1
+    ],
+    [
+     "Jugador # activa obligatoriamente General Anakin Skywalker.",
+     1
+    ],
+    [
+     "Padawan Learners: un personaje está a Alcance # de otro alia",
+     1
+    ],
+    [
+     "Padawan Learners retira # de daño.",
+     1
+    ],
+    [
+     "Padawan Learners ataca a Jedi Master Shaak Ti ().",
+     1
+    ],
+    [
+     "Jedi Master Shaak Ti sufre # de daño ().",
+     1
+    ],
+    [
+     "Jedi Master Shaak Ti es empujado.",
+     1
+    ],
+    [
+     "Lobot, Computer Liaison Officer ataca a Core Shield ().",
+     1
+    ],
+    [
+     "Mother Talzin se cura # de daño.",
+     1
+    ],
+    [
+     "Padawan Learners ataca a Hera Syndulla, Spectre-# ().",
+     1
+    ],
+    [
+     "Padawan Learners es atraído hacia Hera Syndulla, Spectre-#.",
+     1
+    ],
+    [
+     "Mother Talzin ataca a Hera Syndulla, Spectre-# ().",
+     1
+    ],
+    [
+     "Mother Talzin recibe Desarmado.",
+     1
+    ],
+    [
+     "Jango Fett, Bounty Hunter (): al inicio de la Etapa, cada pe",
+     1
+    ],
+    [
+     "Elegido: #:Hera Syndulla, Spectre-#:#.",
+     1
+    ],
+    [
+     "Mother Talzin (): está Enzarzada y no puede recibir Resguard",
+     1
+    ],
+    [
+     "Jango Fett, Bounty Hunter ataca a Padawan Learners ().",
+     1
+    ],
+    [
+     "Jango Fett, Bounty Hunter deja de avanzar por el árbol: renu",
+     1
+    ],
+    [
+     "Padawan Learners ataca a Jango Fett, Bounty Hunter ().",
+     1
+    ],
+    [
+     "Lobot, Computer Liaison Officer (): retira las fichas y el j",
+     1
+    ],
+    [
+     "General Grievous: Postura activa General Grievous|A.",
+     1
+    ],
+    [
+     "«»: el atributo de Fuerza de General Veers, Tactical Genius ",
+     1
+    ],
+    [
+     "General Veers, Tactical Genius () elige el objetivo agent.",
+     1
+    ],
+    [
+     "Hera Syndulla, Spectre-#: Concentración ().",
+     1
+    ],
+    [
+     "Jango Fett, Bounty Hunter usa la reactiva «» (): When an opp",
+     1
+    ],
+    [
+     "Jango Fett, Bounty Hunter: no hay personaje de Luke Skywalke",
+     1
+    ],
+    [
+     "Luke Skywalker, Daring Hero: Concentración ().",
+     1
+    ],
+    [
+     "Luke Skywalker, Daring Hero usa la capacidad «» (): Each cha",
+     1
+    ],
+    [
+     "Luke Skywalker, Daring Hero gana una ficha de Resguardo ().",
+     1
+    ],
+    [
+     "«»: General Veers, Tactical Genius sufre # de daño.",
+     1
+    ],
+    [
+     "Rebel Commandos usa «»: la Unidad gana Resguardo.",
+     1
+    ],
+    [
+     "Rebel Commandos () gana una ficha de Resguardo ().",
+     1
+    ],
+    [
+     "Grand Inquisitor, Fallen Jedi (): al final del primer Turno ",
+     1
+    ],
+    [
+     "Rebel Commandos: Concentración ().",
+     1
+    ],
+    [
+     "Jedi Master Plo Koon: Postura activa Jedi Master Plo Koon|A.",
+     1
+    ],
+    [
+     "Han and Chewie, In It for the Money gana la Etiqueta Warrior",
+     1
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de IS",
+     1
+    ],
+    [
+     "#th Wolfpack Troopers (): ficha de Ventaja puesta en (): es ",
+     1
+    ],
+    [
+     "Hondo, Honest Businessman (): al final del primer Turno del ",
+     1
+    ],
+    [
+     "Lockdown completo: el Defender añade # Momentum al lado del ",
+     1
+    ],
+    [
+     "Ahsoka Tano, Fulcrum: Postura activa Ahsoka Tano, Fulcrum|A.",
+     1
+    ],
+    [
+     "Bossk, Single-Minded Slayer gana la Etiqueta Trooper hasta e",
+     1
+    ],
+    [
+     "Kraken, Super Tactical Droid: Concentración ().",
+     1
+    ],
+    [
+     "Cad Bane, Notorious Hunter (): su Carta de Orden se pone en ",
+     1
+    ],
+    [
+     "Jugador # despliega su escuadra (), Spectre-#): primero un p",
+     1
+    ],
+    [
+     "Jedi Knight Luke Skywalker (): ficha de Ventaja puesta en ()",
+     1
+    ],
+    [
+     "Jedi Knight Luke Skywalker (): al final de la Preparación, u",
+     1
+    ],
+    [
+     "Jedi Knight Luke Skywalker Avanza.",
+     1
+    ],
+    [
+     "«»: el atributo de Fuerza de Jedi Master Luminara Unduli aum",
+     1
+    ],
+    [
+     "CC-# Captain Rex: Concentración ().",
+     1
+    ],
+    [
+     "Darth Vader, Fallen Master () sufre # de daño.",
+     1
+    ],
+    [
+     "Darth Vader, Fallen Master sufre # de daño ().",
+     1
+    ],
+    [
+     "Jedi Master Luminara Unduli: Concentración ().",
+     1
+    ],
+    [
+     "Mandalorian Super Commandos usa la capacidad «» (): After th",
+     1
+    ],
+    [
+     "Mandalorian Super Commandos: acción de concentración inmedia",
+     1
+    ],
+    [
+     "Mandalorian Super Commandos: Concentración ().",
+     1
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de CT",
+     1
+    ],
+    [
+     "CT-# Commander Ponds: Concentración ().",
+     1
+    ],
+    [
+     "Lando Calrissian, Galactic Entrepreneur: Concentración ().",
+     1
+    ],
+    [
+     "Lando Calrissian, Galactic Entrepreneur retira Desarmado ().",
+     1
+    ],
+    [
+     "Kalani, Super Tactical Droid (): retira las fichas y el juga",
+     1
+    ],
+    [
+     "Director Krennic: Concentración ().",
+     1
+    ],
+    [
+     "MagnaGuard: Concentración ().",
+     1
+    ],
+    [
+     "Padawan Learners: Concentración ().",
+     1
+    ],
+    [
+     "La Unidad ya ha realizado la acción de Concentración en esta",
+     1
+    ],
+    [
+     "Mother Talzin: Concentración ().",
+     1
+    ],
+    [
+     "Lobot, Computer Liaison Officer usa «» (): Padawan Learners ",
+     1
+    ],
+    [
+     "Padawan Learners: realiza inmediatamente una acción de Conce",
+     1
+    ],
+    [
+     "Escuadra Captured: General Grievous + Greef Karga + IG-#B, C",
+     1
+    ],
+    [
+     "El Sentinel coloca General Grievous junto a J#.",
+     1
+    ],
+    [
+     "El Sentinel coloca IG-#B, Created to Succeed junto a J#.",
+     1
+    ],
+    [
+     "El Sentinel coloca Greef Karga junto a J#.",
+     1
+    ],
+    [
+     "Leia Organa, Freedom Fighter (): ficha de Ventaja puesta en ",
+     1
+    ],
+    [
+     "Leia Organa, Freedom Fighter está Off Duty y va a activarse:",
+     1
+    ],
+    [
+     "Leia Organa, Freedom Fighter ya no está Off Duty y se activa",
+     1
+    ],
+    [
+     "Moff Gideon está Off Duty y va a activarse: Reporting for Du",
+     1
+    ],
+    [
+     "Moff Gideon ya no está Off Duty y se activa como normal.",
+     1
+    ],
+    [
+     "Se revelan las fichas de Noise: Crítico (), Pericia (), Impa",
+     1
+    ],
+    [
+     "Leia Organa, Freedom Fighter Corre.",
+     1
+    ],
+    [
+     "Jyn Erso, Stardust está Off Duty y va a activarse: Reporting",
+     1
+    ],
+    [
+     "Jyn Erso, Stardust ya no está Off Duty y se activa como norm",
+     1
+    ],
+    [
+     "General Grievous ya no está Captured.",
+     1
+    ],
+    [
+     "IG-#B, Created to Succeed ya no está Captured.",
+     1
+    ],
+    [
+     "Se revelan las fichas de Noise: Impacto (), Impacto (), Fall",
+     1
+    ],
+    [
+     "Greef Karga gana una ficha de Lesionado y deja de estar Capt",
+     1
+    ],
+    [
+     "Leia Organa, Freedom Fighter (): objetivo J#; tira # dados d",
+     1
+    ],
+    [
+     "Greef Karga ataca a Jyn Erso, Stardust ().",
+     1
+    ],
+    [
+     "Jyn Erso, Stardust recibe Inmovilizado.",
+     1
+    ],
+    [
+     "Jyn Erso, Stardust recibe Extenuado.",
+     1
+    ],
+    [
+     "Jyn Erso, Stardust recibe Desarmado.",
+     1
+    ],
+    [
+     "Escuadra Captured: General Veers, Tactical Genius + Hera Syn",
+     1
+    ],
+    [
+     "El Sentinel coloca Jango Fett, Bounty Hunter junto a J#.",
+     1
+    ],
+    [
+     "El Sentinel coloca Hera Syndulla, Spectre-# junto a J#.",
+     1
+    ],
+    [
+     "El Sentinel coloca General Veers, Tactical Genius junto a J#",
+     1
+    ],
+    [
+     "General Veers, Tactical Genius (): primera ficha de Ventaja ",
+     1
+    ],
+    [
+     "General Veers, Tactical Genius (): las dos fichas son Escape",
+     1
+    ],
+    [
+     "Luke Skywalker, Daring Hero está Off Duty y va a activarse: ",
+     1
+    ],
+    [
+     "Luke Skywalker, Daring Hero ya no está Off Duty y se activa ",
+     1
+    ],
+    [
+     "Luke Skywalker, Daring Hero termina su movimiento a alcance ",
+     1
+    ],
+    [
+     "Luke Skywalker, Daring Hero usa el punto de acceso y su movi",
+     1
+    ],
+    [
+     "Luke Skywalker, Daring Hero usó una Escape Line enemiga (): ",
+     1
+    ],
+    [
+     "Se revelan las fichas de Noise: Pericia (), Pericia (), Impa",
+     1
+    ],
+    [
+     "Jango Fett, Bounty Hunter está Captured: no se activa como n",
+     1
+    ],
+    [
+     "Jango Fett, Bounty Hunter ya no está Captured.",
+     1
+    ],
+    [
+     "Princess Leia, Charming to the Last está Off Duty y va a act",
+     1
+    ],
+    [
+     "Princess Leia, Charming to the Last ya no está Off Duty y se",
+     1
+    ],
+    [
+     "Distract the Guards: cada personaje de Princess Leia, Charmi",
+     1
+    ],
+    [
+     "Princess Leia, Charming to the Last Corre.",
+     1
+    ],
+    [
+     "General Veers, Tactical Genius ya no está Captured.",
+     1
+    ],
+    [
+     "Hera Syndulla, Spectre-# ya no está Captured.",
+     1
+    ],
+    [
+     "Nightsister Acolytes recibe Inmovilizado.",
+     1
+    ],
+    [
+     "No hay resultados de Pericia: el Security Level no cambia.",
+     1
+    ],
+    [
+     "Luke Skywalker, Daring Hero está Inmovilizado: no se mueve y",
+     1
+    ],
+    [
+     "Nightsister Acolytes ya tiene Inmovilizado: sufre # de daño ",
+     1
+    ],
+    [
+     "Nightsister Acolytes sufre # de daño ().",
+     1
+    ],
+    [
+     "«»: Hera Syndulla, Spectre-# sufre # de daño.",
+     1
+    ],
+    [
+     "Jugador # activa obligatoriamente Hera Syndulla, Spectre-#.",
+     1
+    ],
+    [
+     "Hera Syndulla, Spectre-# (): está Enzarzada y no puede recib",
+     1
+    ],
+    [
+     "Escuadra Captured: Grand Inquisitor, Fallen Jedi + IG-#, Ass",
+     1
+    ],
+    [
+     "El Sentinel coloca Grand Inquisitor, Fallen Jedi junto a J#.",
+     1
+    ],
+    [
+     "El Sentinel coloca IG-#, Assassin Droid junto a J#.",
+     1
+    ],
+    [
+     "El Sentinel coloca Jedi Master Kit Fisto junto a J#.",
+     1
+    ],
+    [
+     "Se revelan las fichas de Noise: Impacto (), Pericia (), Impa",
+     1
+    ],
+    [
+     "IG-#, Assassin Droid ya no está Captured.",
+     1
+    ],
+    [
+     "Jedi Master Kit Fisto ya no está Captured.",
+     1
+    ],
+    [
+     "Grand Inquisitor, Fallen Jedi ya no está Captured.",
+     1
+    ],
+    [
+     "Se revelan las fichas de Noise: Bloqueo (), Impacto (), Fall",
+     1
+    ],
+    [
+     "\"Sev\" and \"Scorch\": no hay ningún dado CRIT que cambiar a HI",
+     1
+    ],
+    [
+     "Se revelan las fichas de Noise: Pericia (), Pericia (), Fall",
+     1
+    ],
+    [
+     "Grand Inquisitor, Fallen Jedi (): al inicio de la Etapa, cad",
+     1
+    ],
+    [
+     "Rebel Commandos (): al inicio de la Etapa, cada personaje de",
+     1
+    ],
+    [
+     "Escuadra Captured: Han and Chewie, In It for the Money + ISB",
+     1
+    ],
+    [
+     "El Sentinel coloca Jedi Master Plo Koon junto a J#.",
+     1
+    ],
+    [
+     "El Sentinel coloca Han and Chewie, In It for the Money junto",
+     1
+    ],
+    [
+     "El Sentinel coloca ISB Agents junto a J#.",
+     1
+    ],
+    [
+     "ISB Agents está Captured: no se activa como normal. Elige Br",
+     1
+    ],
+    [
+     "ISB Agents ya no está Captured.",
+     1
+    ],
+    [
+     "Se revelan las fichas de Noise: Crítico ().",
+     1
+    ],
+    [
+     "Han and Chewie, In It for the Money está Captured: no se act",
+     1
+    ],
+    [
+     "Sabé, Royal Bodyguard está Off Duty y va a activarse: Report",
+     1
+    ],
+    [
+     "Wicket, Intrepid Warrior se Reposiciona.",
+     1
+    ],
+    [
+     "Sabé, Royal Bodyguard ya no está Off Duty y se activa como n",
+     1
+    ],
+    [
+     "Se revelan las fichas de Noise: Fallo (), Crítico (), Bloque",
+     1
+    ],
+    [
+     "Jedi Master Plo Koon está Captured: no se activa como normal",
+     1
+    ],
+    [
+     "Jedi Master Plo Koon ya no está Captured.",
+     1
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de Sa",
+     1
+    ],
+    [
+     "Se revelan las fichas de Noise: Impacto (), Fallo ().",
+     1
+    ],
+    [
+     "Jugador # activa obligatoriamente ISB Agents.",
+     1
+    ],
+    [
+     "Jedi Master Plo Koon usa la capacidad «» (): Choose a charac",
+     1
+    ],
+    [
+     "Elegido: #:Sabé, Royal Bodyguard:#.",
+     1
+    ],
+    [
+     "«»: Sabé, Royal Bodyguard es empujado # de alcance.",
+     1
+    ],
+    [
+     "Sabé, Royal Bodyguard usa la capacidad «» (): Each character",
+     1
+    ],
+    [
+     "Han and Chewie, In It for the Money gana una ficha de Lesion",
+     1
+    ],
+    [
+     "Han and Chewie, In It for the Money ataca a Wicket, Intrepid",
+     1
+    ],
+    [
+     "Wicket, Intrepid Warrior: su tabla de pericia cambia un resu",
+     1
+    ],
+    [
+     "Wicket, Intrepid Warrior sufre # de daño ().",
+     1
+    ],
+    [
+     "Wicket, Intrepid Warrior recibe Inmovilizado.",
+     1
+    ],
+    [
+     "Wicket, Intrepid Warrior es empujado.",
+     1
+    ],
+    [
+     "Han and Chewie, In It for the Money es atraído hacia Wicket,",
+     1
+    ],
+    [
+     "Jedi Master Plo Koon ataca a Snowtroopers ().",
+     1
+    ],
+    [
+     "Jedi Master Plo Koon deja de avanzar por el árbol: renuncia ",
+     1
+    ],
+    [
+     "Snowtroopers recibe Inmovilizado.",
+     1
+    ],
+    [
+     "ISB Agents ataca a Snowtroopers ().",
+     1
+    ],
+    [
+     "Escuadra Captured: Hondo, Honest Businessman + Jedi Master K",
+     1
+    ],
+    [
+     "El Sentinel coloca Hondo, Honest Businessman junto a J#.",
+     1
+    ],
+    [
+     "El Sentinel coloca K-#SO, Outspoken Enforcer junto a J#.",
+     1
+    ],
+    [
+     "El Sentinel coloca Jedi Master Ki-Adi-Mundi junto a J#.",
+     1
+    ],
+    [
+     "Hondo, Honest Businessman (): primera ficha de Ventaja en ()",
+     1
+    ],
+    [
+     "Hondo, Honest Businessman (): las dos fichas son Escape Line",
+     1
+    ],
+    [
+     "K-#SO, Outspoken Enforcer está Captured: no se activa como n",
+     1
+    ],
+    [
+     "K-#SO, Outspoken Enforcer ya no está Captured.",
+     1
+    ],
+    [
+     "The Mandalorian está Off Duty y va a activarse: Reporting fo",
+     1
+    ],
+    [
+     "The Mandalorian ya no está Off Duty y se activa como normal.",
+     1
+    ],
+    [
+     "Se revelan las fichas de Noise: Impacto (), Fallo (), Perici",
+     1
+    ],
+    [
+     "Jedi Master Ki-Adi-Mundi está Captured: no se activa como no",
+     1
+    ],
+    [
+     "Jedi Master Ki-Adi-Mundi ya no está Captured.",
+     1
+    ],
+    [
+     "Se revelan las fichas de Noise: Pericia (), Fallo ().",
+     1
+    ],
+    [
+     "Hondo, Honest Businessman ya no está Captured.",
+     1
+    ],
+    [
+     "Se revelan las fichas de Noise: Crítico (), Impacto ().",
+     1
+    ],
+    [
+     "#th Wolfpack Troopers (): objetivo J#; tira # dados de ataqu",
+     1
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de Th",
+     1
+    ],
+    [
+     "Escuadra Captured: Imperial Special Forces + Jedi Master Mac",
+     1
+    ],
+    [
+     "El Sentinel coloca Kraken, Super Tactical Droid junto a J#.",
+     1
+    ],
+    [
+     "El Sentinel coloca Jedi Master Mace Windu junto a J#.",
+     1
+    ],
+    [
+     "El Sentinel coloca Imperial Special Forces junto a J#.",
+     1
+    ],
+    [
+     "Imperial Special Forces (): al final del primer Turno del Ag",
+     1
+    ],
+    [
+     "Bossk, Single-Minded Slayer está Off Duty y va a activarse: ",
+     1
+    ],
+    [
+     "Bossk, Single-Minded Slayer ya no está Off Duty y se activa ",
+     1
+    ],
+    [
+     "Se revelan las fichas de Noise: Impacto (), Fallo (), Crític",
+     1
+    ],
+    [
+     "Ahsoka Tano, Fulcrum está Off Duty y va a activarse: Reporti",
+     1
+    ],
+    [
+     "Ahsoka Tano, Fulcrum ya no está Off Duty y se activa como no",
+     1
+    ],
+    [
+     "Se revelan las fichas de Noise: Impacto (), Fallo (), Bloque",
+     1
+    ],
+    [
+     "Jedi Master Mace Windu ya no está Captured.",
+     1
+    ],
+    [
+     "Imperial Special Forces ya no está Captured.",
+     1
+    ],
+    [
+     "Kraken, Super Tactical Droid ya no está Captured.",
+     1
+    ],
+    [
+     "Se revelan las fichas de Noise: Impacto (), Bloqueo (), Peri",
+     1
+    ],
+    [
+     "Jedi Master Mace Windu: Concentración ().",
+     1
+    ],
+    [
+     "Bossk, Single-Minded Slayer gana la Etiqueta Force User hast",
+     1
+    ],
+    [
+     "B# Battle Droids usa la capacidad «» (): Each character in t",
+     1
+    ],
+    [
+     "Escuadra Captured: Jedi Knight Luke Skywalker + Jyn Erso, St",
+     1
+    ],
+    [
+     "El Sentinel coloca Leia Organa, Freedom Fighter junto a J#.",
+     1
+    ],
+    [
+     "El Sentinel coloca Jyn Erso, Stardust junto a J#.",
+     1
+    ],
+    [
+     "El Sentinel coloca Jedi Knight Luke Skywalker junto a J#.",
+     1
+    ],
+    [
+     "Leia Organa, Freedom Fighter está Captured: no se activa com",
+     1
+    ],
+    [
+     "Leia Organa, Freedom Fighter ya no está Captured.",
+     1
+    ],
+    [
+     "Bo-Katan Kryze está Off Duty y va a activarse: Reporting for",
+     1
+    ],
+    [
+     "\"Chopper\" (), Spectre-# se Reposiciona.",
+     1
+    ],
+    [
+     "Bo-Katan Kryze ya no está Off Duty y se activa como normal.",
+     1
+    ],
+    [
+     "Se revelan las fichas de Noise: Pericia (), Bloqueo (), Peri",
+     1
+    ],
+    [
+     "Jyn Erso, Stardust está Captured: no se activa como normal. ",
+     1
+    ],
+    [
+     "Jyn Erso, Stardust ya no está Captured.",
+     1
+    ],
+    [
+     "Se revelan las fichas de Noise: Bloqueo (), Pericia (), Crít",
+     1
+    ],
+    [
+     "Jedi Knight Luke Skywalker está Captured: no se activa como ",
+     1
+    ],
+    [
+     "Distract the Guards: cada personaje de Bo-Katan Kryze Corre;",
+     1
+    ],
+    [
+     "Bo-Katan Kryze Corre.",
+     1
+    ],
+    [
+     "Cad Bane, Notorious Hunter está Off Duty y va a activarse: R",
+     1
+    ],
+    [
+     "Bo-Katan Kryze se Reposiciona.",
+     1
+    ],
+    [
+     "Cad Bane, Notorious Hunter ya no está Off Duty y se activa c",
+     1
+    ],
+    [
+     "Se revelan las fichas de Noise: Crítico (), Bloqueo (), Impa",
+     1
+    ],
+    [
+     "Jedi Knight Luke Skywalker gana una ficha de Lesionado y dej",
+     1
+    ],
+    [
+     "Cad Bane, Notorious Hunter (): objetivo J#; tira # dados de ",
+     1
+    ],
+    [
+     "Bo-Katan Kryze usa la capacidad «» (): Each character in thi",
+     1
+    ],
+    [
+     "Leia Organa, Freedom Fighter se traba con un enemigo: pierde",
+     1
+    ],
+    [
+     "Escuadra Captured: Jedi Master Luminara Unduli + Kanan Jarru",
+     1
+    ],
+    [
+     "El Sentinel coloca Lord Maul junto a J#.",
+     1
+    ],
+    [
+     "El Sentinel coloca Kanan Jarrus, Spectre-# junto a J#.",
+     1
+    ],
+    [
+     "El Sentinel coloca Jedi Master Luminara Unduli junto a J#.",
+     1
+    ],
+    [
+     "Jedi Master Luminara Unduli (): primera ficha de Ventaja en ",
+     1
+    ],
+    [
+     "Jedi Master Luminara Unduli (): las dos fichas son Escape Li",
+     1
+    ],
+    [
+     "Jedi Master Luminara Unduli está Captured: no se activa como",
+     1
+    ],
+    [
+     "Jedi Master Luminara Unduli ya no está Captured.",
+     1
+    ],
+    [
+     "Count Dooku, Separatist Leader está Off Duty y va a activars",
+     1
+    ],
+    [
+     "Darth Vader, Fallen Master se Reposiciona.",
+     1
+    ],
+    [
+     "Count Dooku, Separatist Leader ya no está Off Duty y se acti",
+     1
+    ],
+    [
+     "Kanan Jarrus, Spectre-# está Captured: no se activa como nor",
+     1
+    ],
+    [
+     "Kanan Jarrus, Spectre-# ya no está Captured.",
+     1
+    ],
+    [
+     "Se revelan las fichas de Noise: Impacto (), Pericia (), Peri",
+     1
+    ],
+    [
+     "CC-# Captain Rex está Off Duty y va a activarse: Reporting f",
+     1
+    ],
+    [
+     "Count Dooku, Separatist Leader se Reposiciona.",
+     1
+    ],
+    [
+     "CC-# Captain Rex ya no está Off Duty y se activa como normal",
+     1
+    ],
+    [
+     "Jugador # activa obligatoriamente Lord Maul.",
+     1
+    ],
+    [
+     "Lord Maul ya no está Captured.",
+     1
+    ],
+    [
+     "Count Dooku, Separatist Leader (): Darth Vader, Fallen Maste",
+     1
+    ],
+    [
+     "Darth Vader, Fallen Master: un personaje disputa el objetivo",
+     1
+    ],
+    [
+     "«»: el atributo de Fuerza de Jedi Master Shaak Ti aumenta en",
+     1
+    ],
+    [
+     "Jedi Master Shaak Ti (): su Carta de Orden se pone en reserv",
+     1
+    ],
+    [
+     "Escuadra Captured: Jedi Master Shaak Ti + Lando Calrissian, ",
+     1
+    ],
+    [
+     "El Sentinel coloca Mandalorian Super Commandos junto a J#.",
+     1
+    ],
+    [
+     "El Sentinel coloca Jedi Master Shaak Ti junto a J#.",
+     1
+    ],
+    [
+     "El Sentinel coloca Lando Calrissian, Galactic Entrepreneur j",
+     1
+    ],
+    [
+     "Jugador # gasta # de Fuerza y pone en reserva la carta de ES",
+     1
+    ],
+    [
+     "ES-#, Firebrand está Off Duty y va a activarse: Reporting fo",
+     1
+    ],
+    [
+     "ES-#, Firebrand ya no está Off Duty y se activa como normal.",
+     1
+    ],
+    [
+     "Distract the Guards: cada personaje de ES-#, Firebrand Corre",
+     1
+    ],
+    [
+     "ES-#, Firebrand Corre.",
+     1
+    ],
+    [
+     "Mandalorian Super Commandos ya no está Captured.",
+     1
+    ],
+    [
+     "Lando Calrissian, Galactic Entrepreneur retira Extenuado ().",
+     1
+    ],
+    [
+     "Death Troopers recibe Expuesto.",
+     1
+    ],
+    [
+     "Death Troopers gana Expuesto ().",
+     1
+    ],
+    [
+     "Lando Calrissian, Galactic Entrepreneur retira Inmovilizado ",
+     1
+    ],
+    [
+     "Lando Calrissian, Galactic Entrepreneur ya no está Captured.",
+     1
+    ],
+    [
+     "ES-#, Firebrand: Concentración ().",
+     1
+    ],
+    [
+     "Se revelan las fichas de Noise: Impacto (), Fallo (), Impact",
+     1
+    ],
+    [
+     "Jedi Master Shaak Ti ya no está Captured.",
+     1
+    ],
+    [
+     "Death Troopers (): objetivo J#; tira # dados de ataque (): #",
+     1
+    ],
+    [
+     "Death Troopers (): al inicio de la Etapa, cada personaje de ",
+     1
+    ],
+    [
+     "Mandalorian Super Commandos se traba con un enemigo: pierde ",
+     1
+    ],
+    [
+     "Death Troopers retira STRAIN.",
+     1
+    ],
+    [
+     "Death Troopers retira DISARM.",
+     1
+    ],
+    [
+     "Escuadra Captured: Kalani, Super Tactical Droid + Logray, Br",
+     1
+    ],
+    [
+     "El Sentinel coloca Logray, Bright Tree Shaman junto a J#.",
+     1
+    ],
+    [
+     "El Sentinel coloca Naboo Royal Handmaidens junto a J#.",
+     1
+    ],
+    [
+     "El Sentinel coloca Kalani, Super Tactical Droid junto a J#.",
+     1
+    ],
+    [
+     "General Solo: Postura activa General Solo|A.",
+     1
+    ],
+    [
+     "Kalani, Super Tactical Droid (): primera ficha de Ventaja en",
+     1
+    ],
+    [
+     "Kalani, Super Tactical Droid (): las dos fichas son Escape L",
+     1
+    ],
+    [
+     "Naboo Royal Handmaidens está Captured: no se activa como nor",
+     1
+    ],
+    [
+     "Naboo Royal Handmaidens ya no está Captured.",
+     1
+    ],
+    [
+     "Director Krennic está Off Duty y va a activarse: Reporting f",
+     1
+    ],
+    [
+     "Fifth Brother se Reposiciona.",
+     1
+    ],
+    [
+     "Director Krennic ya no está Off Duty y se activa como normal",
+     1
+    ],
+    [
+     "Se revelan las fichas de Noise: Fallo (), Crítico (), Perici",
+     1
+    ],
+    [
+     "Logray, Bright Tree Shaman está Captured: no se activa como ",
+     1
+    ],
+    [
+     "Logray, Bright Tree Shaman ya no está Captured.",
+     1
+    ],
+    [
+     "General Solo está Off Duty y va a activarse: Reporting for D",
+     1
+    ],
+    [
+     "Director Krennic se Reposiciona.",
+     1
+    ],
+    [
+     "General Solo ya no está Off Duty y se activa como normal.",
+     1
+    ],
+    [
+     "Kalani, Super Tactical Droid está Captured: no se activa com",
+     1
+    ],
+    [
+     "Distract the Guards: cada personaje de Fifth Brother Corre; ",
+     1
+    ],
+    [
+     "Fifth Brother Corre.",
+     1
+    ],
+    [
+     "Fifth Brother: Concentración ().",
+     1
+    ],
+    [
+     "Jugador # activa obligatoriamente Director Krennic.",
+     1
+    ],
+    [
+     "Se revelan las fichas de Noise: Fallo (), Bloqueo (), Fallo ",
+     1
+    ],
+    [
+     "Logray, Bright Tree Shaman ataca a General Solo ().",
+     1
+    ],
+    [
+     "General Solo: su tabla de pericia cambia un resultado CRIT a",
+     1
+    ],
+    [
+     "General Solo es empujado.",
+     1
+    ],
+    [
+     "Logray, Bright Tree Shaman es atraído hacia General Solo.",
+     1
+    ],
+    [
+     "Logray, Bright Tree Shaman gana una ficha de Resguardo ().",
+     1
+    ],
+    [
+     "Kalani, Super Tactical Droid gana una ficha de Lesionado y d",
+     1
+    ],
+    [
+     "Kalani, Super Tactical Droid (): al inicio de la Etapa, cada",
+     1
+    ],
+    [
+     "Naboo Royal Handmaidens ataca a Fifth Brother ().",
+     1
+    ],
+    [
+     "Fifth Brother sufre # de daño ().",
+     1
+    ],
+    [
+     "General Solo recibe Desarmado.",
+     1
+    ],
+    [
+     "Naboo Royal Handmaidens (): está Enzarzada y no puede recibi",
+     1
+    ],
+    [
+     "«»: el atributo de Fuerza de Grand Inquisitor, Fallen Jedi a",
+     1
+    ],
+    [
+     "Escuadra Captured: Lando and R#-D#, Inside Job + MagnaGuard ",
+     1
+    ],
+    [
+     "El Sentinel coloca Nossor Ri junto a J#.",
+     1
+    ],
+    [
+     "El Sentinel coloca Lando and R#-D#, Inside Job junto a J#.",
+     1
+    ],
+    [
+     "El Sentinel coloca MagnaGuard junto a J#.",
+     1
+    ],
+    [
+     "Grand Inquisitor, Fallen Jedi (): ficha de Ventaja puesta en",
+     1
+    ],
+    [
+     "Nossor Ri está Captured: no se activa como normal. Elige Bre",
+     1
+    ],
+    [
+     "Nossor Ri ya no está Captured.",
+     1
+    ],
+    [
+     "Se revelan las fichas de Noise: Pericia (), Impacto ().",
+     1
+    ],
+    [
+     "MagnaGuard está Captured: no se activa como normal. Elige Br",
+     1
+    ],
+    [
+     "MagnaGuard ya no está Captured.",
+     1
+    ],
+    [
+     "General Anakin Skywalker está Off Duty y va a activarse: Rep",
+     1
+    ],
+    [
+     "General Anakin Skywalker ya no está Off Duty y se activa com",
+     1
+    ],
+    [
+     "Se revelan las fichas de Noise: Bloqueo (), Fallo (), Perici",
+     1
+    ],
+    [
+     "Grand Inquisitor, Fallen Jedi está Off Duty y va a activarse",
+     1
+    ],
+    [
+     "Grand Inquisitor, Fallen Jedi ya no está Off Duty y se activ",
+     1
+    ],
+    [
+     "Distract the Guards: cada personaje de IG-#, Assassin Droid ",
+     1
+    ],
+    [
+     "IG-#, Assassin Droid Corre.",
+     1
+    ],
+    [
+     "Distract the Guards: cada personaje de Grand Inquisitor, Fal",
+     1
+    ],
+    [
+     "Grand Inquisitor, Fallen Jedi Corre.",
+     1
+    ],
+    [
+     "Un personaje enemigo termina un movimiento a alcance # de Ma",
+     1
+    ],
+    [
+     "MagnaGuard se traba con un enemigo: pierde sus fichas de Res",
+     1
+    ],
+    [
+     "Se revelan las fichas de Noise: Pericia (), Impacto (), Fall",
+     1
+    ],
+    [
+     "MagnaGuard (): está Enzarzada y no puede recibir Resguardo.",
+     1
+    ],
+    [
+     "Escuadra Captured: Lobot, Computer Liaison Officer + Mother ",
+     1
+    ],
+    [
+     "El Sentinel coloca Padawan Learners junto a J#.",
+     1
+    ],
+    [
+     "El Sentinel coloca Mother Talzin junto a J#.",
+     1
+    ],
+    [
+     "El Sentinel coloca Lobot, Computer Liaison Officer junto a J",
+     1
+    ],
+    [
+     "Mother Talzin: Postura activa Mother Talzin|A.",
+     1
+    ],
+    [
+     "Hera Syndulla, Spectre-# está Off Duty y va a activarse: Rep",
+     1
+    ],
+    [
+     "Hera Syndulla, Spectre-# ya no está Off Duty y se activa com",
+     1
+    ],
+    [
+     "Lobot, Computer Liaison Officer está Captured: no se activa ",
+     1
+    ],
+    [
+     "Lobot, Computer Liaison Officer ya no está Captured.",
+     1
+    ],
+    [
+     "Jedi Master Shaak Ti está Off Duty y va a activarse: Reporti",
+     1
+    ],
+    [
+     "Jedi Master Shaak Ti ya no está Off Duty y se activa como no",
+     1
+    ],
+    [
+     "Jugador # activa obligatoriamente Lobot, Computer Liaison Of",
+     1
+    ],
+    [
+     "Se revelan las fichas de Noise: Pericia (), Pericia ().",
+     1
+    ],
+    [
+     "Padawan Learners ya no está Captured.",
+     1
+    ],
+    [
+     "Jango Fett, Bounty Hunter: Concentración ().",
+     1
+    ],
+    [
+     "Se revelan las fichas de Noise: Crítico (), Pericia (), Fall",
+     1
+    ],
+    [
+     "Se revelan las fichas de Noise: Impacto (), Pericia ().",
+     1
+    ],
+    [
+     "Padawan Learners () gana una ficha de Resguardo ().",
+     1
+    ]
+   ],
+   "operaciones": {
+    "trigger": {
+     "ganaAgg": 2,
+     "ganaSen": 10,
+     "sinFin": 0
+    },
+    "extract": {
+     "ganaAgg": 0,
+     "ganaSen": 12,
+     "sinFin": 0
+    },
+    "jailbreak": {
+     "ganaAgg": 0,
+     "ganaSen": 12,
+     "sinFin": 0
+    }
+   },
+   "excepciones": 0
+  }
+ ]
+}

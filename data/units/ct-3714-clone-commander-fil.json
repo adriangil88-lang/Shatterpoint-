@@ -1,0 +1,36 @@
+{
+ "name": "CC-3714 Clone Commander Fil",
+ "stamina": 8,
+ "durability": 2,
+ "tags": [
+  "Clone Trooper",
+  "Fil's Squad",
+  "Galactic Republic"
+ ],
+ "abilities": [
+  {
+   "name": "Grappling Hook",
+   "kind": "A",
+   "force": 1,
+   "text": "Each character in this Unit may [CLIMB]. If any characters [CLIMB], this Unit gains [FOCUS]."
+  },
+  {
+   "name": "We Can Take Him Down Easy",
+   "kind": "R",
+   "force": 1,
+   "text": "When a character in this Unit makes an attack targeting an enemy Primary character, this Unit may use this ability. Add 2 dice to the attack roll."
+  },
+  {
+   "name": "We Specialize in Making Entrances",
+   "kind": "R",
+   "force": 1,
+   "text": "When a character in an allied Fil's Squad Unit makes an attack as part of a combat action, after the effect is resolved, this Unit may use this ability. If the defending character is within [RANGE]2 of an Active objective, one allied Jedi character may [ADVANCE] Toward that objective."
+  },
+  {
+   "name": "Commanding Presence",
+   "kind": "I",
+   "force": 0,
+   "text": "When an allied Galactic Republic Trooper character within [RANGE]3 would gain a condition, it may instead suffer [DAMAGE]1."
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "name": "Padawan Ahsoka Tano",
+ "stamina": 8,
+ "durability": 2,
+ "tags": [
+  "Force User",
+  "Galactic Republic",
+  "Jedi",
+  "Padawan"
+ ],
+ "abilities": [
+  {
+   "name": "Race Ya",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, choose an allied Galactic Republic Primary Unit or an allied Jedi Primary Unit. One character in the chosen Unit may [DASH]."
+  },
+  {
+   "name": "She is Fearless",
+   "kind": "A",
+   "force": 1,
+   "text": "Each character in this Unit may [JUMP]. This Unit may use this ability two times during its activation instead of the normal one."
+  },
+  {
+   "name": "Deflect",
+   "kind": "R",
+   "force": 0,
+   "text": "After a [RANGED] attack targeting a character in this Unit is resolved, it may use this ability. If the attack roll contained one or more [BLOCK?] results, the attacking Unit suffers [DAMAGE]2."
+  },
+  {
+   "name": "Getting Ahead of Yourself Again, Snips",
+   "kind": "R",
+   "force": 0,
+   "text": "After an allied Galactic Republic Supporting Unit within [RANGE]3 makes a combat action, this Unit may use this ability. One character in this Unit may [JUMP], then may make a 5 dice [MELEE] attack targeting one of the same enemy characters within [RANGE] and LOS."
+  }
+ ]
+}

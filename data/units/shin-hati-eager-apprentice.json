@@ -1,0 +1,36 @@
+{
+ "name": "Shin Hati, Eager Apprentice",
+ "stamina": 8,
+ "durability": 2,
+ "tags": [
+  "Force User",
+  "Mercenary",
+  "Scoundrel"
+ ],
+ "abilities": [
+  {
+   "name": "Furious Rush",
+   "kind": "A",
+   "force": true,
+   "text": "One character in this Unit may [DASH]. Then choose an enemy character Engaged with one or more characters in this Unit. The chosen character gains [EXPOSE]."
+  },
+  {
+   "name": "Trained to be Something More",
+   "kind": "R",
+   "force": true,
+   "text": "After another allied Force User Unit makes a combat action, this Unit may use this ability. One character in this Unit may [HEAL?] or may gain [STATUS?]. Then that character may make a 5 dice attack targeting one of the same enemy characters within [RANGE]1 and LOS."
+  },
+  {
+   "name": "Riposte",
+   "kind": "R",
+   "force": false,
+   "text": "After a [MELEE?] attack targeting a character in this Unit is resolved, this Unit may use this ability. If the attack roll contained one or more [BLOCK?] results, the attacking Unit suffers [DAMAGE][DAMAGE]."
+  },
+  {
+   "name": "Impatience",
+   "kind": "I",
+   "force": false,
+   "text": "This Unit's Order Card cannot be placed in reserve. Characters in this Unit have Immunity [DISARM?] and Immunity [STATUS?].\nAdditionally, when this Unit would spend one or more [FORCE] to use an ability, it may remove one or more [STATUS?] from itself. If it does, reduce the cost of that ability by [FORCE] for each [STATUS?] removed."
+  }
+ ]
+}

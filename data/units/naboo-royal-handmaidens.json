@@ -1,0 +1,30 @@
+{
+ "name": "Naboo Royal Handmaidens",
+ "stamina": 8,
+ "durability": 2,
+ "tags": [
+  "Galactic Republic",
+  "Handmaiden",
+  "Trooper"
+ ],
+ "abilities": [
+  {
+   "name": "Expose Flank",
+   "kind": "A",
+   "force": true,
+   "text": "Each character in this Unit may [CLIMB]. If any character ends this movement at a higher elevation than it began, characters in this Unit have Sharpshooter [1] until the end of the Turn and this Unit immediately makes a focus action."
+  },
+  {
+   "name": "Coordinated Fire: [STATUS?]",
+   "kind": "R",
+   "force": false,
+   "text": "When a character in another allied Galactic Republic Unit makes an attack as part of a combat action, before dice are rolled, this Unit may use this ability. If the targeted character is within [RANGE]5 of a character in this Unit, the target Unit gains [STATUS?]."
+  },
+  {
+   "name": "Intercede",
+   "kind": "I",
+   "force": false,
+   "text": "While this Unit is not Wounded, enemy characters Engaged with one or more characters in this Unit cannot target allied Primary characters or allied Secondary characters with attacks."
+  }
+ ]
+}

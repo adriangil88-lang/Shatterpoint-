@@ -1,0 +1,38 @@
+{
+ "name": "Kanan Jarrus, Spectre-1",
+ "stamina": 10,
+ "durability": 3,
+ "tags": [
+  "Force User",
+  "Jedi",
+  "Rebel Alliance",
+  "Scoundrel",
+  "Spectre"
+ ],
+ "abilities": [
+  {
+   "name": "A Man With Two Names",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, if its Active Stance is Form III Soresu, refresh [FORCE]1 and one character in this Unit may [HEAL]. If its Active Stance is Pack Leader, choose an allied Rebel Alliance character. The chosen character may [DASH]. Then, if the chosen character is a Spectre, one character in this Unit may [DASH]."
+  },
+  {
+   "name": "Force Push",
+   "kind": "A",
+   "force": 2,
+   "text": "Choose a character in this Unit and an enemy character within [RANGE]3 of that character. Push the chosen enemy character [RANGE]3 Away from the chosen allied character."
+  },
+  {
+   "name": "Deflect",
+   "kind": "R",
+   "force": 0,
+   "text": "After a [RANGED] attack targeting a character in this Unit is resolved, this Unit may use this ability. If the attack roll contained one or more [BLOCK?] results, the attacking Unit suffers [DAMAGE]3."
+  },
+  {
+   "name": "Now I Know There's Something Stronger Than Fear",
+   "kind": "U",
+   "force": 0,
+   "text": "When an allied Rebel Alliance Unit is Wounded by an enemy attack, after the effect is resolved, one character in this Unit may [HEAL2?] and then [JUMP]. Then, if the Wounded Unit is a Spectre, one character in this Unit may make a 5 dice attack."
+  }
+ ]
+}

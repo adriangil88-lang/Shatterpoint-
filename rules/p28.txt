@@ -1,0 +1,46 @@
+A medida que un objeto empujado o atraído se mueve a lo largo de la
+plantilla de alcance, se detiene si entra en contacto con una parte de
+terreno cuyo nivel de altura sea igual o superior al del objeto empujado
+o atraído, con otro objeto cuyo nivel de altura sea igual o superior al del
+objeto empujado o atraído, o si va a entrar en contacto o solaparse con
+la peana de otro personaje. Las partes de terreno sobre las que el objeto
+empujado o atraído empezó su movimiento se ignoran al determinar
+en qué punto se detendrá un objeto empujado o atraído.
+
+A continuación, se gira una plantilla de movimiento hasta que forme
+un ángulo de 90 grados y esa plantilla se coloca en contacto con el
+objeto en movimiento de manera que su punto de articulación quede
+centrado sobre la línea que pasa a través del centro del objeto en movimiento y el centro del otro objeto, de manera que ambos lados de la
+plantilla estén en contacto con la peana del objeto en movimiento.
+Si el objeto se está moviendo hacia algo, el punto de articulación debe
+quedar centrado sobre la línea en el lado opuesto del objeto hacia
+el que se está moviendo. Si el objeto se está moviendo, alejándose
+de algo, el punto de articulación debe quedar centrado sobre la línea
+entre el objeto en movimiento y el objeto del que se está alejando.
+El objeto en movimiento no puede atravesar una línea recta trazada
+desde cualquiera de los brazos de la plantilla en ángulo recto hasta el
+borde de la mesa.
+
+Barriss Offee, padawan jedi utiliza Empujar con la Fuerza
+contra un Magnaguardia. A medida que el Magnaguardia se
+mueve a lo largo de la plantilla de alcance, su peana entra en
+contacto con una pared situada en un nivel de altura superior
+al del personaje. El empujón se detiene de inmediato y el personaje termina en el sitio donde su peana entró en contacto
+con la pared.
+
+Hacia o alejándolo
+
+Cuando un efecto hace que un objeto se mueva hacia o alejándose de
+otro objeto, se traza una línea recta desde el lado más lejano del objeto
+hasta el lado más lejano del objeto hacia el que está siendo movido o
+alejado; esa línea debe pasar por el centro de ambos objetos.
+
+28
+
+En el ejemplo de arriba, Asajj Ventress, asesina sith está empujando a Lord Maul, alejándolo de ella mediante Empujar con
+la Fuerza. Lord Maul puede ser movido en cualquier dirección que no atraviese ninguno de los brazos de la plantilla de
+movimiento. En el ejemplo de abajo, Jango Fett, cazarrecompensas está usando Cable de captura para atraer a la Maestra
+jedi Luminara Unduli hacia él. La Maestra jedi Luminara Unduli
+puede ser movida en cualquier dirección que no atraviese ninguno de los brazos de la plantilla de movimiento.
+
+

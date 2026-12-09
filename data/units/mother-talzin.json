@@ -1,0 +1,36 @@
+{
+ "name": "Mother Talzin",
+ "stamina": 10,
+ "durability": 3,
+ "tags": [
+  "Dathomirian",
+  "Force User",
+  "Nightsister"
+ ],
+ "abilities": [
+  {
+   "name": "Obscuring Shadows",
+   "kind": "T",
+   "force": false,
+   "text": "At the start of this Unit's activation, choose another allied Dathomirian Unit. One character in the chosen Unit may [DASH]."
+  },
+  {
+   "name": "Manipulating Hand",
+   "kind": "A",
+   "force": true,
+   "text": "(cost 2 Force) Choose an enemy character within [RANGE]4. The chosen character [DASH]. You resolve this move."
+  },
+  {
+   "name": "Life Drain",
+   "kind": "R",
+   "force": false,
+   "text": "After an allied Dathomirian character makes an attack, if the defender suffered one or more [DAMAGE], this Unit may use this ability. That allied Dathomirian character may [HEAL?]."
+  },
+  {
+   "name": "Wrath of the Great Mother",
+   "kind": "U",
+   "force": false,
+   "text": "Once per Turn, when an enemy character Wounds another allied Unit, after the effect is resolved, one character in this Unit may [DASH] and then may make a 5 dice [RANGED?] attack targeting that enemy character."
+  }
+ ]
+}

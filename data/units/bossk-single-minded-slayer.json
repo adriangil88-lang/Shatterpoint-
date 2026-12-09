@@ -1,0 +1,36 @@
+{
+ "name": "Bossk, Single-Minded Slayer",
+ "stamina": 8,
+ "durability": 2,
+ "tags": [
+  "Bounty Hunter",
+  "Mercenary",
+  "Scoundrel"
+ ],
+ "abilities": [
+  {
+   "name": "Regeneration",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, if it does not have [STRAIN], it removes all [DAMAGE] and conditions from itself."
+  },
+  {
+   "name": "Explosive Ordnance",
+   "kind": "A",
+   "force": 1,
+   "text": "Choose an enemy character within [RANGE]5 and roll 5 Attack Dice. Each Unit within [RANGE]2 of the chosen character suffers [DAMAGE]1 for each [CRIT?] result in the roll. Then, one character in this Unit may [DASH]."
+  },
+  {
+   "name": "Payday",
+   "kind": "R",
+   "force": 1,
+   "text": "After you reveal an Order Card, this Unit may use this ability. If it does, this Unit gains one Tag of your choice until the end of the Turn."
+  },
+  {
+   "name": "We Have a Job to Do",
+   "kind": "R",
+   "force": 0,
+   "text": "When another allied Bounty Hunter Unit is Wounded by an attack, after the effect is resolved, this Unit may use this ability. One character in this Unit may [DASH] Toward a character in that allied Unit and may make a 5 dice attack targeting the enemy character that caused the effect."
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "name": "Gwarm",
+ "stamina": 8,
+ "durability": 2,
+ "tags": [
+  "Mercenary",
+  "Scoundrel",
+  "Weequay"
+ ],
+ "abilities": [
+  {
+   "name": "Get Moving, You Dogs",
+   "kind": "T",
+   "force": 0,
+   "text": "At the start of this Unit's activation, choose another allied Weequay Unit. Each character in the chosen Unit may [DASH]."
+  },
+  {
+   "name": "Spotchka Rations",
+   "kind": "A",
+   "force": 1,
+   "text": "Choose an allied Scoundrel Unit within [RANGE]3. One character in the chosen Unit may [HEAL2?]."
+  },
+  {
+   "name": "Exit Strategy",
+   "kind": "I",
+   "force": 0,
+   "text": "Characters in this Unit can [CLIMB] even while they are Engaged."
+  },
+  {
+   "name": "I've Got You in My Sights",
+   "kind": "I",
+   "force": 0,
+   "text": "Characters in this Unit have Sharpshooter [2]. When a character in this Unit makes a [RANGED] attack, the target does not benefit from Cover. After this Unit makes a focus action, it gains [FOCUS]."
+  },
+  {
+   "name": "Pack Hunter",
+   "kind": "I",
+   "force": 0,
+   "text": "When a character in this Unit makes a [MELEE] attack targeting an enemy character that is Engaged with another allied Weequay character, it adds 2 dice to the attack roll."
+  }
+ ]
+}

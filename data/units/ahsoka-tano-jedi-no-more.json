@@ -1,0 +1,41 @@
+{
+ "name": "Ahsoka Tano, Jedi No More",
+ "stamina": 9,
+ "durability": 3,
+ "tags": [
+  "Force User",
+  "Galactic Republic"
+ ],
+ "abilities": [
+  {
+   "name": "Force Speed",
+   "kind": "A",
+   "force": true,
+   "text": "Each character in this Unit may [ADVANCE?]."
+  },
+  {
+   "name": "What's the Matter, Too Fast for You?",
+   "kind": "R",
+   "force": true,
+   "text": "(cost 2 Force) When a character in this Unit would suffer [DAMAGE] from a [MELEE?] attack, this Unit may use this ability. This Unit suffers half the [DAMAGE] in the Damage Pool. The attacking Unit suffers the remaining [DAMAGE]."
+  },
+  {
+   "name": "Deflect",
+   "kind": "R",
+   "force": false,
+   "text": "After a [RANGED?] attack targeting a character in this Unit is resolved, this Unit may use this ability. If the attack roll contained one or more [BLOCK?] results, the attacking Unit suffers [DAMAGE][DAMAGE]."
+  },
+  {
+   "name": "You'll Find I have Many Qualities For You to Dislike",
+   "kind": "I",
+   "force": false,
+   "text": "While this Unit is not Wounded, characters in this Unit and allied characters within [RANGE]2 add [DIE?] to their defense rolls."
+  },
+  {
+   "name": "Fierce Protector",
+   "kind": "U",
+   "force": false,
+   "text": "When another allied Unit is Wounded by an enemy attack, after the effect is resolved, choose a character in this Unit. The chosen character may [HEAL?][HEAL?][HEAL?]. Then the chosen character may [ADVANCE?] or [JUMP] and then may make a [MELEE?] attack targeting the enemy character that caused the effect."
+  }
+ ]
+}

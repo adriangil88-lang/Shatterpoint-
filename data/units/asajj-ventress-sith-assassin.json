@@ -1,0 +1,43 @@
+{
+ "name": "Asajj Ventress, Sith Assassin",
+ "stamina": 9,
+ "durability": 3,
+ "tags": [
+  "Dathomirian",
+  "Force User",
+  "Nightsister",
+  "Separatist Alliance"
+ ],
+ "abilities": [
+  {
+   "name": "Dathomirian Dexterity",
+   "kind": "A",
+   "force": true,
+   "text": "Each character in this Unit may [JUMP]. This Unit may use this ability two times during its activation instead of the normal one."
+  },
+  {
+   "name": "Force Push",
+   "kind": "A",
+   "force": true,
+   "text": "(cost 2 Force) Choose a character in this Unit and an enemy character within [RANGE]3 of that character. Push the chosen enemy character [RANGE]3 Away from the chosen allied character."
+  },
+  {
+   "name": "Riposte",
+   "kind": "R",
+   "force": false,
+   "text": "After a [MELEE?] attack targeting a character in this Unit is resolved, this Unit may use this ability. If the attack roll contained one or more [BLOCK?] results, the attacking Unit suffers [DAMAGE][DAMAGE]."
+  },
+  {
+   "name": "Swift Retreat",
+   "kind": "I",
+   "force": false,
+   "text": "When a character in this Unit would [ADVANCE?], it may instead [HEAL?]."
+  },
+  {
+   "name": "Sith Assassin",
+   "kind": "U",
+   "force": false,
+   "text": "When a character in this Unit Wounds an enemy Unit, after the effect is resolved, refresh [FORCE]. Then, if it Wounded a Primary Unit or Secondary Unit, it may [HEAL?] or [JUMP]. Finally, if it Wounded a Primary Unit, refresh [FORCE]."
+  }
+ ]
+}
