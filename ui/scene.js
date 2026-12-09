@@ -88,10 +88,10 @@ export async function attachModel(grp,urls,k,Q){
   try{const url=urls[k%urls.length];const root=await loadGLB(url);
     const node=root.clone(true);const sc=0.254;   // 1 u de TTS = 1 pulgada = 25,4 mm = 0,254 u de escena (escala física exacta; la peana del modelo mide 1,575 u = 40 mm o 1,969 u = 50 mm)
     node.scale.multiplyScalar(sc);node.updateMatrixWorld(true);
-    const b0=new THREE.Box3().setFromObject(node);const lo=b0.min.y+0.02;const bb=new THREE.Box3();const v=new THREE.Vector3();
+    const b0=new THREE.Box3().setFromObject(node);const bx=new THREE.Box3();node.traverse(o=>{if(o.isMesh&&/^default/i.test(o.name))bx.expandByObject(o);});const ref=bx.isEmpty()?b0:bx;const lo=ref.min.y+0.02;const bb=new THREE.Box3();const v=new THREE.Vector3();
     node.traverse(o=>{if(o.isMesh&&o.geometry&&o.geometry.attributes.position){const p=o.geometry.attributes.position;for(let i=0;i<p.count;i++){v.fromBufferAttribute(p,i).applyMatrix4(o.matrixWorld);if(v.y<=lo)bb.expandByPoint(v);}}});
-    const c=bb.isEmpty()?b0.getCenter(new THREE.Vector3()):bb.getCenter(new THREE.Vector3());   // centro de la PEANA del modelo (no de armas/efectos que sobresalgan)
-    const holder=new THREE.Group();holder.add(node);node.position.x-=c.x;node.position.z-=c.z;node.position.y-=b0.min.y;holder.position.y=PL;
+    const c=bb.isEmpty()?ref.getCenter(new THREE.Vector3()):bb.getCenter(new THREE.Vector3());   // centro de la PEANA del modelo (no de armas/efectos que sobresalgan)
+    const holder=new THREE.Group();holder.add(node);node.position.x-=c.x;node.position.z-=c.z;node.position.y-=ref.min.y;holder.position.y=PL;
     node.traverse(o=>{if(o.isMesh){o.castShadow=Q.shadow>0;o.userData.charId=grp.userData.ch.id;if(o.material){const mt=o.material;mt.side=THREE.DoubleSide;mt.metalness=0.05;mt.roughness=Math.max(mt.roughness||0.8,0.6);if(mt.color)mt.color.setScalar(1);}}});
     grp.add(holder);grp.userData.model=holder;const st=grp.userData.st;if(st){st.visible=false;}setMiniScale(grp,MINI.k);
   }catch(e){console.warn('GLB',e);}
