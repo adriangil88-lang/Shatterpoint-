@@ -1,0 +1,2887 @@
+[
+{
+"file": "00367EB072.glb",
+"bytes": 213332,
+"tris": 6140,
+"tex": null,
+"uv_tear": null,
+"orig_tris": 6140,
+"orig_bytes": 366568,
+"orig_tex": null,
+"orig_uv_tear": null,
+"dev_p95_pct": 1.230993023915715,
+"dev_max_pct": 2.026997397913408
+},
+{
+"file": "008C4662F9.glb",
+"bytes": 348776,
+"tris": 6183,
+"tex": null,
+"uv_tear": null,
+"orig_tris": 6183,
+"orig_bytes": 728168,
+"orig_tex": null,
+"orig_uv_tear": null,
+"dev_p95_pct": 1.2708142128222604,
+"dev_max_pct": 2.378180613052059
+},
+{
+"file": "0364AB04A4.glb",
+"bytes": 357844,
+"tris": 5955,
+"tex": null,
+"uv_tear": null,
+"orig_tris": 5955,
+"orig_bytes": 583100,
+"orig_tex": null,
+"orig_uv_tear": null,
+"dev_p95_pct": 0.8374925663952457,
+"dev_max_pct": 1.4980371458178792
+},
+{
+"file": "0885CFA61B.glb",
+"bytes": 176832,
+"tris": 3776,
+"tex": null,
+"uv_tear": null,
+"orig_tris": 3776,
+"orig_bytes": 319260,
+"orig_tex": null,
+"orig_uv_tear": null,
+"dev_p95_pct": 1.2346635493534595,
+"dev_max_pct": 2.3535875279772163
+},
+{
+"file": "15A508558D.glb",
+"bytes": 264500,
+"tris": 522,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 522,
+"orig_bytes": 4484148,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 1.923110780060102,
+"dev_max_pct": 3.158432728418123
+},
+{
+"file": "18C78203F3.glb",
+"bytes": 289124,
+"tris": 6068,
+"tex": null,
+"uv_tear": null,
+"orig_tris": 6068,
+"orig_bytes": 665620,
+"orig_tex": null,
+"orig_uv_tear": null,
+"dev_p95_pct": 1.2604009316553193,
+"dev_max_pct": 2.1282538246681124
+},
+{
+"file": "199391EEC7.glb",
+"bytes": 262172,
+"tris": 3217,
+"tex": null,
+"uv_tear": null,
+"orig_tris": 3217,
+"orig_bytes": 679128,
+"orig_tex": null,
+"orig_uv_tear": null,
+"dev_p95_pct": 1.2803940668033114,
+"dev_max_pct": 2.2770081267441644
+},
+{
+"file": "1BFDFC2E23.glb",
+"bytes": 1278032,
+"tris": 20981,
+"tex": null,
+"uv_tear": null,
+"orig_tris": 20981,
+"orig_bytes": 7267904,
+"orig_tex": null,
+"orig_uv_tear": null,
+"dev_p95_pct": 1.2904723529135225,
+"dev_max_pct": 2.2665302484376046
+},
+{
+"file": "1FEDDDC7D2.glb",
+"bytes": 1917420,
+"tris": 43346,
+"tex": null,
+"uv_tear": null,
+"orig_tris": 43346,
+"orig_bytes": 5876500,
+"orig_tex": null,
+"orig_uv_tear": null,
+"dev_p95_pct": 1.117314076732462,
+"dev_max_pct": 2.1120115435761746
+},
+{
+"file": "21B0CE3165.glb",
+"bytes": 1252676,
+"tris": 15517,
+"tex": null,
+"uv_tear": null,
+"orig_tris": 15517,
+"orig_bytes": 5464532,
+"orig_tex": null,
+"orig_uv_tear": null,
+"dev_p95_pct": 1.2565287972569132,
+"dev_max_pct": 2.4033975359859414
+},
+{
+"file": "35AC77692C.glb",
+"bytes": 272000,
+"tris": 3399,
+"tex": null,
+"uv_tear": null,
+"orig_tris": 3399,
+"orig_bytes": 715124,
+"orig_tex": null,
+"orig_uv_tear": null,
+"dev_p95_pct": 1.2049792690003887,
+"dev_max_pct": 2.175252512678912
+},
+{
+"file": "36C4252938.glb",
+"bytes": 563812,
+"tris": 4903,
+"tex": null,
+"uv_tear": null,
+"orig_tris": 4903,
+"orig_bytes": 2022152,
+"orig_tex": null,
+"orig_uv_tear": null,
+"dev_p95_pct": 1.2247685183424337,
+"dev_max_pct": 2.309399099258244
+},
+{
+"file": "396F5205E6.glb",
+"bytes": 417864,
+"tris": 11002,
+"tex": null,
+"uv_tear": null,
+"orig_tris": 11002,
+"orig_bytes": 622588,
+"orig_tex": null,
+"orig_uv_tear": null,
+"dev_p95_pct": 1.5492606674421254,
+"dev_max_pct": 3.2888309553906834
+},
+{
+"file": "4230273696.glb",
+"bytes": 370940,
+"tris": 7172,
+"tex": null,
+"uv_tear": null,
+"orig_tris": 7172,
+"orig_bytes": 557372,
+"orig_tex": null,
+"orig_uv_tear": null,
+"dev_p95_pct": 1.4347357449580123,
+"dev_max_pct": 2.5453250289071585
+},
+{
+"file": "45206A4C7A.glb",
+"bytes": 417864,
+"tris": 11002,
+"tex": null,
+"uv_tear": null,
+"orig_tris": 11002,
+"orig_bytes": 622588,
+"orig_tex": null,
+"orig_uv_tear": null,
+"dev_p95_pct": 1.5143599508719137,
+"dev_max_pct": 2.8011534762907586
+},
+{
+"file": "46FA96A40B.glb",
+"bytes": 155104,
+"tris": 275,
+"tex": [
+512,
+512
+],
+"uv_tear": 0.16363636363636364,
+"orig_tris": 275,
+"orig_bytes": 160416,
+"orig_tex": [
+512,
+512
+],
+"orig_uv_tear": 0.16363636363636364,
+"dev_p95_pct": 1.026389205345777,
+"dev_max_pct": 1.7850086399540783
+},
+{
+"file": "490DC20F4D.glb",
+"bytes": 1270324,
+"tris": 20981,
+"tex": null,
+"uv_tear": null,
+"orig_tris": 20981,
+"orig_bytes": 7181208,
+"orig_tex": null,
+"orig_uv_tear": null,
+"dev_p95_pct": 1.2507237041704529,
+"dev_max_pct": 2.152256523632692
+},
+{
+"file": "4A5646521F.glb",
+"bytes": 493844,
+"tris": 3990,
+"tex": null,
+"uv_tear": null,
+"orig_tris": 3990,
+"orig_bytes": 1634412,
+"orig_tex": null,
+"orig_uv_tear": null,
+"dev_p95_pct": 1.2649411375286717,
+"dev_max_pct": 2.260348497973019
+},
+{
+"file": "5056C4123B.glb",
+"bytes": 205260,
+"tris": 380,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.05526315789473684,
+"orig_tris": 380,
+"orig_bytes": 927024,
+"orig_tex": [
+1024,
+1024
+],
+"orig_uv_tear": 0.05526315789473684,
+"dev_p95_pct": 0.6867767139140597,
+"dev_max_pct": 1.1512333189098158
+},
+{
+"file": "5BA374FA65.glb",
+"bytes": 693060,
+"tris": 10549,
+"tex": null,
+"uv_tear": null,
+"orig_tris": 10549,
+"orig_bytes": 1460748,
+"orig_tex": null,
+"orig_uv_tear": null,
+"dev_p95_pct": 1.2525572598009487,
+"dev_max_pct": 2.360586184830789
+},
+{
+"file": "62490D679E.glb",
+"bytes": 811148,
+"tris": 15486,
+"tex": null,
+"uv_tear": null,
+"orig_tris": 15486,
+"orig_bytes": 3835872,
+"orig_tex": null,
+"orig_uv_tear": null,
+"dev_p95_pct": 1.1085925254644995,
+"dev_max_pct": 2.002485689984604
+},
+{
+"file": "68CD07EEFE.glb",
+"bytes": 481440,
+"tris": 8710,
+"tex": null,
+"uv_tear": null,
+"orig_tris": 8710,
+"orig_bytes": 939768,
+"orig_tex": null,
+"orig_uv_tear": null,
+"dev_p95_pct": 1.7559579707296185,
+"dev_max_pct": 2.9917142079566883
+},
+{
+"file": "6F4CECE958.glb",
+"bytes": 212980,
+"tris": 3155,
+"tex": null,
+"uv_tear": null,
+"orig_tris": 3155,
+"orig_bytes": 594756,
+"orig_tex": null,
+"orig_uv_tear": null,
+"dev_p95_pct": 1.227288034039954,
+"dev_max_pct": 1.9955279822066856
+},
+{
+"file": "7F7EB5AB4B.glb",
+"bytes": 269368,
+"tris": 716,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 716,
+"orig_bytes": 4489012,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 2.440578114805928,
+"dev_max_pct": 4.1648422699573855
+},
+{
+"file": "81BB5C2FCA.glb",
+"bytes": 1397020,
+"tris": 5645,
+"tex": null,
+"uv_tear": null,
+"orig_tris": 5645,
+"orig_bytes": 4770920,
+"orig_tex": null,
+"orig_uv_tear": null,
+"dev_p95_pct": 1.8703284076411788,
+"dev_max_pct": 3.1560375564064445
+},
+{
+"file": "870B338BD2.glb",
+"bytes": 236660,
+"tris": 6624,
+"tex": null,
+"uv_tear": null,
+"orig_tris": 6624,
+"orig_bytes": 381508,
+"orig_tex": null,
+"orig_uv_tear": null,
+"dev_p95_pct": 1.3984501771813256,
+"dev_max_pct": 2.7620203153141754
+},
+{
+"file": "8CCD36921A.glb",
+"bytes": 916616,
+"tris": 10631,
+"tex": null,
+"uv_tear": null,
+"orig_tris": 10631,
+"orig_bytes": 2636320,
+"orig_tex": null,
+"orig_uv_tear": null,
+"dev_p95_pct": 1.2803067310170302,
+"dev_max_pct": 2.3141957405039744
+},
+{
+"file": "8DF62485E0.glb",
+"bytes": 245236,
+"tris": 3222,
+"tex": null,
+"uv_tear": null,
+"orig_tris": 3222,
+"orig_bytes": 647664,
+"orig_tex": null,
+"orig_uv_tear": null,
+"dev_p95_pct": 1.1855685048550402,
+"dev_max_pct": 2.061596159375367
+},
+{
+"file": "8F38749D0A.glb",
+"bytes": 203380,
+"tris": 2878,
+"tex": null,
+"uv_tear": null,
+"orig_tris": 2878,
+"orig_bytes": 580372,
+"orig_tex": null,
+"orig_uv_tear": null,
+"dev_p95_pct": 1.281291702382086,
+"dev_max_pct": 2.2145625156212128
+},
+{
+"file": "938A9ABCD0.glb",
+"bytes": 234008,
+"tris": 6212,
+"tex": null,
+"uv_tear": null,
+"orig_tris": 6212,
+"orig_bytes": 387716,
+"orig_tex": null,
+"orig_uv_tear": null,
+"dev_p95_pct": 1.2310703398180445,
+"dev_max_pct": 2.262382373490836
+},
+{
+"file": "9E13AB30EE.glb",
+"bytes": 3112600,
+"tris": 70540,
+"tex": null,
+"uv_tear": null,
+"orig_tris": 70540,
+"orig_bytes": 8914948,
+"orig_tex": null,
+"orig_uv_tear": null,
+"dev_p95_pct": 1.3809946500642691,
+"dev_max_pct": 2.5890145446696398
+},
+{
+"file": "A09EF21ACC.glb",
+"bytes": 217580,
+"tris": 6138,
+"tex": null,
+"uv_tear": null,
+"orig_tris": 6138,
+"orig_bytes": 355180,
+"orig_tex": null,
+"orig_uv_tear": null,
+"dev_p95_pct": 1.2069820770514321,
+"dev_max_pct": 2.4049691722892104
+},
+{
+"file": "A6F5A84911.glb",
+"bytes": 332672,
+"tris": 3864,
+"tex": null,
+"uv_tear": null,
+"orig_tris": 3864,
+"orig_bytes": 674308,
+"orig_tex": null,
+"orig_uv_tear": null,
+"dev_p95_pct": 1.127937744446009,
+"dev_max_pct": 2.271225018252052
+},
+{
+"file": "AC874B7338.glb",
+"bytes": 459660,
+"tris": 3837,
+"tex": null,
+"uv_tear": null,
+"orig_tris": 3837,
+"orig_bytes": 1352940,
+"orig_tex": null,
+"orig_uv_tear": null,
+"dev_p95_pct": 0.8126680077948732,
+"dev_max_pct": 1.3863480176567538
+},
+{
+"file": "B0CFDFEDED.glb",
+"bytes": 414652,
+"tris": 4312,
+"tex": null,
+"uv_tear": null,
+"orig_tris": 4312,
+"orig_bytes": 1148708,
+"orig_tex": null,
+"orig_uv_tear": null,
+"dev_p95_pct": 1.294891282164696,
+"dev_max_pct": 2.36146678706355
+},
+{
+"file": "B0FA96C9F7.glb",
+"bytes": 1276080,
+"tris": 20981,
+"tex": null,
+"uv_tear": null,
+"orig_tris": 20981,
+"orig_bytes": 7239908,
+"orig_tex": null,
+"orig_uv_tear": null,
+"dev_p95_pct": 1.256558056002562,
+"dev_max_pct": 2.356372436006396
+},
+{
+"file": "BF96283084.glb",
+"bytes": 693072,
+"tris": 10549,
+"tex": null,
+"uv_tear": null,
+"orig_tris": 10549,
+"orig_bytes": 1460772,
+"orig_tex": null,
+"orig_uv_tear": null,
+"dev_p95_pct": 1.2320497881583294,
+"dev_max_pct": 2.2061561130025584
+},
+{
+"file": "C0EEC9795C.glb",
+"bytes": 277940,
+"tris": 205,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.36585365853658536,
+"orig_tris": 205,
+"orig_bytes": 1237396,
+"orig_tex": [
+1024,
+1024
+],
+"orig_uv_tear": 0.36585365853658536,
+"dev_p95_pct": 0.5740877825197503,
+"dev_max_pct": 0.9206886461589527
+},
+{
+"file": "CA73A8819E.glb",
+"bytes": 1376496,
+"tris": 49252,
+"tex": null,
+"uv_tear": null,
+"orig_tris": 49252,
+"orig_bytes": 4484456,
+"orig_tex": null,
+"orig_uv_tear": null,
+"dev_p95_pct": 1.4972052043667505,
+"dev_max_pct": 2.93640371747941
+},
+{
+"file": "CB4F074CDF.glb",
+"bytes": 271688,
+"tris": 2956,
+"tex": null,
+"uv_tear": null,
+"orig_tris": 2956,
+"orig_bytes": 667676,
+"orig_tex": null,
+"orig_uv_tear": null,
+"dev_p95_pct": 1.1943065557439183,
+"dev_max_pct": 2.494140438922649
+},
+{
+"file": "CBBA7A4235.glb",
+"bytes": 608116,
+"tris": 7587,
+"tex": null,
+"uv_tear": null,
+"orig_tris": 7587,
+"orig_bytes": 1681616,
+"orig_tex": null,
+"orig_uv_tear": null,
+"dev_p95_pct": 0.8895206457350974,
+"dev_max_pct": 1.6002188838343527
+},
+{
+"file": "CF8C4468CA.glb",
+"bytes": 416932,
+"tris": 4052,
+"tex": null,
+"uv_tear": null,
+"orig_tris": 4052,
+"orig_bytes": 2410552,
+"orig_tex": null,
+"orig_uv_tear": null,
+"dev_p95_pct": 1.143862803050881,
+"dev_max_pct": 1.9471239539652443
+},
+{
+"file": "D10F8938D3.glb",
+"bytes": 1088936,
+"tris": 5780,
+"tex": null,
+"uv_tear": null,
+"orig_tris": 5780,
+"orig_bytes": 3455900,
+"orig_tex": null,
+"orig_uv_tear": null,
+"dev_p95_pct": 1.421308396050256,
+"dev_max_pct": 2.462344592733033
+},
+{
+"file": "D17D6E8135.glb",
+"bytes": 1348716,
+"tris": 49252,
+"tex": null,
+"uv_tear": null,
+"orig_tris": 49252,
+"orig_bytes": 4374904,
+"orig_tex": null,
+"orig_uv_tear": null,
+"dev_p95_pct": 1.500583054983797,
+"dev_max_pct": 2.44894344520392
+},
+{
+"file": "D66B816278.glb",
+"bytes": 482628,
+"tris": 8929,
+"tex": null,
+"uv_tear": null,
+"orig_tris": 8929,
+"orig_bytes": 805740,
+"orig_tex": null,
+"orig_uv_tear": null,
+"dev_p95_pct": 0.7763804228202773,
+"dev_max_pct": 1.4930386805270959
+},
+{
+"file": "D6A362D42E.glb",
+"bytes": 658224,
+"tris": 8166,
+"tex": [
+2048,
+2048
+],
+"uv_tear": 0.04310555963752143,
+"orig_tris": 8166,
+"orig_bytes": 1940688,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.04310555963752143,
+"dev_p95_pct": 1.0836978918030937,
+"dev_max_pct": 2.1185097811133815
+},
+{
+"file": "D6D5805FA3.glb",
+"bytes": 260356,
+"tris": 355,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 355,
+"orig_bytes": 4480004,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 2.0949782190291257,
+"dev_max_pct": 3.537903052552007
+},
+{
+"file": "D96A64ED23.glb",
+"bytes": 554656,
+"tris": 8042,
+"tex": null,
+"uv_tear": null,
+"orig_tris": 8042,
+"orig_bytes": 3017028,
+"orig_tex": null,
+"orig_uv_tear": null,
+"dev_p95_pct": 1.1406409997900642,
+"dev_max_pct": 1.8653817581133962
+},
+{
+"file": "E0DE34B340.glb",
+"bytes": 208660,
+"tris": 2758,
+"tex": null,
+"uv_tear": null,
+"orig_tris": 2758,
+"orig_bytes": 611128,
+"orig_tex": null,
+"orig_uv_tear": null,
+"dev_p95_pct": 1.3645171215297005,
+"dev_max_pct": 2.1362660649202754
+},
+{
+"file": "E5C9D0E404.glb",
+"bytes": 212268,
+"tris": 5399,
+"tex": null,
+"uv_tear": null,
+"orig_tris": 5399,
+"orig_bytes": 335676,
+"orig_tex": null,
+"orig_uv_tear": null,
+"dev_p95_pct": 1.285429586581226,
+"dev_max_pct": 2.271278964824027
+},
+{
+"file": "ED9052B91D.glb",
+"bytes": 469140,
+"tris": 3946,
+"tex": null,
+"uv_tear": null,
+"orig_tris": 3946,
+"orig_bytes": 1204608,
+"orig_tex": null,
+"orig_uv_tear": null,
+"dev_p95_pct": 1.2028027419514713,
+"dev_max_pct": 2.1375784027440403
+},
+{
+"file": "ED9F68DE13.glb",
+"bytes": 1270324,
+"tris": 20981,
+"tex": null,
+"uv_tear": null,
+"orig_tris": 20981,
+"orig_bytes": 7181212,
+"orig_tex": null,
+"orig_uv_tear": null,
+"dev_p95_pct": 1.2973515447529511,
+"dev_max_pct": 2.4462376751666066
+},
+{
+"file": "F2D2F56DCB.glb",
+"bytes": 414608,
+"tris": 4312,
+"tex": null,
+"uv_tear": null,
+"orig_tris": 4312,
+"orig_bytes": 1148668,
+"orig_tex": null,
+"orig_uv_tear": null,
+"dev_p95_pct": 1.2779358987080152,
+"dev_max_pct": 2.2928641208420775
+},
+{
+"file": "F8346080EB.glb",
+"bytes": 332676,
+"tris": 3864,
+"tex": null,
+"uv_tear": null,
+"orig_tris": 3864,
+"orig_bytes": 674308,
+"orig_tex": null,
+"orig_uv_tear": null,
+"dev_p95_pct": 1.252882246559582,
+"dev_max_pct": 2.543769901852592
+},
+{
+"file": "FA31E7C84E.glb",
+"bytes": 879696,
+"tris": 10631,
+"tex": null,
+"uv_tear": null,
+"orig_tris": 10631,
+"orig_bytes": 2404804,
+"orig_tex": null,
+"orig_uv_tear": null,
+"dev_p95_pct": 1.2311739635929093,
+"dev_max_pct": 2.1383131939259608
+},
+{
+"file": "M05A0EFD2ABA834.glb",
+"bytes": 860364,
+"tris": 9008,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0008880994671403197,
+"orig_tris": 9008,
+"orig_bytes": 4265416,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0008880994671403197,
+"dev_p95_pct": 0.6013148216976634,
+"dev_max_pct": 1.0834522526032442
+},
+{
+"file": "M09E7EB4DCD736B.glb",
+"bytes": 1314620,
+"tris": 13817,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 13817,
+"orig_bytes": 8087740,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.6903985262815849,
+"dev_max_pct": 1.1155770371489064
+},
+{
+"file": "M0CC2B708207BB2.glb",
+"bytes": 3064100,
+"tris": 39157,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 39157,
+"orig_bytes": 17146152,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.7274312526840951,
+"dev_max_pct": 1.1584995181179978
+},
+{
+"file": "M0D4E49D3074EFB.glb",
+"bytes": 2933004,
+"tris": 36888,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 36888,
+"orig_bytes": 18070756,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.9924881005040536,
+"dev_max_pct": 1.9053959636253879
+},
+{
+"file": "M12B4E93E608CBA.glb",
+"bytes": 1204364,
+"tris": 12493,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 12493,
+"orig_bytes": 7297232,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.7646508080586687,
+"dev_max_pct": 1.2765857590652563
+},
+{
+"file": "M14326BEF3932FA.glb",
+"bytes": 1028676,
+"tris": 9917,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 9917,
+"orig_bytes": 5036304,
+"orig_tex": [
+1712,
+1712
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.6445532874683257,
+"dev_max_pct": 1.0402500824497598
+},
+{
+"file": "M165CD1D5750691.glb",
+"bytes": 1020360,
+"tris": 10806,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 10806,
+"orig_bytes": 5932804,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.7085266136586885,
+"dev_max_pct": 1.238729333506584
+},
+{
+"file": "M1867E2AD6ABCB1.glb",
+"bytes": 1005820,
+"tris": 10831,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 10831,
+"orig_bytes": 4950168,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.7789038406322397,
+"dev_max_pct": 1.283399846128848
+},
+{
+"file": "M1899C49F68ADDC.glb",
+"bytes": 1094964,
+"tris": 15012,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 15012,
+"orig_bytes": 6332148,
+"orig_tex": [
+1936,
+1936
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.937059802644222,
+"dev_max_pct": 1.582962676502527
+},
+{
+"file": "M1B6E8CC68310C9.glb",
+"bytes": 3078232,
+"tris": 38977,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 38977,
+"orig_bytes": 16745588,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.8434544045425778,
+"dev_max_pct": 1.4121682663786372
+},
+{
+"file": "M1C77A0B0404ADE.glb",
+"bytes": 3119892,
+"tris": 39940,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 39940,
+"orig_bytes": 17074316,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.907678500101225,
+"dev_max_pct": 1.5760077182197192
+},
+{
+"file": "M1E489DD2149F34.glb",
+"bytes": 1055140,
+"tris": 11122,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 11122,
+"orig_bytes": 5352568,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.7731844104827557,
+"dev_max_pct": 1.6609995602484704
+},
+{
+"file": "M1E69D0F5FBDE3E.glb",
+"bytes": 2943164,
+"tris": 36533,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 36533,
+"orig_bytes": 20173496,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.844664653429197,
+"dev_max_pct": 1.6581175795470828
+},
+{
+"file": "M1F2FF96CD76A40.glb",
+"bytes": 976892,
+"tris": 10664,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 10664,
+"orig_bytes": 4421524,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.6734360903761399,
+"dev_max_pct": 1.323448986588222
+},
+{
+"file": "M22976D9BA79141.glb",
+"bytes": 2505948,
+"tris": 30126,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 30126,
+"orig_bytes": 21383216,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 1.2845486399638368,
+"dev_max_pct": 2.3722840430425243
+},
+{
+"file": "M2525FFFABD3253.glb",
+"bytes": 2641468,
+"tris": 33610,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 33610,
+"orig_bytes": 15111604,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.6872491598895457,
+"dev_max_pct": 1.1508740149697252
+},
+{
+"file": "M252A327324C366.glb",
+"bytes": 2791964,
+"tris": 35626,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0001684163251557851,
+"orig_tris": 35626,
+"orig_bytes": 14409772,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0001684163251557851,
+"dev_p95_pct": 0.8139241662317005,
+"dev_max_pct": 1.4226555521464774
+},
+{
+"file": "M2A5C9643CBA395.glb",
+"bytes": 2847900,
+"tris": 36726,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 36726,
+"orig_bytes": 14177068,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.8211982284211645,
+"dev_max_pct": 1.4486375624924677
+},
+{
+"file": "M2F4C09E3109C93.glb",
+"bytes": 3094288,
+"tris": 38688,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 38688,
+"orig_bytes": 20398228,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.9430981818783138,
+"dev_max_pct": 1.6878084391812476
+},
+{
+"file": "M365AA046020058.glb",
+"bytes": 2745596,
+"tris": 34836,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 34836,
+"orig_bytes": 15744516,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.5599950154055474,
+"dev_max_pct": 0.8896475998220024
+},
+{
+"file": "M38FD635B6DDE1B.glb",
+"bytes": 3094364,
+"tris": 39239,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 39239,
+"orig_bytes": 18401112,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 1.3688460253097716,
+"dev_max_pct": 2.1930608862716907
+},
+{
+"file": "M41B4EEC18189B0.glb",
+"bytes": 2518136,
+"tris": 31635,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 31635,
+"orig_bytes": 16485524,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.85235746729357,
+"dev_max_pct": 1.3764595786892264
+},
+{
+"file": "M4463780C31984A.glb",
+"bytes": 3077328,
+"tris": 39215,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 39215,
+"orig_bytes": 16618336,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 1.2189621845392464,
+"dev_max_pct": 2.431894067025996
+},
+{
+"file": "M4D8920C9074743.glb",
+"bytes": 1050960,
+"tris": 11512,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 11512,
+"orig_bytes": 5125400,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.8611640108131224,
+"dev_max_pct": 1.3946960262770065
+},
+{
+"file": "M4E0FE67B4B5DB9.glb",
+"bytes": 2670652,
+"tris": 33905,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 33905,
+"orig_bytes": 14725720,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.8707840738382766,
+"dev_max_pct": 1.477091825799101
+},
+{
+"file": "M501C5BAC561E04.glb",
+"bytes": 3028056,
+"tris": 39160,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 39160,
+"orig_bytes": 14186580,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 1.0942162420949737,
+"dev_max_pct": 1.8513956087705346
+},
+{
+"file": "M50913CDA14B624.glb",
+"bytes": 2945888,
+"tris": 38230,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 38230,
+"orig_bytes": 13620528,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.8777567015982771,
+"dev_max_pct": 1.471373747378322
+},
+{
+"file": "M551D87BC1EC7FD.glb",
+"bytes": 2846012,
+"tris": 36179,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 36179,
+"orig_bytes": 16836728,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 1.0366714041936784,
+"dev_max_pct": 1.7685696448345531
+},
+{
+"file": "M55344C977D8384.glb",
+"bytes": 3023176,
+"tris": 38464,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 38464,
+"orig_bytes": 17596848,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.8025833317816367,
+"dev_max_pct": 1.3095556260412036
+},
+{
+"file": "M5550728FF4DF2C.glb",
+"bytes": 2947472,
+"tris": 37316,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 37316,
+"orig_bytes": 18010444,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.9209965026813163,
+"dev_max_pct": 2.0142900516368836
+},
+{
+"file": "M56C18E7D542F52.glb",
+"bytes": 851188,
+"tris": 9094,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 9094,
+"orig_bytes": 4197392,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.7207008627377534,
+"dev_max_pct": 1.2326100516848515
+},
+{
+"file": "M5BA4716D776C97.glb",
+"bytes": 1031876,
+"tris": 11057,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 11057,
+"orig_bytes": 5149780,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.7201559339459054,
+"dev_max_pct": 1.2904741602627179
+},
+{
+"file": "M68BB41E75F9F9E.glb",
+"bytes": 932800,
+"tris": 9342,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 9342,
+"orig_bytes": 5431712,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.7828533419262035,
+"dev_max_pct": 1.3031986627557515
+},
+{
+"file": "M6BFCC2EB59A47D.glb",
+"bytes": 1082656,
+"tris": 10729,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 10729,
+"orig_bytes": 6002968,
+"orig_tex": [
+1936,
+1936
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.72528361706108,
+"dev_max_pct": 1.2150164001557833
+},
+{
+"file": "M6C606EA10278A0.glb",
+"bytes": 2782428,
+"tris": 34917,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 34917,
+"orig_bytes": 17890932,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.9449391261956771,
+"dev_max_pct": 1.7471963884722175
+},
+{
+"file": "M6CB96A1B89811F.glb",
+"bytes": 1233144,
+"tris": 13482,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 13482,
+"orig_bytes": 7401660,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.9887190118716102,
+"dev_max_pct": 1.6234060968623356
+},
+{
+"file": "M6CFBE5C42FC74A.glb",
+"bytes": 2797736,
+"tris": 36262,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 36262,
+"orig_bytes": 12419572,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.949730499615254,
+"dev_max_pct": 2.1945208428884437
+},
+{
+"file": "M6D0C8A8E9B5B55.glb",
+"bytes": 373916,
+"tris": 3516,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 3516,
+"orig_bytes": 5228660,
+"orig_tex": [
+2240,
+2240
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.7570307486107035,
+"dev_max_pct": 1.3732823695720668
+},
+{
+"file": "M6EB1F612401135.glb",
+"bytes": 3216840,
+"tris": 40930,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 40930,
+"orig_bytes": 17483616,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.8939182200196373,
+"dev_max_pct": 1.467277567131835
+},
+{
+"file": "M7127F36D55A6B5.glb",
+"bytes": 3135248,
+"tris": 39738,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 39738,
+"orig_bytes": 17769684,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 1.0142232558296884,
+"dev_max_pct": 1.6223315279198176
+},
+{
+"file": "M73DF34002063A7.glb",
+"bytes": 3061804,
+"tris": 38703,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 38703,
+"orig_bytes": 19586452,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.6404936908518454,
+"dev_max_pct": 0.9943835991038588
+},
+{
+"file": "M7414828BE9468A.glb",
+"bytes": 1026736,
+"tris": 11061,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 11061,
+"orig_bytes": 6436504,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.6975100795543543,
+"dev_max_pct": 1.2273195391238885
+},
+{
+"file": "M74CCE84DF119ED.glb",
+"bytes": 3085536,
+"tris": 39421,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 39421,
+"orig_bytes": 17679556,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.8704683184488045,
+"dev_max_pct": 1.5520864173321043
+},
+{
+"file": "M7616C7089B84E9.glb",
+"bytes": 2914928,
+"tris": 36865,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 36865,
+"orig_bytes": 17715244,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.7309003467597592,
+"dev_max_pct": 1.2260183794832675
+},
+{
+"file": "M763E8227F43F0D.glb",
+"bytes": 1073948,
+"tris": 11381,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 11381,
+"orig_bytes": 5684428,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.5903700460475036,
+"dev_max_pct": 1.0344648521879238
+},
+{
+"file": "M77C3F38C3F4D97.glb",
+"bytes": 2972888,
+"tris": 37543,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 37543,
+"orig_bytes": 17750248,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 1.4183628541607556,
+"dev_max_pct": 2.2417413380800815
+},
+{
+"file": "M793EC1815E22BA.glb",
+"bytes": 1033288,
+"tris": 10886,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 10886,
+"orig_bytes": 5570064,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.6824886633998136,
+"dev_max_pct": 1.4265044702176333
+},
+{
+"file": "M7C35BCF9755BEB.glb",
+"bytes": 1029368,
+"tris": 10971,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 10971,
+"orig_bytes": 5512568,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.6841387433859876,
+"dev_max_pct": 1.399274787504708
+},
+{
+"file": "M7CC988051116BF.glb",
+"bytes": 929608,
+"tris": 10178,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 10178,
+"orig_bytes": 4219200,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.6291107807640318,
+"dev_max_pct": 1.0346316837633889
+},
+{
+"file": "M801226F0EBE7C9.glb",
+"bytes": 942944,
+"tris": 9902,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 9902,
+"orig_bytes": 5133492,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.5159291427342086,
+"dev_max_pct": 1.0196509830841582
+},
+{
+"file": "M83671EA0C31751.glb",
+"bytes": 3111204,
+"tris": 39125,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 39125,
+"orig_bytes": 18682000,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.7082073651053598,
+"dev_max_pct": 1.1560101226834936
+},
+{
+"file": "M85AB424205DF15.glb",
+"bytes": 456908,
+"tris": 6816,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 6816,
+"orig_bytes": 4806292,
+"orig_tex": [
+2240,
+2240
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.6602529487830329,
+"dev_max_pct": 1.1636235368898296
+},
+{
+"file": "M85F159E33AB2C9.glb",
+"bytes": 901884,
+"tris": 9282,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 9282,
+"orig_bytes": 5362056,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.6923823816842505,
+"dev_max_pct": 1.2512759646617049
+},
+{
+"file": "M86C4EB55F0031D.glb",
+"bytes": 2793480,
+"tris": 35317,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 35317,
+"orig_bytes": 16904188,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 1.1528306433543565,
+"dev_max_pct": 2.1279900274646995
+},
+{
+"file": "M88A15FFD592A0A.glb",
+"bytes": 1095604,
+"tris": 11028,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 11028,
+"orig_bytes": 6401180,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.8102676009626466,
+"dev_max_pct": 1.3786713765098935
+},
+{
+"file": "M88E2D307EBC7AB.glb",
+"bytes": 2875856,
+"tris": 37211,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 37211,
+"orig_bytes": 13256180,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.8574773867718478,
+"dev_max_pct": 1.3435885871221729
+},
+{
+"file": "M8B598BCFB7C6F1.glb",
+"bytes": 3153816,
+"tris": 39906,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 39906,
+"orig_bytes": 19145968,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.8382815643872953,
+"dev_max_pct": 1.3942442851742445
+},
+{
+"file": "M8BC21089A82E19.glb",
+"bytes": 873028,
+"tris": 9336,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 9336,
+"orig_bytes": 4468648,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.5952448372234342,
+"dev_max_pct": 1.2455515985387549
+},
+{
+"file": "M924E56CAE85C3F.glb",
+"bytes": 2807036,
+"tris": 35558,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 35558,
+"orig_bytes": 16954848,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 1.144508915971626,
+"dev_max_pct": 2.0085806621826707
+},
+{
+"file": "M92A84F1476BCF4.glb",
+"bytes": 943928,
+"tris": 10175,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 10175,
+"orig_bytes": 4794848,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.6356553621787427,
+"dev_max_pct": 1.104831238655603
+},
+{
+"file": "M93B952C293B86F.glb",
+"bytes": 2820500,
+"tris": 35650,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 35650,
+"orig_bytes": 16896720,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 1.0182662858921967,
+"dev_max_pct": 1.735895176958537
+},
+{
+"file": "M94A5C8D2A3E41A.glb",
+"bytes": 3059320,
+"tris": 38798,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 38798,
+"orig_bytes": 18448072,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.9340863896925807,
+"dev_max_pct": 1.5657302426412518
+},
+{
+"file": "M957B1882863E38.glb",
+"bytes": 3063124,
+"tris": 38762,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 38762,
+"orig_bytes": 18318172,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 1.1657072929280097,
+"dev_max_pct": 1.907147675105135
+},
+{
+"file": "M9904671A0884B8.glb",
+"bytes": 2991100,
+"tris": 37438,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 37438,
+"orig_bytes": 19501280,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.8913360124574299,
+"dev_max_pct": 1.5530292081330357
+},
+{
+"file": "M9B9631E1F3BE69.glb",
+"bytes": 970872,
+"tris": 10340,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 10340,
+"orig_bytes": 4888132,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.9303185004400175,
+"dev_max_pct": 1.7810557793851451
+},
+{
+"file": "M9F79FDFD5A5A62.glb",
+"bytes": 3138028,
+"tris": 39429,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 39429,
+"orig_bytes": 22506048,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 1.015885546042866,
+"dev_max_pct": 1.669904030714654
+},
+{
+"file": "MA2C1A4E57DF7A0.glb",
+"bytes": 3024676,
+"tris": 38616,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 38616,
+"orig_bytes": 16658744,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.9048190663247629,
+"dev_max_pct": 1.4599197687748593
+},
+{
+"file": "MA2F749124D8235.glb",
+"bytes": 2953444,
+"tris": 38013,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 38013,
+"orig_bytes": 14350420,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 1.2470291306623866,
+"dev_max_pct": 2.9016165145565735
+},
+{
+"file": "MA54FC9E76AFE7F.glb",
+"bytes": 1010652,
+"tris": 10671,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 10671,
+"orig_bytes": 5497868,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.7224314577406576,
+"dev_max_pct": 1.1675747345726433
+},
+{
+"file": "MA8A095048EB271.glb",
+"bytes": 3149720,
+"tris": 40405,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 40405,
+"orig_bytes": 16355680,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 1.1321437869481379,
+"dev_max_pct": 2.2394114865611856
+},
+{
+"file": "MAB68CA10BFC147.glb",
+"bytes": 1149060,
+"tris": 11811,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 11811,
+"orig_bytes": 6959540,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.6975380950952456,
+"dev_max_pct": 1.1151733169798463
+},
+{
+"file": "MAB81C68CCC2F24.glb",
+"bytes": 2804604,
+"tris": 35639,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 35639,
+"orig_bytes": 16410096,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.8643680337699086,
+"dev_max_pct": 1.396141751560015
+},
+{
+"file": "MAD5B440D1584B1.glb",
+"bytes": 1119776,
+"tris": 12127,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 12127,
+"orig_bytes": 5404972,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.5833084747796705,
+"dev_max_pct": 0.973669726476633
+},
+{
+"file": "MAF2AEEFDEEE243.glb",
+"bytes": 1171056,
+"tris": 13844,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 13844,
+"orig_bytes": 4245716,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 1.1424539281840078,
+"dev_max_pct": 1.7726157708592845
+},
+{
+"file": "MAF6BF7AADEA0E5.glb",
+"bytes": 3088248,
+"tris": 39141,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 39141,
+"orig_bytes": 18353468,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.9913046063311131,
+"dev_max_pct": 1.6939927956012715
+},
+{
+"file": "MB4422C2B798215.glb",
+"bytes": 881800,
+"tris": 9343,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 9343,
+"orig_bytes": 4644960,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.652016510527732,
+"dev_max_pct": 1.143983328016413
+},
+{
+"file": "MB5AF1CE423E13D.glb",
+"bytes": 1190580,
+"tris": 13109,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 13109,
+"orig_bytes": 5581936,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 1.0095811467729516,
+"dev_max_pct": 1.6572061566256064
+},
+{
+"file": "MBB4B17DF17AE3C.glb",
+"bytes": 2852828,
+"tris": 36547,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 36547,
+"orig_bytes": 16014832,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.8861853482038475,
+"dev_max_pct": 1.5472766170900902
+},
+{
+"file": "MBBA7BB60DE1CB9.glb",
+"bytes": 1093700,
+"tris": 10542,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 10542,
+"orig_bytes": 10519688,
+"orig_tex": [
+2736,
+2736
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 1.0216410369788476,
+"dev_max_pct": 2.0722862817719583
+},
+{
+"file": "MBE9198EA6040DF.glb",
+"bytes": 2834888,
+"tris": 35669,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 35669,
+"orig_bytes": 16348412,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.868948213101831,
+"dev_max_pct": 1.6468406180129285
+},
+{
+"file": "MC14FC4C903D2FA.glb",
+"bytes": 995572,
+"tris": 10709,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 10709,
+"orig_bytes": 4988184,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.727329226935764,
+"dev_max_pct": 1.2350539212336396
+},
+{
+"file": "MC1FD72EBD9D79D.glb",
+"bytes": 2836608,
+"tris": 35949,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 35949,
+"orig_bytes": 16888384,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.8694241255964851,
+"dev_max_pct": 1.4947624558621426
+},
+{
+"file": "MC277FB68634B61.glb",
+"bytes": 1044044,
+"tris": 10131,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 10131,
+"orig_bytes": 7109576,
+"orig_tex": [
+1936,
+1936
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.4578712063589305,
+"dev_max_pct": 0.8259494603127246
+},
+{
+"file": "MC6AFA4A0D24D22.glb",
+"bytes": 2486684,
+"tris": 31994,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 31994,
+"orig_bytes": 12809304,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.9787265475217413,
+"dev_max_pct": 1.5502322156258188
+},
+{
+"file": "MC83625512BD4DA.glb",
+"bytes": 1073160,
+"tris": 11478,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 11478,
+"orig_bytes": 6741928,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.9295455963440532,
+"dev_max_pct": 1.553548682501605
+},
+{
+"file": "MC912EE3E0833D7.glb",
+"bytes": 2776944,
+"tris": 34902,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 34902,
+"orig_bytes": 18846356,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.8420241332954372,
+"dev_max_pct": 1.3654978554581925
+},
+{
+"file": "MC9AFD099D18AAD.glb",
+"bytes": 2865960,
+"tris": 36513,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 36513,
+"orig_bytes": 16830072,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.6981419094220505,
+"dev_max_pct": 1.184424371659949
+},
+{
+"file": "MCB23D590F270F4.glb",
+"bytes": 2565376,
+"tris": 32805,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 32805,
+"orig_bytes": 13917684,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.8227276800055107,
+"dev_max_pct": 1.4044917373594563
+},
+{
+"file": "MCFE09609301B3D.glb",
+"bytes": 2551196,
+"tris": 30764,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 30764,
+"orig_bytes": 21486656,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 1.3505101874453447,
+"dev_max_pct": 2.515922134087124
+},
+{
+"file": "MD3095089C7E564.glb",
+"bytes": 2047288,
+"tris": 27019,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 27019,
+"orig_bytes": 11657328,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.781010575807447,
+"dev_max_pct": 1.2534729410357648
+},
+{
+"file": "MD51B5D1F1350D9.glb",
+"bytes": 3320860,
+"tris": 42622,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 42622,
+"orig_bytes": 17094484,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.8424328289983058,
+"dev_max_pct": 1.4316328883310239
+},
+{
+"file": "MD6306D53688576.glb",
+"bytes": 1174800,
+"tris": 12953,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 12953,
+"orig_bytes": 5653684,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.7160631990985608,
+"dev_max_pct": 1.3454668502150917
+},
+{
+"file": "MD9E0B460F405D6.glb",
+"bytes": 925952,
+"tris": 10154,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 10154,
+"orig_bytes": 4045260,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.6747125364526182,
+"dev_max_pct": 1.1278930759655015
+},
+{
+"file": "MDA622E1CA671D3.glb",
+"bytes": 916484,
+"tris": 9961,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 9961,
+"orig_bytes": 4681724,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.8572158655459364,
+"dev_max_pct": 1.6039579238933122
+},
+{
+"file": "MDD4CFA6A319A96.glb",
+"bytes": 1159708,
+"tris": 12231,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 12231,
+"orig_bytes": 6252036,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.7492839640141368,
+"dev_max_pct": 1.1843516925062525
+},
+{
+"file": "ME0EA96A1FF6F58.glb",
+"bytes": 967948,
+"tris": 9946,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 9946,
+"orig_bytes": 5520152,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.7399645292509782,
+"dev_max_pct": 1.158366334904767
+},
+{
+"file": "ME10E6C292EDF6D.glb",
+"bytes": 3169304,
+"tris": 40422,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 40422,
+"orig_bytes": 17342588,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 1.1276480561607174,
+"dev_max_pct": 1.8763291251094618
+},
+{
+"file": "ME1FE8ABA07BACA.glb",
+"bytes": 3003560,
+"tris": 37560,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 37560,
+"orig_bytes": 19647888,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.8160028494954241,
+"dev_max_pct": 1.705132173253866
+},
+{
+"file": "ME34652BE5B34ED.glb",
+"bytes": 1081992,
+"tris": 11524,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 11524,
+"orig_bytes": 5640632,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.9239546454266377,
+"dev_max_pct": 1.5435208835080136
+},
+{
+"file": "ME48E441DC95629.glb",
+"bytes": 990816,
+"tris": 10555,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 10555,
+"orig_bytes": 4909560,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.7048557074934395,
+"dev_max_pct": 1.2932090650523613
+},
+{
+"file": "ME6015E2F0C69D6.glb",
+"bytes": 904616,
+"tris": 17937,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 17937,
+"orig_bytes": 7221656,
+"orig_tex": [
+2240,
+2240
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.7671222805923705,
+"dev_max_pct": 1.3114685651434355
+},
+{
+"file": "ME9B9AA68A76BB0.glb",
+"bytes": 991188,
+"tris": 10716,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 10716,
+"orig_bytes": 5050216,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.7400744383610748,
+"dev_max_pct": 1.3662523221000686
+},
+{
+"file": "MEE079F716DAE4E.glb",
+"bytes": 967356,
+"tris": 10883,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 10883,
+"orig_bytes": 4186460,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.52934605951573,
+"dev_max_pct": 0.8829218712783613
+},
+{
+"file": "MEE2C26AE5CBE9B.glb",
+"bytes": 943864,
+"tris": 9713,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 9713,
+"orig_bytes": 5075864,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.7295783004344261,
+"dev_max_pct": 1.215473184094506
+},
+{
+"file": "MF180CEBF4A2FFB.glb",
+"bytes": 1081100,
+"tris": 11280,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 11280,
+"orig_bytes": 5507376,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.5512002128148726,
+"dev_max_pct": 0.8934742420823779
+},
+{
+"file": "MF300B8F6AEBBE0.glb",
+"bytes": 1029504,
+"tris": 11184,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 11184,
+"orig_bytes": 4726248,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.651461813731076,
+"dev_max_pct": 1.0824591663746834
+},
+{
+"file": "MF7449BE1D2909F.glb",
+"bytes": 499596,
+"tris": 7553,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 7553,
+"orig_bytes": 5396368,
+"orig_tex": [
+2240,
+2240
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.7858969437539394,
+"dev_max_pct": 1.3038058069186724
+},
+{
+"file": "MFC67A520F57F6B.glb",
+"bytes": 1058896,
+"tris": 11081,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 11081,
+"orig_bytes": 5555168,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.7352573830060485,
+"dev_max_pct": 1.2977088282260856
+},
+{
+"file": "MFD5C94CF5EAF32.glb",
+"bytes": 833288,
+"tris": 8588,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 8588,
+"orig_bytes": 4264412,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.8400126365334304,
+"dev_max_pct": 1.3592264056533643
+},
+{
+"file": "MFD5D86C4B29C27.glb",
+"bytes": 2820124,
+"tris": 35684,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 35684,
+"orig_bytes": 16997824,
+"orig_tex": [
+4096,
+4096
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.9096160573133933,
+"dev_max_pct": 1.5468813138959503
+},
+{
+"file": "MFDAAABA7B0802B.glb",
+"bytes": 838908,
+"tris": 8958,
+"tex": [
+1024,
+1024
+],
+"uv_tear": 0.0,
+"orig_tris": 8958,
+"orig_bytes": 4302420,
+"orig_tex": [
+2048,
+2048
+],
+"orig_uv_tear": 0.0,
+"dev_p95_pct": 0.6435752345414814,
+"dev_max_pct": 1.0221812217787245
+},
+{
+"file": "MHASK0001.glb",
+"bytes": 394512,
+"tris": 5481,
+"tex": [
+4096,
+1024
+],
+"uv_tear": 0.0020069330414158,
+"orig_tris": 5481,
+"orig_bytes": 1387384,
+"orig_tex": [
+4096,
+1024
+],
+"orig_uv_tear": 0.0020069330414158,
+"dev_p95_pct": 0.7398953883031748,
+"dev_max_pct": 1.3000766154236973
+}
+]
