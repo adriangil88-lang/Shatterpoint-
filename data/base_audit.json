@@ -1,0 +1,1282 @@
+{
+"104th Wolfpack Troopers#0": {
+"base": 40,
+"foot_mm": [
+40.0,
+40.0
+],
+"h_mm": 41.3
+},
+"104th Wolfpack Troopers#1": {
+"base": 40,
+"foot_mm": [
+11.8,
+6.9
+],
+"h_mm": 42.0
+},
+"212th Clone Troopers#0": {
+"base": 40,
+"foot_mm": [
+40.0,
+40.0
+],
+"h_mm": 41.5
+},
+"212th Clone Troopers#1": {
+"base": 40,
+"foot_mm": [
+40.0,
+40.0
+],
+"h_mm": 42.5
+},
+"501st Clone Troopers#0": {
+"base": 40,
+"foot_mm": [
+40.0,
+40.0
+],
+"h_mm": 40.6
+},
+"501st Clone Troopers#1": {
+"base": 40,
+"foot_mm": [
+40.0,
+40.0
+],
+"h_mm": 42.4
+},
+"Agent Kallus, Inside Man#0": {
+"base": 40,
+"foot_mm": [
+18.1,
+22.2
+],
+"h_mm": 41.6
+},
+"Ahsoka Tano, Fulcrum#0": {
+"base": 40,
+"foot_mm": [
+37.8,
+38.7
+],
+"h_mm": 56.6
+},
+"Ahsoka Tano, Jedi No More#0": {
+"base": 40,
+"foot_mm": [
+40.0,
+40.0
+],
+"h_mm": 35.1
+},
+"Aqua Droids#0": {
+"base": 50,
+"foot_mm": [
+27.9,
+15.0
+],
+"h_mm": 49.4
+},
+"Aqua Droids#1": {
+"base": 50,
+"foot_mm": [
+34.1,
+24.2
+],
+"h_mm": 52.3
+},
+"ARF Clone Troopers#0": {
+"base": 40,
+"foot_mm": [
+40.0,
+40.0
+],
+"h_mm": 42.1
+},
+"ARF Clone Troopers#1": {
+"base": 40,
+"foot_mm": [
+40.0,
+40.0
+],
+"h_mm": 42.6
+},
+"Asajj Ventress, Sith Assassin#0": {
+"base": 40,
+"foot_mm": [
+40.0,
+40.0
+],
+"h_mm": 39.1
+},
+"Aurra Sing#0": {
+"base": 40,
+"foot_mm": [
+38.1,
+38.1
+],
+"h_mm": 51.9
+},
+"B1 Battle Droids#0": {
+"base": 50,
+"foot_mm": [
+50.0,
+50.0
+],
+"h_mm": 43.9
+},
+"B1 Battle Droids#1": {
+"base": 50,
+"foot_mm": [
+50.0,
+50.0
+],
+"h_mm": 43.9
+},
+"B2 Battle Droids#0": {
+"base": 50,
+"foot_mm": [
+50.0,
+50.0
+],
+"h_mm": 44.1
+},
+"B2 Battle Droids#1": {
+"base": 50,
+"foot_mm": [
+50.0,
+50.0
+],
+"h_mm": 44.2
+},
+"Barriss Offee, Jedi Padawan#0": {
+"base": 40,
+"foot_mm": [
+40.0,
+40.0
+],
+"h_mm": 41.4
+},
+"Baze Malbus and Chirrut Imwe#0": {
+"base": 40,
+"foot_mm": [
+33.1,
+31.8
+],
+"h_mm": 35.7
+},
+"Baze Malbus and Chirrut Imwe#1": {
+"base": 40,
+"foot_mm": [
+24.8,
+22.4
+],
+"h_mm": 42.2
+},
+"Bo-Katan Kryze#0": {
+"base": 40,
+"foot_mm": [
+40.0,
+40.0
+],
+"h_mm": 61.3
+},
+"Boba Fett, On Contract#0": {
+"base": 40,
+"foot_mm": [
+15.1,
+13.6
+],
+"h_mm": 47.9
+},
+"Bodhi Rook#0": {
+"base": 40,
+"foot_mm": [
+16.7,
+18.5
+],
+"h_mm": 39.5
+},
+"Bossk, Single-Minded Slayer#0": {
+"base": 40,
+"foot_mm": [
+38.5,
+38.8
+],
+"h_mm": 64.8
+},
+"Bounty Hunters#0": {
+"base": 40,
+"foot_mm": [
+38.5,
+38.5
+],
+"h_mm": 34.0
+},
+"Bounty Hunters#1": {
+"base": 40,
+"foot_mm": [
+38.4,
+38.3
+],
+"h_mm": 45.3
+},
+"Boushh (Leia Organa)#0": {
+"base": 40,
+"foot_mm": [
+38.7,
+38.7
+],
+"h_mm": 37.8
+},
+"C-3PO and R2-D2#0": {
+"base": 40,
+"foot_mm": [
+39.1,
+39.1
+],
+"h_mm": 44.9
+},
+"Cad Bane, Notorious Hunter#0": {
+"base": 40,
+"foot_mm": [
+38.5,
+38.5
+],
+"h_mm": 45.2
+},
+"Captain Cassian Andor#0": {
+"base": 40,
+"foot_mm": [
+13.9,
+12.6
+],
+"h_mm": 47.8
+},
+"CC-2224 Clone Commander Cody#0": {
+"base": 40,
+"foot_mm": [
+40.0,
+40.0
+],
+"h_mm": 42.0
+},
+"CC-3636 Commander Wolffe#0": {
+"base": 40,
+"foot_mm": [
+40.0,
+40.0
+],
+"h_mm": 45.9
+},
+"CC-7567 Captain Rex#0": {
+"base": 40,
+"foot_mm": [
+40.0,
+40.0
+],
+"h_mm": 43.3
+},
+"Chewie#0": {
+"base": 40,
+"foot_mm": [
+38.7,
+38.7
+],
+"h_mm": 54.3
+},
+"Chief Chirpa#0": {
+"base": 40,
+"foot_mm": [
+38.1,
+38.1
+],
+"h_mm": 42.3
+},
+"\"Chopper\" (C1-10P), Spectre-3#0": {
+"base": 40,
+"foot_mm": [
+38.6,
+38.6
+],
+"h_mm": 40.7
+},
+"Clan Kryze Mandalorians#0": {
+"base": 40,
+"foot_mm": [
+40.0,
+40.0
+],
+"h_mm": 65.8
+},
+"Clan Kryze Mandalorians#1": {
+"base": 40,
+"foot_mm": [
+40.0,
+40.0
+],
+"h_mm": 41.8
+},
+"Clone Sergeant Hunter#0": {
+"base": 40,
+"foot_mm": [
+35.2,
+34.7
+],
+"h_mm": 45.7
+},
+"Commander Iden Versio#0": {
+"base": 40,
+"foot_mm": [
+39.2,
+39.4
+],
+"h_mm": 47.7
+},
+"Count Dooku, Separatist Leader#0": {
+"base": 40,
+"foot_mm": [
+38.6,
+38.6
+],
+"h_mm": 46.5
+},
+"Covert Mandalorians#0": {
+"base": 40,
+"foot_mm": [
+37.2,
+36.3
+],
+"h_mm": 36.5
+},
+"Covert Mandalorians#1": {
+"base": 40,
+"foot_mm": [
+22.8,
+19.6
+],
+"h_mm": 53.8
+},
+"Crosshair#0": {
+"base": 40,
+"foot_mm": [
+37.8,
+37.1
+],
+"h_mm": 30.3
+},
+"CC-3714 Clone Commander Fil#0": {
+"base": 40,
+"foot_mm": [
+28.9,
+23.4
+],
+"h_mm": 37.1
+},
+"CT-411 Commander Ponds#0": {
+"base": 40,
+"foot_mm": [
+40.0,
+40.0
+],
+"h_mm": 42.0
+},
+"CT-9904, Elite Squad Leader#0": {
+"base": 40,
+"foot_mm": [
+19.2,
+21.5
+],
+"h_mm": 37.6
+},
+"Dark Troopers#0": {
+"base": 40,
+"foot_mm": [
+38.8,
+38.8
+],
+"h_mm": 46.7
+},
+"Dark Troopers#1": {
+"base": 40,
+"foot_mm": [
+39.0,
+39.0
+],
+"h_mm": 48.4
+},
+"Darth Vader, Fallen Master#0": {
+"base": 40,
+"foot_mm": [
+31.8,
+32.0
+],
+"h_mm": 44.9
+},
+"Darth Vader, Jedi Hunter#0": {
+"base": 40,
+"foot_mm": [
+39.0,
+39.1
+],
+"h_mm": 52.3
+},
+"Darth Vader, The Emperor's Servant#0": {
+"base": 40,
+"foot_mm": [
+39.2,
+39.2
+],
+"h_mm": 57.0
+},
+"Death Trooper Escort#0": {
+"base": 40,
+"foot_mm": [
+38.2,
+38.2
+],
+"h_mm": 48.0
+},
+"Death Troopers#0": {
+"base": 40,
+"foot_mm": [
+24.3,
+11.7
+],
+"h_mm": 37.8
+},
+"Deathtrooper Specialist#0": {
+"base": 40,
+"foot_mm": [
+23.2,
+14.3
+],
+"h_mm": 50.9
+},
+"Del Meeko, Inferno Squad#0": {
+"base": 40,
+"foot_mm": [
+39.2,
+39.1
+],
+"h_mm": 43.7
+},
+"Dengar, the Demolisher#0": {
+"base": 40,
+"foot_mm": [
+28.0,
+19.6
+],
+"h_mm": 57.4
+},
+"Director Krennic#0": {
+"base": 40,
+"foot_mm": [
+12.9,
+14.8
+],
+"h_mm": 40.0
+},
+"Echo and Tech#0": {
+"base": 40,
+"foot_mm": [
+39.4,
+39.4
+],
+"h_mm": 35.7
+},
+"Echo and Tech#1": {
+"base": 40,
+"foot_mm": [
+38.7,
+38.8
+],
+"h_mm": 44.3
+},
+"Elite Squad Troopers#0": {
+"base": 40,
+"foot_mm": [
+10.5,
+28.4
+],
+"h_mm": 40.6
+},
+"Elite Squad Troopers#1": {
+"base": 40,
+"foot_mm": [
+12.4,
+34.2
+],
+"h_mm": 33.1
+},
+"ES-04, Firebrand#0": {
+"base": 40,
+"foot_mm": [
+16.9,
+23.6
+],
+"h_mm": 37.3
+},
+"Ewok Hunters#0": {
+"base": 50,
+"foot_mm": [
+49.1,
+49.1
+],
+"h_mm": 45.1
+},
+"Ewok Trappers#0": {
+"base": 50,
+"foot_mm": [
+49.2,
+49.1
+],
+"h_mm": 42.9
+},
+"Ezra Bridger, Spectre-6#0": {
+"base": 40,
+"foot_mm": [
+38.2,
+38.2
+],
+"h_mm": 50.2
+},
+"Fifth Brother#0": {
+"base": 40,
+"foot_mm": [
+40.0,
+40.0
+],
+"h_mm": 42.5
+},
+"Fil's Clones#0": {
+"base": 40,
+"foot_mm": [
+4.0,
+6.7
+],
+"h_mm": 40.7
+},
+"Fourth Sister#0": {
+"base": 40,
+"foot_mm": [
+40.0,
+40.0
+],
+"h_mm": 40.4
+},
+"Gar Saxon, Merciless Commander#0": {
+"base": 40,
+"foot_mm": [
+40.0,
+40.0
+],
+"h_mm": 61.8
+},
+"General Anakin Skywalker#0": {
+"base": 40,
+"foot_mm": [
+40.0,
+40.0
+],
+"h_mm": 42.0
+},
+"General Grievous#0": {
+"base": 50,
+"foot_mm": [
+50.0,
+50.0
+],
+"h_mm": 49.4
+},
+"General Obi-Wan Kenobi#0": {
+"base": 40,
+"foot_mm": [
+40.0,
+40.0
+],
+"h_mm": 42.8
+},
+"General Solo#0": {
+"base": 40,
+"foot_mm": [
+38.4,
+38.4
+],
+"h_mm": 44.0
+},
+"General Veers, Tactical Genius#0": {
+"base": 40,
+"foot_mm": [
+23.8,
+23.8
+],
+"h_mm": 44.5
+},
+"Gideon Hask, Inferno Squad#0": {
+"base": 40,
+"foot_mm": [
+11.2,
+21.3
+],
+"h_mm": 34.1
+},
+"Grand Admiral Thrawn#0": {
+"base": 40,
+"foot_mm": [
+13.9,
+10.5
+],
+"h_mm": 47.8
+},
+"Grand Inquisitor, Fallen Jedi#0": {
+"base": 40,
+"foot_mm": [
+40.0,
+40.0
+],
+"h_mm": 42.9
+},
+"Greef Karga#0": {
+"base": 40,
+"foot_mm": [
+38.4,
+38.3
+],
+"h_mm": 45.3
+},
+"Gwarm#0": {
+"base": 40,
+"foot_mm": [
+39.6,
+39.5
+],
+"h_mm": 45.8
+},
+"Han and Chewie, In It for the Money#0": {
+"base": 40,
+"foot_mm": [
+4.1,
+4.3
+],
+"h_mm": 43.7
+},
+"Han and Chewie, In It for the Money#1": {
+"base": 40,
+"foot_mm": [
+26.9,
+27.3
+],
+"h_mm": 49.3
+},
+"Hera Syndulla, Spectre-2#0": {
+"base": 40,
+"foot_mm": [
+38.3,
+38.3
+],
+"h_mm": 41.3
+},
+"Hondo, Honest Businessman#0": {
+"base": 40,
+"foot_mm": [
+39.4,
+39.4
+],
+"h_mm": 53.4
+},
+"IG-11, Assassin Droid#0": {
+"base": 40,
+"foot_mm": [
+39.1,
+39.1
+],
+"h_mm": 53.6
+},
+"IG-88B, Created to Succeed#0": {
+"base": 40,
+"foot_mm": [
+9.0,
+19.3
+],
+"h_mm": 45.2
+},
+"Imperial Special Forces#0": {
+"base": 40,
+"foot_mm": [
+38.9,
+38.9
+],
+"h_mm": 44.6
+},
+"ISB Agents#0": {
+"base": 40,
+"foot_mm": [
+35.4,
+36.0
+],
+"h_mm": 44.2
+},
+"Jango Fett, Bounty Hunter#0": {
+"base": 40,
+"foot_mm": [
+40.0,
+40.0
+],
+"h_mm": 44.0
+},
+"Jedi Knight Luke Skywalker#0": {
+"base": 40,
+"foot_mm": [
+38.8,
+38.7
+],
+"h_mm": 43.0
+},
+"Jedi Master Ki-Adi-Mundi#0": {
+"base": 40,
+"foot_mm": [
+11.7,
+24.0
+],
+"h_mm": 56.5
+},
+"Jedi Master Kit Fisto#0": {
+"base": 40,
+"foot_mm": [
+18.9,
+19.1
+],
+"h_mm": 46.3
+},
+"Jedi Master Luminara Unduli#0": {
+"base": 40,
+"foot_mm": [
+40.0,
+40.0
+],
+"h_mm": 42.4
+},
+"Jedi Master Mace Windu#0": {
+"base": 40,
+"foot_mm": [
+40.0,
+40.0
+],
+"h_mm": 42.7
+},
+"Jedi Master Plo Koon#0": {
+"base": 40,
+"foot_mm": [
+40.0,
+40.0
+],
+"h_mm": 42.6
+},
+"Jedi Master Shaak Ti#0": {
+"base": 40,
+"foot_mm": [
+28.3,
+21.5
+],
+"h_mm": 41.0
+},
+"Jyn Erso, Stardust#0": {
+"base": 40,
+"foot_mm": [
+21.0,
+23.3
+],
+"h_mm": 42.0
+},
+"K-2SO, Outspoken Enforcer#0": {
+"base": 40,
+"foot_mm": [
+24.2,
+22.4
+],
+"h_mm": 46.5
+},
+"Kalani, Super Tactical Droid#0": {
+"base": 40,
+"foot_mm": [
+40.0,
+40.0
+],
+"h_mm": 47.6
+},
+"Kanan Jarrus, Spectre-1#0": {
+"base": 40,
+"foot_mm": [
+38.7,
+38.7
+],
+"h_mm": 64.4
+},
+"Kraken, Super Tactical Droid#0": {
+"base": 40,
+"foot_mm": [
+40.0,
+40.0
+],
+"h_mm": 46.1
+},
+"Lando and R2-D2, Inside Job#0": {
+"base": 40,
+"foot_mm": [
+38.9,
+38.9
+],
+"h_mm": 45.1
+},
+"Lando and R2-D2, Inside Job#1": {
+"base": 40,
+"foot_mm": [
+38.5,
+38.5
+],
+"h_mm": 37.6
+},
+"Lando Calrissian, Galactic Entrepreneur#0": {
+"base": 40,
+"foot_mm": [
+18.2,
+9.2
+],
+"h_mm": 51.6
+},
+"Leia Organa, Freedom Fighter#0": {
+"base": 40,
+"foot_mm": [
+38.5,
+38.4
+],
+"h_mm": 36.9
+},
+"Lobot, Computer Liaison Officer#0": {
+"base": 40,
+"foot_mm": [
+5.6,
+16.7
+],
+"h_mm": 37.7
+},
+"Logray, Bright Tree Shaman#0": {
+"base": 40,
+"foot_mm": [
+38.8,
+38.7
+],
+"h_mm": 44.3
+},
+"Lord Maul#0": {
+"base": 40,
+"foot_mm": [
+40.0,
+40.0
+],
+"h_mm": 41.1
+},
+"Luke Skywalker, Daring Hero#0": {
+"base": 40,
+"foot_mm": [
+17.5,
+22.0
+],
+"h_mm": 38.0
+},
+"MagnaGuard#0": {
+"base": 40,
+"foot_mm": [
+40.0,
+40.0
+],
+"h_mm": 45.0
+},
+"MagnaGuard#1": {
+"base": 40,
+"foot_mm": [
+40.0,
+40.0
+],
+"h_mm": 40.7
+},
+"Mandalorian Super Commandos#0": {
+"base": 40,
+"foot_mm": [
+40.0,
+40.0
+],
+"h_mm": 29.5
+},
+"Mandalorian Super Commandos#1": {
+"base": 40,
+"foot_mm": [
+40.0,
+40.0
+],
+"h_mm": 63.7
+},
+"Moff Gideon#0": {
+"base": 40,
+"foot_mm": [
+38.3,
+38.3
+],
+"h_mm": 45.0
+},
+"Mother Talzin#0": {
+"base": 40,
+"foot_mm": [
+38.8,
+38.8
+],
+"h_mm": 59.5
+},
+"Naboo Royal Handmaidens#0": {
+"base": 40,
+"foot_mm": [
+40.0,
+40.0
+],
+"h_mm": 41.5
+},
+"Naboo Royal Handmaidens#1": {
+"base": 40,
+"foot_mm": [
+40.0,
+40.0
+],
+"h_mm": 41.1
+},
+"Nahdar Vebb, Jedi Knight#0": {
+"base": 40,
+"foot_mm": [
+15.0,
+16.2
+],
+"h_mm": 36.8
+},
+"Nightsister Acolytes#0": {
+"base": 40,
+"foot_mm": [
+39.8,
+39.7
+],
+"h_mm": 64.3
+},
+"Nightsister Acolytes#1": {
+"base": 40,
+"foot_mm": [
+38.9,
+38.9
+],
+"h_mm": 46.7
+},
+"Nossor Ri#0": {
+"base": 40,
+"foot_mm": [
+14.4,
+17.8
+],
+"h_mm": 40.7
+},
+"Obi-Wan Kenobi, Out of Hiding#0": {
+"base": 40,
+"foot_mm": [
+38.6,
+38.9
+],
+"h_mm": 45.5
+},
+"Padawan Ahsoka Tano#0": {
+"base": 40,
+"foot_mm": [
+40.0,
+40.0
+],
+"h_mm": 40.4
+},
+"Padawan Learners#0": {
+"base": 40,
+"foot_mm": [
+18.9,
+16.3
+],
+"h_mm": 46.2
+},
+"Padawan Learners#1": {
+"base": 40,
+"foot_mm": [
+17.7,
+16.3
+],
+"h_mm": 33.4
+},
+"Paploo, Curious Creature#0": {
+"base": 40,
+"foot_mm": [
+39.1,
+39.1
+],
+"h_mm": 45.2
+},
+"Paz Vizsla#0": {
+"base": 40,
+"foot_mm": [
+39.8,
+36.9
+],
+"h_mm": 46.0
+},
+"Princess Leia, Charming to the Last#0": {
+"base": 40,
+"foot_mm": [
+27.1,
+30.8
+],
+"h_mm": 42.9
+},
+"Queen Padm\u00e9 Amidala#0": {
+"base": 40,
+"foot_mm": [
+40.0,
+40.0
+],
+"h_mm": 44.2
+},
+"RC-1138 \"Boss\"#0": {
+"base": 40,
+"foot_mm": [
+5.0,
+20.0
+],
+"h_mm": 42.4
+},
+"RC-1140 \"Fixer\"#0": {
+"base": 40,
+"foot_mm": [
+27.1,
+12.9
+],
+"h_mm": 42.0
+},
+"Rebel Commandos#0": {
+"base": 40,
+"foot_mm": [
+38.1,
+38.1
+],
+"h_mm": 33.1
+},
+"Rebel Commandos#1": {
+"base": 40,
+"foot_mm": [
+37.8,
+37.8
+],
+"h_mm": 52.3
+},
+"Rebel Pathfinders#0": {
+"base": 40,
+"foot_mm": [
+7.0,
+4.1
+],
+"h_mm": 47.0
+},
+"Republic Clone Commandos#0": {
+"base": 40,
+"foot_mm": [
+40.0,
+40.0
+],
+"h_mm": 31.4
+},
+"Republic Clone Commandos#1": {
+"base": 40,
+"foot_mm": [
+40.0,
+40.0
+],
+"h_mm": 37.8
+},
+"Riff Tamson#0": {
+"base": 40,
+"foot_mm": [
+20.5,
+19.9
+],
+"h_mm": 47.2
+},
+"Sab\u00e9, Royal Bodyguard#0": {
+"base": 40,
+"foot_mm": [
+40.0,
+40.0
+],
+"h_mm": 43.7
+},
+"Sabine Wren, Spectre-5#0": {
+"base": 40,
+"foot_mm": [
+38.7,
+38.7
+],
+"h_mm": 51.2
+},
+"Savage Opress#0": {
+"base": 40,
+"foot_mm": [
+38.6,
+38.4
+],
+"h_mm": 63.4
+},
+"\"Sev\" and \"Scorch\"#0": {
+"base": 40,
+"foot_mm": [
+20.0,
+24.9
+],
+"h_mm": 43.8
+},
+"\"Sev\" and \"Scorch\"#1": {
+"base": 40,
+"foot_mm": [
+10.9,
+29.3
+],
+"h_mm": 42.1
+},
+"Shoretroopers#0": {
+"base": 40,
+"foot_mm": [
+16.8,
+16.7
+],
+"h_mm": 44.5
+},
+"Snowtrooper Lieutenant#0": {
+"base": 40,
+"foot_mm": [
+6.0,
+19.3
+],
+"h_mm": 36.7
+},
+"Snowtroopers#0": {
+"base": 40,
+"foot_mm": [
+6.1,
+21.1
+],
+"h_mm": 39.9
+},
+"Snowtroopers#1": {
+"base": 40,
+"foot_mm": [
+13.3,
+19.5
+],
+"h_mm": 42.4
+},
+"Stormtrooper Sergeant#0": {
+"base": 40,
+"foot_mm": [
+38.4,
+38.3
+],
+"h_mm": 46.4
+},
+"Stormtroopers#0": {
+"base": 40,
+"foot_mm": [
+38.6,
+38.6
+],
+"h_mm": 44.5
+},
+"Stormtroopers#1": {
+"base": 40,
+"foot_mm": [
+38.5,
+38.5
+],
+"h_mm": 43.7
+},
+"The Armorer#0": {
+"base": 40,
+"foot_mm": [
+9.6,
+8.6
+],
+"h_mm": 34.2
+},
+"The Mandalorian#0": {
+"base": 40,
+"foot_mm": [
+39.4,
+39.5
+],
+"h_mm": 47.5
+},
+"Third Sister#0": {
+"base": 40,
+"foot_mm": [
+40.0,
+40.0
+],
+"h_mm": 37.7
+},
+"Weequay Pirates#0": {
+"base": 40,
+"foot_mm": [
+38.5,
+38.5
+],
+"h_mm": 42.3
+},
+"Weequay Pirates#1": {
+"base": 40,
+"foot_mm": [
+39.0,
+38.9
+],
+"h_mm": 28.5
+},
+"Wicket, Intrepid Warrior#0": {
+"base": 40,
+"foot_mm": [
+39.0,
+39.0
+],
+"h_mm": 31.4
+},
+"Wing Guard#0": {
+"base": 40,
+"foot_mm": [
+9.3,
+24.3
+],
+"h_mm": 39.2
+},
+"Wrecker and Omega#0": {
+"base": 50,
+"foot_mm": [
+47.0,
+47.0
+],
+"h_mm": 47.7
+},
+"\"Zeb\" Orrelios, Spectre-4#0": {
+"base": 40,
+"foot_mm": [
+38.5,
+38.5
+],
+"h_mm": 48.6
+}
+}

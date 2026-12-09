@@ -1127,3 +1127,8 @@ No verificables: Baylan Skoll B (la imagen de stance_items es la de Lord Maul B,
 - Autoguardado tras cada decisión (antes sólo al inicio de turno) y al salir de la pestaña; registro local de errores (sp_errors) incluido en «Reportar problema»; calidad de render adaptativa (baja/sube el pixel ratio según fps); ajuste «Saltar animaciones».
 - tools/smoke.sh: sintaxis + batería de tests + autoauditoría IA vs IA (OK). data/DATA_LOG.md: registro de correcciones de datos.
 - NO probado en navegador; sin publicar.
+## Publicación 3 (9-dic, por orden del usuario)
+- Repo: commit ddc3a3b subido a main (adriangil88-lang/shatterpoint-). Artefacto 7862e312… republicado (versión 1796856577-f9f8) en modo parche; límite de 512 archivos: se quitaron viewer_map.html, data/policy_audit.json y engine/package.json (no usados por la app) para añadir sw.js, manifest.webmanifest y precache.json (lista generada de los archivos del artefacto; los GLB se cachean al verlos).
+## PASO 77 (10-dic) Auditoría de peanas (tools/base_audit.py → data/base_audit.json)
+- Partida: cada personaje crea su peana (cilindro de radio base/2 mm, color del jugador) en makePiece; las 136 Unidades tienen base 40 (129) o 50 mm (7), coherente con SWP_BASE_SIZES (auditado antes). 3 Unidades sin GLB (Baylan Skoll, HK-87 Assassin Droids, Shin Hati) se juegan con ficha de carta sobre su peana.
+- Galería: sólo se veía el GLB. 160 modelos: 109 traen peana propia (pie ≥85% de la reglamentaria), 51 no (p. ej. Bodhi Rook; Boba Fett sólo tiene un soporte de roca). gallery.js ahora dibuja la peana reglamentaria bajo cada modelo y muestra «Peana: N mm». No publicado.
