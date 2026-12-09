@@ -1,0 +1,29 @@
+{
+ "source": "DOC37 p8-9 (visión)",
+ "legend": "Anakin Skywalker",
+ "deck": "7 Orden (2 On the Offensive, 3 Into the Fray, 2 Rally to Me!) + Shatterpoint — verificado DOC37 p8-9 y reglamento LE (siete cartas)",
+ "cards": [
+  {
+   "n": "On the Offensive",
+   "refresh": 0,
+   "copies": 2,
+   "effect": "This Turn, the Galactic Legend Unit may make up to two combat actions, instead of the normal one. This Turn, during its activation, the Galactic Legend Unit may make one additional action. This action must be a combat action.",
+   "legend": "Gains three Anger tokens and replaces You Underestimate My Power with 'Do Not Fear the Dark Side' (2 Force): Choose one character in this Unit; it Dashes and then may Advance; then that character may make a 5 dice melee attack."
+  },
+  {
+   "n": "Into the Fray",
+   "refresh": 1,
+   "copies": 3,
+   "effect": "This Turn, when a Galactic Legend character Jumps, it may Jump using the Advance tool.",
+   "legend": "Redeploy: when an allied character would Dash or Advance, it may instead Reposition(?)"
+  },
+  {
+   "n": "Rally to Me!",
+   "refresh": 2,
+   "copies": 2,
+   "effect": "Until the start of the next Galactic Legend Turn, Galactic Legend characters have Protection. At the start of the Galactic Legend Unit's activation, choose one Galactic Legend character; it Dashes(?). Resolve the Strategic Redeployment step before the Minion Activations step.",
+   "legend": "Leader of the 501st: when an allied Minion character makes an attack, add 2 dice to the attack roll."
+  }
+ ],
+ "nota": "Mazo completo (7). Redeploy = Reposition (IconReference), implementado."
+}

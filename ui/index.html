@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es"><head><link rel="icon" href="data:,"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Star Wars: Shatterpoint — Digital</title>
+<meta name="claude:search" content="Interactive 3D digital version of the Star Wars: Shatterpoint miniatures skirmish game. Play locally or online against another person, or against an AI at Easy, Normal or Hard difficulty, on 3D maps with detailed units and terrain, with the rules enforced and a built-in rules library. Also known as Shatterpoint Legends, a Star Wars tabletop wargame.">
+<script type="importmap">{"imports":{"three":"./lib/three.module.js","three/addons/":"./lib/jsm/"}}</script>
+<style>
+:root{--bg:#0b0d12;--pn:#151a24ee;--ac:#e8b84a;--tx:#e9edf5;--mu:#8e98ab;--red:#d34b4b;--blu:#4b8fd3;--bd:#2a3344;--sc:1}
+.cb{--red:#ff8c1a;--blu:#2b8cff;--ac:#f2e34a}
+.hc{--bg:#000;--pn:#000;--tx:#fff;--mu:#e0e0e0;--bd:#fff;--ac:#ffe94a}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html,body{margin:0;height:100%;background:var(--bg);color:var(--tx);font:14px/1.35 system-ui,sans-serif;overflow:hidden;touch-action:none}
+#c{position:fixed;inset:0;width:100%;height:100%;display:block}
+.panel{position:fixed;background:var(--pn);border:1px solid var(--bd);border-radius:10px;padding:8px 10px;backdrop-filter:blur(6px)}
+#top{top:max(6px,env(safe-area-inset-top));left:6px;right:6px;display:flex;gap:6px 10px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:6px 8px}#turn{font-size:.9em}
+#topbtns{display:flex;gap:6px}#topbtns button{min-width:44px;min-height:44px;padding:2px 6px}#meter{width:100%;justify-content:center}
+#meter{display:flex;gap:2px;align-items:center}.sq{width:12px;height:16px;border-radius:2px;background:#222b3b;position:relative}.sq.c0{outline:1px solid var(--ac)}.sq.d0{background:var(--blu)}.sq.d1{background:var(--red)}.sq.cf::after{content:'';position:absolute;inset:3px;background:var(--ac);border-radius:50%}
+#ask{top:110px;left:50%;transform:translateX(-50%);max-width:min(92vw,560px);text-align:center;font-weight:600;color:var(--ac);border-color:var(--ac);z-index:5;pointer-events:none}
+#log{right:6px;top:150px;width:min(320px,46vw);max-height:32vh;overflow:auto;font-size:.86em;color:var(--mu);padding:0}
+#logtabs{display:flex;gap:4px;padding:6px;position:sticky;top:0;background:var(--pn)}#logtabs button{flex:1;min-height:32px;padding:2px;font-size:.9em}#logtabs button.on{background:var(--ac);color:#111}
+#loglist div{padding:4px 8px;border-bottom:1px solid #202838}#loglist div.f{cursor:pointer}#loglist div.f:active{background:#26334a}
+#bar{left:6px;right:6px;bottom:max(6px,env(safe-area-inset-bottom));display:flex;gap:6px;flex-wrap:wrap;justify-content:center;max-height:34vh;overflow:auto}
+button{background:#232c3f;color:var(--tx);border:1px solid #38445c;border-radius:8px;padding:10px 14px;font:inherit;min-height:44px;min-width:44px;cursor:pointer}button:active{background:#33425f}button.pri{background:var(--ac);color:#111;border-color:var(--ac);font-weight:600}button:focus-visible,select:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.hc button{background:#000;border:2px solid #fff}.hc button.pri{background:var(--ac);color:#000}
+#info{left:6px;top:150px;width:min(250px,44vw);font-size:.86em;cursor:pointer}#info.compact>div:not(:first-child),#info.compact img{display:none}#info .force{font-weight:700}#info img{width:100%;border-radius:6px}
+#modal{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:#000a;z-index:40}#modal.on{display:flex}
+#mbox{background:var(--pn);border:1px solid #38445c;border-radius:12px;padding:16px;max-width:min(92vw,520px);max-height:84vh;overflow:auto}
+#mbox h3{margin:0 0 8px;color:var(--ac)}#mrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;justify-content:flex-end}
+.stk{display:flex;gap:8px;align-items:center;padding:6px;border:1px solid var(--bd);border-radius:8px;margin:4px 0}.stk img{width:90px;border-radius:4px}
+#menu{position:fixed;inset:0;z-index:30;background:linear-gradient(#0b0d12,#162036);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:20px;text-align:center;overflow:auto}
+#menu .grid{display:grid;grid-template-columns:repeat(2,minmax(150px,1fr));gap:8px;width:min(92vw,520px)}#menu .grid button{width:100%}#menu .wide{grid-column:1/-1}
+#menu h1{margin:0;color:var(--ac);font-size:2em;letter-spacing:.06em}#menu textarea{width:min(92vw,520px);height:90px;background:#0f1522;color:var(--tx);border:1px solid #38445c;border-radius:8px;font-size:11px}
+.hide{display:none!important}
+#toasts{position:fixed;left:50%;bottom:calc(max(6px,env(safe-area-inset-bottom)) + 38vh);transform:translateX(-50%);display:flex;flex-direction:column;gap:4px;align-items:center;z-index:20;pointer-events:none}
+.toast{background:#0c1220ee;border:1px solid var(--ac);border-radius:18px;padding:6px 14px;max-width:88vw;animation:tin .25s}@keyframes tin{from{opacity:0;transform:translateY(8px)}}
+#dice{position:fixed;inset:0;z-index:35;display:none;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:#000b}#dice.on{display:flex}
+.dtitle{font-weight:700;color:var(--ac);font-size:1.15em}.drow{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;max-width:92vw}.dhint{color:var(--mu);font-size:.8em}
+.die{width:62px;height:62px;border-radius:12px;background:#1a2336;border:2px solid #4a5a7c;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1}
+.die.def{border-color:#4aa86a}.die .g{font-size:28px}.die .n{font-size:11px;color:#cfd6e6;margin-top:3px}
+.die.spin{animation:spin .35s linear infinite}@keyframes spin{to{transform:rotate(360deg) scale(.9)}}.die.land{animation:land .35s ease-out}@keyframes land{0%{transform:scale(1.5)}100%{transform:scale(1)}}
+#coach{left:50%;transform:translateX(-50%);top:auto;bottom:calc(max(6px,env(safe-area-inset-bottom)) + 38vh);width:min(92vw,420px);z-index:25;border-color:var(--ac);text-align:left}
+#coach b{color:var(--ac)}#coach .cb2{display:flex;gap:6px;justify-content:flex-end;margin-top:6px}
+.hl{animation:hl 1s infinite alternate;outline:3px solid var(--ac)}@keyframes hl{to{outline-color:transparent}}
+#load{position:fixed;left:0;right:0;top:0;height:4px;z-index:60;background:#0006}#load div{height:100%;background:var(--ac);width:0;transition:width .2s}
+#emotes{right:6px;bottom:calc(max(6px,env(safe-area-inset-bottom)) + 40vh);display:flex;gap:4px;padding:4px}#emotes button{min-width:40px;padding:4px}
+#rbar{left:50%;transform:translateX(-50%);bottom:max(6px,env(safe-area-inset-bottom));display:flex;gap:8px;align-items:center}
+.ach{padding:3px 0;color:var(--mu)}.ach.on{color:var(--tx)}
+.set{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:6px 0;border-bottom:1px solid #202838}.set select,.set input[type=range]{min-width:130px;font-size:1em}
+@media (prefers-reduced-motion:reduce){.die.spin,.hl,.toast{animation:none}}
+</style></head><body>
+<canvas id="c" role="img" aria-label="Tablero 3D de Star Wars: Shatterpoint"></canvas>
+<div id="load"><div></div></div>
+<div id="top" class="panel hide"><div id="turn"></div><div id="topbtns"><button id="bUndo" aria-label="Deshacer" class="hide">↩</button><button id="bRival" aria-label="Ver de nuevo el turno del rival" class="hide">🎬</button><button id="bSpd" aria-label="Velocidad de la IA">⏱×1</button><button id="bDocs" aria-label="Reglas y ayudas (PDF)">📖</button><button id="bMeas" aria-label="Medir distancias">📏</button><button id="bLog" aria-label="Registro">📜</button><button id="bSet" aria-label="Ajustes">⚙</button><button id="bRep" aria-label="Reportar problema">🐞</button><button id="bMenu" aria-label="Menú">☰</button></div><div id="meter" aria-hidden="true"></div></div>
+<div id="ask" class="panel hide" role="status" aria-live="polite"></div>
+<div id="info" class="panel hide"></div>
+<div id="log" class="panel hide"><div id="logtabs"><button data-f="all" class="on" data-i18n="Todo">Todo</button><button data-f="combat" data-i18n="Combate">Combate</button><button data-f="fx" data-i18n="Efectos">Efectos</button></div><div id="loglist"></div></div>
+<div id="bar" class="panel hide"></div>
+<div id="emotes" class="panel hide"><button data-e="👍">👍</button><button data-e="😮">😮</button><button data-e="😂">😂</button><button data-e="GG">GG</button><button data-e="⏳">⏳</button></div>
+<div id="coach" class="panel hide" role="dialog" aria-live="polite"></div>
+<div id="rbar" class="panel hide"><button id="rPlay">⏯</button><button id="rSlow">🐢</button><button id="rFast">🐇</button><span id="rInfo"></span><button id="rExit">✕</button></div>
+<div id="toasts" aria-live="polite"></div>
+<div id="dice" role="dialog" aria-label="Tirada de dados"></div>
+<div id="modal" role="dialog" aria-modal="true"><div id="mbox"></div></div>
+<div id="menu"><h1>SHATTERPOINT</h1><div style="color:var(--mu)" data-i18n="Digital · vista 3D">Digital · vista 3D</div>
+<div id="mq" style="color:var(--mu);font-size:.85em"></div>
+<label style="color:var(--mu);font-size:.85em">Misión <select id="mSel"><option value="ntmto">No Time to Meet Obi-Wan (clásica)</option><option value="ss">Sabotage Showdown</option><option value="fc">First Contact</option><option value="sp">Shifting Priorities</option><option value="stp">Strategic Positions</option></select></label>
+<label style="color:var(--mu);font-size:.85em">One With the Force <select id="oSel"><option value="off">No</option><option value="Compassion">Luminoso: Compassion</option><option value="Control">Luminoso: Control</option><option value="Calm">Luminoso: Calm</option><option value="Passion">Oscuro: Passion</option><option value="Malice">Oscuro: Malice</option><option value="Hate">Oscuro: Hate</option></select></label>
+<div class="grid">
+<button class="pri wide" id="bQuick" data-i18n="Partida rápida">Partida rápida</button>
+<button id="bTut" data-i18n="Tutorial jugable">Tutorial jugable</button><button id="bDaily" data-i18n="Reto diario">Reto diario</button>
+<button class="wide" id="bGal" data-i18n="Galería de miniaturas (ver renderizado)">Galería de miniaturas (ver renderizado)</button>
+<button class="wide" id="bCamp" data-i18n="Campaña Key Operations">Campaña Key Operations</button>
+<button class="wide" id="bLE" data-i18n="Legendary Encounters (2 cadres vs Legend)">Legendary Encounters (2 cadres vs Legend)</button>
+<button class="wide" id="bAI" data-i18n="Jugar contra la IA (autoaprendizaje)">Jugar contra la IA (autoaprendizaje)</button>
+<button id="bPre" data-i18n="Escuadras prearmadas">Escuadras prearmadas</button><button class="wide" id="bCont" data-i18n="Continuar partida">Continuar partida</button>
+<button id="bHost" data-i18n="Online: crear partida">Online: crear partida</button><button id="bJoin" data-i18n="Online: unirse">Online: unirse</button>
+<button id="bRepl" data-i18n="Repeticiones">Repeticiones</button><button id="bStats" data-i18n="Estadísticas y logros">Estadísticas y logros</button>
+<button id="bDocs2" data-i18n="Reglas y ayudas (PDF)">📖 Reglas y ayudas (PDF)</button><button id="bSet2" data-i18n="Ajustes">Ajustes</button></div>
+<textarea id="sig" class="hide" data-i18n-ph="Código de conexión" placeholder="Código de conexión"></textarea><div id="sigbtns" class="hide"><button id="bSig" data-i18n="Aceptar código">Aceptar código</button> <button id="bCopy" data-i18n="Copiar enlace de invitación">Copiar enlace de invitación</button></div>
+<div id="msg" style="color:var(--mu);font-size:.85em;max-width:520px"></div></div>
+<script type="module" src="./main.js"></script>
+</body></html>

@@ -1,0 +1,14 @@
+<!doctype html><meta charset=utf-8><body style="margin:0;background:#000"><canvas id=c style="width:100vw;height:100vh;display:block"></canvas>
+<script type=importmap>{"imports":{"three":"./lib/three.module.js","three/addons/":"./lib/jsm/"}}</script>
+<script type=module>
+import {createScene,addMapRender,addPoly,THREE} from './scene.js';
+const id=+new URLSearchParams(location.search).get('m')||0;
+const Q={lvl:'low',shadow:0,seg:12,px:1};
+const sc=createScene(document.getElementById('c'),Q,()=>{});
+const m=await (await fetch('data/maps/m'+String(id).padStart(3,'0')+'.json')).json();
+const has=new Set(m.render.filter(r=>r.asset[0]!=='T').map(r=>r.guid));
+await addMapRender(sc.world,m.render,Q);
+for(const t of m.terrain)if(!has.has(t.guid))addPoly(sc.world,t,Q);
+sc.cam.position.set(0,13,9);sc.ctl.target.set(0,0,0);sc.ctl.update();
+window.__done=1;const loop=()=>{sc.R.render(sc.sc,sc.cam);requestAnimationFrame(loop)};loop();
+</script>
