@@ -1,6 +1,6 @@
 // Ajustes persistentes (localStorage) y su aplicación a la interfaz.
 const KEY='sp_settings';
-export const DEF={sound:true,haptics:true,music:false,scale:1,contrast:false,cb:false,battery:false,mini:'auto',map:'default',notices:'each',confirmAttack:true,aiExplain:true,diff:'normal',notify:false,aiSpeed:'1',aiCam:true,gfx:'auto'};
+export const DEF={sound:true,haptics:true,music:false,scale:1,contrast:false,cb:false,battery:false,mini:'auto',map:'default',notices:'each',popups:'full',confirmActs:false,fastFx:false,confirmAttack:true,aiExplain:true,diff:'normal',notify:false,aiSpeed:'1',aiCam:true,gfx:'auto'};
 export const S={...DEF};
 try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'));}catch(e){}
 const subs=[];export const onSettings=f=>subs.push(f);

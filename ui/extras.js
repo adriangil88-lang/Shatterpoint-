@@ -26,9 +26,13 @@ export function statsHtml(lang){const s=stats();const top=Object.entries(s.units
   return `<div>${T('Partidas')}: <b>${s.games}</b> · ${T('Victorias')}: <b>${s.wins}</b> · ${T('Derrotas')}: <b>${s.losses}</b> · ${T('Racha diaria')}: <b>${s.streak||0}</b></div>`+
    (top.length?`<div style="margin:8px 0;font-size:.9em">${top.map(([n,u])=>`${n}: ${u.w}/${u.g}`).join(' · ')}</div>`:'')+
    `<h4 style="margin:10px 0 4px">${T('Logros')}</h4>`+ACH.map(a=>`<div class="ach ${s.ach[a.id]?'on':''}">${s.ach[a.id]?'🏆':'🔒'} ${lang==='en'?a.en:a.es}</div>`).join('');}
-export function saveGame(rec){return set('sp_save',rec);}
+export function saveGame(rec){set('sp_save',rec);let L=get('sp_saves',[]).filter(x=>x.rec.seed!==rec.seed);L.unshift({rec,t:Date.now(),n:(rec.acts||[]).length});while(L.length>6)L.pop();
+  while(!set('sp_saves',L)&&L.length>1)L.pop();return true;}
 export const loadSave=()=>get('sp_save',null);
-export const clearSave=()=>{try{localStorage.removeItem('sp_save');}catch(e){}};
+// Lista de partidas guardadas (hasta 6, la más reciente primero); incluye la antigua de una sola ranura si no está en la lista
+export function listSaves(){const L=get('sp_saves',[]);const o=get('sp_save',null);if(o&&!L.some(x=>x.rec.seed===o.seed))L.unshift({rec:o,t:0,n:(o.acts||[]).length});return L;}
+export function deleteSave(seed){const L=get('sp_saves',[]).filter(x=>x.rec.seed!==seed);set('sp_saves',L);const o=get('sp_save',null);if(o&&o.seed===seed){try{localStorage.removeItem('sp_save');}catch(e){}}}
+export const clearSave=(seed)=>{if(seed!==undefined)return deleteSave(seed);try{localStorage.removeItem('sp_save');}catch(e){}};
 export function pushReplay(rec){const L=get('sp_replays',[]);L.unshift(rec);while(L.length>5)L.pop();if(!set('sp_replays',L)){L.length=2;set('sp_replays',L);}}
 export const replays=()=>get('sp_replays',[]);
 async function gz(str){if(typeof CompressionStream==='undefined')return btoa(unescape(encodeURIComponent(str)));const cs=new CompressionStream('gzip');const w=cs.writable.getWriter();w.write(new TextEncoder().encode(str));w.close();
@@ -37,6 +41,6 @@ async function ungz(code){if(code[0]!=='z')return decodeURIComponent(escape(atob
   const ds=new DecompressionStream('gzip');const w=ds.writable.getWriter();w.write(u);w.close();return new TextDecoder().decode(await new Response(ds.readable).arrayBuffer());}
 export const encodeReplay=rec=>gz(JSON.stringify(rec));
 export async function decodeReplay(code){return JSON.parse(await ungz(code.trim()));}
-export function reportText(g,rec,extra){return JSON.stringify({app:'shatterpoint-digital',t:new Date().toISOString(),ua:navigator.userAgent,screen:[innerWidth,innerHeight,devicePixelRatio],
+export function reportText(g,rec,extra){return JSON.stringify({errors:get('sp_errors',[]),app:'shatterpoint-digital',t:new Date().toISOString(),ua:navigator.userAgent,screen:[innerWidth,innerHeight,devicePixelRatio],
   lang:document.documentElement.lang,seed:rec&&rec.seed,teams:rec&&rec.teams,acts:rec&&rec.acts&&rec.acts.length,turn:g&&g.turn,pending:g&&g.pending&&g.pending.type,
   lastLog:(g&&g.log||[]).slice(-25).map(e=>e.text||e.t),acts_tail:(rec&&rec.acts||[]).slice(-15),extra},null,1);}

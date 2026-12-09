@@ -2,7 +2,8 @@
 // (todas las opciones del mismo tipo tienen idéntico vector de características) => comportamiento uniforme/fijo, no autoaprendido.
 export const DEC={n:0,byKey:{}};
 const same=(a,b)=>{for(let i=0;i<a.length;i++)if(Math.abs(a[i]-b[i])>1e-9)return false;return true;};
-export function decStat(g,la,F,p,ctx){if(!la||la.length<2)return;const pd=g.pending||{};const key=(pd.type||'?');
+export const FORCED={};
+export function decStat(g,la,F,p,ctx){if(la&&la.length===1){const k=((g.pending||{}).type||'?')+'/'+la[0].type;FORCED[k]=(FORCED[k]||0)+1;}if(!la||la.length<2)return;const pd=g.pending||{};const key=(pd.type||'?');
   const fs=la.map(a=>F.featuresOf(g,a,p,ctx||{}));const groups={};la.forEach((a,i)=>{const k=a.type;(groups[k]=groups[k]||[]).push(i);});
   const rec=DEC.byKey[key]=DEC.byKey[key]||{dec:0,indist:0,tipos:{}};rec.dec++;DEC.n++;
   // indistinguible: existe al menos 2 opciones con idéntico vector (la política las trata igual)

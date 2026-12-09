@@ -28,7 +28,7 @@ export function toast(msg,ms=2600){const box=document.getElementById('toasts');i
 const FACE={CRIT:['✹','CRIT','#ffd24a'],HIT:['✦','HIT','#ff8a5a'],XP:['◆','XP','#6fd3ff'],MISS:['✕','MISS','#8e98ab'],BLOCK:['⛨','BLOCK','#7fe08a']};
 const ATK=['CRIT','HIT','HIT','HIT','XP','XP','MISS','MISS'],DEF=['BLOCK','BLOCK','XP','XP','MISS','MISS'];
 function die(face,kind){const e=document.createElement('div');e.className='die '+kind;const f=FACE[face];e.innerHTML=`<span class="g" style="color:${f[2]}">${f[0]}</span><span class="n">${f[1]}</span>`;return e;}
-export function showDice(r){return new Promise(res=>{const ov=document.getElementById('dice');if(!ov){res();return;}
+export function showDice(r,spd=1){return new Promise(res=>{const ov=document.getElementById('dice');if(!ov){res();return;}
   ov.innerHTML=`<div class="dtitle"></div><div class="drow" id="drA"></div><div class="drow" id="drD"></div><div class="dhint"></div>`;
   ov.querySelector('.dtitle').textContent=`${r.att} → ${r.tgt}`;ov.querySelector('.dhint').textContent=T('Toca para saltar');
   const A=ov.querySelector('#drA'),D=ov.querySelector('#drD');const els=[];
@@ -37,5 +37,5 @@ export function showDice(r){return new Promise(res=>{const ov=document.getElemen
   ov.classList.add('on');SND.dice();buzz(25);
   const tick=setInterval(()=>{for(const [e,f,set,k] of els){if(e.classList.contains('spin')){const x=die(set[Math.random()*set.length|0],k);e.innerHTML=x.innerHTML;}}},70);
   let done=false;const fin=()=>{if(done)return;done=true;clearInterval(tick);ov.classList.remove('on');res();};
-  els.forEach(([e,f,set,k],i)=>setTimeout(()=>{if(done)return;const x=die(f,k);e.innerHTML=x.innerHTML;e.classList.remove('spin');e.classList.add('land');},550+i*90));
-  const total=550+els.length*90+900;setTimeout(fin,total);ov.onclick=fin;});}
+  els.forEach(([e,f,set,k],i)=>setTimeout(()=>{if(done)return;const x=die(f,k);e.innerHTML=x.innerHTML;e.classList.remove('spin');e.classList.add('land');},(550+i*90)/spd));
+  const total=(550+els.length*90+900)/spd;setTimeout(fin,total);ov.onclick=fin;});}

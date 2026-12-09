@@ -4,7 +4,7 @@
 import fs from 'fs';
 import * as FKO from '/home/claude/work/ui/engine/ai/features_ko.js';
 import {makeAuditor,INV} from './audit_lib.mjs';
-import {decStat,DEC} from './dec_lib.mjs';
+import {decStat,DEC,FORCED} from './dec_lib.mjs';
 import {install as oraInstall,ORC,MOV,CTL,installCtl,LOSO,installAtk} from './oracle.mjs';
 import * as GEO from '/home/claude/work/ui/engine/geometry.js';
 globalThis.__ENG_LOS=(a,b,t)=>GEO.hasLOS(a,b,t);
@@ -89,4 +89,5 @@ const out=`/home/claude/work/data/audit_selfplay_${MODE}.json`;fs.writeFileSync(
 for(const s of REPORT.secciones){console.log(`== ${s.label}: ${s.games} partidas, ${s.steps} pasos, ${s.attacks} ataques ==`);if(s.aprendizaje)console.log('aprendizaje',JSON.stringify(s.aprendizaje));if(s.operaciones)console.log('operaciones',JSON.stringify(s.operaciones));
   console.log('invariantes comprobadas:',JSON.stringify(s.seen));console.log('violaciones:',Object.keys(s.violaciones).length?JSON.stringify(s.violaciones,null,1):'ninguna');}
 {const rows=Object.entries(DEC.byKey).sort((a,b)=>b[1].indist-a[1].indist);fs.writeFileSync(`/home/claude/work/data/audit_decisions_${MODE}.json`,JSON.stringify(DEC,null,1));
+console.log('DECISIONES con UNA sola opción legal (tipo pendiente/acción):',JSON.stringify(Object.entries(FORCED).sort((a,b)=>b[1]-a[1])));
  console.log('DECISIONES indistinguibles por la política (pendiente: decisiones con >=2 opciones idénticas en características):');for(const [k,v] of rows)console.log(' ',k,'decisiones',v.dec,'con opciones indistinguibles',v.indist,JSON.stringify(v.tipos));}

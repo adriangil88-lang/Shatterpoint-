@@ -2,8 +2,8 @@ import * as Geo from '../geometry.js';
 // Vector de características de una acción legal para el jugador p. Sin reglas codificadas a mano sobre qué es "bueno": solo descriptores.
 export const TYPES=['REVEAL','TAKE_RESERVE','ACTIVATE','PUT_IN_RESERVE','PICK_UNIT','SPEND_FORCE_REROLL','ACT_MOVE','ACT_FOCUS','ACT_COMBAT','ACT_RECOVER','ACT_COVER','ACT_ABILITY','END_ACTIVATION','SKIP_CHAR','MOVE_CHAR','ATTACK_R','ATTACK_M','HEAL_CHAR','COVER_CHAR','TREE_PICK','MODIFY_PASS','DISPLACE_YES','DISPLACE_NO','PERSONAL_SKIP','PERSONAL_MOVE','PERSONAL_HEAL','REMOVE_STATUS'];
 const NC=7; // continuas
-const D_OLD=TYPES.length+NC+1,NH=32,NG=19;
-export const DIM=D_OLD+NH+NG;
+const D_OLD=TYPES.length+NC+1,NH=32,NG=19,NH2=32;
+export const DIM=D_OLD+NH+NG+NH2;
 export const DIM_OLD=D_OLD;
 const chars=g=>Object.values(g.chars||{});
 const nearest=(c,list)=>list.reduce((m,o)=>Math.min(m,Geo.gap(c,o)),1e9);
@@ -37,10 +37,17 @@ export function featuresOf(g,a,p,ctx={}){
 
 // ---- Descriptores genéricos para que TODA decisión opcional sea aprendible (sin codificar qué es bueno): identidad de la opción (hash) + geometría/estado.
 const hashS=s=>{let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619);}return (h>>>0)%NH;};
+const hashM=s=>{let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619);}h^=h>>>16;h=Math.imul(h,0x85ebca6b);h^=h>>>13;h=Math.imul(h,0xc2b2ae35);h^=h>>>16;return h>>>0;};
 const allies=(g,p)=>chars(g).filter(c=>c.owner===p&&c.placed!==false&&!c.defeated);
 function extra(g,a,p,ctx,f,cur,enemies,field){
   const h=D_OLD,k=D_OLD+NH,pd=g.pending||{};
-  {let s=a.type+'|'+(pd.type||'');for(const q of Object.keys(a).sort()){if(['type','label','text','x','y','z','dest','char','target','from','cov'].includes(q))continue;const v=a[q];if(typeof v==='string'||typeof v==='boolean'||(typeof v==='number'&&(Math.abs(v)<100||q==='id'||q==='unit')))s+='|'+q+'='+v;}f[h+hashS(s)]+=0.5;f[h+hashS('#'+s+'#')]+=0.5;}
+  {let s=a.type+'|'+(pd.type||'');for(const q of Object.keys(a).sort()){if(['type','label','text','x','y','z','dest','char','target','from','cov'].includes(q))continue;const v=a[q];if(typeof v==='string'||typeof v==='boolean'||(typeof v==='number'&&(Math.abs(v)<100||q==='id'||q==='unit')))s+='|'+q+'='+v;}f[h+hashS(s)]+=0.5;f[h+hashS('#'+s+'#')]+=0.5;
+    // identidad de la opción con hash bien mezclado (+ posición cuantizada en despliegue y objetivo elegido) en un bloque propio
+    let s2=s;if(a.type==='DEPLOY'&&a.x!==undefined)s2+='|c'+Math.floor(a.x/20)+','+Math.floor(a.y/20);
+    if(a.obj!==undefined&&(g.objectives||[]).length){const o=g.objectives.find(x=>x.id===a.obj);if(o)s2+='|o'+Math.floor(o.x/60)+','+Math.floor(o.y/60);}
+    if(a.char!==undefined&&g.chars[a.char])s2+='|u'+g.chars[a.char].unit;
+    const q=hashM(s2);f[D_OLD+NH+NG+2+(q%(NH2-2))]+=(q&0x40000000)?0.5:-0.5;
+    const ps=a.dest||(a.x!==undefined&&a.y!==undefined?{x:a.x,y:a.y}:(a.char!==undefined&&g.chars[a.char]&&g.chars[a.char].x!==undefined?g.chars[a.char]:null));if(ps){f[D_OLD+NH+NG]=(ps.x-Geo.CFG.field/2)/(Geo.CFG.field/2);f[D_OLD+NH+NG+1]=ps.y/Geo.CFG.field;}}  // coordenadas con signo (lateral / profundidad)
   const en=enemies.filter(e=>!e.defeated);
   const pos=a.dest||(a.x!==undefined&&a.y!==undefined?{x:a.x,y:a.y}:null);
   if(pos){const nd={x:pos.x,y:pos.y,r:cur?cur.r:20},me=cur||nd;

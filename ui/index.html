@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="es"><head><link rel="icon" href="data:,"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<link rel="manifest" href="manifest.webmanifest"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="theme-color" content="#0b0d12">
 <title>Star Wars: Shatterpoint — Digital</title>
 <meta name="claude:search" content="Interactive 3D digital version of the Star Wars: Shatterpoint miniatures skirmish game. Play locally or online against another person, or against an AI at Easy, Normal or Hard difficulty, on 3D maps with detailed units and terrain, with the rules enforced and a built-in rules library. Also known as Shatterpoint Legends, a Star Wars tabletop wargame.">
 <script type="importmap">{"imports":{"three":"./lib/three.module.js","three/addons/":"./lib/jsm/"}}</script>
@@ -45,11 +46,25 @@ button{background:#232c3f;color:var(--tx);border:1px solid #38445c;border-radius
 #rbar{left:50%;transform:translateX(-50%);bottom:max(6px,env(safe-area-inset-bottom));display:flex;gap:8px;align-items:center}
 .ach{padding:3px 0;color:var(--mu)}.ach.on{color:var(--tx)}
 .set{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:6px 0;border-bottom:1px solid #202838}.set select,.set input[type=range]{min-width:130px;font-size:1em}
+
+#zoom{position:fixed;inset:0;z-index:70;background:#000d;display:flex;align-items:center;justify-content:center}#zoom img{max-width:96vw;max-height:94vh;border-radius:8px}
+.stk .bt{display:flex;flex-direction:column;gap:4px}
+/* Versiones de interfaz: móvil (dev-phone), tableta (dev-tablet), PC (dev-pc); vertical (port) / horizontal (land) */
+body.dev-pc #bar button,body.dev-tablet #bar button{min-width:120px}
+body.dev-pc #info{width:300px}body.dev-pc #log{width:360px}
+body.dev-tablet #info{width:min(280px,32vw)}
+body.land-phone #info,body.land-phone #emotes{display:none!important}
+body.land-phone #top{right:auto;left:6px;max-width:72vw;padding:3px 6px;flex-wrap:nowrap}body.land-phone #meter{display:none}body.land-phone #turn{font-size:.8em}
+body.land-phone #bar{left:auto;right:6px;bottom:6px;width:min(48vw,380px);max-height:44vh;flex-direction:column;flex-wrap:nowrap;align-items:stretch;padding:6px}
+body.land-phone #ask{top:6px;left:auto;right:6px;transform:none;font-size:.78em;max-width:48vw;padding:4px 8px}
+body.land-phone #log{top:56px;width:40vw;max-height:36vh}
+body.land-phone #toasts,body.land-phone #coach{bottom:calc(max(6px,env(safe-area-inset-bottom)) + 46vh)}
+body.land-phone #bar select{width:100%;min-height:44px;font-size:1em;background:#232c3f;color:var(--tx);border:1px solid #38445c;border-radius:8px}
 @media (prefers-reduced-motion:reduce){.die.spin,.hl,.toast{animation:none}}
 </style></head><body>
 <canvas id="c" role="img" aria-label="Tablero 3D de Star Wars: Shatterpoint"></canvas>
 <div id="load"><div></div></div>
-<div id="top" class="panel hide"><div id="turn"></div><div id="topbtns"><button id="bUndo" aria-label="Deshacer" class="hide">↩</button><button id="bRival" aria-label="Ver de nuevo el turno del rival" class="hide">🎬</button><button id="bSpd" aria-label="Velocidad de la IA">⏱×1</button><button id="bDocs" aria-label="Reglas y ayudas (PDF)">📖</button><button id="bMeas" aria-label="Medir distancias">📏</button><button id="bLog" aria-label="Registro">📜</button><button id="bSet" aria-label="Ajustes">⚙</button><button id="bRep" aria-label="Reportar problema">🐞</button><button id="bMenu" aria-label="Menú">☰</button></div><div id="meter" aria-hidden="true"></div></div>
+<div id="top" class="panel hide"><div id="turn"></div><div id="topbtns"><button id="bUndo" aria-label="Deshacer" class="hide">↩</button><button id="bRival" aria-label="Ver de nuevo el turno del rival" class="hide">🎬</button><button id="bSpd" aria-label="Velocidad de la IA">⏱×1</button><button id="bDocs" aria-label="Reglas y ayudas (PDF)">📖</button><button id="bHide" aria-label="Ocultar o mostrar fichas">👁</button><button id="bMeas" aria-label="Medir distancias">📏</button><button id="bLog" aria-label="Registro">📜</button><button id="bSet" aria-label="Ajustes">⚙</button><button id="bRep" aria-label="Reportar problema">🐞</button><button id="bMenu" aria-label="Menú">☰</button></div><div id="meter" aria-hidden="true"></div></div>
 <div id="ask" class="panel hide" role="status" aria-live="polite"></div>
 <div id="info" class="panel hide"></div>
 <div id="log" class="panel hide"><div id="logtabs"><button data-f="all" class="on" data-i18n="Todo">Todo</button><button data-f="combat" data-i18n="Combate">Combate</button><button data-f="fx" data-i18n="Efectos">Efectos</button></div><div id="loglist"></div></div>
@@ -70,6 +85,8 @@ button{background:#232c3f;color:var(--tx);border:1px solid #38445c;border-radius
 <button class="wide" id="bGal" data-i18n="Galería de miniaturas (ver renderizado)">Galería de miniaturas (ver renderizado)</button>
 <button class="wide" id="bCamp" data-i18n="Campaña Key Operations">Campaña Key Operations</button>
 <button class="wide" id="bLE" data-i18n="Legendary Encounters (2 cadres vs Legend)">Legendary Encounters (2 cadres vs Legend)</button>
+<button class="wide" id="bTrain" data-i18n="Entrenar la IA (autoaprendizaje)">Entrenar la IA (autoaprendizaje)</button>
+<button class="wide" id="bOff" data-i18n="Descargar para jugar sin conexión">Descargar para jugar sin conexión</button>
 <button class="wide" id="bAI" data-i18n="Jugar contra la IA (autoaprendizaje)">Jugar contra la IA (autoaprendizaje)</button>
 <button id="bPre" data-i18n="Escuadras prearmadas">Escuadras prearmadas</button><button class="wide" id="bCont" data-i18n="Continuar partida">Continuar partida</button>
 <button id="bHost" data-i18n="Online: crear partida">Online: crear partida</button><button id="bJoin" data-i18n="Online: unirse">Online: unirse</button>

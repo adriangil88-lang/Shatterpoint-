@@ -32,10 +32,10 @@ const lastRoll=g=>[...g.log].reverse().find(l=>l.t==='roll');
  while(g.pending&&g.pending.sub&&g.pending.sub.action==='COMBAT'&&k++<80){const la=legalActions(g);const pm=la.filter(x=>x.type==='PERSONAL_MOVE');
   if(pm.length){const rq=g.pending.sub.request;seen[rq.token]=[...new Set(pm.map(x=>x.kind))];apply(g,pm[0]);continue;}
   const tp=la.find(x=>x.type==='TREE_PICK'&&x.id!=='stop');if(tp){apply(g,tp);continue;}apply(g,la.find(x=>x.type==='DISPLACE_NO')||la[0]);}
- R(670,(seen.ADVANCE||[]).includes('advance'),'ADVANCE → avanzar: '+JSON.stringify(seen.ADVANCE));R(671,(seen.CLIMB||[]).includes('climb'),'CLIMB → trepar: '+JSON.stringify(seen.CLIMB));
+ R(670,(seen.ADVANCE||[]).includes('run'),'ADVANCE estando Enzarzado → se convierte en correr (502, engageFix): '+JSON.stringify(seen.ADVANCE));R(671,!(seen.CLIMB||[]).length,'CLIMB estando Enzarzado → no se puede trepar (505): '+JSON.stringify(seen.CLIMB));
  R(672,(seen.DASH||[]).includes('run'),'DASH → correr: '+JSON.stringify(seen.DASH));R(673,(seen.JUMP||[]).includes('jump'),'JUMP → saltar: '+JSON.stringify(seen.JUMP));
  R(674,(seen.REPOSITION||[]).includes('advance'),'REPOSITION → avanzar aun Enzarzado: '+JSON.stringify(seen.REPOSITION));
- const dm=g.players[1].units[B1].damage;R(618,['ADVANCE','CLIMB','DASH','JUMP','REPOSITION'].every(t=>seen[t])&&dm-dmg0===5,'se aplican todos los efectos de cada Opción elegida (5 opciones × (efecto personal + D1)): daño '+(dm-dmg0));}
+ const dm=g.players[1].units[B1].damage;R(618,['ADVANCE','DASH','JUMP','REPOSITION'].every(t=>seen[t])&&dm-dmg0===5,'se aplican todos los efectos de cada Opción elegida (5 opciones × (efecto personal + D1)): daño '+(dm-dmg0));}
 // 138: Aurra Sing — tras un ataque de acción de combate, un ataque de 5 dados contra una Unidad enemiga distinta
 {const AS='Aurra Sing';let done=false;
  for(let seed=1;seed<=40&&!done;seed++){const g=mkg({seed,a:[[AS,[{x:300,y:300}]]],b:[[B1,[{x:330,y:300}]],['Nossor Ri',[{x:340,y:340}]]],force:5});g.players[0].deck=[{kind:'unit',unit:AS},{kind:'shatterpoint'}];act(g,'REVEAL');let k=0;while(g.pending&&g.pending.type==='EFFECT_OPT'&&k++<5){const la=legalActions(g);apply(g,la.find(x=>x.type==='EFFECT_SKIP')||la[0]);}act(g,'ACTIVATE');
