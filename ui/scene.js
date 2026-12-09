@@ -16,7 +16,7 @@ export function detectQuality(){
     high:{pr:Math.min(dpr,3),shadow:2048,aa:true,tex:1024,seg:40,env:true,hq:false},
     ultra:{pr:Math.min(Math.max(dpr,2),3),shadow:4096,aa:true,tex:4096,seg:96,env:true,hq:true,soft:true}};
   const auto='ultra';const lvl=P[pref]?pref:auto;
-  return{...P[lvl],lvl,phone,ipad};
+  const hqOk=P[lvl].hq&&!phone&&!ipad||/[?&]hq=1/.test(location.search);return{...P[lvl],hq:hqOk,lvl,phone,ipad};
 }
 export let ANISO=1;
 const S=0.01; // 1 unidad de escena = 100 mm
@@ -82,6 +82,7 @@ let HQ=false,HQP=Promise.resolve(false);export function setHQ(v){HQ=!!v;if(HQ)HQ
 const fixTex=sc=>{sc.traverse(o=>{if(o.isMesh&&o.material){for(const k of ['map','normalMap','roughnessMap','metalnessMap','emissiveMap','aoMap']){const t=o.material[k];if(t){t.anisotropy=ANISO;t.needsUpdate=true;}}}});return sc;};
 function loadGLB(url){if(!glCache.has(url))glCache.set(url,gmP.then(()=>new Promise((res,rej)=>{
   const std=()=>gl.load(GM[url.replace(/^assets\//,'')]||url,g=>res(fixTex(g.scene)),undefined,rej);
+  const rel=url.replace(/^assets\//,'');if(HQ&&GM['hq/'+rel]){gl.load(GM['hq/'+rel],g=>res(fixTex(g.scene)),undefined,std);return;}
   HQP.then(ok=>{if(HQ&&ok&&/^assets\//.test(url))gl.load(url.replace(/^assets\//,'assets_hq/'),g=>res(fixTex(g.scene)),undefined,std);else std();});})));return glCache.get(url);}
 export async function attachModel(grp,urls,k,Q){
   try{const url=urls[k%urls.length];const root=await loadGLB(url);
