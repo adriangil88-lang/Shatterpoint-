@@ -29,9 +29,12 @@ def conv(src,dst):
         I=Image.open(io.BytesIO(raw));I.load()
         if max(I.size)>MAXT:
             s=MAXT/max(I.size);I=I.resize((max(1,round(I.size[0]*s)),max(1,round(I.size[1]*s))),Image.LANCZOS)
+        if os.environ.get('UP') and max(I.size)<MAXT:
+            from PIL import ImageFilter
+            s=MAXT/max(I.size);I=I.convert('RGBA' if 'A' in I.getbands() else 'RGB').resize((round(I.size[0]*s),round(I.size[1]*s)),Image.LANCZOS)
         o=io.BytesIO()
         if I.mode in('RGBA','LA','P') and (I.mode!='P' or 'transparency' in I.info) and I.convert('RGBA').getchannel('A').getextrema()[0]<250:I.convert('RGBA').save(o,'PNG',optimize=True);im['mimeType']='image/png'
-        else:I.convert('RGB').save(o,'JPEG',quality=88,optimize=True);im['mimeType']='image/jpeg'
+        else:I.convert('RGB').save(o,'JPEG',quality=int(os.environ.get('Q',88)),optimize=True);im['mimeType']='image/jpeg'
         new[im['bufferView']]=o.getvalue()
     out=b'';
     for i,v in enumerate(bv):
@@ -41,8 +44,10 @@ def conv(src,dst):
 if __name__=='__main__':
     names=[os.path.basename(f) for f in sorted(glob.glob('ui/assets/models/*.glb'))]
     dst=sys.argv[1] if len(sys.argv)>1 else 'ui/assets/models'
-    tmp='/tmp/models_new';os.makedirs(tmp,exist_ok=True);tot=0
+    tmp=os.environ.get('TMP','/tmp/models_new');os.makedirs(tmp,exist_ok=True);tot=0
+    only=json.load(open(os.environ['ONLY'])) if os.environ.get('ONLY') else None
     for n in names:
+        if only and n not in only:continue
         o=orig(n)
         if not o:print('sin original',n);continue
         conv(o,os.path.join(tmp,n));tot+=os.path.getsize(os.path.join(tmp,n))
