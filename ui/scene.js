@@ -82,7 +82,7 @@ let HQ=false,HQP=Promise.resolve(false);export function setHQ(v){HQ=!!v;if(HQ)HQ
 let HQTP=null;const hqTiles=()=>HQTP||(HQTP=fetch('assets_hq/tiles.json').then(r=>r.json()).catch(()=>({})));
 const fixTex=sc=>{sc.traverse(o=>{if(o.isMesh&&o.material){for(const k of ['map','normalMap','roughnessMap','metalnessMap','emissiveMap','aoMap']){const t=o.material[k];if(t){t.anisotropy=ANISO;t.needsUpdate=true;}}}});return sc;};
 function loadGLB(url){if(!glCache.has(url))glCache.set(url,gmP.then(()=>new Promise((res,rej)=>{
-  const std=()=>gl.load(GM[url.replace(/^assets\//,'')]||url,g=>res(fixTex(g.scene)),undefined,rej);
+  const ok=g=>res(fixTex(g.scene));const std=()=>{const u=GM[url.replace(/^assets\//,'')];if(u)gl.load(u,ok,undefined,()=>gl.load(url,ok,undefined,rej));else gl.load(url,ok,undefined,rej);};
   const rel=url.replace(/^assets\//,'');if(HQ&&GM['hq/'+rel]){gl.load(GM['hq/'+rel],g=>res(fixTex(g.scene)),undefined,std);return;}
   HQP.then(ok=>{if(HQ&&ok&&/^assets\//.test(url))gl.load(url.replace(/^assets\//,'assets_hq/'),g=>res(fixTex(g.scene)),undefined,std);else std();});})));return glCache.get(url);}
 export async function attachModel(grp,urls,k,Q){

@@ -533,6 +533,18 @@ async function rivalReplay(){if(!histOk()||!RIV||RIV.end<=RIV.start||aiBusy||bus
   buildPieces();window.__g=g;sync();renderBar();histBtns();}
 function showMenu(){$('menu').classList.remove('hide');for(const id of ['top','info','log','bar','ask','emotes','coach','rbar'])$(id).classList.add('hide');$('bCont').classList.toggle('hide',!X.listSaves().length);}
 // ---------- ajustes ----------
+const mapName=e=>e.name.replace(/^.*\/ /,'');const mapPrev=id=>`assets/mapprev/m${String(id).padStart(3,'0')}.jpg`;
+function mapLabel(){const c=CFG.map;if(!c||c==='default')return T('Clásico');if(c==='rand')return T('Aleatorio');const e=MAPIDX.find(x=>String(x.id)===String(c));return e?mapName(e):T('Clásico');}
+// Selector de mapa con render de cada mapa (imágenes generadas con el propio renderizador del juego, assets/mapprev)
+function mapPicker(){return new Promise(res=>{const cur=String(CFG.map||'default');const list=MAPIDX.filter(e=>e.terrain>0);
+  const card=(v,img,name,sub)=>`<div class="mpc${String(v)===cur?' on':''}" data-v="${v}" style="border:2px solid ${String(v)===cur?'#4da3ff':'#2a3550'};border-radius:10px;overflow:hidden;background:#0f1522;cursor:pointer">${img?`<img loading="lazy" src="${img}" style="width:100%;display:block;aspect-ratio:1.4;object-fit:cover">`:`<div style="aspect-ratio:1.4;display:flex;align-items:center;justify-content:center;font-size:2.2em">${sub}</div>`}<div style="padding:4px 6px;font-size:.85em">${name}</div></div>`;
+  mbox.innerHTML=`<h3>${T('Elegir mapa')}</h3><div style="color:var(--mu);font-size:.85em;margin-bottom:6px">${T('Toca un mapa para jugarlo. Render real del mapa visto desde arriba.')}</div><div id="mpg" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;max-height:62vh;overflow:auto;-webkit-overflow-scrolling:touch">`
+   +card('default',null,T('Clásico'),'🗺')+card('rand',null,T('Aleatorio'),'🎲')+list.map(e=>card(e.id,mapPrev(e.id),mapName(e))).join('')+`</div><div id="mrow"></div>`;
+  const close=()=>{modal.classList.remove('on');res();};
+  mbox.querySelectorAll('.mpc').forEach(c=>c.onclick=()=>{CFG.map=c.dataset.v;saveCfg();close();});
+  const b=document.createElement('button');b.textContent=T('Cerrar');b.className='pri';b.onclick=close;mbox.querySelector('#mrow').appendChild(b);modal.classList.add('on');
+  const on=mbox.querySelector('.mpc.on');if(on)on.scrollIntoView({block:'center'});});}
+async function mapMenu(){await mapPicker();$('bMap').textContent='🗺 '+T('Mapa')+': '+mapLabel();}
 async function settingsPopup(){return new Promise(res=>{const row=(lbl,ctl)=>`<div class="set"><label>${lbl}</label>${ctl}</div>`;
   const chk=(k)=>`<input type="checkbox" data-k="${k}"${CFG[k]?' checked':''} style="width:26px;height:26px">`;
   const sel=(k,opts)=>`<select data-k="${k}">${opts.map(([v,l])=>`<option value="${v}"${CFG[k]===v?' selected':''}>${l}</option>`).join('')}</select>`;
@@ -540,7 +552,7 @@ async function settingsPopup(){return new Promise(res=>{const row=(lbl,ctl)=>`<d
    +row(T('Tamaño de texto'),`<input type="range" min="0.85" max="1.5" step="0.05" value="${CFG.scale}" data-k="scale">`)+row(T('Alto contraste'),chk('contrast'))+row(T('Paleta apta para daltonismo'),chk('cb'))
    +row(T('Ahorro de batería (30 fps)'),chk('battery'))
    +row(T('Calidad gráfica (requiere recargar)'),sel('gfx',[['auto',T('Automática (Máxima)')],['ultra',T('Máxima')],['high',T('Alta')],['mid',T('Media')],['low',T('Baja')]]))
-   +row(T('Mapa'),sel('map',[['default',T('Clásico')],['rand',T('Aleatorio')],...MAPIDX.filter(e=>e.terrain>0).map(e=>[String(e.id),e.name.replace(/^.*\/ /,'')])]))
+   +row(T('Mapa'),`<button id="bMapS" style="display:flex;align-items:center;gap:8px;padding:4px 8px">${CFG.map&&CFG.map!=='default'&&CFG.map!=='rand'?`<img src="${mapPrev(CFG.map)}" style="height:38px;border-radius:4px">`:'🗺'} <span>${mapLabel()}</span></button>`)
    +row(T('Tamaño de las miniaturas'),sel('mini',[['auto',T('Automático')],['real',T('Real (40 mm)')],['big',T('Ampliado ×1,6')]]))
    +row(T('Ventanas de aviso'),sel('popups',[['full',T('Todas (como ahora)')],['ploy',T('Sólo Ardides (Clever Ploy) y combates')]]))
    +row(T('Avisos automáticos'),sel('notices',[['each',T('Uno por aviso (con OK)')],['group',T('Agrupados en un solo aviso')],['log',T('Sólo en el registro')]]))
@@ -551,7 +563,7 @@ async function settingsPopup(){return new Promise(res=>{const row=(lbl,ctl)=>`<d
    +row(T('Idioma'),`<select data-lang><option value="es"${getLang()==='es'?' selected':''}>Español</option><option value="en"${getLang()==='en'?' selected':''}>English</option></select>`)+`<div id="mrow"></div>`;
   mbox.querySelectorAll('[data-k]').forEach(e=>{e.onchange=e.oninput=async()=>{const k=e.dataset.k;CFG[k]=e.type==='checkbox'?e.checked:e.type==='range'?+e.value:e.value;
     if(k==='notify'&&e.checked&&window.Notification&&Notification.permission==='default')await Notification.requestPermission();saveCfg();};});
-  const lg=mbox.querySelector('[data-lang]');lg.onchange=()=>{setLang(lg.value);location.reload();};
+  mbox.querySelector('#bMapS').onclick=async()=>{await mapPicker();res();settingsPopup();};const lg=mbox.querySelector('[data-lang]');lg.onchange=()=>{setLang(lg.value);location.reload();};
   const b=document.createElement('button');b.textContent=T('Cerrar');b.className='pri';b.onclick=()=>{modal.classList.remove('on');res();};mbox.querySelector('#mrow').appendChild(b);modal.classList.add('on');});}
 async function reportPopup(){const txt=X.reportText(g,rec,{settings:CFG});try{await navigator.clipboard.writeText(txt);toast(T('Guardado'));}catch(e){}
   mbox.innerHTML=`<h3>${T('Reportar problema')}</h3><textarea readonly style="width:100%;height:30vh;font-size:11px;background:#0f1522;color:var(--tx)">${txt.replace(/</g,'&lt;')}</textarea><div id="mrow"></div>`;
@@ -583,7 +595,7 @@ async function init(){applyCfg();applyI18n();MINI.k=miniK();
   $('bCamp').onclick=campaignMenu;
   $('bTut').onclick=()=>startAI({teams:[[{names:['Stormtroopers','Snowtroopers']}],[{names:['Stormtroopers','Snowtroopers']}]],seed:7,tutorial:true});
   $('bDaily').onclick=dailyStart;$('bPre').onclick=presetsPopup;
-  $('bOff').onclick=offlinePopup;$('bCont').onclick=savesPopup;$('bTrain').onclick=trainPopup;
+  $('bOff').onclick=offlinePopup;$('bCont').onclick=savesPopup;$('bTrain').onclick=trainPopup;$('bMap').onclick=mapMenu;$('bMap').textContent='🗺 '+T('Mapa')+': '+mapLabel();
   {const b=$('bGal');if(b)b.onclick=()=>openGallery(DATA);}
   $('bRepl').onclick=repliesPopup;
   $('bStats').onclick=()=>popup(T('Estadísticas y logros'),X.statsHtml(getLang()),[{label:T('Cerrar'),pri:1,v:1}]);
