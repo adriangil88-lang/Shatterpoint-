@@ -79,6 +79,7 @@ export {THREE,S};
 const gl=new GLTFLoader(),glCache=new Map();
 let GM={};const gmP=fetch('data/glb_urls.json').then(r=>r.ok?r.json():{}).then(j=>{GM=j}).catch(()=>{});
 let HQ=false,HQP=Promise.resolve(false);export function setHQ(v){HQ=!!v;if(HQ)HQP=fetch('assets_hq/.ok',{method:'HEAD'}).then(r=>r.ok).catch(()=>false);}
+let HQTP=null;const hqTiles=()=>HQTP||(HQTP=fetch('assets_hq/tiles.json').then(r=>r.json()).catch(()=>({})));
 const fixTex=sc=>{sc.traverse(o=>{if(o.isMesh&&o.material){for(const k of ['map','normalMap','roughnessMap','metalnessMap','emissiveMap','aoMap']){const t=o.material[k];if(t){t.anisotropy=ANISO;t.needsUpdate=true;}}}});return sc;};
 function loadGLB(url){if(!glCache.has(url))glCache.set(url,gmP.then(()=>new Promise((res,rej)=>{
   const std=()=>gl.load(GM[url.replace(/^assets\//,'')]||url,g=>res(fixTex(g.scene)),undefined,rej);
@@ -106,6 +107,7 @@ export async function addMapRender(world,list,Q){
       const geo=new THREE.PlaneGeometry(2*r.sx*0.254,2*r.sz*0.254);geo.rotateX(-Math.PI/2);geo.rotateY(Math.PI);
       const png=r.ext==='png';const m=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({map:loadTex(`assets/maps/${r.asset}.${r.ext||'jpg'}`),roughness:1,metalness:0,transparent:png,alphaTest:png?0.02:0,polygonOffset:true,polygonOffsetFactor:-1-i*0.01,polygonOffsetUnits:-1}));
       m.position.y=0.002+i*0.0002;m.receiveShadow=true;w.add(m);
+      HQP.then(async ok=>{if(!(HQ&&ok))return;const man=await hqTiles();const e=man[r.asset];if(!e)return;new THREE.TextureLoader().load(`assets_hq/maps/${r.asset}.${e}`,t=>{t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=ANISO;m.material.map=t;m.material.needsUpdate=true;});});
     }else{
       const root=await loadGLB(`assets/maps/${r.asset}.glb`);const n=root.clone(true);n.scale.set(r.sx*0.254,r.sy*0.254,r.sz*0.254);
       n.traverse(o=>{if(o.isMesh){o.castShadow=Q.shadow>0;o.receiveShadow=true;if(o.material){o.material=o.material.clone();o.material.side=THREE.DoubleSide;o.material.metalness=0.05;o.material.roughness=Math.max(o.material.roughness||0.8,0.7);}}});
