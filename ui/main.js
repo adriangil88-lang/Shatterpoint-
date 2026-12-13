@@ -71,7 +71,7 @@ function lcg(seed){let s=seed>>>0;return()=>{s=(s*1664525+1013904223)>>>0;return
 function aiTeam(seed,enemy){const I=squadInfo();const r=lcg(seed);const T=policy&&policy.squads?policy.squads.choose(I,Math.random,(enemy||[]).flatMap(q=>q.names)):null;return T||randomTeam(I,r);}
 const MAPC={},MAPR={};let MAPIDX=[],curMap=null,mapGrp=null;
 async function loadMap(id){if(id==null||MAPC[id])return id;try{const m=await (await fetch('data/maps/m'+String(id).padStart(3,'0')+'.json')).json();MAPC[id]=m.terrain;MAPR[id]=m.render||[];}catch(e){return null;}return id;}
-function pickMap(seed){const c=CFG.map;if(!c||c==='default'||!MAPIDX.length)return null;const ok=MAPIDX.filter(e=>e.terrain>0);if(c==='rand')return ok[(seed>>>0)%ok.length].id;const n=+c;return ok.some(e=>e.id===n)?n:null;}
+function pickMap(seed){const c=CFG.mapChosen?CFG.map:'rand';if(!c||c==='default'||!MAPIDX.length)return null;const ok=MAPIDX.filter(e=>e.terrain>0);if(c==='rand'){const good=ok.filter(e=>!/^bad Map/i.test(e.name));return good[(seed>>>0)%good.length].id;}const n=+c;return ok.some(e=>e.id===n)?n:null;}
 // Reserva de Fuerza inicial = suma de la Fuerza (V) impresa en las cartas de Perfil de las Unidades del equipo (Core Rules «Will of the Force Pool»)
 const forceOf=L=>L.reduce((t,x)=>t+((DATA[x.n]&&DATA[x.n].squad&&DATA[x.n].squad.force)||0),0);
 function config(seed,teams,mapId){const I=squadInfo();const rnd=lcg(seed);
@@ -534,14 +534,14 @@ async function rivalReplay(){if(!histOk()||!RIV||RIV.end<=RIV.start||aiBusy||bus
 function showMenu(){$('menu').classList.remove('hide');for(const id of ['top','info','log','bar','ask','emotes','coach','rbar'])$(id).classList.add('hide');$('bCont').classList.toggle('hide',!X.listSaves().length);}
 // ---------- ajustes ----------
 const mapName=e=>e.name.replace(/^.*\/ /,'');let MPV=null;const loadMPV=async()=>{if(!MPV)try{MPV=await (await fetch('assets/mapprev.json')).json();}catch(e){MPV={};}};const mapPrev=id=>(MPV&&MPV[+id])||'';
-function mapLabel(){const c=CFG.map;if(!c||c==='default')return T('Clásico');if(c==='rand')return T('Aleatorio');const e=MAPIDX.find(x=>String(x.id)===String(c));return e?mapName(e):T('Clásico');}
+function mapLabel(){const c=CFG.mapChosen?CFG.map:'rand';if(!c||c==='default')return T('Clásico');if(c==='rand')return T('Aleatorio');const e=MAPIDX.find(x=>String(x.id)===String(c));return e?mapName(e):T('Clásico');}
 // Selector de mapa con render de cada mapa (imágenes generadas con el propio renderizador del juego, assets/mapprev)
-async function mapPicker(){await loadMPV();return new Promise(res=>{const cur=String(CFG.map||'default');const list=MAPIDX.filter(e=>e.terrain>0);
+async function mapPicker(){await loadMPV();return new Promise(res=>{const cur=String(CFG.mapChosen?(CFG.map||'default'):'rand');const list=MAPIDX.filter(e=>e.terrain>0);
   const card=(v,img,name,sub)=>`<div class="mpc${String(v)===cur?' on':''}" data-v="${v}" style="border:2px solid ${String(v)===cur?'#4da3ff':'#2a3550'};border-radius:10px;overflow:hidden;background:#0f1522;cursor:pointer">${img?`<img loading="lazy" src="${img}" style="width:100%;display:block;aspect-ratio:1.4;object-fit:cover">`:`<div style="aspect-ratio:1.4;display:flex;align-items:center;justify-content:center;font-size:2.2em">${sub}</div>`}<div style="padding:4px 6px;font-size:.85em">${name}</div></div>`;
   mbox.innerHTML=`<h3>${T('Elegir mapa')}</h3><div style="color:var(--mu);font-size:.85em;margin-bottom:6px">${T('Toca un mapa para jugarlo. Render real del mapa visto desde arriba.')}</div><div id="mpg" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;max-height:62vh;overflow:auto;-webkit-overflow-scrolling:touch">`
    +card('default',null,T('Clásico'),'🗺')+card('rand',null,T('Aleatorio'),'🎲')+list.map(e=>card(e.id,mapPrev(e.id),mapName(e))).join('')+`</div><div id="mrow"></div>`;
   const close=()=>{modal.classList.remove('on');res();};
-  mbox.querySelectorAll('.mpc').forEach(c=>c.onclick=()=>{CFG.map=c.dataset.v;saveCfg();close();});
+  mbox.querySelectorAll('.mpc').forEach(c=>c.onclick=()=>{CFG.map=c.dataset.v;CFG.mapChosen=true;saveCfg();close();});
   const b=document.createElement('button');b.textContent=T('Cerrar');b.className='pri';b.onclick=close;mbox.querySelector('#mrow').appendChild(b);modal.classList.add('on');
   const on=mbox.querySelector('.mpc.on');if(on)on.scrollIntoView({block:'center'});});}
 async function mapMenu(){await mapPicker();$('bMap').textContent='🗺 '+T('Mapa')+': '+mapLabel();}
@@ -552,7 +552,7 @@ async function settingsPopup(){await loadMPV();return new Promise(res=>{const ro
    +row(T('Tamaño de texto'),`<input type="range" min="0.85" max="1.5" step="0.05" value="${CFG.scale}" data-k="scale">`)+row(T('Alto contraste'),chk('contrast'))+row(T('Paleta apta para daltonismo'),chk('cb'))
    +row(T('Ahorro de batería (30 fps)'),chk('battery'))
    +row(T('Calidad gráfica (requiere recargar)'),sel('gfx',[['auto',T('Automática (Máxima)')],['ultra',T('Máxima')],['high',T('Alta')],['mid',T('Media')],['low',T('Baja')]]))
-   +row(T('Mapa'),`<button id="bMapS" style="display:flex;align-items:center;gap:8px;padding:4px 8px">${CFG.map&&CFG.map!=='default'&&CFG.map!=='rand'?`<img src="${mapPrev(CFG.map)}" style="height:38px;border-radius:4px">`:'🗺'} <span>${mapLabel()}</span></button>`)
+   +row(T('Mapa'),`<button id="bMapS" style="display:flex;align-items:center;gap:8px;padding:4px 8px">${CFG.mapChosen&&CFG.map&&CFG.map!=='default'&&CFG.map!=='rand'?`<img src="${mapPrev(CFG.map)}" style="height:38px;border-radius:4px">`:'🗺'} <span>${mapLabel()}</span></button>`)
    +row(T('Tamaño de las miniaturas'),sel('mini',[['auto',T('Automático')],['real',T('Real (40 mm)')],['big',T('Ampliado ×1,6')]]))
    +row(T('Ventanas de aviso'),sel('popups',[['full',T('Todas (como ahora)')],['ploy',T('Sólo Ardides (Clever Ploy) y combates')]]))
    +row(T('Avisos automáticos'),sel('notices',[['each',T('Uno por aviso (con OK)')],['group',T('Agrupados en un solo aviso')],['log',T('Sólo en el registro')]]))
