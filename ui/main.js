@@ -533,10 +533,10 @@ async function rivalReplay(){if(!histOk()||!RIV||RIV.end<=RIV.start||aiBusy||bus
   buildPieces();window.__g=g;sync();renderBar();histBtns();}
 function showMenu(){$('menu').classList.remove('hide');for(const id of ['top','info','log','bar','ask','emotes','coach','rbar'])$(id).classList.add('hide');$('bCont').classList.toggle('hide',!X.listSaves().length);}
 // ---------- ajustes ----------
-const mapName=e=>e.name.replace(/^.*\/ /,'');const mapPrev=id=>`assets/mapprev/m${String(id).padStart(3,'0')}.jpg`;
+const mapName=e=>e.name.replace(/^.*\/ /,'');let MPV=null;const loadMPV=async()=>{if(!MPV)try{MPV=await (await fetch('assets/mapprev.json')).json();}catch(e){MPV={};}};const mapPrev=id=>(MPV&&MPV[+id])||'';
 function mapLabel(){const c=CFG.map;if(!c||c==='default')return T('Clásico');if(c==='rand')return T('Aleatorio');const e=MAPIDX.find(x=>String(x.id)===String(c));return e?mapName(e):T('Clásico');}
 // Selector de mapa con render de cada mapa (imágenes generadas con el propio renderizador del juego, assets/mapprev)
-function mapPicker(){return new Promise(res=>{const cur=String(CFG.map||'default');const list=MAPIDX.filter(e=>e.terrain>0);
+async function mapPicker(){await loadMPV();return new Promise(res=>{const cur=String(CFG.map||'default');const list=MAPIDX.filter(e=>e.terrain>0);
   const card=(v,img,name,sub)=>`<div class="mpc${String(v)===cur?' on':''}" data-v="${v}" style="border:2px solid ${String(v)===cur?'#4da3ff':'#2a3550'};border-radius:10px;overflow:hidden;background:#0f1522;cursor:pointer">${img?`<img loading="lazy" src="${img}" style="width:100%;display:block;aspect-ratio:1.4;object-fit:cover">`:`<div style="aspect-ratio:1.4;display:flex;align-items:center;justify-content:center;font-size:2.2em">${sub}</div>`}<div style="padding:4px 6px;font-size:.85em">${name}</div></div>`;
   mbox.innerHTML=`<h3>${T('Elegir mapa')}</h3><div style="color:var(--mu);font-size:.85em;margin-bottom:6px">${T('Toca un mapa para jugarlo. Render real del mapa visto desde arriba.')}</div><div id="mpg" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;max-height:62vh;overflow:auto;-webkit-overflow-scrolling:touch">`
    +card('default',null,T('Clásico'),'🗺')+card('rand',null,T('Aleatorio'),'🎲')+list.map(e=>card(e.id,mapPrev(e.id),mapName(e))).join('')+`</div><div id="mrow"></div>`;
@@ -545,7 +545,7 @@ function mapPicker(){return new Promise(res=>{const cur=String(CFG.map||'default
   const b=document.createElement('button');b.textContent=T('Cerrar');b.className='pri';b.onclick=close;mbox.querySelector('#mrow').appendChild(b);modal.classList.add('on');
   const on=mbox.querySelector('.mpc.on');if(on)on.scrollIntoView({block:'center'});});}
 async function mapMenu(){await mapPicker();$('bMap').textContent='🗺 '+T('Mapa')+': '+mapLabel();}
-async function settingsPopup(){return new Promise(res=>{const row=(lbl,ctl)=>`<div class="set"><label>${lbl}</label>${ctl}</div>`;
+async function settingsPopup(){await loadMPV();return new Promise(res=>{const row=(lbl,ctl)=>`<div class="set"><label>${lbl}</label>${ctl}</div>`;
   const chk=(k)=>`<input type="checkbox" data-k="${k}"${CFG[k]?' checked':''} style="width:26px;height:26px">`;
   const sel=(k,opts)=>`<select data-k="${k}">${opts.map(([v,l])=>`<option value="${v}"${CFG[k]===v?' selected':''}>${l}</option>`).join('')}</select>`;
   mbox.innerHTML=`<h3>${T('Ajustes')}</h3>`+row(T('Sonido'),chk('sound'))+row(T('Vibración'),chk('haptics'))+row(T('Música ambiental'),chk('music'))
