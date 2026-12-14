@@ -343,7 +343,13 @@ try{const ELOG=()=>JSON.parse(localStorage.getItem('sp_errors')||'[]');const pus
   addEventListener('error',e=>pushE((e.message||'error')+' @'+(e.filename||'').split('/').pop()+':'+e.lineno));addEventListener('unhandledrejection',e=>pushE('promesa: '+(e.reason&&e.reason.message||e.reason)));}catch(e){}
 const saveNow=()=>{try{if(!session&&rec&&g&&g.winner==null&&!rec.tutorial&&rec.acts.length)X.saveGame({...rec,diff:CFG.diff});}catch(e){}};
 addEventListener('pagehide',saveNow);document.addEventListener('visibilitychange',()=>{if(document.hidden)saveNow();});
-if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js').catch(()=>{});
+if('serviceWorker' in navigator&&location.protocol.startsWith('http')){const hadCtl=!!navigator.serviceWorker.controller;
+  navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(reg=>{const chk=()=>reg.update().catch(()=>{});
+    document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')chk();});window.addEventListener('pageshow',chk);setInterval(chk,30*60*1000);}).catch(()=>{});
+  navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!hadCtl||document.getElementById('updBar'))return;
+    const b=document.createElement('div');b.id='updBar';b.style.cssText='position:fixed;left:8px;right:8px;bottom:calc(8px + env(safe-area-inset-bottom));z-index:99999;background:#16203a;border:2px solid #f0c24b;border-radius:12px;padding:10px 12px;display:flex;align-items:center;gap:10px;color:#eef;font-size:15px';
+    b.innerHTML='<span style="flex:1">Hay una versión nueva</span><button id="updGo" style="background:#f0c24b;color:#111;border:0;border-radius:8px;padding:8px 14px;font-weight:700">Actualizar</button><button id="updX" style="background:none;border:0;color:#aab;font-size:20px;padding:4px 8px">✕</button>';
+    document.body.appendChild(b);b.querySelector('#updGo').onclick=()=>location.reload();b.querySelector('#updX').onclick=()=>b.remove();});}
 async function offlinePopup(){if(!('serviceWorker' in navigator)||!location.protocol.startsWith('http')){await ok(T('Este navegador no permite el modo sin conexión (hace falta abrir el juego desde su dirección web).'));return;}
   const st=navigator.storage&&navigator.storage.estimate?await navigator.storage.estimate():null;const free=st?`${((st.quota-st.usage)/1048576)|0} MB ${T('libres')}`:'';
   const v=await popup(T('Jugar sin conexión'),`<div>${T('Esencial')}: ${T('código, datos de unidades, mapas y cartas (unos 40 MB).')}</div><div>${T('Completo')}: ${T('además modelos 3D y texturas (unos 360 MB). Los PDF de reglas y la calidad máxima no se descargan; lo que veas se guarda solo.')}</div><div style="color:var(--mu)">${free}</div>`,[{label:T('Cancelar'),v:0},{label:T('Esencial'),v:'core'},{label:T('Completo'),pri:1,v:'full'}],true);if(!v)return;
