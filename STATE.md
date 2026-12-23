@@ -1158,3 +1158,5 @@ PASO 93: auditoría 16 (oráculo 16, Tablas de pericia y reparto de éxitos). Si
 PASO 94: auditoría 17 (oráculo 17, colocación de peanas). 1 fallo real corregido (Ponerse a cubierto empujaba a través de terreno Infranqueable); mutaciones 8/8; commit local, sin push.
 
 PASO 95: auditoría 18 (oráculo 18, palabras clave). 2 fallos reales corregidos (Escalar no implementado; Tenaz ignoraba empujones de la Tabla); 3 falsos positivos de oráculos antiguos (O13 «gastas», O13 reparto de ganancias, O10 doble combate); mutaciones 9/10 detectadas (M7 documentada); commit local, sin push.
+
+PASO 96: auditoría 19 (oráculo 19, Árbol de combate). Sin fallos reales del motor; mutaciones 7/8 (M2 equivalente); commit local, sin push.
