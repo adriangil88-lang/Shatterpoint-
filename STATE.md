@@ -1152,3 +1152,5 @@ PASO 90: auditoría 13 (oráculo 13, Fuerza y acciones). 4 fallos reales corregi
 PASO 91: auditoría 14 (oráculo 14, Condiciones y Puntos de Acceso). 3 fallos reales corregidos (Inmovilizado en movimientos personales/de efectos, Extenuado al completar acción, Reposicionar y Puntos de Acceso); mutaciones 8/8; commit local, sin push.
 
 PASO 92: auditoría 15 (oráculo 15, límites de uso de capacidades y Reactivas por suceso). 2 fallos reales corregidos (Identidades gastaban/bloqueaban la Reactiva del suceso; Reactivas de herido-por-ataque y post-efecto sin agrupar); mutaciones 7/8 + M7 por O13; commit local, sin push.
+
+PASO 93: auditoría 16 (oráculo 16, Tablas de pericia y reparto de éxitos). Sin fallos reales del motor; mutaciones 8/8; commit local, sin push.
