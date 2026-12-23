@@ -3,7 +3,7 @@ import * as Geo from './geometry.js';
 import {RNG} from './rng.js';
 import {rollAttack} from './dice.js';
 import {STATUS,focusAura} from './effects.js';
-import {xc} from './xc.js';
+import {xc,xcA} from './xc.js';
 import {candidates,H} from './actions.js';
 import {removeMomentum} from './meter.js';
 import {fok,fpay} from './fpay.js';
@@ -69,7 +69,7 @@ export function legalDeploy(g){
   const RG=Math.max(covertRange(g,c.owner,c.unit),(g.players[c.owner].units[c.unit].abilityImpl||[]).reduce((m,ab)=>ab.status==='auto'&&ab.impl&&ab.impl.type==='deploy_range'?Math.max(m,ab.impl.range):m,1)); // 356/443: «dentro de Alcance 3 del primer personaje de la Unidad Principal»
   // 414: los Clone Trooper Supporting de la escuadra pueden desplegarse a Alcance 1 de un personaje (ya colocado) de la Unidad con la capacidad
   const CU=g.players[c.owner].units[c.unit];
-  const extraAn=(CU.role==='Supporting'?Object.values(g.players[c.owner].units).filter(V=>V.id!==CU.id&&(V.abilityImpl||[]).some(ab=>ab.status==='auto'&&ab.impl&&ab.impl.type==='deploy_range'&&ab.impl.supporting_tag&&(CU.tags||[]).includes(ab.impl.supporting_tag))):[]).flatMap(V=>Object.values(g.chars).filter(o=>o.owner===c.owner&&o.unit===V.id&&o.placed!==false));
+  const extraAn=(CU.role==='Supporting'?Object.values(g.players[c.owner].units).filter(V=>V.id!==CU.id&&sqOf(V)===sqOf(CU)&&(V.abilityImpl||[]).some(ab=>ab.status==='auto'&&ab.impl&&ab.impl.type==='deploy_range'&&ab.impl.supporting_tag&&(CU.tags||[]).includes(ab.impl.supporting_tag))):[]).flatMap(V=>Object.values(g.chars).filter(o=>o.owner===c.owner&&o.unit===V.id&&o.placed!==false));
   for(const [an2,RG2] of [[an,RG],...extraAn.map(o=>[o,1])]){
   for(const f of[0.3,0.45,0.6,0.75,0.9])for(let i=0;i<48;i++){const ang=i*Math.PI/24,R=an2.r+c.r+Geo.rangeMM(RG2)*f*0.98,d={x:an2.x+Math.cos(ang)*R,y:an2.y+Math.sin(ang)*R,r:c.r};
     if(Geo.inField(d)&&free(g,c,d)&&okTerrain(g,d)&&Geo.inRange(c.placed===false?{...c,x:d.x,y:d.y}:c,an2,RG2))out.push({type:'DEPLOY',char:c.id,x:Math.round(d.x*10)/10,y:Math.round(d.y*10)/10});}}
@@ -125,7 +125,7 @@ export function startActEffects(g,p){const q=[];const P=g.players[p];const rc=P.
     const sel=ab.impl.sel||[];if(!sel.some(x=>(!x.role||x.role===A.role)&&(!x.tag||(A.tags||[]).includes(x.tag))))continue;
     const mine=Object.values(g.chars).filter(c=>c.owner===p&&c.unit===U.id&&!c.defeated);
     if(!mine.some(m=>ac0.some(a=>Geo.inRange(m,a,ab.impl.range))))continue;
-    const c=ab.kind==='R'?(ab.force||0)+xc(U):0;
+    const c=ab.kind==='R'?(ab.force||0)+xcA(ab,U):0;
     if(!(g.used&&g.used[p+':'+U.id+':'+ab.id])&&fok(g,P,U,c))q.push({p,unit:U.id,id:ab.id,kind:'dash_start',stage:'use',act:A.id});}}}
   // «Hidden Cache»: al inicio de su activación, si un personaje de la Unidad está a G2 de una Cache aliada, un personaje puede curar dos veces (RR)
   if((A.advs||[]).includes('Hidden Cache')&&(g.advTokens||[]).some(t=>t.kind==='cache'&&t.owner===p&&Object.values(g.chars).some(c=>c.owner===p&&c.unit===A.id&&!c.defeated&&Geo.inRange(c,{x:t.x,y:t.y,r:0},2))))q.push({p,unit:A.id,id:'adv:Hidden Cache',kind:'cache_heal',stage:'h1'});
@@ -136,7 +136,7 @@ export function startActEffects(g,p){const q=[];const P=g.players[p];const rc=P.
     const sel=ab.impl.sel||[];if(!sel.some(x=>(!x.role||x.role===A.role)&&(!x.tag||(A.tags||[]).includes(x.tag))))continue;
     const mine=Object.values(g.chars).filter(c=>c.owner===p&&c.unit===U.id&&!c.defeated);
     if(!mine.some(m=>ac.some(a=>Geo.inRange(m,a,ab.impl.range))))continue;
-    const c=(ab.force||0)+xc(U);
+    const c=(ab.force||0)+xcA(ab,U);
     if(!(g.used&&g.used[p+':'+U.id+':'+ab.id])&&fok(g,P,U,c))q.push({p,unit:U.id,id:ab.id,kind:'remove_cond',stage:'use',act:A.id});}}
   return q;}
 export function revealEffects(g,p){const q=[];const P=g.players[p];
@@ -144,7 +144,7 @@ export function revealEffects(g,p){const q=[];const P=g.players[p];
     const R=P.units[t.res];if(P.deck.length>0&&P.force.cur>=1&&R&&!R.defeated)q.push({p,unit:t.thrawn,id:t.id,kind:'thrawn_res',stage:'use',res:t.res});}
   for(const U of Object.values(P.units)){if(U.defeated)continue;for(const ab of (U.abilityImpl||[])){
     if(ab.status!=='auto'||!ab.impl||ab.impl.event!=='after_reveal')continue;
-    const c=(ab.force||0)+xc(U);
+    const c=(ab.force||0)+xcA(ab,U);
     if(!(g.used&&g.used[p+':'+U.id+':'+ab.id])&&fok(g,P,U,c))q.push({p,unit:U.id,id:ab.id,kind:'reveal_tag',stage:'use'});}}
   for(const U of Object.values(P.units)){if(U.defeated)continue;for(const ab of (U.abilityImpl||[]))
     if(ab.status==='auto'&&ab.impl&&ab.impl.type==='multi'&&ab.impl.parts.some(x=>x.event==='after_reveal_share')&&shareTargets(g,p,U).length)q.push({p,unit:U.id,id:ab.id,kind:'share_tag',stage:'unit'});}
@@ -204,7 +204,7 @@ export function applyEffect(g,act){const pd=g.pending,q=pd.queue[0],U=g.players[
     else{addTags(q.to,[act.tag],true);announce(g,`${U.name} («${ab.name}»): ${q.to.name} gana la Etiqueta ${act.tag} hasta el final del turno.`);}}
   else if(q.kind==='dash_start'){
     if(act.type==='EFFECT_SKIP')announce(g,`${U.name} no usa «${ab.name}».`);
-    else if(q.stage==='use'){const c=ab.kind==='R'?(ab.force||0)+xc(U):0;fpay(g,g.players[q.p],U,c);g.used=g.used||{};g.used[q.p+':'+U.id+':'+ab.id]=1;announce(g,`${U.name} usa «${ab.name}» (coste ${c} de Fuerza): ${ab.text}`);q.stage='move';done=false;}
+    else if(q.stage==='use'){const c=ab.kind==='R'?(ab.force||0)+xcA(ab,U):0;fpay(g,g.players[q.p],U,c);g.used=g.used||{};g.used[q.p+':'+U.id+':'+ab.id]=1;announce(g,`${U.name} usa «${ab.name}» (coste ${c} de Fuerza): ${ab.text}`);q.stage='move';done=false;}
     else{const ch=g.chars[act.char];const r=Geo.canMoveTo(ch,act.dest,'run',Object.values(g.chars),g.terrain||[]);if(!r.ok)throw new Error(r.why);ch.x=r.dest.x;ch.y=r.dest.y;ch.z=r.dest.z;announce(g,`${U.name} hace una Carrera.`);}}
   else if(q.kind==='cache_heal'){
     if(act.type==='EFFECT_SKIP')announce(g,`${U.name} («Hidden Cache»): no cura${q.stage==='h2'?' una segunda vez':''}.`);
@@ -212,7 +212,7 @@ export function applyEffect(g,act){const pd=g.pending,q=pd.queue[0],U=g.players[
       if(q.stage==='h1'){q.stage='h2';done=false;}}}
   else if(q.kind==='remove_cond'){const A=g.players[q.p].units[q.act];
     if(q.stage==='use'){if(act.type==='EFFECT_SKIP')announce(g,`${U.name} no usa «${ab.name}».`);
-      else{const c=(ab.force||0)+xc(U);fpay(g,g.players[q.p],U,c);g.used=g.used||{};g.used[q.p+':'+U.id+':'+ab.id]=1;
+      else{const c=(ab.force||0)+xcA(ab,U);fpay(g,g.players[q.p],U,c);g.used=g.used||{};g.used[q.p+':'+U.id+':'+ab.id]=1;
         const sts=Object.keys(A.status);announce(g,`${U.name} usa «${ab.name}» (coste ${c} de Fuerza): ${A.name} puede retirar una condición.`);
         if(sts.length===1){delete A.status[sts[0]];announce(g,`${A.name} retira ${STATUS[sts[0]]||sts[0]}.`);}else{q.stage='pick';done=false;}}}
     else if(act.status==='__none')announce(g,`${A.name} ya no tiene ninguna condición que retirar.`);
@@ -225,7 +225,7 @@ export function applyEffect(g,act){const pd=g.pending,q=pd.queue[0],U=g.players[
     else{if(act.type==='EFFECT_DASH'){const ch=g.chars[act.char];const r=Geo.canMoveTo(ch,act.dest,'advance',Object.values(g.chars),g.terrain||[]);if(!r.ok)throw new Error(r.why);ch.x=r.dest.x;ch.y=r.dest.y;ch.z=r.dest.z;announce(g,`${R.name} se Reposiciona.`);}}}
   else if(q.kind==='reveal_tag'){
     if(q.stage==='use'){if(act.type==='EFFECT_SKIP'){announce(g,`${U.name} no usa «${ab.name}».`);}
-      else{const c=(ab.force||0)+xc(U);fpay(g,g.players[q.p],U,c);g.used=g.used||{};g.used[q.p+':'+U.id+':'+ab.id]=1;announce(g,`${U.name} usa «${ab.name}» (coste ${c} de Fuerza): gana una Etiqueta a elección hasta el final del turno.`);q.stage='tag';done=false;}}
+      else{const c=(ab.force||0)+xcA(ab,U);fpay(g,g.players[q.p],U,c);g.used=g.used||{};g.used[q.p+':'+U.id+':'+ab.id]=1;announce(g,`${U.name} usa «${ab.name}» (coste ${c} de Fuerza): gana una Etiqueta a elección hasta el final del turno.`);q.stage='tag';done=false;}}
     else{addTags(U,[act.tag],true);announce(g,`${U.name} gana la Etiqueta ${act.tag} hasta el final del turno.`);}}
   if(q.kind==='reserve_jump'){
     if(act.type==='EFFECT_DASH'){const ch=g.chars[act.char];const r=Geo.canMoveTo(ch,act.dest,'jump',Object.values(g.chars),g.terrain||[]);if(!r.ok)throw new Error(r.why);ch.x=r.dest.x;ch.y=r.dest.y;ch.z=r.dest.z;announce(g,`${U.name} («${ab.name}»): un personaje hace JUMP.`);}

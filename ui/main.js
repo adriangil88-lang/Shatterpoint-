@@ -40,7 +40,7 @@ const ok=(text)=>popup(T('Aviso'),text,[{label:T('OK'),pri:1,v:1}]);
 // ---------- escenario ----------
 function stancesOf(d){const o={};for(const nm of d.stances){const k=nm.split('|').pop();if(d.stanceData[nm]&&(d.stanceData[nm].melee||d.stanceData[nm].ranged))o[k]=d.stanceData[nm];/* posturas placeholder sin datos: no se ofrecen */}return o;}
 function mkUnit(name){const d=DATA[name];const ss=stancesOf(d);const k0=Object.keys(ss)[0];
-  return{id:name,name,stamina:+d.stamina,durability:+d.durability,chars:d.chars||1,base:d.base||40,stance:ss[k0],stances:ss,stanceKey:k0,tags:d.tags||[],role:d.role||null,abilityImpl:d.abilityImpl};}
+  return{id:name,name,stamina:+d.stamina,durability:+d.durability,chars:d.chars||1,base:d.base||40,stance:ss[k0],stances:ss,stanceKey:k0,tags:d.tags||[],role:d.role||null,abilityImpl:d.abilityImpl,forcePts:(d.squad&&d.squad.force)??0};}
 // Apéndice C (Core Rules 2026): una Unidad Cross-Era puede incluirse en cualquiera de las Eras mostradas en su carta o en cualquiera que quede entre ellas cronológicamente
 const ERA_ORDER=['Fall of the Jedi','Reign of the Empire','Age of Rebellion','The New Republic','New Republic'];
 function crossEra(e){if(!e||e.length<2)return e;const ix=e.map(x=>x==='New Republic'?3:ERA_ORDER.indexOf(x)).filter(i=>i>=0);if(!ix.length)return e;const lo=Math.min(...ix),hi=Math.max(...ix);const names=['Fall of the Jedi','Reign of the Empire','Age of Rebellion',e.includes('The New Republic')?'The New Republic':'New Republic'];return names.slice(lo,hi+1);}

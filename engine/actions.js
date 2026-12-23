@@ -12,7 +12,7 @@ import {hasPart} from './cond.js';
 import {fortReady,fortStance,EMPLACED} from './advantage.js';
 import {applyDamage,giveStatus,STATUS,payStrain,coverWhileEngaged} from './effects.js';
 import {contesting,keepsControl} from './objectives.js';
-import {xc,strainDisc,coverDisc} from './xc.js';
+import {xc,xcA,strainDisc,coverDisc} from './xc.js';
 import {gainCover,canGainCover,loseAllCover} from './cover.js';
 export const H={}; // enlaces con game.js (shuffleIn) para evitar importación circular
 const GeoEng=(a,b,t)=>Geo.engagedWith(a,b,t);
@@ -33,7 +33,7 @@ export const usedT=(g,o,u,ab)=>((g.used&&g.used[o+':'+u+':'+ab.id])||0)>=((ab.im
 // 173 «Una vez por Turno, cuando una Unidad Jedi aliada usa una capacidad [ACTIVE] o [REACTIVE], si está a alcance 3 de una Unidad aliada Herida, reduce su coste en [FORCE]1» (se devuelve 1 de Fuerza al pagar)
 function jediDiscount(g,o,u,ab){
   if(ab.kind!=='A'&&ab.kind!=='R')return;const P=g.players[o],U=P.units[u];if(!U||!(U.tags||[]).includes('Jedi'))return;
-  const paid=(ab.force?+ab.force:0)+xc(U);if(paid<1)return;
+  const paid=(ab.force?+ab.force:0)+xcA(ab,U);if(paid<1)return;
   const mine=chars(g).filter(c=>c.owner===o&&c.unit===u&&!c.defeated);
   const near=Object.values(P.units).some(W=>!W.defeated&&W.id!==u&&W.wounded&&chars(g).some(c=>c.owner===o&&c.unit===W.id&&!c.defeated&&mine.some(m=>Geo.inRange(m,c,3))));
   if(!near)return;
@@ -47,7 +47,7 @@ function stanceDiscount(g,o,u,ab){
   if(ab.kind!=='A'&&ab.kind!=='R')return;const P=g.players[o],U=P.units[u];if(!U||U.wounded)return;
   const hab=(U.abilityImpl||[]).find(x=>x.status==='auto'&&x.impl&&x.impl.first_discount_stance);if(!hab)return;const part={stance:hab.impl.first_discount_stance};
   if((U.stance&&U.stance.stance)!==part.stance)return;
-  const paid=(ab.force?+ab.force:0)+xc(U);const k=o+':'+u+':stdisc';g.used=g.used||{};
+  const paid=(ab.force?+ab.force:0)+xcA(ab,U);const k=o+':'+u+':stdisc';g.used=g.used||{};
   if(g.used[k])return;g.used[k]=1;if(paid<1)return;
   P.force.cur=Math.min(P.force.max,P.force.cur+1);announce(g,`${U.name} (Postura ${part.stance}): el coste de «${ab.name}» se reduce en 1 de Fuerza (primera capacidad Activa/Reactiva del Turno).`);}
 export const markT=(g,o,u,ab)=>{g.used=g.used||{};const k=o+':'+u+':'+ab.id;g.used[k]=(g.used[k]||0)+1;jediDiscount(g,o,u,ab);stanceDiscount(g,o,u,ab);};
@@ -96,7 +96,7 @@ function innateCombatAfter(g,p,pd,A){
   return false;}
 function afterEvent(g,p,pd,U,event){
   if(event==='after_combat_action'&&innateCombatAfter(g,p,pd,U))return;
-  const cost=ab=>(ab.force||0)+xc(U);
+  const cost=ab=>(ab.force||0)+xcA(ab,U);
   pd.abilUsed=pd.abilUsed||{};
   const opts=(U.abilityImpl||[]).filter(ab=>ab.status!=='todo'&&ab.impl&&ab.impl.type==='reactive'&&ab.impl.event===event&&!usedT(g,p,pd.unit,ab)&&g.players[p].force.cur>=cost(ab)&&ab.impl.ops.every(op=>(op.op!=='focus_action'||allyNear(g,p,pd,op))&&(op.op!=='attack_fixed'||(g.lastAtkTarget&&g.lastAtkTarget.owner!==p))&&(op.op!=='attack_same'||(g.actTargets&&g.actTargets.length))));
   if(opts.length){pd.sub={action:'AFTER_COMBAT',options:opts.map(o=>o.id),queue:[]};return;}
@@ -106,7 +106,7 @@ function allyAfter(g,p,pd){
   const A=g.players[p].units[pd.unit],P=g.players[p],opts=[];
   for(const U2 of Object.values(P.units)){if(U2.defeated||!unitChars(g,p,U2.id).length)continue;
     for(const ab of (U2.abilityImpl||[])){if(ab.status==='todo'||!ab.impl||ab.impl.type!=='reactive'||ab.impl.event!=='ally_combat_after'||usedT(g,p,U2.id,ab))continue;
-      if(P.force.cur<(ab.force||0)+xc(U2))continue;const i=ab.impl;
+      if(P.force.cur<(ab.force||0)+xcA(ab,U2))continue;const i=ab.impl;
       if(!(i.ally_any||[]).some(f=>(!f.tag||(A.tags||[]).includes(f.tag))&&(!f.role||A.role===f.role)))continue;
       if(i.exclude_self&&U2.id===pd.unit)continue;
       if(i.src_not_wounded&&U2.wounded)continue;
@@ -125,10 +125,10 @@ export function moveKinds(g,c){ // §16: trabado con unidad no herida → corre 
   const eng=isEngaged(g,c);const Uc=g.players[c.owner].units[c.unit];const cl=(Uc.abilityImpl||[]).some(ab=>ab.status==='auto'&&ab.impl&&ab.impl.type==='climb_engaged');const cl2=!cl&&Object.values(g.players[c.owner].units).some(V=>!V.defeated&&V.stance&&(V.abilityImpl||[]).some(ab=>ab.status==='auto'&&ab.impl&&(ab.impl.type==='multi'?ab.impl.parts:[ab.impl]).some(i=>i.type==='aura_climb_engaged'&&V.stance.stance===i.src_stance&&(Uc.tags||[]).includes(i.tag)&&Object.values(g.chars).some(x=>x.owner===c.owner&&x.unit===V.id&&!x.defeated&&Geo.inRange(x,c,i.range)))));
   const ea=eng?(engAdv(Uc)||((c.owner===1&&g.le&&g.le.effects&&g.le.effects.redeployAbility)?{dmg:0,name:'Redeploy'}:null)):null;const k=eng?((cl||cl2)?['run','climb','jump']:['run','jump']).concat(ea?['advance']:[]):['advance','run','climb','jump'];return k;}
 // Capacidades Activas (J): en cualquier momento de la activación; coste de Fuerza = coste + 1 por Herida y por Lesión; si no hay fichas, no se puede.
-const abFull=(U,ab)=>(ab.force||0)+xc(U);
+const abFull=(U,ab)=>(ab.force||0)+xcA(ab,U);
 function covVariants(g,p,U,id,base){const ab=U&&(U.abilityImpl||[]).find(x=>x.id===id);if(!ab)return[base];const fu=abFull(U,ab),md=coverDisc(U,fu),o=[base];for(let n=1;n<=md;n++)if(fok(g,g.players[p],U,fu-n))o.push({...base,cov:n});return o;}
 function coverPay(g,U,full,req){const n=Math.min(Math.max(0,req||0),coverDisc(U,full));if(n>0){U.cover-=n;announce(g,`${U.name} («Impatience»): retira ${n} ficha${n>1?'s':''} de Resguardo para reducir el coste en ${n} de Fuerza.`);}return full-n;}
-export function abilityCost(U,ab){const c=(ab.force||0)+xc(U);return c-strainDisc(U,c);}
+export function abilityCost(U,ab){const c=(ab.force||0)+xcA(ab,U);return c-strainDisc(U,c);}
 // 360 (Lord Maul, Sustained By Rage): si no está Herida, al gastar Fuerza para usar una capacidad puede sufrir DAÑO igual al coste en su lugar
 export const ragePay=(U,ab)=>!U.wounded&&abilityCost(U,ab)>0&&(U.abilityImpl||[]).some(x=>x.status==='auto'&&x.impl&&(x.impl.type==='multi'?x.impl.parts:[x.impl]).some(q=>q.type==='pay_force_with_damage'));
 // 396 (Jyn Erso, Time to Fight Is Now): una Unidad aliada Rebel Alliance sin Fuerza lista suficiente para una capacidad puede gastar 1 Momentum en su lugar
@@ -606,9 +606,9 @@ export function legalActionsAct(g){
     if(s.action==='MOVE'&&s.forced&&out.length>1)out.shift();
     if(s.action==='COMBAT'){const AU=s.atkUnit!==undefined?g.players[p].units[s.atkUnit]:U,st=AU.stance;
       const ox=(s.rangeFrom&&g.chars[s.rangeFrom])||ch;
-      for(const ab of (AU.abilityImpl||[]).filter(x=>x.status==='auto'&&x.impl&&x.impl.type==='combat_boost')){const c0=(ab.force||0)+xc(AU);
+      for(const ab of (AU.abilityImpl||[]).filter(x=>x.status==='auto'&&x.impl&&x.impl.type==='combat_boost')){const c0=(ab.force||0)+xcA(ab,AU);
         if(!s.boost&&!s.attacked&&!s.reaction&&s.fixedAtk==null&&fok(g,g.players[p],AU,c0)&&!usedT(g,p,AU.id,ab))out.push({type:'COMBAT_BOOST',id:ab.id});}
-      {const ab=(AU.abilityImpl||[]).find(x=>x.status==='auto'&&x.impl&&x.impl.type==='range_from_ally'),c382=ab?(ab.force||0)+xc(AU):0;
+      {const ab=(AU.abilityImpl||[]).find(x=>x.status==='auto'&&x.impl&&x.impl.type==='range_from_ally'),c382=ab?(ab.force||0)+xcA(ab,AU):0;
        if(ab&&!s.rangeFrom&&st.ranged&&!isEngaged(g,ch)&&fok(g,g.players[p],AU,c382)&&!usedT(g,p,AU.id,ab)&&!s.fixedAtk)
          for(const al of chars(g).filter(c=>c.owner===p&&!c.defeated&&c.id!==ch.id&&Geo.inRange(ch,c,ab.impl.range)&&Geo.hasLOS(ch,c,g.terrain||[])))out.push({type:'RANGE_FROM',char:al.id});}
       for(const o of chars(g).filter(o=>!o.defeated&&!o.mounted&&!o.hidden&&o.owner!==p&&!shieldBlocked(g,ch,o)&&(!s.targetRole||g.players[o.owner].units[o.unit].role===s.targetRole)&&(!s.contestingOnly||(g.objectives||[]).some(ob=>ob.active&&contesting(g,ob)[o.owner].some(c=>c.id===o.id)))&&(!s.scope||(s.maxRange&&!(Geo.inRange(ch,o,s.maxRange)&&Geo.hasLOS(ch,o,g.terrain||[]))?false:s.scope==='same_chars'?(s.refChars||[]).includes(o.id):(!s.ref||(s.scope==='different_unit'?(o.owner!==s.ref.owner||o.unit!==s.ref.unit):(o.owner===s.ref.owner&&o.unit===s.ref.unit))))))){
@@ -775,9 +775,9 @@ function applyAct0(g,act){
       if(act.what==='damage'){U.damage=Math.max(0,U.damage-1);announce(g,`${U.name} se cura 1 de daño.`);}else{delete U.status[act.what];announce(g,`${U.name} retira ${act.what}.`);}
       if(!s.tactic&&!s.reaction)payStrain(g,p,pd.unit);next();break;}
     case'COVER_CHAR':{ch.x=act.dest.x;ch.y=act.dest.y;if(!s.coverGot){s.coverGot=true;gainCover(g,p,pd.unit,1,'Ponerse a cubierto');}if(!s.tactic&&!s.reaction)payStrain(g,p,pd.unit);next();break;}
-    case'COMBAT_BOOST':{const AU0=s.atkUnit!==undefined?g.players[p].units[s.atkUnit]:U,ab=(AU0.abilityImpl||[]).find(x=>x.id===act.id),c0=(ab.force||0)+xc(AU0);
+    case'COMBAT_BOOST':{const AU0=s.atkUnit!==undefined?g.players[p].units[s.atkUnit]:U,ab=(AU0.abilityImpl||[]).find(x=>x.id===act.id),c0=(ab.force||0)+xcA(ab,AU0);
       fpay(g,g.players[p],AU0,c0);markT(g,p,AU0.id,ab);s.boost={...ab.impl,name:ab.name,used:false};announce(g,`${AU0.name} usa la reactiva «${ab.name}» (coste ${c0} de Fuerza): ${ab.text}`);break;}
-    case'RANGE_FROM':{const AU0=s.atkUnit!==undefined?g.players[p].units[s.atkUnit]:U,ab=(AU0.abilityImpl||[]).find(x=>x.impl&&x.impl.type==='range_from_ally'),c382=(ab.force||0)+xc(AU0);
+    case'RANGE_FROM':{const AU0=s.atkUnit!==undefined?g.players[p].units[s.atkUnit]:U,ab=(AU0.abilityImpl||[]).find(x=>x.impl&&x.impl.type==='range_from_ally'),c382=(ab.force||0)+xcA(ab,AU0);
       fpay(g,g.players[p],AU0,c382);markT(g,p,AU0.id,ab);s.rangeFrom=act.char;announce(g,`${AU0.name} usa la reactiva «${ab.name}» (coste ${c382} de Fuerza): alcance y LOS se miden desde ${g.players[p].units[g.chars[act.char].unit].name}.`);break;}
     case'ATTACK':{
       const tg=g.chars[act.target],T=g.players[tg.owner].units[tg.unit];

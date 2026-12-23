@@ -29,7 +29,7 @@ import {condImmune,hasPart,condDice,condKw,condDefFaces,condAtkFaces,condOk} fro
 import {owtfPre,owtfMalice,owtfPost,hasPart as owtfHas} from './owtf.js';
 import {contesting} from './objectives.js';
 import * as GeoB from './geometry.js';
-import {xc} from './xc.js';
+import {xc,xcA} from './xc.js';
 import {jailMeleeDamage} from './jailbreak.js';
 import {gainCover,canGainCover,loseAllCover} from './cover.js';
 import {renewDeck,purgeUnitCards} from './game.js';
@@ -44,7 +44,7 @@ const woundPart=ab=>ab.impl&&(ab.impl.type==='multi'?ab.impl.parts.find(x=>x.typ
 function* woundReact(g,attacker,defender,wasWounded,atkKind){
   const A=g.players[attacker.owner].units[attacker.unit],D=g.players[defender.owner].units[defender.unit],P=g.players[attacker.owner];
   if(wasWounded||!D.wounded||A.defeated)return;
-  const cost=ab=>(ab.force||0)+xc(A);
+  const cost=ab=>(ab.force||0)+xcA(ab,A);
   const opts=(A.abilityImpl||[]).filter(ab=>(ab.kind==='R'||ab.kind==='I'||ab.kind==='U')&&ab.status==='auto'&&woundPart(ab)&&(ab.kind!=='R'||fok(g,P,A,cost(ab)))&&(ab.kind!=='R'&&!woundPart(ab).once_per_turn||!usedT(g,attacker.owner,A.id,ab)));
   for(const ab of opts){
   if(ab.kind==='R'){const ch=yield{type:'REACTION',player:attacker.owner,options:[ab.id],kind:'wounds'};
@@ -94,7 +94,7 @@ export function* moveEndReact(g,actOwner,actUnit){
   for(const U of Object.values(Po.units)){if(U.defeated||U.id===actUnit)continue;
     for(const ab of (U.abilityImpl||[]).filter(x=>x.status==='auto'&&x.impl&&x.impl.type==='reactive'&&(x.impl.event==='ally_move_end_focus'||x.impl.event==='ally_move_end_jump'||x.impl.event==='ally_move_end_advance')&&!usedT(g,actOwner,U.id,x))){
       if(ab.impl.ally_tag&&!(T.tags||[]).includes(ab.impl.ally_tag))continue;if(ab.impl.ally_role&&T.role!==ab.impl.ally_role)continue;
-      const cost=(ab.force?+ab.force:0)+xc(U);if(!fok(g,Po,U,cost))continue;
+      const cost=(ab.force?+ab.force:0)+xcA(ab,U);if(!fok(g,Po,U,cost))continue;
       const mine=Object.values(g.chars).filter(c=>c.owner===actOwner&&c.unit===U.id&&!c.defeated);
       if(ab.impl.range!=null&&!theirs.some(t=>mine.some(m=>GeoB.inRange(m,t,ab.impl.range))))continue;if(!mine.length||!theirs.length)continue;
       const ch=yield{type:'REACTION',player:actOwner,options:[ab.id],kind:'enemy_move_end'};
@@ -110,7 +110,7 @@ export function* moveEndReact(g,actOwner,actUnit){
       if(ab.impl.not_wounded&&U.wounded)continue;
       if(ab.impl.enemy_role&&T.role!==ab.impl.enemy_role)continue;
       if(ab.impl.enemy_roles&&!ab.impl.enemy_roles.includes(T.role))continue;
-      const cost=(ab.kind==='R'?(ab.force?+ab.force:0):0)+xc(U);if(!fok(g,P,U,cost))continue;
+      const cost=(ab.kind==='R'?(ab.force?+ab.force:0):0)+xcA(ab,U);if(!fok(g,P,U,cost))continue;
       const mine=Object.values(g.chars).filter(c=>c.owner===opp&&c.unit===U.id&&!c.defeated);
       if(ab.impl.event==='enemy_move_end_engaged'&&!mine.some(m=>theirs.some(t=>GeoB.engagedWith(m,t,g.terrain||[]))))continue;
       if(ab.impl.event==='enemy_move_dash_toward'&&(!mine.length||!theirs.length))continue;
@@ -127,7 +127,7 @@ export function* reserveReact(g,opp,actOwner,actUnit){
   for(const U of Object.values(P.units)){
     if(U.defeated)continue;
     for(const ab of (U.abilityImpl||[]).filter(x=>x.status==='auto'&&x.impl&&x.impl.type==='reserve_react'&&!usedT(g,opp,U.id,x))){
-      const cost=(ab.force?+ab.force:0)+xc(U);
+      const cost=(ab.force?+ab.force:0)+xcA(ab,U);
       if(!fok(g,P,U,cost))continue;
       const pool=Object.values(g.chars).filter(x=>x.owner===opp&&!x.defeated&&(ab.impl.pick_tag?(g.players[x.owner].units[x.unit].tags||[]).includes(ab.impl.pick_tag):x.unit===U.id));
       if(!pool.length||!Object.values(g.chars).some(x=>x.owner===actOwner&&x.unit===actUnit&&!x.defeated))continue;
@@ -155,13 +155,13 @@ function* woundedByReact(g,attacker,defender,wasWounded,atkKind){
   const A=g.players[attacker.owner].units[attacker.unit],D=g.players[defender.owner].units[defender.unit];
   if(wasWounded||!D.wounded||D.defeated||A.defeated)return;
   for(const ab of (D.abilityImpl||[]).filter(x=>x.status==='auto'&&x.impl&&x.impl.type==='reactive'&&x.impl.event==='wounded_by'&&!usedT(g,defender.owner,D.id,x))){
-    if(ab.impl.roll_dmg){const rd=ab.impl.roll_dmg;if(rd.attack&&rd.attack!==atkKind)continue;const Pd=g.players[defender.owner],cst=(ab.kind==='R'?(ab.force?+ab.force:0):0)+xc(D);if(!fok(g,Pd,D,cst))continue;
+    if(ab.impl.roll_dmg){const rd=ab.impl.roll_dmg;if(rd.attack&&rd.attack!==atkKind)continue;const Pd=g.players[defender.owner],cst=(ab.kind==='R'?(ab.force?+ab.force:0):0)+xcA(ab,D);if(!fok(g,Pd,D,cst))continue;
       const chR=yield{type:'REACTION',player:defender.owner,options:[ab.id],kind:'wounded_by'};if(!(chR&&chR.id===ab.id))continue;
       fpay(g,Pd,D,cst);markT(g,defender.owner,D.id,ab);announce(g,`${D.name} usa la reactiva «${ab.name}» (coste ${cst} de Fuerza): ${ab.text}`);
       const rr=rngOf(g),faces=rollAttack(rr,rd.dice);g.rngState=rr.s;const n=faces.filter(f=>rd.count.includes(f)).length;
       announce(g,`${D.name}: tirada de ${rd.dice} dados de ataque → ${faces.join(', ')} (${n} resultado${n===1?'':'s'} que cuentan).`);
       if(n>0){announce(g,`${A.name} sufre ${n} de daño.`);applyDamage(g,attacker.owner,attacker.unit,n);}continue;}
-    if(ab.impl.restore_attack){const Pd=g.players[defender.owner],cst=(ab.kind==='R'?(ab.force?+ab.force:0):0)+xc(D);if(!fok(g,Pd,D,cst))continue;
+    if(ab.impl.restore_attack){const Pd=g.players[defender.owner],cst=(ab.kind==='R'?(ab.force?+ab.force:0):0)+xcA(ab,D);if(!fok(g,Pd,D,cst))continue;
       const chR=yield{type:'REACTION',player:defender.owner,options:[ab.id],kind:'wounded_by'};if(!(chR&&chR.id===ab.id))continue;
       fpay(g,Pd,D,cst);markT(g,defender.owner,D.id,ab);announce(g,`${D.name} usa la reactiva «${ab.name}»: ${ab.text}`);
       D.injuries+=ab.impl.injuries||0;announce(g,`${D.name} gana ${ab.impl.injuries||0} tokens de Lesión.`);
@@ -204,7 +204,7 @@ function* allyWoundsReact(g,attacker,defender,wasWounded){
   for(const U2 of Object.values(P.units)){if(U2.defeated)continue;
     for(const ab of (U2.abilityImpl||[])){const i=ab.status!=='auto'||!ab.impl?null:(ab.impl.type==='reactive'&&ab.impl.event==='ally_wounds'?ab.impl:(ab.impl.type==='multi'?ab.impl.parts.find(q=>q.type==='reactive'&&q.event==='ally_wounds')||null:null));
       if(!i||(i.ally_tag&&!(A.tags||[]).includes(i.ally_tag))||(i.ally_roles&&!i.ally_roles.includes(A.role)))continue;
-      if(i.optional){const cst0=(ab.kind==='R'?(ab.force?+ab.force:0):0)+xc(U2);if(!fok(g,P,U2,cst0))continue;const mine0=Object.values(g.chars).filter(x=>x.owner===attacker.owner&&x.unit===U2.id&&!x.defeated);if(!mine0.length)continue;
+      if(i.optional){const cst0=(ab.kind==='R'?(ab.force?+ab.force:0):0)+xcA(ab,U2);if(!fok(g,P,U2,cst0))continue;const mine0=Object.values(g.chars).filter(x=>x.owner===attacker.owner&&x.unit===U2.id&&!x.defeated);if(!mine0.length)continue;
         const ch0=yield{type:'REACTION',player:attacker.owner,options:[ab.id],kind:'ally_wounds'};if(!(ch0&&ch0.id===ab.id))continue;fpay(g,P,U2,cst0);}
       announce(g,`${U2.name}: «${ab.name}» se activa.`);
       for(const op of i.ops){
@@ -252,7 +252,7 @@ function* allyTargetedReact(g,attacker,defender,akind,aresult){
   if(!dc||!ac||A.defeated||ac.defeated)return;
   for(const U2 of Object.values(P.units)){if(U2.defeated)continue;
     for(const ab of (U2.abilityImpl||[]).filter(x=>x.kind==='R'&&x.status==='auto'&&x.impl&&x.impl.type==='reactive'&&x.impl.event==='ally_targeted'&&!usedT(g,defender.owner,U2.id,x))){
-      const i=ab.impl,cost=(ab.force?+ab.force:0)+xc(U2);
+      const i=ab.impl,cost=(ab.force?+ab.force:0)+xcA(ab,U2);
       if(!fok(g,P,U2,cost))continue;
       if(i.stance_name&&!(U2.stance&&U2.stance.stance===i.stance_name))continue;
       if(i.melee_only&&akind!=='melee')continue;if(i.if_no_hit&&aresult&&aresult.atk.includes('HIT'))continue;
@@ -302,7 +302,7 @@ function* allyWoundedByReact(g,attacker,defender,wasWounded,akind){
       if(pt.refresh_deck){if(pt.ally_roles&&!pt.ally_roles.includes(D.role))continue;const q9=yield{type:'REACTION',player:defender.owner,options:[ab.id],kind:'refresh_deck'};if(q9&&q9.id===ab.id){announce(g,`${U2.name} usa «${ab.name}»: refresca el mazo de Órdenes.`);renewDeck(g,defender.owner);}else announce(g,`${U2.name}: no refresca el mazo de Órdenes.`);continue;}
       const mine=Object.values(g.chars).filter(x=>x.owner===defender.owner&&x.unit===U2.id&&!x.defeated);if(!mine.length)continue;
       if(pt.range&&!mine.some(m=>Object.values(g.chars).some(d=>d.owner===defender.owner&&d.unit===D.id&&!d.defeated&&GeoB.inRange(m,d,pt.range))))continue;
-      const cost=(x=>(x.kind==='R'?(x.force?+x.force:0):0)+xc(U2))(ab);
+      const cost=(x=>(x.kind==='R'?(x.force?+x.force:0):0)+xcA(x,U2))(ab);
       if(ab.kind==='R'){if(!fok(g,P,U2,cost))continue;
         const ch=yield{type:'REACTION',player:defender.owner,options:[ab.id],kind:'ally_wounded'};if(!(ch&&ch.id===ab.id))continue;fpay(g,P,U2,cost);}
       if(!pt.no_mark)markT(g,defender.owner,U2.id,ab0);announce(g,`${U2.name}: «${ab.name}» se activa.`);
@@ -408,7 +408,7 @@ function* selfWoundedReact(g,attacker,defender,wasWounded){
         else{let pk=el[0];if(el.length>1){const c2=yield{type:'TARGET_CHOICE',player:defender.owner,kind:'char',options:el.map(x=>({id:x.f.id,label:g.players[x.f.owner].units[x.f.unit].name}))};pk=el.find(x=>x.f.id===(c2&&c2.id))||el[0];}
           const sv=g.lastAtkTarget;yield* attackFlow(g,{attacker:{owner:defender.owner,unit:D.id,char:mover.id,stance:st,extraDice:0,hadFocus:false,fixedAtk:5},defender:{owner:pk.f.owner,unit:pk.f.unit,char:pk.f.id,stance:g.players[pk.f.owner].units[pk.f.unit].stance,extraDice:0},kind:pk.kind});g.lastAtkTarget=sv;}}}}
   for(const ab of (D.abilityImpl||[]).filter(x=>x.status==='auto'&&x.impl&&x.impl.type==='reactive'&&x.impl.event==='self_wounded'&&!usedT(g,defender.owner,D.id,x))){
-    const cost=(ab.kind==='R'?(ab.force?+ab.force:0):0)+xc(D);if(!fok(g,P,D,cost))continue;
+    const cost=(ab.kind==='R'?(ab.force?+ab.force:0):0)+xcA(ab,D);if(!fok(g,P,D,cost))continue;
     if(ab.kind==='R'){const ch=yield{type:'REACTION',player:defender.owner,options:[ab.id],kind:'self_wounded'};if(!(ch&&ch.id===ab.id))continue;}
     fpay(g,P,D,cost);markT(g,defender.owner,D.id,ab);announce(g,`${D.name} usa «${ab.name}» (coste ${cost} de Fuerza): ${ab.text}`);
     D.injuries=(D.injuries||0)+ab.impl.injuries;announce(g,`${D.name} gana ${ab.impl.injuries} Lesiones.`);
@@ -479,7 +479,7 @@ function* allyReact(g,attacker,defender,timing){if(defender.armored)return;
   const ac=g.chars[attacker.char],dc=g.chars[defender.char];
   for(const U2 of Object.values(P.units)){
     if(U2.id===A.id||U2.defeated)continue;
-    const cost=ab=>(ab.force||0)+xc(U2);
+    const cost=ab=>(ab.force||0)+xcA(ab,U2);
     const mine=Object.values(g.chars).filter(x=>x.owner===attacker.owner&&x.unit===U2.id&&!x.defeated);
     const opts=(U2.abilityImpl||[]).filter(ab=>ab.kind==='R'&&ab.status==='auto'&&ab.impl&&ab.impl.type==='reactive'&&ab.impl.event==='ally_attack'&&ab.impl.timing===timing
       &&(ab.impl.ally_unit?(A.name||'').includes(ab.impl.ally_unit):(A.tags||[]).includes(ab.impl.ally_tag))&&fok(g,P,U2,cost(ab))&&!usedT(g,attacker.owner,U2.id,ab)
@@ -516,7 +516,7 @@ export function* attackFlow(g,{attacker,defender,kind}){
   const as=attacker.stance[kind];let ds=defender.stance[kind]||defender.stance.melee;
   // Reactiva del defensor «Cuando un personaje de esta Unidad es objetivo de un ataque cuerpo a cuerpo… puede cambiar su Postura activa» (+dados si el atacante es Usuario de la Fuerza)
   let extraDef=0,blockDmg=0,blockHeal=0;
-  {const Pd=g.players[defender.owner];const cost=ab=>(ab.force||0)+xc(D);
+  {const Pd=g.players[defender.owner];const cost=ab=>(ab.force||0)+xcA(ab,D);
    const opts=D.defeated?[]:(D.abilityImpl||[]).filter(ab=>ab.kind==='R'&&ab.status!=='todo'&&ab.impl&&ab.impl.type==='reactive'&&ab.impl.event==='targeted'&&ab.impl.as==='defender'&&(ab.impl.attack===kind||ab.impl.attack==='any')&&fok(g,Pd,D,cost(ab))&&!usedT(g,defender.owner,defender.unit,ab));
    if(opts.length){const ch=yield{type:'REACTION',player:defender.owner,options:opts.map(o=>o.id),kind:'targeted'};
      const ab=ch&&ch.id!==undefined?opts.find(o=>o.id===ch.id):null;
@@ -533,7 +533,7 @@ export function* attackFlow(g,{attacker,defender,kind}){
   {const Pd=g.players[defender.owner],acx=g.chars[attacker.char];
    if(acx)for(const U2 of Object.values(Pd.units)){if(U2.defeated)continue;
     const ab=(U2.abilityImpl||[]).find(x=>x.kind==='R'&&x.status==='auto'&&x.impl&&x.impl.type==='status_attacker_near');if(!ab||A.status[ab.impl.status]||A.defeated)continue;
-    const cst=(ab.force||0)+xc(U2);if(!fok(g,Pd,U2,cst)||usedT(g,defender.owner,U2.id,ab))continue;
+    const cst=(ab.force||0)+xcA(ab,U2);if(!fok(g,Pd,U2,cst)||usedT(g,defender.owner,U2.id,ab))continue;
     if(!Object.values(g.chars).some(x=>x.owner===defender.owner&&x.unit===U2.id&&!x.defeated&&GeoB.inRange(x,acx,ab.impl.range)))continue;
     const ch=yield{type:'REACTION',player:defender.owner,options:[ab.id],kind:'targeted'};if(!(ch&&ch.id===ab.id))continue;
     fpay(g,Pd,U2,cst);markT(g,defender.owner,U2.id,ab);announce(g,`${U2.name} usa la reactiva «${ab.name}» (coste ${cst} de Fuerza): ${A.name} gana ${STATUS[ab.impl.status]}.`);yield* condGain(g,attacker.owner,attacker.unit,ab.impl.status);}}
@@ -625,7 +625,7 @@ export function* attackFlow(g,{attacker,defender,kind}){
           if(A.id!==U2.id&&!V)continue;
           nA+=i.dice;announce(g,`${U2.name} («${ab.name}»): +${i.dice} dados al ataque cuerpo a cuerpo.`);}}}}
   // Reactivas opcionales del atacante que añaden dados («este Unidad puede usar esta capacidad. Añade 2 dados a la tirada de ataque»): coste de Fuerza + 1 por Herida y Lesión
-  {const Pa=g.players[attacker.owner];const cost=ab=>(ab.force||0)+xc(A);
+  {const Pa=g.players[attacker.owner];const cost=ab=>(ab.force||0)+xcA(ab,A);
    const opts=(A.abilityImpl||[]).filter(ab=>ab.kind==='R'&&ab.status!=='todo'&&ab.impl&&ab.impl.type==='attack_modifier'&&ab.impl.kind==='add_dice'&&ab.impl.cond&&(ab.impl.cond.target_role||ab.impl.cond.target_contesting||ab.impl.cond.per_enemy_engaged||ab.impl.cond.role_dice)&&(!ab.impl.cond.target_role||D.role===ab.impl.cond.target_role)&&(!ab.impl.cond.attack_kind||ab.impl.cond.attack_kind===kind)&&dicePre(g,attacker,defender,ab,A,D)>0&&(!ab.impl.cond.target_contesting||(g.objectives||[]).some(o=>o.active&&contesting(g,o)[defender.owner].some(c=>c.id===defender.char)))&&fok(g,Pa,A,cost(ab))&&!usedT(g,attacker.owner,attacker.unit,ab));
    if(opts.length){const ch=yield{type:'REACTION',player:attacker.owner,options:opts.map(o=>o.id),kind:'pre'};
      const ab=ch&&ch.id!==undefined?opts.find(o=>o.id===ch.id):null;
@@ -640,7 +640,7 @@ export function* attackFlow(g,{attacker,defender,kind}){
   { // Reactivas opcionales de otra Unidad aliada que añaden dados antes de tirar (247)
     const Pa=g.players[attacker.owner],tcx=g.chars[defender.char]||(defender.armored?null:undefined);if(!tcx&&defender.armored){/* sin posición de objetivo: no hay reactivas de dados aliadas */}else
     for(const U2 of Object.values(Pa.units)){if(U2.defeated)continue;
-      const cst=ab=>ab.kind==='R'?(ab.force||0)+xc(U2):0;
+      const cst=ab=>ab.kind==='R'?(ab.force||0)+xcA(ab,U2):0;
       const dn=ab=>{const i=ab.impl;if(i.fixed_dice)return i.fixed_dice;return Object.values(Pa.units).filter(V=>!V.defeated&&V.id!==A.id&&(V.tags||[]).includes(i.count_tag)&&Object.values(g.chars).some(x=>x.owner===attacker.owner&&x.unit===V.id&&!x.defeated&&GeoB.inRange(x,tcx,i.range)&&GeoB.hasLOS(x,tcx,g.terrain||[]))).length;};
       const engAllyUnits=ab=>Object.values(Pa.units).filter(V=>!V.defeated&&!V.wounded&&(!ab.impl.other_units||V.id!==A.id)&&Object.values(g.chars).some(x=>x.owner===attacker.owner&&x.unit===V.id&&!x.defeated&&GeoB.engagedWith(x,tcx,g.terrain||[])));
       const opts=(U2.abilityImpl||[]).filter(ab=>(ab.kind==='R'||ab.kind==='U'||ab.kind==='I')&&ab.status==='auto'&&ab.impl&&ab.impl.type==='reactive'&&ab.impl.event==='ally_attack_dice'&&(U2.id===A.id||(!ab.impl.self_only&&(A.tags||[]).includes(ab.impl.ally_tag)))&&fok(g,Pa,U2,cst(ab))&&(ab.impl.repeat||!usedT(g,attacker.owner,U2.id,ab))&&dn(ab)>0&&(!ab.impl.contesting_uncontrolled||(g.objectives||[]).some(o=>o.active&&o.control!==attacker.owner&&contesting(g,o)[defender.owner].some(c=>c.id===defender.char)))&&(!ab.impl.lose_momentum||g.meter.ko)&&(!ab.impl.attack_kind||ab.impl.attack_kind===kind)&&(!ab.impl.engaged_allies||engAllyUnits(ab).length>0));
@@ -652,7 +652,7 @@ export function* attackFlow(g,{attacker,defender,kind}){
   {const dcB=g.chars[defender.char],PB=g.players[defender.owner];
    if(dcB&&D.role==='Primary')for(const U2 of Object.values(PB.units)){if(U2.defeated)continue;
      const ab=(U2.abilityImpl||[]).find(x=>x.status==='auto'&&x.impl&&x.impl.type==='staunch_bodyguard');if(!ab)continue;
-     const cst2=(ab.force||0)+xc(U2);if(!fok(g,PB,U2,cst2)||usedT(g,defender.owner,U2.id,ab))continue;
+     const cst2=(ab.force||0)+xcA(ab,U2);if(!fok(g,PB,U2,cst2)||usedT(g,defender.owner,U2.id,ab))continue;
      const mine=Object.values(g.chars).filter(x=>x.owner===defender.owner&&x.unit===U2.id&&!x.defeated&&x.placed!==false);if(!mine.length)continue;
      const chB=yield{type:'REACTION',player:defender.owner,options:[ab.id],kind:'ally_targeted'};if(!(chB&&chB.id===ab.id))continue;
      fpay(g,PB,U2,cst2);markT(g,defender.owner,U2.id,ab);announce(g,`${U2.name} usa la reactiva «${ab.name}» (coste ${cst2} de Fuerza): ${ab.text}`);
@@ -682,7 +682,7 @@ export function* attackFlow(g,{attacker,defender,kind}){
     if(side==='def'&&defender.armored)continue;
     const own=side==='atk'?attacker.owner:defender.owner,chId=side==='atk'?attacker.char:defender.char,Pw=g.players[own],cc=g.chars[chId],CU=g.players[own].units[cc.unit];
     for(const U2 of Object.values(Pw.units)){if(U2.defeated)continue;
-      const cst=ab=>(ab.force||0)+xc(U2);
+      const cst=ab=>(ab.force||0)+xcA(ab,U2);
       const nmax=ab=>{const i=ab.impl;if(i.count==='opp_controlled_objectives')return (g.objectives||[]).filter(o=>o.active&&o.control===1-own).length;if(i.count==='shared_tags')return (CU.tags||[]).filter(t=>(U2.tags||[]).includes(t)).length;return 0;};
       const opts=(U2.abilityImpl||[]).filter(ab=>ab.kind==='R'&&ab.status==='auto'&&ab.impl&&ab.impl.type==='modify_reroll'&&(ab.impl.side==='any'||ab.impl.side===side)&&(!ab.impl.self_unit||U2.id===CU.id)&&fok(g,Pw,U2,cst(ab))&&!usedT(g,own,U2.id,ab)&&nmax(ab)>0&&(side==='atk'?atk:def).length>0);
       if(!opts.length)continue;
@@ -708,7 +708,7 @@ export function* attackFlow(g,{attacker,defender,kind}){
      if(i.self){if(U2.id!==attacker.unit)continue;}else if(i.range!=null&&!Object.values(g.chars).some(x=>x.owner===own&&x.unit===U2.id&&!x.defeated&&GeoB.inRange(x,ac0,i.range)))continue;
      if(i.target_range!=null){const dcT=g.chars[defender.char];if(!dcT||!GeoB.inRange(ac0,dcT,i.target_range))continue;} // 2026 B2 «Close Range Annihilation»: enemigo a Alcance N
      if(!atk.some(f=>fcs.includes(f)))continue;
-     const cst1=ab.kind==='R'?(ab.force||0)+xc(U2):0;if(ab.kind==='R'&&(!fok(g,PA,U2,cst1)||usedT(g,own,U2.id,ab)))continue;
+     const cst1=ab.kind==='R'?(ab.force||0)+xcA(ab,U2):0;if(ab.kind==='R'&&(!fok(g,PA,U2,cst1)||usedT(g,own,U2.id,ab)))continue;
      const ch=yield{type:'REACTION',player:own,options:[ab.id],kind:'modify'};if(!(ch&&ch.id===ab.id))continue;
      if(ab.kind==='R'){fpay(g,PA,U2,cst1);markT(g,own,U2.id,ab);}
      announce(g,`${U2.name} («${ab.name}»): ${AU.name} puede repetir hasta ${i.count} resultado(s) ${fcs.join(' o ')} de su tirada de ataque.`);
@@ -732,7 +732,7 @@ export function* attackFlow(g,{attacker,defender,kind}){
     if(ab&&def.includes('XP')&&def.includes('BLOCK')){const ch=yield{type:'REACTION',player:attacker.owner,options:[ab.id],kind:'modify'};
       if(ch&&ch.id===ab.id){const j=def.indexOf('BLOCK');def[j]='MISS';announce(g,`${A.name} («${ab.name}»): un resultado BLOCK de la tirada de defensa cambia a MISS.`);}}}
   // 2026 Kit Fisto «Create Opening» (R): al atacar un personaje de la Unidad, en Modificar Dados, un resultado de la tirada de defensa pasa a MISS
-  if(attacker.fixedAtk==null&&!A.defeated){const ab=(A.abilityImpl||[]).find(x=>x.status==='auto'&&x.impl&&x.impl.type==='def_to_miss');const cst0=ab?(ab.force||0)+xc(A):0;
+  if(attacker.fixedAtk==null&&!A.defeated){const ab=(A.abilityImpl||[]).find(x=>x.status==='auto'&&x.impl&&x.impl.type==='def_to_miss');const cst0=ab?(ab.force||0)+xcA(ab,A):0;
     if(ab&&def.some(f=>f!=='MISS')&&fok(g,g.players[attacker.owner],A,cst0)&&!usedT(g,attacker.owner,A.id,ab)){const ch=yield{type:'REACTION',player:attacker.owner,options:[ab.id],kind:'modify'};
       if(ch&&ch.id===ab.id){fpay(g,g.players[attacker.owner],A,cst0);markT(g,attacker.owner,A.id,ab);
         const o2=[];def.forEach((f,j)=>{if(f!=='MISS')o2.push({id:'d'+j,label:`Cambiar el dado ${j+1} (${f}) a MISS`});});
@@ -828,9 +828,9 @@ export function* attackFlow(g,{attacker,defender,kind}){
   if(condKw(g,defender.owner,D,defender.char,'Protection')&&dmgPool.n>0&&!(kind==='melee'&&hasPart(A,'ignore_protection'))){dmgPool.n--;announce(g,`${D.name} (Protección) retira 1 daño de la reserva.`);}
   // 389 (Ahsoka Jedi No More): cuando un personaje fuera a sufrir daño de un ataque CaC, la Unidad puede (2 Fuerza) sufrir la mitad (redondeada hacia arriba) y el atacante el resto
   if(kind==='melee'&&dmgPool.n>0&&!D.defeated){const Pd=g.players[defender.owner];
-    const ab=(D.abilityImpl||[]).find(x=>x.status==='auto'&&x.impl&&x.impl.type==='split_damage'&&fok(g,Pd,D,(x.force||0)+xc(D))&&!usedT(g,defender.owner,D.id,x));
+    const ab=(D.abilityImpl||[]).find(x=>x.status==='auto'&&x.impl&&x.impl.type==='split_damage'&&fok(g,Pd,D,(x.force||0)+xcA(x,D))&&!usedT(g,defender.owner,D.id,x));
     if(ab){const chS=yield{type:'REACTION',player:defender.owner,options:[ab.id],kind:'targeted'};
-      if(chS&&chS.id===ab.id){const cs=(ab.force||0)+xc(D);fpay(g,Pd,D,cs);markT(g,defender.owner,D.id,ab);
+      if(chS&&chS.id===ab.id){const cs=(ab.force||0)+xcA(ab,D);fpay(g,Pd,D,cs);markT(g,defender.owner,D.id,ab);
         const half=Math.ceil(dmgPool.n/2),rem=dmgPool.n-half;dmgPool.n=half;
         announce(g,`${D.name} usa «${ab.name}» (coste ${cs} de Fuerza): sufre ${half} de daño y ${A.name} sufre los ${rem} restantes.`);
         if(rem>0)applyDamage(g,attacker.owner,attacker.unit,rem);}}}
@@ -884,7 +884,7 @@ export function* attackFlow(g,{attacker,defender,kind}){
   if(result.dmg>0&&!A.defeated&&(A.tags||[]).includes('Dathomirian')){const Pa=g.players[attacker.owner];
     for(const U2 of Object.values(Pa.units)){if(U2.defeated||A.defeated)continue;
       const ab=(U2.abilityImpl||[]).find(x=>x.kind==='R'&&x.status==='auto'&&x.impl&&x.impl.type==='life_drain');if(!ab)continue;
-      const cst=(ab.force?+ab.force:0)+xc(U2);if(!fok(g,Pa,U2,cst))continue;
+      const cst=(ab.force?+ab.force:0)+xcA(ab,U2);if(!fok(g,Pa,U2,cst))continue;
       if(!(A.damage>0&&!A.wounded)&&!Object.keys(A.status).length)continue;
       const ch=yield{type:'REACTION',player:attacker.owner,options:[ab.id],kind:'ally_post'};if(!(ch&&ch.id===ab.id))continue;
       fpay(g,Pa,U2,cst);announce(g,`${U2.name} («${ab.name}»): ${A.name} puede curar.`);
@@ -910,10 +910,10 @@ export function* attackFlow(g,{attacker,defender,kind}){
   // Reactivas del defensor (Contraataque/Desvío): «Después de que se resuelva un ataque dirigido a un personaje de esta Unidad…» (coste de Fuerza + 1 por Herida y Lesión)
   {const Dn=g.players[defender.owner].units[defender.unit];const Pd=g.players[defender.owner];
    const opts=Dn.defeated?[]:(Dn.abilityImpl||[]).filter(ab=>ab.status!=='todo'&&ab.impl&&ab.impl.type==='reactive'&&ab.impl.event==='after_attack_resolved'&&ab.impl.as==='defender'&&(ab.impl.attack===kind||ab.impl.attack==='any')&&(!ab.impl.cond||!ab.impl.cond.not_wounded||!Dn.wounded)&&(!ab.impl.cond||!ab.impl.cond.has_cover||Dn.cover>0)&&
-      (!ab.impl.cond||!ab.impl.cond.attack_roll_has||((ab.impl.cond.attack_roll_has==='BLOCK'||ab.impl.cond.attack_roll_has==='FAIL')&&result.fails>0))&&fok(g,Pd,Dn,(ab.force||0)+xc(Dn))&&!usedT(g,defender.owner,defender.unit,ab));
+      (!ab.impl.cond||!ab.impl.cond.attack_roll_has||((ab.impl.cond.attack_roll_has==='BLOCK'||ab.impl.cond.attack_roll_has==='FAIL')&&result.fails>0))&&fok(g,Pd,Dn,(ab.force||0)+xcA(ab,Dn))&&!usedT(g,defender.owner,defender.unit,ab));
    if(opts.length){const ch=yield{type:'REACTION',player:defender.owner,options:opts.map(o=>o.id),kind};
      const ab=ch&&ch.id!==undefined?opts.find(o=>o.id===ch.id):null;
-     if(ab){const cost=(ab.force||0)+xc(Dn);fpay(g,Pd,Dn,cost);markT(g,defender.owner,defender.unit,ab);announce(g,`${Dn.name} usa la reactiva «${ab.name}» (coste ${cost} de Fuerza): ${ab.text}`);
+     if(ab){const cost=(ab.force||0)+xcA(ab,Dn);fpay(g,Pd,Dn,cost);markT(g,defender.owner,defender.unit,ab);announce(g,`${Dn.name} usa la reactiva «${ab.name}» (coste ${cost} de Fuerza): ${ab.text}`);
        for(const op of ab.impl.ops){if(op.op==='damage'&&op.who==='attacker_unit'){announce(g,`${A.name} sufre ${op.n} de daño.`);applyDamage(g,attacker.owner,attacker.unit,op.n);}
          if(op.op==='all_personal_toward'){for(const c of Object.values(g.chars).filter(x=>x.owner===defender.owner&&x.unit===defender.unit&&!x.defeated))yield{type:'PERSONAL',player:defender.owner,token:op.token,char:c.id,toward:op.toward};}
          if(op.op==='remove_cover_dash'){if(!(Dn.cover>0))continue;Dn.cover=0;announce(g,`${Dn.name} retira todo su Resguardo.`);const mine=Object.values(g.chars).filter(x=>x.owner===defender.owner&&x.unit===defender.unit&&!x.defeated);
@@ -921,7 +921,7 @@ export function* attackFlow(g,{attacker,defender,kind}){
          if(op.op==='focus_if_none_engaged'){const mine=Object.values(g.chars).filter(x=>x.owner===defender.owner&&x.unit===defender.unit&&!x.defeated);
            if(!mine.some(m=>Object.values(g.chars).some(o=>o.owner!==defender.owner&&!o.defeated&&!g.players[o.owner].units[o.unit].wounded&&GeoB.engagedWith(m,o,g.terrain||[])))){gainCover(g,defender.owner,defender.unit,1,ab.name);}}}}}}
   // Reactivas del atacante «Cuando un personaje de esta Unidad hace un ataque, después de resolver el efecto…» (after_own_attack)
-  {const Pa=g.players[attacker.owner];const cost=ab=>(ab.force||0)+xc(A);
+  {const Pa=g.players[attacker.owner];const cost=ab=>(ab.force||0)+xcA(ab,A);
    const opts=A.defeated?[]:(A.abilityImpl||[]).filter(ab=>ab.kind==='R'&&ab.status!=='todo'&&ab.impl&&ab.impl.type==='reactive'&&ab.impl.event==='after_own_attack'&&(!ab.impl.attack||ab.impl.attack===kind)&&fok(g,Pa,A,cost(ab))&&!usedT(g,attacker.owner,attacker.unit,ab));
    if(opts.length){const ch=yield{type:'REACTION',player:attacker.owner,options:opts.map(o=>o.id),kind:'after_own'};
      const ab=ch&&ch.id!==undefined?opts.find(o=>o.id===ch.id):null;
@@ -961,7 +961,7 @@ export function runFlow(gen,decide){let s=gen.next();while(!s.done){s=gen.next(d
 export function* gambitFlow(g,owner,unitId){
   const P=g.players[owner],U=P.units[unitId];if(!U||U.defeated)return;
   const ab=(U.abilityImpl||[]).find(x=>x.status==='auto'&&x.impl&&x.impl.type==='opp_momentum_react');if(!ab)return;
-  const cst=(ab.force||0)+xc(U);if(!fok(g,P,U,cst)||usedT(g,owner,U.id,ab))return;
+  const cst=(ab.force||0)+xcA(ab,U);if(!fok(g,P,U,cst)||usedT(g,owner,U.id,ab))return;
   const mine=Object.values(g.chars).filter(x=>x.owner===owner&&x.unit===U.id&&!x.defeated&&x.placed!==false);if(!mine.length)return;
   const ch=yield{type:'REACTION',player:owner,options:[ab.id],kind:'modify'};if(!(ch&&ch.id===ab.id))return;
   fpay(g,P,U,cst);markT(g,owner,U.id,ab);announce(g,`${U.name} usa la reactiva «${ab.name}» (coste ${cst} de Fuerza): ${ab.text}`);

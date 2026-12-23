@@ -96,7 +96,7 @@ export const STRATEGIC={id:'stp',name:'Strategic Positions',pos:_STP,prio:'two',
     [_ST('Retreat and Regroup!','strike',{..._ic2('D','F','C','A')},{..._ic2('G','D','F','I')}),
      _ST('Take the Flank!','strike',_ic2('A','F','G','D'),_ic2('C','D','I','F')),
      _ST('Dig In!','strike',_ic2('A','C','G','E'),_ic2('G','C','I','E'))],
-    [_ST('Overwhelm Them','refresh',_ic2('A','H','C','B'),_ic2('G','B','C','H')),
+    [_ST('Overwhelm Them','refresh',_ic2('A','H','C','B'),_ic2('G','B','I','H')),
      _ST('Control the High Ground','refresh',_ic2('G','D','C','H'),_ic2('G','B','C','F')),
      _ST('Desperate Gamble','refresh',_ic2('A','H','I','B'),_ic2('G','H','C','B'))]
   ]};

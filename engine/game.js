@@ -45,7 +45,7 @@ export function newGame({seed,players,terrain,objectives,objectiveSets,viewer,pr
   objectives=objectives?JSON.parse(JSON.stringify(objectives)):objectives;terrain=terrain?JSON.parse(JSON.stringify(terrain)):terrain;
   const rng=new RNG(seed);
   const g={rngState:rng.s,turn:0,active:0,phase:'init',pending:null,log:[],meter:mode==='keyops'?newMeterKO():newMeter(),aggressor:mode==='keyops'?(aggressor||0):null,momQueue:[],winner:null,
-    players:[0,1].map(i=>({deck:[],discard:[],reserve:null,removed:[],force:{max:players[i].force,cur:players[i].force},units:{},reservedThisTurn:false,revealed:null})),
+    players:[0,1].map(i=>({deck:[],discard:[],reserve:null,removed:[],force:(f=>({max:f,cur:f}))((mode!=='keyops'&&(players[i].units||[]).some(u=>u.forcePts!=null))?(players[i].units||[]).reduce((t,u)=>t+(u.forcePts||0),0):players[i].force),units:{},reservedThisTurn:false,revealed:null})),
     current:null,chars:{},epoch:[0,0],drawIdx:[0,0],drawnLog:[],epochDecks:[],revealQueue:[],objectives:objectives||[],objectiveSets:objectiveSets||null,confIdx:0,terrain:terrain||[],access:accessPoints(terrain,access),activationEnded:false};GeoG.markRoofs(g.terrain,g.access);
   // Objetivos activos de la primera confrontación (el mod no trae cartas de Confrontación: secuencia de conjuntos del escenario)
   if(g.objectiveSets&&g.objectiveSets.length)for(const o of g.objectives)o.active=g.objectiveSets[0].includes(o.id);

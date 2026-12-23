@@ -2,6 +2,7 @@
 // Uso: node tools/audit_selfplay.mjs <modo: std|ko|le|all> <partidas de entrenamiento> <partidas de auditoría> [semilla]
 // Cada paso de cada partida pasa por tools/audit_lib.mjs (invariantes del libro de reglas); la política aprende (REINFORCE) mientras juega.
 import fs from 'fs';
+import {installO9,O9,staticAudit as staticAudit9,NO_VERIFICADO9} from './oracle9.mjs';
 import * as FKO from '/home/claude/work/ui/engine/ai/features_ko.js';
 import {makeAuditor,INV} from './audit_lib.mjs';
 import {decStat,DEC,FORCED} from './dec_lib.mjs';
@@ -25,14 +26,14 @@ const mk=(n)=>{const d=D[n];const ss={};for(const k of d.stances)if(d.stanceData
 const pick=(L,k)=>{const a=[...L],o=[];while(o.length<k&&a.length)o.push(a.splice(Math.floor(rng()*a.length),1)[0]);return o;};
 // ---- Estándar (escaramuza): equipos aleatorios con la selección de escuadras de la IA
 const stancesOf=d=>{const o={};for(const nm of d.stances){const k=nm.split('|').pop();if(d.stanceData[nm]&&(d.stanceData[nm].melee||d.stanceData[nm].ranged))o[k]=d.stanceData[nm];}return o;};
-const UU=n=>{const d=D[n];const ss=stancesOf(d);const k0=Object.keys(ss)[0];return{id:n,name:n,stamina:+d.stamina,durability:+d.durability,chars:d.chars||1,stance:ss[k0],stances:ss,stanceKey:k0,tags:d.tags||[],role:d.role,abilityImpl:d.abilityImpl||[]};};
+const UU=n=>{const d=D[n];const ss=stancesOf(d);const k0=Object.keys(ss)[0];return{id:n,name:n,stamina:+d.stamina,durability:+d.durability,chars:d.chars||1,stance:ss[k0],stances:ss,stanceKey:k0,tags:d.tags||[],role:d.role,abilityImpl:d.abilityImpl||[],forcePts:(d.squad&&d.squad.force)??0};};
 const allNames=Object.keys(D).filter(n=>D[n].role&&D[n].stances.length&&D[n].stanceData[D[n].stances[0]]);
 const INFO={};for(const n of allNames){const d=D[n];INFO[n]={role:d.role,points:d.squad.points,kind:d.squad.kind,eras:d.squad.eras,unique:d.unique};}
 let TEAMS=null;
 const OBJ=()=>[{id:'c',x:450,y:450,z:0,active:true,control:null},{id:'l',x:250,y:450,z:0,active:false,control:null},{id:'r',x:650,y:450,z:0,active:false,control:null}];
 const mkStd=seed=>{const pl=TEAMS.map(t=>({units:t.flatMap((q,k)=>q.names.map(n=>({...UU(n),squad:k}))),force:3}));const ids=['ntmto','ss','fc','sp','stp'];return newGame({seed,players:pl,objectives:OBJ(),objectiveSets:[['c']],terrain:TERR,mission:ids[seed%5],missionSets:[ids[seed%5],ids[(seed*7+3)%5]]});};
 const REPORT={fecha:new Date().toISOString(),modo:MODE,ntrain:NTRAIN,naud:NAUD,secciones:[]};
-const stepHook=A=>(g,la,a,when)=>{if(when==='before'){A.before(g,la,a);if(g.pending)decStat(g,la,F0,g.pending.player,{request:g.pending.sub&&g.pending.sub.request});}else if(when==='after')A.after(g,a,null);else if(when==='end')A.end(g);};
+const stepHook=A=>(g,la,a,when)=>{if(when==='before'){if(globalThis.__O4STEP)globalThis.__O4STEP(g,la,a);A.before(g,la,a);if(g.pending)decStat(g,la,F0,g.pending.player,{request:g.pending.sub&&g.pending.sub.request});}else if(when==='after')A.after(g,a,null);else if(when==='end')A.end(g);};
 function runStd(){
   const pol=process.env.OLDPOL?Policy.fromJSON(JSON.parse(fs.readFileSync('/home/claude/work/data/bk64/policy.json')),OLDF):(fs.existsSync('/home/claude/work/ui/data/policy.json')?Policy.fromJSON(JSON.parse(fs.readFileSync('/home/claude/work/ui/data/policy.json'))):new Policy());
   const base=pol.games;const A=makeAuditor('std');const evalVsRandom=(P,n,seed0)=>{let w=0,l=0;for(let i=0;i<n;i++){const T0=randomTeam(INFO,rng),T1=randomTeam(INFO,rng);TEAMS=i%2?[T1,T0]:[T0,T1];const pols=i%2?[null,P]:[P,null];const r=playGame({mk:mkStd,policies:pols,seed:seed0+i,rng,learn:false});const me=i%2?1:0;if(r.winner===me)w++;else if(r.winner!=null)l++;}return `${w}/${l} de ${n}`;};
@@ -81,10 +82,12 @@ function runLE(){
     catch(e){errs++;A.after(g,{type:'EXC le'},e);}
     if(g.winner==null)fin.sinFin++;else if(g.winner===0)fin.cadres++;else fin.legend++;}
   const r=A.report();r.resultados=fin;r.excepciones=errs;REPORT.secciones.push(r);}
+installO9();
 if(MODE==='std'||MODE==='all')runStd();
 if(MODE==='ko'||MODE==='all')runKO();
 if(MODE==='le'||MODE==='all')runLE();
 REPORT.oraculo=ORC;REPORT.oraculoLos=LOSO;console.log('ORÁCULO LOS/Trabado:',LOSO.n,'pares LOS; trabado/libre',JSON.stringify(LOSO.eng),'; ok',JSON.stringify(LOSO.ok),'violaciones',JSON.stringify(LOSO.V),JSON.stringify(LOSO.ex));REPORT.oraculoCtl=CTL;console.log('ORÁCULO control objetivos:',CTL.n,'comprobados; cobertura',JSON.stringify(CTL.cov),'; ok',JSON.stringify(CTL.ok),'violaciones',JSON.stringify(CTL.V),JSON.stringify(CTL.ex));REPORT.oraculoMov=MOV;console.log('ORÁCULO movimiento:',MOV.n,'movimientos; ok',JSON.stringify(MOV.ok),'violaciones',JSON.stringify(MOV.V),JSON.stringify(MOV.ex));globalThis.__REPORT=REPORT;console.log('ORÁCULO independiente:',ORC.ataques,'ataques; ok',JSON.stringify(ORC.ok),'violaciones',JSON.stringify(ORC.V),JSON.stringify(ORC.ex));
+staticAudit9();REPORT.oraculo9=O9;REPORT.noVerificado9=NO_VERIFICADO9;console.log('ORÁCULO 9 pasos:',O9.n,'ok',JSON.stringify(O9.ok),'cov',JSON.stringify(O9.cov),'VIOLACIONES',JSON.stringify(O9.V),'| ESTÁTICO ok',JSON.stringify(O9.S.ok),'VIOLACIONES',JSON.stringify(O9.S.V));
 const out=`/home/claude/work/data/audit_selfplay_${MODE}.json`;fs.writeFileSync(out,JSON.stringify(REPORT,null,1));
 for(const s of REPORT.secciones){console.log(`== ${s.label}: ${s.games} partidas, ${s.steps} pasos, ${s.attacks} ataques ==`);if(s.aprendizaje)console.log('aprendizaje',JSON.stringify(s.aprendizaje));if(s.operaciones)console.log('operaciones',JSON.stringify(s.operaciones));
   console.log('invariantes comprobadas:',JSON.stringify(s.seen));console.log('violaciones:',Object.keys(s.violaciones).length?JSON.stringify(s.violaciones,null,1):'ninguna');}

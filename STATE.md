@@ -1132,3 +1132,6 @@ No verificables: Baylan Skoll B (la imagen de stance_items es la de Lord Maul B,
 ## PASO 77 (10-dic) Auditoría de peanas (tools/base_audit.py → data/base_audit.json)
 - Partida: cada personaje crea su peana (cilindro de radio base/2 mm, color del jugador) en makePiece; las 136 Unidades tienen base 40 (129) o 50 mm (7), coherente con SWP_BASE_SIZES (auditado antes). 3 Unidades sin GLB (Baylan Skoll, HK-87 Assassin Droids, Shin Hati) se juegan con ficha de carta sobre su peana.
 - Galería: sólo se veía el GLB. 160 modelos: 109 traen peana propia (pie ≥85% de la reglamentaria), 51 no (p. ej. Bodhi Rook; Boba Fett sólo tiene un soporte de roca). gallery.js ahora dibuja la peana reglamentaria bajo cada modelo y muestra «Peana: N mm». No publicado.
+## PASO 86 (23-dic) Reconstrucción + oráculo 9 (preparación y despliegue)
+- Se perdieron los commits locales de las auditorías 2–8 (contenedor reiniciado). Reconstruido oracle9.mjs y reaplicados: unique names, Overwhelm Them, xcA; nuevos: Reserva de Fuerza = Σ Fuerza, Forward Scout sólo en su escuadra. Smoke EXIT 0.
+- Sin publicar artefacto ni subir a GitHub: sólo commit local. Copia de seguridad en /mnt/user-data/outputs/backup_auditorias.

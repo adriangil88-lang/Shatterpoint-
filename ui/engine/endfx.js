@@ -3,12 +3,12 @@ import * as Geo from './geometry.js';
 import {contesting,keepsControl} from './objectives.js';
 import {LEH,giveStatus,applyDamage} from './effects.js';
 import {candidates} from './actions.js';
-import {xc} from './xc.js';
+import {xc,xcA} from './xc.js';
 import {addMomentum,removeMomentum,momFull,moveConf,koQueue} from './meter.js';
 import {fok,fpay} from './fpay.js';
 const announce=(g,t)=>g.log.push({t:'announce',text:t});
 import {gainCover,canGainCover} from './cover.js';
-const cost=(U,ab)=>(ab.force||0)+xc(U);
+const cost=(U,ab)=>(ab.force||0)+xcA(ab,U);
 const live=(g,p,uid)=>Object.values(g.chars).filter(c=>c.owner===p&&c.unit===uid&&!c.defeated&&c.placed!==false);
 const activeObjs=g=>(g.objectives||[]).filter(o=>o.active);
 export function startEndEffects(g,p,u){
