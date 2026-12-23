@@ -1135,3 +1135,6 @@ No verificables: Baylan Skoll B (la imagen de stance_items es la de Lord Maul B,
 ## PASO 86 (23-dic) Reconstrucción + oráculo 9 (preparación y despliegue)
 - Se perdieron los commits locales de las auditorías 2–8 (contenedor reiniciado). Reconstruido oracle9.mjs y reaplicados: unique names, Overwhelm Them, xcA; nuevos: Reserva de Fuerza = Σ Fuerza, Forward Scout sólo en su escuadra. Smoke EXIT 0.
 - Sin publicar artefacto ni subir a GitHub: sólo commit local. Copia de seguridad en /mnt/user-data/outputs/backup_auditorias.
+## PASO 87 (23-dic) Décima auditoría: oráculo 10 independiente (Turno, Mazo de Órdenes, Reserva, Activación)
+- tools/oracle10.mjs + tools/mutate10.py. Sin fallos reales del motor; mutaciones M1–M7 detectadas. Límites en NO_VERIFICADO10.
+- Sin publicar artefacto ni subir a GitHub: sólo commit local; copia en /mnt/user-data/outputs/backup_auditorias.
