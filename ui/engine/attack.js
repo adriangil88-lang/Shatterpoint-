@@ -843,7 +843,7 @@ export function* attackFlow(g,{attacker,defender,kind}){
   for(const e of result.effects.filter(e=>e.token==='DISPLACE')){
     if(!dc||!ac)continue;
     if(condImmune(g,defender.owner,D,defender.char,'DISPLACE')){announce(g,`${D.name} es inmune a Desplazamiento.`);continue;}
-    if(condKw(g,defender.owner,D,defender.char,'Steadfast')&&!tenazUsed){tenazUsed=true;announce(g,`${D.name} (Tenaz) no es movido por el primer desplazamiento.`);continue;}
+    if(!e.fromTable&&condKw(g,defender.owner,D,defender.char,'Steadfast')&&!tenazUsed){tenazUsed=true;announce(g,`${D.name} (Tenaz) no es movido por el primer desplazamiento.`);continue;}
     const c1=yield{type:'DISPLACE_CHOICE',player:attacker.owner,step:'push'};
     if(c1&&c1.yes){pushChar(g,dc,ac,1,'away');announce(g,`${D.name} es empujado.`);
       const c2=yield{type:'DISPLACE_CHOICE',player:attacker.owner,step:'pull'};

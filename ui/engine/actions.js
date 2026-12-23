@@ -8,7 +8,7 @@ import {rollAttack,rollDefense} from './dice.js';
 import {fpay,fok} from './fpay.js';
 import {addMomentum,addDominance,removeMomentum,koQueue,koCanSpend} from './meter.js';
 import {focusDice,stanceKwArg} from './abilities.js';
-import {hasPart} from './cond.js';
+import {hasPart,condKw} from './cond.js';
 import {fortReady,fortStance,EMPLACED} from './advantage.js';
 import {applyDamage,giveStatus,STATUS,payStrain,coverWhileEngaged} from './effects.js';
 import {contesting,keepsControl} from './objectives.js';
@@ -648,7 +648,7 @@ export function flowOptions(g,s){const rq=s.request;
   if(rq.type==='REACTION')return[{type:'REACT_SKIP'},...rq.options.map(id=>({type:'REACT_USE',id}))];
   if(rq.type==='PERSONAL'){const ch=g.chars[rq.char],out=[{type:'PERSONAL_SKIP'}],t=rq.token;
     const KM={ADVANCE:'advance',DASH:'run',CLIMB:'climb',JUMP:'jump',REPOSITION:'advance'};
-    for(const cid of (rq.chars||[rq.char])){const c1=g.chars[cid];if(!c1)continue;const toks=[t,...(rq.tokens||[])];if(rq.alt&&(g.players[c1.owner].units[c1.unit].tags||[]).includes(rq.alt.tag))toks.push(rq.alt.token);
+    for(const cid of (rq.chars||[rq.char])){const c1=g.chars[cid];if(!c1)continue;const toks=[t,...(rq.tokens||[])];if(rq.alt&&(g.players[c1.owner].units[c1.unit].tags||[]).includes(rq.alt.tag))toks.push(rq.alt.token);if((toks.includes('ADVANCE')||toks.includes('DASH'))&&!toks.includes('CLIMB')&&condKw(g,c1.owner,g.players[c1.owner].units[c1.unit],c1.id,'Scale'))toks.push('CLIMB'); // Escalar (945): al ir a avanzar o correr, en lugar de eso puede trepar
       for(const tk of toks){let kind=KM[tk];if(tk==='ADVANCE')kind=engageFix(g,c1,kind);if(tk==='CLIMB'&&isEngaged(g,c1)&&!climbEngOk(g,c1))continue;if(kind)for(const d of candidates(c1,kind)){const r=Geo.canMoveTo(c1,d,kind==='advance'||kind==='run'?kind:'free',chars(g),g.terrain||[]);if(r.ok&&(!rq.toward||towardOk(g,c1,r.dest||d,rq.toward,null))&&(!rq.notEngaged||!chars(g).some(o=>o.owner!==c1.owner&&!o.defeated&&!g.players[o.owner].units[o.unit].wounded&&GeoEng({...c1,x:(r.dest||d).x,y:(r.dest||d).y},o,g.terrain||[]))))out.push({type:'PERSONAL_MOVE',kind,dest:d,char:cid});}}}
     if(t==='HEAL'||(rq.tokens||[]).includes('HEAL'))for(const cid of (rq.chars||[rq.char])){const c1=g.chars[cid];if(!c1)continue;const U=g.players[c1.owner].units[c1.unit];if(U.damage>0&&!U.wounded)out.push({type:'PERSONAL_HEAL',what:'damage',char:cid});for(const st of Object.keys(U.status))out.push({type:'PERSONAL_HEAL',what:st,char:cid});}
       // Curación (§ efectos personales): también puede curar a OTRA Unidad aliada con un personaje dentro de Alcance 2 (3 con «Padawan Learners») del personaje que cura
@@ -810,6 +810,7 @@ function finish(g,s,next){next(true);}
 // Efectos «Después» de una capacidad de movimiento (gain_focus / focus_action si algún personaje se movió)
 function focusCover(g,U){if(hasPart(U,'focus_cover')){gainCover(g,g.active,U.id,1,'tras la acción de Concentración');}}
 function expandKinds(g,ch,kinds){const Uc=g.players[ch.owner].units[ch.unit],k=[...kinds];
+  if((k.includes('advance')||k.includes('run'))&&!k.includes('climb')&&condKw(g,ch.owner,Uc,ch.id,'Scale'))k.push('climb'); // Escalar (945): al ir a avanzar o correr, en lugar de eso puede trepar
   if(isEngaged(g,ch)){if(k.includes('advance')&&!advEngOk(g,ch)){k.splice(k.indexOf('advance'),1);if(!k.includes('run'))k.push('run');}if(k.includes('climb')&&!climbEngOk(g,ch))k.splice(k.indexOf('climb'),1);}if(jailGuard(g,ch.owner)&&k.includes('advance')){k.splice(k.indexOf('advance'),1);if(!k.includes('run'))k.push('run');}
   if(hasPart(Uc,'jump_instead')&&!k.includes('jump')&&k.some(x=>['run','advance','climb','reposition'].includes(x)))k.push('jump');
   if(hasPart(Uc,'dash_to_advance')&&k.includes('run')&&!k.includes('advance')&&!isEngaged(g,ch))k.push('advance');

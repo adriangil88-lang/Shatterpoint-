@@ -63,7 +63,7 @@ export function installO13(){
     if((m=/renueva su mazo de Orden y su reserva de Fuerza/.exec(t))&&pl){ev.push({k:'renew',p:+pl[1]-1});return ev;}
     if((m=/el coste de .+ se reduce en (\d+) de Fuerza/.exec(t))){const bm=/capacidad de (.+?) se reduce/.exec(t);const pb=bm&&names.has(bm[1])?names.get(bm[1]):own();ev.push({k:'disc',n:+m[1],p:pb});return ev;}
     if((m=/\(coste (\d+) de Fuerza\)/.exec(t))){ev.push({k:'spend',n:+m[1],p:own(),cost:true});return ev;}
-    if((m=/gasta (\d+) (?:de )?Fuerza/i.exec(t))){ev.push({k:'spend',n:+m[1],p:own()});return ev;}
+    if((m=/gastas? (\d+) (?:de )?Fuerza/i.exec(t))){ev.push({k:'spend',n:+m[1],p:own()});return ev;}
     if((m=/(?:recupera|recuperas|refresca) (\d+) de Fuerza/i.exec(t))){let p=own();if(p==null){const q=/(?:;|\.)\s*([^;.]+?) termina su activaci/.exec(t);}ev.push({k:'gain',n:+m[1],p});return ev;}
     if((m=/refresca (\d+) Fuerza/i.exec(t))){ev.push({k:'gain',n:+m[1],p:own()});return ev;}
     return ev;};
@@ -92,7 +92,8 @@ export function installO13(){
             evs.push({k:'spend',n:drop,p:o.p,cost:false,net:true,t:'(pago sin anunciar)'});}}}
       {let k=lines.filter(t=>/se gasta 1 Momentum en su lugar|en lugar de gastar \d+ de Fuerza/.test(t)).length;for(let i=0;i<evs.length&&k>0;i++)if(evs[i].k==='spend'&&evs[i].cost){evs.splice(i,1);i--;k--;}} // «The Time to Fight Is Now» (Jyn Erso, 396) / Reckless: se paga con Momentum, no con Fuerza
       // reparto de eventos sin propietario: gastos → jugador cuya Fuerza bajó; ganancias → el que subió
-      for(const e of evs)if(e.p==null){const d0=N.f[0]-S.f[0],d1=N.f[1]-S.f[1];e.p=(e.k==='spend'||e.k==='disc')?(d0<0?0:(d1<0?1:S.active)):(d0>0?0:(d1>0?1:S.active));}
+      const ng=[0,0];for(const e of evs)if(e.p!=null&&e.k==='gain')ng[e.p]+=e.n;
+      for(const e of evs)if(e.p==null){const d0=N.f[0]-S.f[0],d1=N.f[1]-S.f[1];const r0=d0-ng[0],r1=d1-ng[1];e.p=(e.k==='spend'||e.k==='disc')?(d0<0?0:(d1<0?1:S.active)):(r0>0&&r1<=0?0:(r1>0&&r0<=0?1:(d0>0?0:(d1>0?1:S.active))));if(e.k==='gain')ng[e.p]+=e.n;}
       for(const p of [0,1]){
         if(E[p]==null)E[p]=S.f[p];
         let cur=E[p],insuf=null;const M=N.m[p];

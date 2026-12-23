@@ -27,7 +27,7 @@ export const NO_VERIFICADO10=[
  'Modos Key Operations y Limited Engagement: el arnés no llama al gancho con la acción elegida; el oráculo 10 sólo corre en el modo estándar.',
 ];
 const key=c=>c?(c.kind==='unit'?c.unit:c.kind==='shatterpoint'?'SP':'BT'):null;
-const snap=g=>({turn:g.turn,active:g.active,pt:g.pending&&g.pending.type,pp:g.pending&&g.pending.player,
+const snap=g=>({turn:g.turn,active:g.active,aunit:g.pending&&g.pending.type==='ACTIVATION'?g.pending.unit:null,pt:g.pending&&g.pending.type,pp:g.pending&&g.pending.player,
   used:g.pending&&g.pending.type==='ACTIVATION'?[...(g.pending.actionsUsed||[])]:null,
   P:g.players.map(p=>({deck:p.deck.map(key).filter(Boolean),discard:p.discard.map(key).filter(Boolean),reserve:key(p.reserve),removed:p.removed.map(key).filter(Boolean),
     rv:key(p.revealed),f:p.force.cur,fm:p.force.max,rr:!!p.reservedThisTurn,
@@ -86,7 +86,9 @@ export function installO10(){
           chk(A.deck.length===B.deck.length-1||A.deck.length===B.deck.length-2,'reserva-revela-siguiente','mazo '+B.deck.length+'→'+A.deck.length);}}
       if(pa.type==='ACTION'){cv('accion');
         const u0=S.used||[],u1=N.used;
-        if(u1){chk(!u0.includes(pa.action)&&u0.length<2&&u1.length<=2&&u1.includes(pa.action),'activ-acciones','acción '+pa.action+' tras '+JSON.stringify(u0)+' → '+JSON.stringify(u1));}}
+        const dbl=pa.action==='COMBAT'&&u0.filter(x=>x==='COMBAT').length===1&&u0.length<2&&Object.values(g.players[p].units).some(U=>U.id===S.aunit&&!U.defeated&&(U.abilityImpl||[]).some(ab=>/may make a combat action up to two times during its activation/i.test(String(ab.text||''))));
+        if(dbl)cv('accion-doble-combate');
+        if(u1){chk(dbl||(!u0.includes(pa.action)&&u0.length<2&&u1.length<=2&&u1.includes(pa.action)),'activ-acciones','acción '+pa.action+' tras '+JSON.stringify(u0)+' → '+JSON.stringify(u1));}}
     }
     // F) final de Turno: se detecta cuando el jugador activo cambia
     if(S&&N.turn===S.turn+1)chk(N.active===1-S.active,'turno-alterna','turno '+S.turn+'→'+N.turn+' pero activo '+S.active+'→'+N.active);
