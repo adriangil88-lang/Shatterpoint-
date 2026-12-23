@@ -513,7 +513,8 @@ export function* attackFlow(g,{attacker,defender,kind}){
   const A=g.players[attacker.owner].units[attacker.unit],D=g.players[defender.owner].units[defender.unit];
   if(globalThis.__ORACLE0)globalThis.__ORACLE0(g,{attacker,defender,kind});
   g.atkTrace=['declare'];  // traza de pasos del ataque (pp.38/43) para las pruebas de orden
-  const as=attacker.stance[kind];let ds=defender.stance[kind]||defender.stance.melee;
+  const as=attacker.stance[kind];const dsOf=st=>st[kind]||(kind==='ranged'&&st.ranged_def!=null?{...st.melee,def:+st.ranged_def}:st.melee); // sin ataque a distancia, la carta da su defensa contra ataques a distancia en `ranged_def`
+  let ds=dsOf(defender.stance);
   // Reactiva del defensor «Cuando un personaje de esta Unidad es objetivo de un ataque cuerpo a cuerpo… puede cambiar su Postura activa» (+dados si el atacante es Usuario de la Fuerza)
   let extraDef=0,blockDmg=0,blockHeal=0;
   {const Pd=g.players[defender.owner];const cost=ab=>(ab.force||0)+xcA(ab,D);
@@ -524,7 +525,7 @@ export function* attackFlow(g,{attacker,defender,kind}){
        for(const op of ab.impl.ops){
          if(op.op==='change_stance'){const ks=Object.keys(D.stances||{}).filter(k=>k!==D.stanceKey);
            if(ks.length){const c2=yield{type:'STANCE_CHOICE',player:defender.owner,options:ks};
-             if(c2&&c2.key){D.stance=D.stances[c2.key];D.stanceKey=c2.key;defender.stance=D.stance;ds=D.stance[kind]||D.stance.melee;announce(g,`${D.name} cambia su Postura activa a «${c2.key}».`);}}}
+             if(c2&&c2.key){D.stance=D.stances[c2.key];D.stanceKey=c2.key;defender.stance=D.stance;ds=dsOf(D.stance);announce(g,`${D.name} cambia su Postura activa a «${c2.key}».`);}}}
          if(op.op==='gain_cover'){gainCover(g,defender.owner,defender.unit);}
          if(op.op==='damage_attacker_if_block')blockDmg=op.n;
          if(op.op==='heal_jump_if_block')blockHeal=op.n;
@@ -782,7 +783,13 @@ export function* attackFlow(g,{attacker,defender,kind}){
     if(i<0){announce(g,`${whoName}: no hay ningún dado ${m[1]} que cambiar a ${m[2]}.`);return true;}
     roll[i]=m[2];announce(g,`${whoName}: su tabla de pericia cambia un resultado ${m[1]} a ${m[2]}.`);return true;};
   const atkEff=[],defEff=[];let defDmg=0;
-  for(const t of lookupTable(as.table,atkXP)){
+  // 344 (Paploo, «What Does This Do?»): ataque CaC contra un objetivo con EXPOSE o PIN: puede usar la TABLA DE PERICIA CaC (Expertise Chart) del objetivo en lugar de la suya durante ese ataque (el árbol de combate NO cambia)
+  let atkTable=as.table;
+  if(kind==='melee'&&D.stance&&D.stance.melee&&D.stance.melee.table&&(D.status.EXPOSE||D.status.PIN)){
+    const ab=(A.abilityImpl||[]).find(x=>x.status==='auto'&&x.impl&&x.impl.type==='use_target_chart');
+    if(ab){const ch=yield{type:'REACTION',player:attacker.owner,options:[ab.id],kind:'modify'};
+      if(ch&&ch.id===ab.id){atkTable=D.stance.melee.table;announce(g,`${A.name} («${ab.name}»): usa la Tabla de Pericia CaC de ${D.name} en lugar de la suya.`);}}}
+  for(const t of lookupTable(atkTable,atkXP)){
     if(t==='CRIT'||t==='HIT')atk.push(t);
     else if(/^D\d+$/.test(t))dmgPool.n+=+t.slice(1);
     else if(modDie(def,t,A.name)){}
@@ -799,11 +806,6 @@ export function* attackFlow(g,{attacker,defender,kind}){
   const result={atk,def,blocks,fails,crits,hits,successes,chosen:[],dmg:0,post,effects:[]};
   g.atkTrace.push('tree');  // Paso 8: árbol de combate
   let tree=attacker.stance.tree;
-  // 344 (Paploo): ataque CaC contra un objetivo con EXPOSE o PIN (carta DOC50: «has [!] or [PIN]»): puede usar la Tabla de Experiencia CaC del objetivo en lugar de la suya
-  if(kind==='melee'&&D.stance&&D.stance.tree&&successes>0&&(D.status.EXPOSE||D.status.PIN)){
-    const ab=(A.abilityImpl||[]).find(x=>x.status==='auto'&&x.impl&&x.impl.type==='use_target_chart');
-    if(ab){const ch=yield{type:'REACTION',player:attacker.owner,options:[ab.id],kind:'modify'};
-      if(ch&&ch.id===ab.id){tree=D.stance.tree;announce(g,`${A.name} («${ab.name}»): usa la Tabla de Experiencia CaC de ${D.name} en lugar de la suya.`);}}}
   if(successes>0&&tree){
     let cur=null,left=successes;const used=new Set();
     while(left>0){

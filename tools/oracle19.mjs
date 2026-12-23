@@ -18,7 +18,7 @@ export const NO_VERIFICADO19=[
   'Exactitud del daño cuando intervienen capacidades, Ventajas, Protección, cartas de Código o Momentum: sólo se audita el daño en ataques «limpios» (sin líneas de capacidad en el registro del ataque).',
   'Condiciones del defensor cuando la Unidad queda Herida/derrotada con el mismo ataque, tiene Ventaja Stalwart o Inmunidad de aura: se omite la comprobación.',
   'Qué opción prefiere la IA o el jugador: es decisión libre (autoaprendizaje); sólo se audita su legalidad.',
-  'Árboles alternativos (Paploo, tabla del objetivo): se audita contra el árbol realmente usado (`ctx.tree`).',
+  'Paploo (`What Does This Do?`) cambia la TABLA de pericia, no el árbol (corregido en la auditoría 22); el árbol usado (`ctx.tree`) es siempre el de la Postura activa del atacante.',
   'Repetir una opción: en los datos todas las aristas van a la derecha, arriba o abajo y el grafo no tiene ciclos, así que la mutación «se puede repetir» es equivalente (no observable) y no se detecta; `arbol-repite` queda como guarda.',
   'KO/LE: el arnés sólo conecta el modo estándar.',
 ];
@@ -31,7 +31,7 @@ export function installO19(){
   globalThis.__O4STEP=(g,la,a)=>{if(prs)prs(g,la,a);if(CUR!==g){CUR=g;live.length=0;LK.clear();}O19.n++;globalThis.__O19G=g;};
   globalThis.__ORACLE0=(g,ctx)=>{if(p0)p0(g,ctx);try{if(!stdOnly(g)||g!==CUR)return;
     const D=g.players[ctx.defender.owner].units[ctx.defender.unit];if(!D)return;
-    const rec={log:g.log.length,dn:D.name,D,st:{...(D.status||{})},w:!!D.wounded,df:!!D.defeated,dm:D.damage||0,nested:live.length>0,armored:!!ctx.defender.armored,idx:g.log.length};
+    const rec={log:g.log.length,A:g.players[ctx.attacker.owner].units[ctx.attacker.unit],dn:D.name,D,st:{...(D.status||{})},w:!!D.wounded,df:!!D.defeated,dm:D.damage||0,nested:live.length>0,armored:!!ctx.defender.armored,idx:g.log.length};
     for(const q of live)q.nested=true;live.push(rec);LK.set(ctx.attacker,rec);}catch(e){bad('oraculo19-excepcion',String(e&&e.stack||e).slice(0,260));}};
   globalThis.__ORACLE=(g,res,ctx)=>{if(p1)p1(g,res,ctx);try{const P=LK.get(ctx.attacker);if(!P)return;LK.delete(ctx.attacker);const i=live.indexOf(P);if(i>=0)live.splice(i,1);
     if(!stdOnly(g)||g!==CUR||P.armored)return;const T=ctx.tree;if(!T||!T.nodes)return;
@@ -61,7 +61,7 @@ export function installO19(){
       const sumD=toks.filter(t=>/^D\d+$/.test(t)).reduce((a,t)=>a+ +t.slice(1),0);
       const sufre=lines.filter(t=>t.startsWith(P.dn+' sufre ')&&/de daño \(\d+\/\d+\)/.test(t)).reduce((a,t)=>a+ +/sufre (\d+) de daño/.exec(t)[1],0);const yaT=lines.filter(t=>t.startsWith(P.dn+' ya tiene ')).length;
       if(P.w&&!D.defeated){cv('arbol-dano-herida');chk(sufre===0,'arbol-herida-no-recibe',`${P.dn} ya estaba Herida y sufre ${sufre} de daño`);}
-      if(!P.w&&!D.defeated&&!(P.D.keywords||[]).includes('Protection')&&sinD===false){cv('arbol-dano');const st=ctx.attacker.stance&&ctx.attacker.stance[ctx.kind];const nxp=(res.atk||[]).filter(f=>f==='XP').length;let tD=0;
+      if(!P.w&&!D.defeated&&!(P.D.keywords||[]).includes('Protection')&&sinD===false&&!/Damage Pool/i.test(JSON.stringify((P.A&&P.A.abilityImpl)||[]))){cv('arbol-dano');const st=ctx.attacker.stance&&ctx.attacker.stance[ctx.kind];const nxp=(res.atk||[]).filter(f=>f==='XP').length;let tD=0;
         if(st&&st.table&&nxp>0)for(const [k,v] of st.table){let lo,hi;if(k.endsWith('+')){lo=+k.slice(0,-1);hi=1e9;}else if(k.includes('-')){[lo,hi]=k.split('-').map(Number);}else lo=hi=+k;if(nxp>=lo&&nxp<=hi)for(const q of v.split(',').map(z=>z.trim()))if(/^D\d+$/.test(q))tD+=+q.slice(1);}
         const cr=tD;chk(sufre===yaT+sumD+tD,'arbol-dano-exacto',`${P.dn} sufre ${sufre}; opciones ${sumD} + tabla ${cr} + 'ya tiene' ${yaT} TOKS:${toks} POST:${JSON.stringify(res.post)} SUCC:${succ} DMG:${res.dmg} L:${lines.slice(0,16).join(' // ')}`);}
     }

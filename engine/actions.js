@@ -603,7 +603,7 @@ export function legalActionsAct(g){
     const out=[{type:'SKIP_CHAR'}];
     if(s.action==='MOVE'&&!ch.mounted&&!ch.frozen){for(const kind of expandKinds(g,ch,s.kinds||moveKinds(g,ch)))for(const d of candidates(ch,kind)){const r=Geo.canMoveTo(ch,d,kind==='advance'||kind==='run'?kind:'free',chars(g),g.terrain||[]);
       if(r.ok&&towardOk(g,ch,r.dest||d,s.toward,s.towardPos))out.push({type:'MOVE_CHAR',kind,dest:d});}}
-    if(s.action==='MOVE'&&!s.ability&&hasPart(U,'advance_heal')&&expandKinds(g,ch,s.kinds||moveKinds(g,ch)).includes('advance')){if(U.damage>0)out.push({type:'HEAL_CHAR',what:'damage',instead:true});for(const st of Object.keys(U.status))out.push({type:'HEAL_CHAR',what:st,instead:true});}
+    if(s.action==='MOVE'&&!s.ability&&hasPart(U,'advance_heal')&&expandKinds(g,ch,s.kinds||moveKinds(g,ch)).includes('advance')){if(U.damage>0&&!U.wounded)out.push({type:'HEAL_CHAR',what:'damage',instead:true});for(const st of Object.keys(U.status))out.push({type:'HEAL_CHAR',what:st,instead:true});}
     if(s.action==='MOVE'&&s.forced&&out.length>1)out.shift();
     if(s.action==='COMBAT'){const AU=s.atkUnit!==undefined?g.players[p].units[s.atkUnit]:U,st=AU.stance;
       const ox=(s.rangeFrom&&g.chars[s.rangeFrom])||ch;

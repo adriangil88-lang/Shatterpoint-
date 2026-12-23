@@ -169,7 +169,7 @@ function legalEffect0(g){const q=g.pending.queue[0],U=g.players[q.p].units[q.uni
     return (U.tags||[]).filter(t=>!(q.to.tags||[]).includes(t)).map(t=>({type:'EFFECT_PICK',tag:t,label:t}));}
   if(q.kind==='cache_heal'){const out=[{type:'EFFECT_SKIP'}];const mine=Object.values(g.chars).filter(c=>c.owner===q.p&&c.unit===q.unit&&!c.defeated);
     for(const R of Object.values(g.players[q.p].units)){if(R.defeated||R.virtual)continue;if(R.id!==q.unit&&!Object.values(g.chars).some(c=>c.owner===q.p&&c.unit===R.id&&!c.defeated&&mine.some(m=>Geo.inRange(m,c,2))))continue;
-      if(R.damage>0)out.push({type:'EFFECT_PICK',unit:R.id,heal:'damage',label:`${R.name}: retirar 1 de daño`});for(const st of Object.keys(R.status))out.push({type:'EFFECT_PICK',unit:R.id,status:st,label:`${R.name}: retirar ${STATUS[st]||st}`});}
+      if(R.damage>0&&!R.wounded)out.push({type:'EFFECT_PICK',unit:R.id,heal:'damage',label:`${R.name}: retirar 1 de daño`});for(const st of Object.keys(R.status))out.push({type:'EFFECT_PICK',unit:R.id,status:st,label:`${R.name}: retirar ${STATUS[st]||st}`});}
     return out;}
   if(q.kind==='dash_start'){if(q.stage==='use')return[{type:'EFFECT_SKIP'},{type:'EFFECT_USE',unit:q.unit,id:q.id}];
     const out=[{type:'EFFECT_SKIP'}];for(const c of Object.values(g.chars).filter(c=>c.owner===q.p&&c.unit===q.unit&&!c.defeated))for(const d of candidates(c,'run')){const r=Geo.canMoveTo(c,d,'run',Object.values(g.chars),g.terrain||[]);if(r.ok)out.push({type:'EFFECT_DASH',char:c.id,dest:d});}
@@ -178,7 +178,7 @@ function legalEffect0(g){const q=g.pending.queue[0],U=g.players[q.p].units[q.uni
     {const o=Object.keys(g.players[q.p].units[q.act].status).map(st=>({type:'EFFECT_PICK',status:st,label:st}));return o.length?o:[{type:'EFFECT_PICK',status:'__none',label:'(sin condiciones)'}];}}
   if(q.kind==='thrawn_res'){const R=g.players[q.p].units[q.res];
     if(q.stage==='use')return[{type:'EFFECT_SKIP'},{type:'EFFECT_USE',unit:q.unit,id:q.id}];
-    if(q.stage==='heal')return[{type:'EFFECT_SKIP'},...(R.damage>0?[{type:'EFFECT_PICK',heal:'damage',label:'Retirar 1 de daño'}]:[]),...Object.keys(R.status).map(st=>({type:'EFFECT_PICK',status:st,label:'Retirar '+(STATUS[st]||st)}))];
+    if(q.stage==='heal')return[{type:'EFFECT_SKIP'},...(R.damage>0&&!R.wounded?[{type:'EFFECT_PICK',heal:'damage',label:'Retirar 1 de daño'}]:[]),...Object.keys(R.status).map(st=>({type:'EFFECT_PICK',status:st,label:'Retirar '+(STATUS[st]||st)}))];
     const out=[{type:'EFFECT_SKIP'}];for(const c of Object.values(g.chars).filter(c=>c.owner===q.p&&c.unit===q.res&&!c.defeated))for(const d of candidates(c,'advance')){const r=Geo.canMoveTo(c,d,'advance',Object.values(g.chars),g.terrain||[]);if(r.ok)out.push({type:'EFFECT_DASH',char:c.id,dest:d});}
     return out;}
   if(q.kind==='reserve_jump'){const out=[{type:'EFFECT_SKIP'}];for(const c of Object.values(g.chars).filter(c=>c.owner===q.p&&c.unit===q.unit&&!c.defeated))for(const d of candidates(c,'run')){const r=Geo.canMoveTo(c,d,'jump',Object.values(g.chars),g.terrain||[]);if(r.ok)out.push({type:'EFFECT_DASH',char:c.id,dest:d,label:'JUMP'});}return out;}
@@ -225,7 +225,7 @@ export function applyEffect(g,act){const pd=g.pending,q=pd.queue[0],U=g.players[
   else if(q.kind==='thrawn_res'){const R=g.players[q.p].units[q.res];
     if(q.stage==='use'){if(act.type==='EFFECT_SKIP')announce(g,`${U.name} no usa la segunda parte de «${ab.name}».`);
       else{fpay(g,g.players[q.p],U,1);announce(g,`${U.name} («${ab.name}»): gasta 1 de Fuerza; ${R.name} puede retirar 1 de daño o una condición y un personaje puede Reposicionarse.`);
-        if(R.damage>0||Object.keys(R.status).length){q.stage='heal';}else q.stage='move';done=false;}}
+        if((R.damage>0&&!R.wounded)||Object.keys(R.status).length){q.stage='heal';}else q.stage='move';done=false;}}
     else if(q.stage==='heal'){if(act.type==='EFFECT_PICK'){if(act.heal==='damage'){R.damage=Math.max(0,R.damage-1);announce(g,`${R.name} retira 1 de daño.`);}else{delete R.status[act.status];announce(g,`${R.name} retira ${STATUS[act.status]||act.status}.`);}}q.stage='move';done=false;}
     else{if(act.type==='EFFECT_DASH'){const ch=g.chars[act.char];const r=Geo.canMoveTo(ch,act.dest,'advance',Object.values(g.chars),g.terrain||[]);if(!r.ok)throw new Error(r.why);if(movePinned(g,ch)){}else{ch.x=r.dest.x;ch.y=r.dest.y;ch.z=r.dest.z;announce(g,`${R.name} se Reposiciona.`);}}}}
   else if(q.kind==='reveal_tag'){

@@ -82,7 +82,7 @@ export function installO12(){
   globalThis.__ORACLE0=(g,ctx)=>{if(p0)p0(g,ctx);try{
     if(!stdOnly(g)||ctx.defender.armored)return;
     const A=g.players[ctx.attacker.owner].units[ctx.attacker.unit],D=g.players[ctx.defender.owner].units[ctx.defender.unit];
-    const ds=ctx.defender.stance&&(ctx.defender.stance[ctx.kind]||ctx.defender.stance.melee);
+    const st0=ctx.defender.stance,ds=st0&&(st0[ctx.kind]||(ctx.kind==='ranged'&&st0.ranged_def!=null?{def:+st0.ranged_def}:st0.melee)); // sin ataque a distancia la carta da `ranged_def`
     const rec={exp:!!(D.status&&D.status.EXPOSE),tok:D.cover||0,kind:ctx.kind,ds:ds?ds.def:null,ignore:/ignore_cover/.test(JSON.stringify(A.abilityImpl||[])),reduce:/reduce_cover/.test(JSON.stringify(A.abilityImpl||[])),
       tc:ctx.kind==='ranged'?terrCover(ctx.attacker,ctx.defender,g.terrain):false,logIdx:g.log.length,an:A.name,dn:D.name,nested:live.length>0};
     for(const q of live)q.nested=true;live.push(rec);LK.set(ctx.attacker,rec);

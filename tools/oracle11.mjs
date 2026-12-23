@@ -121,7 +121,8 @@ export function installO11(){
     if(tree&&tree.nodes&&!ctx.defender.armored){
       let lb=0;for(const id of ch)lb+=dOf(tree.nodes[id]&&tree.nodes[id][2]);
       const atkXP=(res.atk||[]).filter(f=>f==='XP').length;
-      for(const t of tabFor(as&&as.table,atkXP))lb+=/^D\d+$/.test(t)?+t.slice(1):0;
+      const swapT=kind==='melee'&&String(logTxt).includes('usa la Tabla de Pericia CaC de '+D.name);const tabA=swapT&&D.stance&&D.stance.melee?D.stance.melee.table:as&&as.table;
+      for(const t of tabFor(tabA,atkXP))lb+=/^D\d+$/.test(t)?+t.slice(1):0;
       const immune=/immun/i.test(JSON.stringify(D.abilityImpl||[]))||Object.keys(D.immune||{}).length>0||Object.values(g.players[ctx.defender.owner].units).some(U2=>!U2.defeated&&/immun/i.test(JSON.stringify(U2.abilityImpl||[])));
       let dups=0;if(!(res.stTree?res.wTree:P.D.w)&&!immune&&!D.wounded&&!/queda Herida/.test(logTxt)){const seen={...(res.stTree||P.D.st)};for(const id of ch)for(const t of String(tree.nodes[id][2]).split('+')){const tk=t.trim();if(STATUSES.includes(tk)){if(seen[tk])dups++;else seen[tk]=true;}}}
       const lbAll=lb+dups;

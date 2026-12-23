@@ -68,7 +68,7 @@ export function installO18(){
     const st=ctx.attacker.stance&&ctx.attacker.stance[ctx.kind];
     const SS=ATKS||S;const conoce=!!(SS&&SS.C&&SS.C[ctx.attacker.char]);const fo=conoce&&!!SS.C[ctx.attacker.char].fo&&!!ctx.attacker.combatAction;const disarmed=!!(A.status&&A.status.DISARM);
     const rec={logIdx:g.log.length,an:A.name,dn:D.name,kind:ctx.kind,base:st?st.atk:null,fo,A,D,nested:live.length>0,fixed:ctx.attacker.fixedAtk!=null,disarmed,conoce,
-      defDef:ctx.defender.stance&&(ctx.defender.stance[ctx.kind]||ctx.defender.stance.melee)};
+      defDef:ctx.defender.stance&&(ctx.defender.stance[ctx.kind]||(ctx.kind==='ranged'&&ctx.defender.stance.ranged_def!=null?{def:+ctx.defender.stance.ranged_def}:ctx.defender.stance.melee))};
     for(const q of live)q.nested=true;live.push(rec);LK.set(ctx.attacker,rec);
   }catch(e){bad('oraculo18-excepcion',String(e&&e.stack||e).slice(0,260));}};
   globalThis.__ORACLE=(g,res,ctx)=>{if(p1)p1(g,res,ctx);try{
