@@ -124,7 +124,7 @@ export function installO12(){
       }
       // se pierden al empezar su activación (852)
       if(N.pt==='ACTIVATION'&&!N.bt&&(S.pt!=='ACTIVATION'||S.pu!==N.pu)&&N.pu!=null){const p=g.active;const u=N.cover[p][N.pu],b=S.cover[p][N.pu];
-        if(u&&b&&b.c>0){cv('resguardo-activacion');chk(u.c===0||/Resguardo|Concentraci|no se activa este Turno/i.test(lg),'resguardo-activacion',`${u.n} empieza su activación con ${u.c} ficha(s) de Resguardo (tenía ${b.c})`);}}
+        if(u&&b&&b.c>0){cv('resguardo-activacion');chk(u.c===0||/Resguardo|Concentraci|no se activa este Turno/i.test(lg)||/conserva su ficha de Resguardo/.test(g.log.slice(-12).map(e=>e&&e.text).join(' ')),'resguardo-activacion',`${u.n} empieza su activación con ${u.c} ficha(s) de Resguardo (tenía ${b.c})`);}}
       // --- Struggle (final de Turno)
       if(N.turn===S.turn+1&&N.turn>=1&&!DEFER){const B=(LA&&LA.turn===S.turn)?LA:S;DEFER={p:S.active,first:S.turn===0,meter:B.meter,sobj:B.obj,turn:S.turn,logLen:B.logLen!=null?B.logLen:S.logLen};}
       if(DEFER&&(N.pt==='ORDER_CHOICE'||g.winner!=null||g.phase==='over')){

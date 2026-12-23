@@ -1148,3 +1148,5 @@ No verificables: Baylan Skoll B (la imagen de stance_items es la de Lord Maul B,
 - Sin publicar artefacto ni subir a GitHub: sólo commit local; copia en /mnt/user-data/outputs/backup_auditorias.
 
 PASO 90: auditoría 13 (oráculo 13, Fuerza y acciones). 4 fallos reales corregidos; mutaciones 12/12; commit local, sin push.
+
+PASO 91: auditoría 14 (oráculo 14, Condiciones y Puntos de Acceso). 3 fallos reales corregidos (Inmovilizado en movimientos personales/de efectos, Extenuado al completar acción, Reposicionar y Puntos de Acceso); mutaciones 8/8; commit local, sin push.

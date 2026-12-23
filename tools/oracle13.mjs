@@ -90,6 +90,7 @@ export function installO13(){
             const hasDisc=(o.U.abilityImpl||[]).some(x=>/cover_discount/.test(JSON.stringify(x.impl||{})));const min=vr?+vr[1]:full-(hasDisc?Math.min(b.cov,full):0);
             cv('coste-capacidad-sin-anuncio');chk(drop<=full&&drop>=min,'coste-capacidad',`${o.U.name} «${o.ab.name}» (${o.ab.kind}) sin línea de coste: baja ${drop}; esperado ${full} (= ${o.ab.force} + ${extra})`);
             evs.push({k:'spend',n:drop,p:o.p,cost:false,net:true,t:'(pago sin anunciar)'});}}}
+      {let k=lines.filter(t=>/se gasta 1 Momentum en su lugar|en lugar de gastar \d+ de Fuerza/.test(t)).length;for(let i=0;i<evs.length&&k>0;i++)if(evs[i].k==='spend'&&evs[i].cost){evs.splice(i,1);i--;k--;}} // «The Time to Fight Is Now» (Jyn Erso, 396) / Reckless: se paga con Momentum, no con Fuerza
       // reparto de eventos sin propietario: gastos → jugador cuya Fuerza bajó; ganancias → el que subió
       for(const e of evs)if(e.p==null){const d0=N.f[0]-S.f[0],d1=N.f[1]-S.f[1];e.p=(e.k==='spend'||e.k==='disc')?(d0<0?0:(d1<0?1:S.active)):(d0>0?0:(d1>0?1:S.active));}
       for(const p of [0,1]){

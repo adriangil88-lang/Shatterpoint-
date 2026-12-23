@@ -1,7 +1,7 @@
 // Efectos de final de activación con decisión del jugador (paso 4 de la activación): Krennic (7) y Darth Vader, Fallen Master (130).
 import * as Geo from './geometry.js';
 import {contesting,keepsControl} from './objectives.js';
-import {LEH,giveStatus,applyDamage} from './effects.js';
+import {LEH,giveStatus,applyDamage,movePinned} from './effects.js';
 import {candidates} from './actions.js';
 import {xc,xcA} from './xc.js';
 import {addMomentum,removeMomentum,momFull,moveConf,koQueue} from './meter.js';
@@ -74,7 +74,7 @@ export function applyEnd(g,act){const pd=g.pending,q=pd.queue[0],p=pd.owner,u=g.
   if(q.stage==='enemy_use'||q.stage==='enemy_jump'){const opp=1-p,U2=g.players[opp].units[q.ou];const ab2=U2.abilityImpl.find(a=>a.id===q.id);
     if(act.type==='END_SKIP'){announce(g,`${U2.name} no usa «${ab2.name}».`);pd.queue.shift();}
     else if(q.stage==='enemy_use'){fpay(g,g.players[opp],U2,cost(U2,ab2));g.used=g.used||{};g.used[opp+':'+U2.id+':'+ab2.id]=1;announce(g,`${U2.name} usa «${ab2.name}» (coste ${cost(U2,ab2)} de Fuerza): ${ab2.text}`);q.stage='enemy_jump';q.chars=live(g,opp,U2.id).map(c=>c.id);}
-    else{const c=g.chars[act.char];const r=Geo.canMoveTo(c,act.dest,'free',Object.values(g.chars),g.terrain||[]);if(!r.ok)throw new Error(r.why);c.x=r.dest.x;c.y=r.dest.y;c.z=r.dest.z;announce(g,`${U2.name} hace un Salto.`);pd.queue.shift();}
+    else{const c=g.chars[act.char];const r=Geo.canMoveTo(c,act.dest,'free',Object.values(g.chars),g.terrain||[]);if(!r.ok)throw new Error(r.why);if(movePinned(g,c)){}else{c.x=r.dest.x;c.y=r.dest.y;c.z=r.dest.z;announce(g,`${U2.name} hace un Salto.`);}pd.queue.shift();}
     if(!pd.queue.length)g.pending=null;else pd.player=pd.queue[0].stage.startsWith('enemy_')?opp:p;return;}
   if(q.stage==='goodbye'||q.stage==='goodbye_side'){const K=g.players[p].units[q.ku],kab=K.abilityImpl.find(a=>a.id===q.id);
     const finish=()=>{K.defeated=true;for(const c of Object.values(g.chars))if(c.owner===p&&c.unit===K.id)c.defeated=true;announce(g,`${K.name} («${kab.name}») es derrotada.`);if(g.le&&LEH.defeated)LEH.defeated(g,p,K);const P=g.players[p],ix=[...P.discard].findIndex(c=>c.kind==='unit'&&c.unit===K.id);
@@ -87,12 +87,12 @@ export function applyEnd(g,act){const pd=g.pending,q=pd.queue[0],p=pd.owner,u=g.
     if(!pd.queue.length)g.pending=null;return;}
   const ab=u.abilityImpl.find(a=>a.id===q.id);
   if(q.stage==='wd_dash'){
-    if(act.type==='END_DASH'){const c=g.chars[act.char];const r=Geo.canMoveTo(c,act.dest,'run',Object.values(g.chars),g.terrain||[]);if(!r.ok)throw new Error(r.why);c.x=r.dest.x;c.y=r.dest.y;c.z=r.dest.z;announce(g,`${g.players[c.owner].units[c.unit].name} hace una Carrera («${ab.name}»).`);}
+    if(act.type==='END_DASH'){const c=g.chars[act.char];const r=Geo.canMoveTo(c,act.dest,'run',Object.values(g.chars),g.terrain||[]);if(!r.ok)throw new Error(r.why);if(movePinned(g,c)){}else{c.x=r.dest.x;c.y=r.dest.y;c.z=r.dest.z;announce(g,`${g.players[c.owner].units[c.unit].name} hace una Carrera («${ab.name}»).`);}}
     q.dash.shift();
     if(!q.dash.length){if(q.primary&&g.meter){announce(g,`«${ab.name}»: se mueve la ficha de Struggle una casilla hacia tus fichas de Momentum.`);if(g.meter.ko)koQueue(g,p,'move');else{const rr=moveConf(g.meter,p,1,g.log);if(rr&&rr.win!==undefined)g.pendingWin=rr.win;}}pd.queue.shift();}
     if(!pd.queue.length)g.pending=null;return;}
   if(q.stage==='veers_dash'){
-    if(act.type==='END_DASH'){const c=g.chars[act.char];const r=Geo.canMoveTo(c,act.dest,'run',Object.values(g.chars),g.terrain||[]);if(!r.ok)throw new Error(r.why);c.x=r.dest.x;c.y=r.dest.y;c.z=r.dest.z;announce(g,`${g.players[c.owner].units[c.unit].name} hace una Carrera.`);}
+    if(act.type==='END_DASH'){const c=g.chars[act.char];const r=Geo.canMoveTo(c,act.dest,'run',Object.values(g.chars),g.terrain||[]);if(!r.ok)throw new Error(r.why);if(movePinned(g,c)){}else{c.x=r.dest.x;c.y=r.dest.y;c.z=r.dest.z;announce(g,`${g.players[c.owner].units[c.unit].name} hace una Carrera.`);}}
     q.dash.shift();
     if(!q.dash.length){pd.player=p;veersDamage(g,p,q.obj,ab);pd.queue.shift();}
     if(!pd.queue.length)g.pending=null;return;}

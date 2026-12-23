@@ -2,7 +2,7 @@ import {advSetupEnd,covertRange,lieInWait,advTokenItems,tokenSpots,placeAdvToken
 import * as Geo from './geometry.js';
 import {RNG} from './rng.js';
 import {rollAttack} from './dice.js';
-import {STATUS,focusAura} from './effects.js';
+import {STATUS,focusAura,movePinned} from './effects.js';
 import {xc,xcA,coverDisc} from './xc.js';
 import {candidates,H} from './actions.js';
 import {removeMomentum} from './meter.js';
@@ -210,7 +210,7 @@ export function applyEffect(g,act){const pd=g.pending,q=pd.queue[0],U=g.players[
   else if(q.kind==='dash_start'){
     if(act.type==='EFFECT_SKIP')announce(g,`${U.name} no usa «${ab.name}».`);
     else if(q.stage==='use'){const c=ab.kind==='R'?(ab.force||0)+xcA(ab,U):0;fpay(g,g.players[q.p],U,c);g.used=g.used||{};g.used[q.p+':'+U.id+':'+ab.id]=1;announce(g,`${U.name} usa «${ab.name}» (coste ${c} de Fuerza): ${ab.text}`);q.stage='move';done=false;}
-    else{const ch=g.chars[act.char];const r=Geo.canMoveTo(ch,act.dest,'run',Object.values(g.chars),g.terrain||[]);if(!r.ok)throw new Error(r.why);ch.x=r.dest.x;ch.y=r.dest.y;ch.z=r.dest.z;announce(g,`${U.name} hace una Carrera.`);}}
+    else{const ch=g.chars[act.char];const r=Geo.canMoveTo(ch,act.dest,'run',Object.values(g.chars),g.terrain||[]);if(!r.ok)throw new Error(r.why);if(movePinned(g,ch)){}else{ch.x=r.dest.x;ch.y=r.dest.y;ch.z=r.dest.z;announce(g,`${U.name} hace una Carrera.`);}}}
   else if(q.kind==='cache_heal'){
     if(act.type==='EFFECT_SKIP')announce(g,`${U.name} («Hidden Cache»): no cura${q.stage==='h2'?' una segunda vez':''}.`);
     else{const R=g.players[q.p].units[act.unit];if(act.heal==='damage'){R.damage=Math.max(0,R.damage-1);announce(g,`${U.name} («Hidden Cache»): ${R.name} retira 1 de daño.`);}else{delete R.status[act.status];announce(g,`${U.name} («Hidden Cache»): ${R.name} retira ${STATUS[act.status]||act.status}.`);}
@@ -227,16 +227,16 @@ export function applyEffect(g,act){const pd=g.pending,q=pd.queue[0],U=g.players[
       else{fpay(g,g.players[q.p],U,1);announce(g,`${U.name} («${ab.name}»): gasta 1 de Fuerza; ${R.name} puede retirar 1 de daño o una condición y un personaje puede Reposicionarse.`);
         if(R.damage>0||Object.keys(R.status).length){q.stage='heal';}else q.stage='move';done=false;}}
     else if(q.stage==='heal'){if(act.type==='EFFECT_PICK'){if(act.heal==='damage'){R.damage=Math.max(0,R.damage-1);announce(g,`${R.name} retira 1 de daño.`);}else{delete R.status[act.status];announce(g,`${R.name} retira ${STATUS[act.status]||act.status}.`);}}q.stage='move';done=false;}
-    else{if(act.type==='EFFECT_DASH'){const ch=g.chars[act.char];const r=Geo.canMoveTo(ch,act.dest,'advance',Object.values(g.chars),g.terrain||[]);if(!r.ok)throw new Error(r.why);ch.x=r.dest.x;ch.y=r.dest.y;ch.z=r.dest.z;announce(g,`${R.name} se Reposiciona.`);}}}
+    else{if(act.type==='EFFECT_DASH'){const ch=g.chars[act.char];const r=Geo.canMoveTo(ch,act.dest,'advance',Object.values(g.chars),g.terrain||[]);if(!r.ok)throw new Error(r.why);if(movePinned(g,ch)){}else{ch.x=r.dest.x;ch.y=r.dest.y;ch.z=r.dest.z;announce(g,`${R.name} se Reposiciona.`);}}}}
   else if(q.kind==='reveal_tag'){
     if(q.stage==='use'){if(act.type==='EFFECT_SKIP'){announce(g,`${U.name} no usa «${ab.name}».`);}
       else{const c=(ab.force||0)+xcA(ab,U);fpay(g,g.players[q.p],U,c);g.used=g.used||{};g.used[q.p+':'+U.id+':'+ab.id]=1;announce(g,`${U.name} usa «${ab.name}» (coste ${c} de Fuerza): gana una Etiqueta a elección hasta el final del turno.`);q.stage='tag';done=false;}}
     else{addTags(U,[act.tag],true);announce(g,`${U.name} gana la Etiqueta ${act.tag} hasta el final del turno.`);}}
   if(q.kind==='reserve_jump'){
-    if(act.type==='EFFECT_DASH'){const ch=g.chars[act.char];const r=Geo.canMoveTo(ch,act.dest,'jump',Object.values(g.chars),g.terrain||[]);if(!r.ok)throw new Error(r.why);ch.x=r.dest.x;ch.y=r.dest.y;ch.z=r.dest.z;announce(g,`${U.name} («${ab.name}»): un personaje hace JUMP.`);}
+    if(act.type==='EFFECT_DASH'){const ch=g.chars[act.char];const r=Geo.canMoveTo(ch,act.dest,'jump',Object.values(g.chars),g.terrain||[]);if(!r.ok)throw new Error(r.why);if(movePinned(g,ch)){}else{ch.x=r.dest.x;ch.y=r.dest.y;ch.z=r.dest.z;announce(g,`${U.name} («${ab.name}»): un personaje hace JUMP.`);}}
     else announce(g,`${U.name} no hace JUMP.`);}
   if(q.kind==='ig_dash'){
-    if(act.type==='EFFECT_DASH'){const ch=g.chars[act.char];const r=Geo.canMoveTo(ch,act.dest,'run',Object.values(g.chars),g.terrain||[]);if(!r.ok)throw new Error(r.why);ch.x=r.dest.x;ch.y=r.dest.y;ch.z=r.dest.z;announce(g,`${U.name} hace un DASH.`);}
+    if(act.type==='EFFECT_DASH'){const ch=g.chars[act.char];const r=Geo.canMoveTo(ch,act.dest,'run',Object.values(g.chars),g.terrain||[]);if(!r.ok)throw new Error(r.why);if(movePinned(g,ch)){}else{ch.x=r.dest.x;ch.y=r.dest.y;ch.z=r.dest.z;announce(g,`${U.name} hace un DASH.`);}}
     else announce(g,`Un personaje de ${U.name} no hace DASH.`);
     q.dash.shift();done=!q.dash.length;if(done)H.igBlast(g,q);}
   if(q.kind==='veers_res'){
@@ -246,7 +246,7 @@ export function applyEffect(g,act){const pd=g.pending,q=pd.queue[0],U=g.players[
       P.reserve={kind:'unit',unit:T.id};
       announce(g,`${U.name} («${ab.name}»): la carta de Orden de ${T.name} se coloca en reserva; cada personaje de esa Unidad puede hacer DASH.`);
       q.dash=Object.values(g.chars).filter(c=>c.owner===q.p&&c.unit===T.id&&!c.defeated).map(c=>c.id);q.stage='dash';done=!q.dash.length;}
-    else{if(act.type==='EFFECT_DASH'){const ch=g.chars[act.char];const r=Geo.canMoveTo(ch,act.dest,'run',Object.values(g.chars),g.terrain||[]);if(!r.ok)throw new Error(r.why);ch.x=r.dest.x;ch.y=r.dest.y;ch.z=r.dest.z;announce(g,`${g.players[q.p].units[ch.unit].name} hace una Carrera.`);}
+    else{if(act.type==='EFFECT_DASH'){const ch=g.chars[act.char];const r=Geo.canMoveTo(ch,act.dest,'run',Object.values(g.chars),g.terrain||[]);if(!r.ok)throw new Error(r.why);if(movePinned(g,ch)){}else{ch.x=r.dest.x;ch.y=r.dest.y;ch.z=r.dest.z;announce(g,`${g.players[q.p].units[ch.unit].name} hace una Carrera.`);}}
       q.dash.shift();done=!q.dash.length;}}
   if(q.kind==='hope'){
     if(q.stage==='use'){if(act.type==='EFFECT_SKIP'){announce(g,`${U.name} no usa «${ab.name}».`);}

@@ -82,6 +82,8 @@ export function focusAura(g,owner){
 }
 
 // §23 Extenuado: «cuando un personaje de la unidad se mueva, ataque, realice una acción o use una capacidad activa o reactiva, tras resolver el efecto la unidad sufre 3 de daño; luego pierde el estado»
+// SWP01 799-800: la Unidad Inmovilizada que fuera a avanzar/correr/trepar/saltar NO se mueve y pierde la condición (true = el movimiento no se hace)
+export function movePinned(g,ch){const u=g.players[ch.owner].units[ch.unit];if(!u||!u.status||!u.status.PIN)return false;delete u.status.PIN;announce(g,`${u.name} está Inmovilizado: no se mueve y pierde el estado.`);return true;}
 export function payStrain(g,owner,unitId){
   const u=g.players[owner].units[unitId];if(!u||!u.status.STRAIN)return;
   delete u.status.STRAIN;announce(g,`${u.name} (Extenuado) sufre 3 de daño.`);applyDamage(g,owner,unitId,3);
