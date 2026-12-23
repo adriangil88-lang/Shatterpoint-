@@ -6,7 +6,7 @@ import {determineControl,controlledBy,resetObjectives,contesting} from './object
 import * as GeoG from './geometry.js';
 import {legalActionsAct,applyAct,advanceTactic,tacticsFor,isEngaged,H,markT} from './actions.js';
 import {reserveReact,gambitFlow} from './attack.js';
-import {LEH,focusAura,purgeImmune,coverWhileEngaged,applyDamage,giveStatus,STATUS} from './effects.js';
+import {LEH,focusAura,purgeImmune,coverWhileEngaged,applyDamage,woundCheck,giveStatus,STATUS} from './effects.js';
 import {rollAttack,rollDefense} from './dice.js';
 import {MISSIONS,missionObjectives,applyMission} from './missions.js';
 import {leLegal,leApply,leAfterActivation} from './le.js';
@@ -666,7 +666,7 @@ function ployApply(g,act){const pd=g.pending;
       if(g.viewer===undefined){const r=rngOf(g);r.shuffle(P.deck);save(g,r);}else if(p===g.viewer)g.priv.shuffle(P.deck);
       announce(g,`Jugador ${p+1} busca en su Mazo de Órdenes la carta de ${P.units[act.unit].name} y la pone en reserva (la Unidad no se activa este Turno); baraja el Mazo.`);_ployBlock(g,p,act.unit);ployNext(g);break;}
     case'PLOY_HEAL':{const u=P.units[act.unit];const w=u.wounded;u.wounded=false;const d=Math.min(3,u.damage||0);u.damage=(u.damage||0)-d;
-      announce(g,`${u.name}: retira ${w?'su ficha de Herida, ':''}${d} de daño.`);
+      announce(g,`${u.name}: retira ${w?'su ficha de Herida, ':''}${d} de daño.`);woundCheck(g,p,act.unit,u);
       if(Object.keys(u.status).length){g.pending={type:'PLOY',player:p,kind:'heal3',stage:'cond',unit:act.unit};}else ployNext(g);break;}
     case'PLOY_COND':{if(act.st){delete P.units[pd.unit].status[act.st];announce(g,`${P.units[pd.unit].name}: retira la condición ${act.st}.`);}ployNext(g);break;}
     case'PLOY_INJ':{const u=P.units[act.unit];u.injuries--;announce(g,`${u.name}: retira una ficha de Lesión.`);ployNext(g);break;}

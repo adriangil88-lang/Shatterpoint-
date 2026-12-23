@@ -13,7 +13,11 @@ export function applyDamage(g,owner,unitId,n,opts){
   const u=g.players[owner].units[unitId];if(!n||u.wounded||u.defeated)return null;
   if(u.captured&&!(opts&&opts.press)){announce(g,`${u.name} está Captured: no sufre daño.`);return null;} // «no sufren Daño salvo por Press for Information»
   u.damage+=n;announce(g,`${u.name} sufre ${n} de daño (${u.damage}/${u.stamina}).`);
-  if(u.damage>=u.stamina&&!u.wounded){u.wounded=true;announce(g,`${u.name} queda Herida.`);if(g.le&&LEH.wounded)LEH.wounded(g,owner,unitId,u);
+  return woundCheck(g,owner,unitId,u);
+}
+// SWP01 «Becoming Wounded» (765): con Daño ≥ Aguante la Unidad queda Herida inmediatamente (también tras retirar Daño: p. ej. «This Wasn't the Plan» con más Daño que Aguante+3)
+export function woundCheck(g,owner,unitId,u){
+  if(u.damage>=u.stamina&&!u.wounded&&!u.defeated){u.wounded=true;announce(g,`${u.name} queda Herida.`);if(g.le&&LEH.wounded)LEH.wounded(g,owner,unitId,u);
     if(g.op&&g.op.id==='extract'&&g.op.stage===1&&g.objectives.some(o=>o.kind==='agent'&&Object.values(g.chars).some(c=>c.owner===owner&&c.unit===unitId&&!c.defeated&&gapAgent(c,o)<=rangeMM2+1e-9)))(g.op.q=g.op.q||[]).push({k:'agentw',p:1-owner});
     if(g.meter.ko&&g.op&&g.op.id==='trigger'&&u.role==='Supporting')announce(g,'Target the Leaders: al quedar Herida una Unidad de Apoyo, el oponente no añade ni retira Momentum.');
     else if(g.meter.ko){(g.momQueue=g.momQueue||[]).push(1-owner);(g.momSrc=g.momSrc||[]).push({owner,unit:unitId});} // Key Operations: el jugador oponente PUEDE añadir o retirar un Momentum de cualquier lado (se resuelve al final de la activación)

@@ -30,7 +30,7 @@ function segHitsShape(p,q,t){
   return true;
 }
 export const inside=(p,t)=>t.shape==='poly'?polyInside(p,t.pts):t.shape==='circle'?Math.hypot(p.x-t.x,p.y-t.y)<=t.r:(p.x>=t.x&&p.x<=t.x+t.w&&p.y>=t.y&&p.y<=t.y+t.h);
-const overlaps=(o,t,st)=>{const e=st?-1e-9:1e-9;if(t.shape==='poly')return distPoly(o,t.pts)<=o.r+e;if(t.shape==='circle')return Math.hypot(o.x-t.x,o.y-t.y)<=t.r+o.r+e;return o.x+o.r>=t.x-e&&o.x-o.r<=t.x+t.w+e&&o.y+o.r>=t.y-e&&o.y-o.r<=t.y+t.h+e;};
+const overlaps=(o,t,st)=>{const e=st?-1e-9:1e-9;if(t.shape==='poly')return distPoly(o,t.pts)<=o.r+e;if(t.shape==='circle')return Math.hypot(o.x-t.x,o.y-t.y)<=t.r+o.r+e;{const cx=Math.max(t.x,Math.min(o.x,t.x+t.w)),cy=Math.max(t.y,Math.min(o.y,t.y+t.h));return Math.hypot(o.x-cx,o.y-cy)<=o.r+e;}};  // peana circular vs rectángulo: distancia real al rectángulo (antes se usaba el cuadrado circunscrito: bloqueaba en las esquinas)
 // Puntos de la peana para trazar líneas: centro + 8 puntos del perímetro (cualquier parte de la peana, §25)
 const pts=o=>[{x:o.x,y:o.y},...Array.from({length:8},(_,i)=>({x:o.x+o.r*Math.cos(i*Math.PI/4),y:o.y+o.r*Math.sin(i*Math.PI/4)}))];
 // Línea de visión (libro p.37): si el objeto está sobre una parte de terreno, la línea atraviesa todas las partes de igual o menor Elevación que el objeto.
@@ -77,6 +77,6 @@ export function canMoveTo(ch,dest,kind,chars,terrain=[]){
     for(const t of terrain)if(t.impassable&&t.top>ch.z+rangeMM(CFG.levelDiff)+1e-9&&segHitsShape({x:ch.x,y:ch.y},dest,t))return{ok:false,why:'terreno infranqueable más alto'};}
   for(const t of terrain)if(t.impassable&&overlaps(d,t)&&!(t.roof&&onRoof(ch,t)&&d.z>=t.top-1e-9&&contained(d,t)))return{ok:false,why:'no puede terminar sobre terreno infranqueable'}; // §16: no cabe/no mantiene equilibrio
   if(hangs(d,terrain))return{ok:false,why:'no cabe: queda parcialmente sobre una parte de terreno'};
-  for(const o of chars)if(o.id!==ch.id&&Math.abs(o.z-d.z)<=rangeMM(CFG.levelDiff)&&Math.hypot(o.x-d.x,o.y-d.y)<o.r+d.r-1e-9)return{ok:false,why:'solapa otra peana'};
+  for(const o of chars)if(o.id!==ch.id&&!o.defeated&&Math.abs(o.z-d.z)<=rangeMM(CFG.levelDiff)&&Math.hypot(o.x-d.x,o.y-d.y)<o.r+d.r-1e-9)return{ok:false,why:'solapa otra peana'};
   return{ok:true,dest:d};
 }

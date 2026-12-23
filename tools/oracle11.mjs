@@ -10,11 +10,13 @@
 //  D) DADOS: caras válidas y distribución 1/3/2/2 (ataque) y 2/2/2 (defensa) por contraste estadístico.
 import fs from 'fs';
 export const O11={n:0,ataques:0,V:{},ok:{},ex:{},cov:{}};
-const bad=(k,m)=>{O11.V[k]=(O11.V[k]||0)+1;let x='';try{const g=globalThis.__O11G;if(g&&process.env.O11CTX&&(O11.ex[k]||[]).length<3)x=' || LOG: '+g.log.slice(-14).map(e=>e&&e.text).filter(Boolean).join(' // ');}catch(e){}(O11.ex[k]=O11.ex[k]||[]).length<6&&O11.ex[k].push(m+x);};
+const bad=(k,m)=>{O11.V[k]=(O11.V[k]||0)+1;let x='';try{const g=globalThis.__O11G;if(g&&process.env.O11CTX&&(O11.ex[k]||[]).length<3)x=' || LOG: '+g.log.slice(-40).map(e=>e&&e.text).filter(Boolean).join(' // ');}catch(e){}(O11.ex[k]=O11.ex[k]||[]).length<6&&O11.ex[k].push(m+x);};
 const good=k=>{O11.ok[k]=(O11.ok[k]||0)+1;};
 const cv=k=>{O11.cov[k]=(O11.cov[k]||0)+1;};
 const chk=(c,k,m)=>{if(c)good(k);else bad(k,m);};
 export const NO_VERIFICADO11=[
+  'Derrota diferida (regla 776): sólo se comprueba la Unidad que acaba de activarse; una Unidad con Lesiones ≥ Resistencia fuera de su activación (p. ej. por una Táctica de curar) queda pendiente hasta su próxima activación y no se marca como violación.',
+  'Curar con retirada de ficha de Herida (Clever Ploy «This Wasn\'t the Plan»): se admite que la Unidad vuelva a quedar Herida si tras quitar 3 de daño sigue con daño ≥ Aguante (regla 765 «inmediatamente»); no se verifica el Momentum entregado por esa segunda Herida.',
   'Fuentes de inmunidad a condiciones (auras de aliadas, estados dinámicos): el oráculo sólo comprueba que exista alguna fuente textual en el bando; no cuál.',
   'Pérdida silenciosa de condiciones entre el inicio del ataque y el árbol (p. ej. Desarmado que desaparece sin entrada de registro, visto en una partida con «Oppression»): sólo se contrasta el estado en el árbol aportado por el motor (result.stTree), no se audita su causa.',
   'Curas mezcladas con daño en el mismo paso de motor (el libro de cuentas de Curar se omite en esos pasos).',
@@ -168,7 +170,7 @@ export function installO11(){
       const sdOf=u=>{const s=sdbOf(u.n);return s&&s.stamina!=null?s.stamina:u.stam;},duOf=u=>{const s=sdbOf(u.n);return s&&s.durability!=null?s.durability:u.dur;};
       const newW=[0,0],newDef=[];
       for(const p of [0,1])for(const [id,u] of Object.entries(N.U[p])){const b=S.U[p][id];if(!b||u.virt)continue;
-        if(b.w&&u.w){if(process.env.O11DBG&&u.d!==b.d)console.log('O11DBG hsd',JSON.stringify({PA,req:S.req,u:u.n,b:b.d,n:u.d,log:g.log.slice(-6).map(e=>e&&(e.text||e.t))}));chk(u.d===b.d,'herida-sin-dano',`${u.n} Herida: daño ${b.d}→${u.d} (no puede sufrirlo ni perderlo)`);}
+        if(b.w&&u.w){if(process.env.O11DBG&&u.d!==b.d)console.log('O11DBG hsd',JSON.stringify({PA,req:S.req,u:u.n,b:b.d,n:u.d,log:g.log.slice(-6).map(e=>e&&(e.text||e.t))}));chk(u.d===b.d||g.log.slice(-8).some(e=>/retira su ficha de Herida/.test(String(e&&(e.text||e.t||e)))),'herida-sin-dano',`${u.n} Herida: daño ${b.d}→${u.d} (no puede sufrirlo ni perderlo)`);}
         if(!b.w&&u.w){newW[p]++;cv('herida');chk(u.d>=sdOf(u),'herida-aguante',`${u.n} Herida con daño ${u.d} < Aguante ${sdOf(u)}`);}
         if(b.d>0&&u.d===0&&!b.w&&!u.df){cv('dano-a-cero');}   // cura total: legítima por Heal
         if(!b.df&&u.df){newDef.push([p,id]);cv('derrota');if(S.cards&&S.cards[p]&&S.cards[p].deck.includes(id))chk(N.cards[p].deck.includes(id),'derrota-carta-mazo',`${u.n} Derrotada: su carta salió del mazo antes de revelarse (SWP01: se retira al revelarla)`);
@@ -202,6 +204,7 @@ export function installO11(){
       // frontera de Turno: Derrota y cartas de Orden
       if(N.pt==='ORDER_CHOICE'){cv('frontera-turno');
         for(const p of [0,1])for(const [id,u] of Object.entries(N.U[p])){if(u.virt||u.df)continue;
+          if(id!==(S&&S.cur)&&id!==N.cur){if(u.i>=duOf(u)&&duOf(u)<99)cv('derrota-diferida-no-activa');continue;}  // SWP01 «Becoming Defeated»: «After a Unit's activation, if the Unit has Injured tokens ≥ Durability, it is Defeated» — sólo la Unidad que acaba de activarse
           chk(!(u.i>=duOf(u)&&duOf(u)<99),'derrota-pendiente',`${u.n}: Lesiones ${u.i} ≥ Resistencia ${duOf(u)} y no está Derrotada al empezar el Turno`);}
         for(const p of [0,1])for(const [id,u] of Object.entries(N.U[p])){if(!u.df||u.virt)continue;const c=N.cards[p];
           if(process.env.O11DBG&&!(!c.disc.includes(id)&&c.res!==id&&c.rv!==id))console.log('O11DBG carta',JSON.stringify({id,c,pt:N.pt,PA:PA&&PA.type,log:g.log.slice(-6).map(e=>e&&(e.text||e.t))}));chk(!c.disc.includes(id)&&c.res!==id&&(c.deck.includes(id)||c.rem.includes(id)),'derrota-carta',`${u.n} Derrotada con su carta de Orden en descarte/reserva o perdida`);}}

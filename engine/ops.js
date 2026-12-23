@@ -3,7 +3,7 @@ import {advStageStart,advSpecialSurprise,setRunQueue,setContesting,deftHolder,de
 import {RNG} from './rng.js';
 import {rollAttack,rollDefense} from './dice.js';
 import {contesting,controlledBy} from './objectives.js';
-import {giveStatus,STATUS,applyDamage} from './effects.js';
+import {giveStatus,STATUS,applyDamage,woundCheck} from './effects.js';
 import * as Geo from './geometry.js';
 import {attackFlow} from './attack.js';
 import {flowOptions,isEngaged,candidates,towardOk} from './actions.js';
@@ -185,7 +185,7 @@ export function moraleBoost(g,p,uid){const U=g.players[p].units[uid];if(!U)retur
     if(U.wounded&&U.injuries>0)steps.push({k:'btok',p,u:uid});
     else if(U.wounded){U.wounded=false;announce(g,`Morale Boost: ${U.name} pierde la ficha de Herido.`);}
     else{U.injuries--;announce(g,`Morale Boost: ${U.name} pierde una ficha de Lesionado.`);}
-    const d=Math.min(5,U.damage);U.damage-=d;if(d)announce(g,`Morale Boost: ${U.name} retira ${d} de Daño.`);
+    const d=Math.min(5,U.damage);U.damage-=d;if(d)announce(g,`Morale Boost: ${U.name} retira ${d} de Daño.`);woundCheck(g,p,uid,U);
     const cs=Object.keys(U.status);if(cs.length>1)steps.push({k:'bcond',p,u:uid});else if(cs.length===1){delete U.status[cs[0]];announce(g,`Morale Boost: ${U.name} pierde ${STATUS[cs[0]]||cs[0]}.`);}}
   else{U.damage=0;U.status={};announce(g,`Morale Boost: ${U.name} retira todo su Daño y todas sus condiciones.`);} // (b)
   steps.push({k:'brep',p,u:uid});q.unshift(...steps);}

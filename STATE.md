@@ -1141,3 +1141,8 @@ No verificables: Baylan Skoll B (la imagen de stance_items es la de Lord Maul B,
 ## PASO 88 (23-dic) Undécima auditoría: oráculo 11 independiente (Daño, Herida, Lesión, Derrota, condiciones, Curar)
 - tools/oracle11.mjs + tools/mutate11.py. 5 fallos reales corregidos (Curar fuera de HEAL, tácticas de curar sobre Heridas, «retira todo el daño» sobre Heridas, carta del mazo purgada al Derrotar, Aguante de Ewok Trappers 7). Mutaciones M1–M14 detectadas. Límites en NO_VERIFICADO11.
 - Sin publicar artefacto ni subir a GitHub: sólo commit local; copia en /mnt/user-data/outputs/backup_auditorias.
+
+## PASO 89 (23-dic) Duodécima auditoría: oráculo 12 independiente (Empujar/Atraer, Resguardo, Struggle, Alcances)
+- tools/oracle12.mjs + tools/mutate12.py. 4 fallos reales corregidos (empujes y movimiento bloqueados por peanas de Derrotados, solape círculo–rectángulo con cuadrado envolvente, Herida no reevaluada tras quitar daño); cura personal anunciada en el registro.
+- 0 violaciones en 7 semillas; smoke 12 EXIT 0; mutaciones 12/13 detectadas (M9 queda en NO_VERIFICADO12).
+- Sin publicar artefacto ni subir a GitHub: sólo commit local; copia en /mnt/user-data/outputs/backup_auditorias.
