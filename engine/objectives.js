@@ -46,5 +46,5 @@ function determineControl0(g,log=[]){
 }
 export const controlledBy=(g,p)=>(g.objectives||[]).filter(o=>o.active&&o.control===p).length;
 // Final de confrontación: objetivos a inactivos y sin fichas de Control (§11)
-export function resetObjectives(g){for(const o of g.objectives||[]){o.active=false;o.control=null;}}
+export function resetObjectives(g){for(const o of g.objectives||[]){o.active=false;o.control=null;delete o.priority;}} // una ficha de Objetivo prioritario sólo marca un objetivo ACTIVO (reglas básicas): al voltearse inactivo se retira
 export function activate(g,ids){for(const o of g.objectives||[])o.active=ids.includes(o.id);}

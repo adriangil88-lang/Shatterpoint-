@@ -1162,3 +1162,5 @@ PASO 95: auditoría 18 (oráculo 18, palabras clave). 2 fallos reales corregidos
 PASO 96: auditoría 19 (oráculo 19, Árbol de combate). Sin fallos reales del motor; mutaciones 7/8 (M2 equivalente); commit local, sin push.
 
 PASO 97: auditoría 20 (oráculo 20, medidor de Confrontación y victoria). Sin fallos reales del motor; mutaciones 10/10; commit local, sin push.
+
+PASO 98: auditoría 21 (oráculo 21, reglas de Misión). 2 fallos reales corregidos (fichas prioritarias sobre objetivos inactivos; Dooku sin recargo por Herida/Lesión); 1 falso positivo de O10; mutaciones 12/12; commit local, sin push.

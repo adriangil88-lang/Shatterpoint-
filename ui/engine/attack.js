@@ -750,11 +750,11 @@ export function* attackFlow(g,{attacker,defender,kind}){
   // 474 (Dooku): al ser objetivo de un ataque, la Unidad puede gastar 1-3 de Fuerza; por cada una, un resultado HIT de la tirada de ataque cambia a MISS
   {const own=defender.owner,PD=g.players[own],DU=PD.units[defender.unit];
    const ab=(DU.abilityImpl||[]).find(x=>x.status==='auto'&&x.impl&&x.impl.type==='force_hit_to_miss');
-   const nh=atk.filter(f=>f==='HIT').length,mx=ab?Math.min(ab.impl.max,PD.force.cur,nh):0;
+   const XW=ab?xcA(ab,DU):0,nh=atk.filter(f=>f==='HIT').length,mx=ab?Math.min(ab.impl.max,PD.force.cur-XW,nh):0; // +1 Fuerza por cada ficha de Herida/Lesión (coste adicional de activas/reactivas)
    if(mx>0){const ch=yield{type:'REACTION',player:own,options:[ab.id],kind:'modify'};
      if(ch&&ch.id===ab.id){let n=1;if(mx>1){const c2=yield{type:'TARGET_CHOICE',player:own,kind:'choice',options:Array.from({length:mx},(_,k)=>({id:'f'+(k+1),label:`Gastar ${k+1} de Fuerza`}))};n=Math.min(mx,Math.max(1,+(String(c2&&c2.id).slice(1))||1));}
-       PD.force.cur-=n;let m=0;for(let j=0;j<atk.length&&m<n;j++)if(atk[j]==='HIT'){atk[j]='MISS';m++;}
-       announce(g,`${DU.name} («${ab.name}»): gasta ${n} de Fuerza y ${m} resultado(s) HIT de la tirada de ataque cambian a MISS.`);}}}
+       PD.force.cur-=n+XW;let m=0;for(let j=0;j<atk.length&&m<n;j++)if(atk[j]==='HIT'){atk[j]='MISS';m++;}
+       announce(g,`${DU.name} («${ab.name}»): gasta ${n} de Fuerza y ${m} resultado(s) HIT de la tirada de ataque cambian a MISS.`);if(XW)announce(g,`${DU.name}: gasta ${XW} de Fuerza adicional por fichas de Herida/Lesión.`);}}}
   // 28 (Baylan Skoll, innata «One Must Destroy in Order to Create»): en el paso Modificar Tiradas, un personaje de una Unidad aliada puede retirar
   // una o más fichas de Resguardo de su Unidad; si lo hace, añade 1 resultado de pericia en ataque (XP) a la tirada de ataque por cada ficha retirada.
   {const PA=g.players[attacker.owner],AU=PA.units[attacker.unit];

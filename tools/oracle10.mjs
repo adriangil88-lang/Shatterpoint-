@@ -101,7 +101,7 @@ export function installO10(){
       // refresco si no quedan cartas en mazo ni reserva al terminar el turno
       if(B.deck.length===0&&!B.reserve&&PA&&PA.type!=='REVEAL'){}
       if(A.deck.length===1&&B.deck.length===0&&A.deck[0]===B.rv&&A.discard.length===B.discard.length-1){cv('carta-barajada-por-efecto');}
-      else if(A.deck.length+(A.reserve?1:0)>0&&B.deck.length===0&&!B.reserve){cv('refresco-fin-turno');if(process.env.O10DBG&&A.f!==A.fm)console.log('O10DBG',JSON.stringify({pa:PA,B:{...B,U:0},A:{...A,U:0},S:S.P[1-p].f,N:N.P[1-p].f,log:g.log.slice(-6).map(e=>e&&e.text)}).slice(0,1800));chk(A.f===A.fm,'refresco-fuerza','Fuerza tras Renovación '+A.f+'/'+A.fm);}
+      else if(A.deck.length+(A.reserve?1:0)>0&&B.deck.length===0&&!B.reserve&&!(A.deck.length===1&&g.log.slice(-10).some(e=>e&&/su carta de Orden se baraja en el mazo de Orden/.test(e.text||'')))){cv('refresco-fin-turno');if(process.env.O10DBG&&A.f!==A.fm)console.log('O10DBG',JSON.stringify({pa:PA,B:{...B,U:0},A:{...A,U:0},S:S.P[1-p].f,N:N.P[1-p].f,log:g.log.slice(-6).map(e=>e&&e.text)}).slice(0,1800));chk(A.f===A.fm,'refresco-fuerza','Fuerza tras Renovación '+A.f+'/'+A.fm);}
     }
     if(S&&N.active===S.active&&N.turn===S.turn&&PA&&PA.type!=='REVEAL'&&PA.type!=='PUT_IN_RESERVE'){
       // la Fuerza del jugador sólo sube por Renovación o capacidades: se vigila que el pool del oponente no cambie a mitad de mi activación sin motivo
