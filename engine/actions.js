@@ -795,10 +795,10 @@ function applyAct0(g,act){
         if(UcP.status.PIN){delete UcP.status.PIN;announce(g,`${UcP.name} está Inmovilizado: no se mueve y pierde el estado.`);} // SWP01 799-800: vale para todo avance/carrera/trepada/salto, también el de las Opciones del árbol y de las capacidades
         else{if(tk0==='ADVANCE'||act.kind==='advance')jailAdvance(g,c);jailMoved(g,c);const sn=(tk0==='ADVANCE'||tk0==='DASH')?leaveSnap(g,c):[];c.x=r0.dest.x;c.y=r0.dest.y;c.z=r0.dest.z;if(sn.length)leaveCheck(g,c,sn);}}
       if(act.type==='PERSONAL_HEAL'){const c=g.chars[act.char||s.request.char],Uu=g.players[c.owner].units[c.unit];if(act.what==='damage'){Uu.damage=Math.max(0,Uu.damage-1);announce(g,`${Uu.name}: retira 1 de daño (Curar).`);}else{delete Uu.status[act.what];announce(g,`${Uu.name}: retira la condición ${act.what} (Curar).`);}}
-      if(act.type==='REACT_USE'&&s.request&&s.request.type==='REACTION'){const k0=rxKey(s.request);if(k0){s.rxUsed=s.rxUsed||{};s.rxUsed[k0]=true;}}
+      if(act.type==='REACT_USE'&&s.request&&s.request.type==='REACTION'){const k0=rxKey(s.request);if(k0&&isRxAb(g,s.request.player,act.id)){s.rxUsed=s.rxUsed||{};s.rxUsed[k0]=true;}}
       let r=s.flow.next(act.type==='TREE_PICK'||act.type==='REACT_USE'||act.type==='TARGET_PICK'?{id:act.id}:(act.type==='DISPLACE_YES'?{yes:true}:(act.type==='CHANGE_STANCE'?{key:act.key}:null)));
       // reglas 122/134: cada jugador sólo puede usar UNA Reactiva (I) en respuesta a un mismo evento desencadenante → se omiten las demás ofertas del mismo evento
-      while(!r.done&&r.value&&r.value.type==='REACTION'&&s.rxUsed&&s.rxUsed[rxKey(r.value)||'-']){announce(g,`Jugador ${r.value.player+1}: ya usó una Reactiva en respuesta a este evento; no puede usar otra.`);r=s.flow.next(null);}
+      while(!r.done&&r.value&&r.value.type==='REACTION'&&s.rxUsed&&s.rxUsed[rxKey(r.value)||'-']&&(r.value.options||[]).length&&r.value.options.every(id=>isRxAb(g,r.value.player,id))){announce(g,`Jugador ${r.value.player+1}: ya usó una Reactiva en respuesta a este evento; no puede usar otra.`);r=s.flow.next(null);}
       if(r.done){s.result=r.value;finish(g,s,next);}else s.request=r.value;break;}
     default:throw new Error('acción desconocida '+act.type);
   }
@@ -813,7 +813,9 @@ function expandKinds(g,ch,kinds){const Uc=g.players[ch.owner].units[ch.unit],k=[
   if(hasPart(Uc,'dash_to_advance')&&k.includes('run')&&!k.includes('advance')&&!isEngaged(g,ch))k.push('advance');
   if(hasPart(Uc,'dash_adv_if_focus')&&k.includes('run')&&!k.includes('advance')&&(Uc.cover||0)>0)k.push('advance');
   return k;}
-const RXG={targeted:'targeted',ally_targeted:'targeted',pre:'pre',ally_pre:'pre',wounds:'wounded',ally_wounds:'wounded',wounded_by:'wounded',self_wounded:'wounded',ally_wounded:'wounded',enemy_move_end:'move_end',reserve:'reserve'};
+const RXG={targeted:'targeted',ally_targeted:'targeted',pre:'pre',ally_pre:'pre',wounds:'wounded',ally_wounds:'wounded',wounded_by:'wounded',self_wounded:'wounded',ally_wounded:'wounded',ally_wounded_atk:'wounded',after_own:'post',ally_post:'post',enemy_move_end:'move_end',reserve:'reserve'};
+// reglas 122/126/134: sólo las capacidades REACTIVAS (R) cuentan como «la Reactiva» del suceso; las Innatas/Identidades no la gastan ni quedan bloqueadas por ella
+export const isRxAb=(g,p,id)=>{const ms=[];for(const U of Object.values(g.players[p].units))for(const ab of (U.abilityImpl||[]))if(String(ab.id)===String(id))ms.push(ab);return ms.every(x=>x.kind==='R');};
 export const rxKey=rq=>RXG[rq.kind]?(rq.player+':'+RXG[rq.kind]):null;
 function abilityThen(g,p,pd,U,s){
   payStrain(g,p,pd.unit);

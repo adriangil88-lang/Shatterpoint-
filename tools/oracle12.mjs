@@ -93,7 +93,7 @@ export function installO12(){
     const expNow=P.exp||g.log.slice(P.logIdx).some(e=>e&&e.text&&(e.text.startsWith(P.dn+' recibe Expuesto')||e.text.startsWith(P.dn+' ya tiene Expuesto')));
     if(!roll||P.ds==null||P.kind!=='ranged'||P.ignore||P.nested||expNow)return;
     cv('cobertura-ataque');
-    const minimo=P.ds+P.tok;
+    const minimo=P.ds+Math.max(0,P.tok-(P.reduce?1:0)); // «Sonar Detection»: el objetivo reduce su valor de Resguardo en 1
     chk(roll.def.length>=minimo,'cobertura-fichas',`tirada de defensa de ${roll.def.length} dados < Defensa ${P.ds} + ${P.tok} fichas de Resguardo`);
     if(P.tc&&P.tok>0&&!P.reduce){cv('cobertura-terreno-posible');}
     if(!P.tc&&P.tok===0&&roll.def.length>P.ds){cv('dados-defensa-extra');}
