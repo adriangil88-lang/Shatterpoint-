@@ -821,7 +821,7 @@ export function* attackFlow(g,{attacker,defender,kind}){
   if(!defender.armored)for(const e of atkEff)result.effects.push({token:e,directed:DIRECTED.has(e),fromTable:true});
   if(A.nextAtkBonus&&(A.nextAtkBonus.kind==='any'||A.nextAtkBonus.kind===kind)){const nb=A.nextAtkBonus;A.nextAtkBonus=null;dmgPool.n+=nb.n;announce(g,`${A.name}: tras modificar todas las tiradas, añade ${nb.n} de daño a la reserva.`);}
   // Libro p.35 (784/785): si la Unidad ya tiene la condición, sufre 1 de daño en su lugar; si ocurre al resolver Opciones del árbol, ese daño se añade a la Reserva de Daño
-  {const have=new Set(Object.keys(D.status||{}));
+  {result.stTree={...D.status};result.wTree=!!D.wounded;const have=new Set(Object.keys(D.status||{}));
    for(const e of result.effects){if(!e.directed||!STATUS[e.token]||e.fromTable)continue;if(isImmune(g,defender.owner,D,e.token))continue;
      if(have.has(e.token)&&!D.wounded){dmgPool.n++;e.dup=true;announce(g,`${D.name} ya tiene ${STATUS[e.token]}: sufre 1 de daño en su lugar (se añade a la Reserva de Daño).`);}else have.add(e.token);}}
   g.atkTrace.push('damage');  // Paso 9: aplicar daño de la reserva (Protección/Tenaz se aplican por capacidades en módulo aparte)

@@ -22,8 +22,10 @@ import {jailLockedUp,jailCaptured,jailPost,jailReportStart,OPS,opObjectives,newO
 // Coste en Fuerza de poner la carta de Orden en reserva (1; «gasta 1 menos» con capacidades de reducción)
 // 456 (tag_swap): las etiquetas se recalculan desde las base mientras la Unidad con la capacidad siga en pie
 // Regla 2097: la carta de Orden de una Unidad Derrotada se retira del juego estuviera donde estuviera (mazo, descarte o reserva) + sus Tácticas (Apéndice D)
+// SWP01 «Becoming Defeated»: la carta de Orden de una Unidad Derrotada que está FUERA del Mazo de Órdenes (descarte, reserva, revelada) se retira del juego; la que está EN el mazo permanece
+// y se retira cuando se revela (drawNext), de modo que la Renovación y la recuperación de Fuerza ocurren cuando toca (y el mazo oculto del rival coincide en ambos clientes).
 export function purgeUnitCards(g,pl,U){const P=g.players[pl];if(!P||!U)return;
-  for(const arr of [P.deck,P.discard]){if(!arr)continue;for(let i=arr.length-1;i>=0;i--){const c=arr[i];if(c.kind==='unit'&&c.unit===U.id)(P.removed=P.removed||[]).push(arr.splice(i,1)[0]);}}
+  for(const arr of [P.discard]){if(!arr)continue;for(let i=arr.length-1;i>=0;i--){const c=arr[i];if(c.kind==='unit'&&c.unit===U.id)(P.removed=P.removed||[]).push(arr.splice(i,1)[0]);}}
   if(P.reserve&&P.reserve.unit===U.id){(P.removed=P.removed||[]).push(P.reserve);P.reserve=null;}rmBT(P,U.id);}
 function rmBT(P,id){for(let i=P.discard.length-1;i>=0;i--){const c=P.discard[i];if(c.kind==='bt'&&c.src===id)P.removed.push(P.discard.splice(i,1)[0]);}} // Apéndice D: Tácticas de una Unidad derrotada que estén fuera del mazo se retiran
 export function recomputeTags(g,i){const P=g.players[i];const src=Object.values(P.units).find(u=>!u.defeated&&(u.abilityImpl||[]).some(ab=>ab.status==='auto'&&ab.impl&&ab.impl.type==='tag_swap'));

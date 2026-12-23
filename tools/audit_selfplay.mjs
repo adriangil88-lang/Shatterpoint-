@@ -4,6 +4,7 @@
 import fs from 'fs';
 import {installO9,O9,staticAudit as staticAudit9,NO_VERIFICADO9} from './oracle9.mjs';
 import {installO10,O10,NO_VERIFICADO10} from './oracle10.mjs';
+import {installO11,O11,NO_VERIFICADO11,staticAudit11} from './oracle11.mjs';
 import * as FKO from '/home/claude/work/ui/engine/ai/features_ko.js';
 import {makeAuditor,INV} from './audit_lib.mjs';
 import {decStat,DEC,FORCED} from './dec_lib.mjs';
@@ -83,13 +84,14 @@ function runLE(){
     catch(e){errs++;A.after(g,{type:'EXC le'},e);}
     if(g.winner==null)fin.sinFin++;else if(g.winner===0)fin.cadres++;else fin.legend++;}
   const r=A.report();r.resultados=fin;r.excepciones=errs;REPORT.secciones.push(r);}
-installO9();installO10();
+installO9();installO10();installO11();
 if(MODE==='std'||MODE==='all')runStd();
 if(MODE==='ko'||MODE==='all')runKO();
 if(MODE==='le'||MODE==='all')runLE();
 REPORT.oraculo=ORC;REPORT.oraculoLos=LOSO;console.log('ORÁCULO LOS/Trabado:',LOSO.n,'pares LOS; trabado/libre',JSON.stringify(LOSO.eng),'; ok',JSON.stringify(LOSO.ok),'violaciones',JSON.stringify(LOSO.V),JSON.stringify(LOSO.ex));REPORT.oraculoCtl=CTL;console.log('ORÁCULO control objetivos:',CTL.n,'comprobados; cobertura',JSON.stringify(CTL.cov),'; ok',JSON.stringify(CTL.ok),'violaciones',JSON.stringify(CTL.V),JSON.stringify(CTL.ex));REPORT.oraculoMov=MOV;console.log('ORÁCULO movimiento:',MOV.n,'movimientos; ok',JSON.stringify(MOV.ok),'violaciones',JSON.stringify(MOV.V),JSON.stringify(MOV.ex));globalThis.__REPORT=REPORT;console.log('ORÁCULO independiente:',ORC.ataques,'ataques; ok',JSON.stringify(ORC.ok),'violaciones',JSON.stringify(ORC.V),JSON.stringify(ORC.ex));
 staticAudit9();REPORT.oraculo9=O9;REPORT.noVerificado9=NO_VERIFICADO9;console.log('ORÁCULO 9 pasos:',O9.n,'ok',JSON.stringify(O9.ok),'cov',JSON.stringify(O9.cov),'VIOLACIONES',JSON.stringify(O9.V),'| ESTÁTICO ok',JSON.stringify(O9.S.ok),'VIOLACIONES',JSON.stringify(O9.S.V));
 REPORT.oraculo10=O10;REPORT.noVerificado10=NO_VERIFICADO10;console.log('ORÁCULO 10 pasos:',O10.n,'ok',JSON.stringify(O10.ok),'cov',JSON.stringify(O10.cov),'VIOLACIONES',JSON.stringify(O10.V));
+staticAudit11();REPORT.oraculo11=O11;REPORT.noVerificado11=NO_VERIFICADO11;console.log('ORÁCULO 11 pasos:',O11.n,'ataques',O11.ataques,'ok',JSON.stringify(O11.ok),'cov',JSON.stringify(O11.cov),'VIOLACIONES',JSON.stringify(O11.V));for(const [k,v] of Object.entries(O11.ex))console.log('  O11',k,JSON.stringify(v).slice(0,700));
 const out=`/home/claude/work/data/audit_selfplay_${MODE}.json`;fs.writeFileSync(out,JSON.stringify(REPORT,null,1));
 for(const s of REPORT.secciones){console.log(`== ${s.label}: ${s.games} partidas, ${s.steps} pasos, ${s.attacks} ataques ==`);if(s.aprendizaje)console.log('aprendizaje',JSON.stringify(s.aprendizaje));if(s.operaciones)console.log('operaciones',JSON.stringify(s.operaciones));
   console.log('invariantes comprobadas:',JSON.stringify(s.seen));console.log('violaciones:',Object.keys(s.violaciones).length?JSON.stringify(s.violaciones,null,1):'ninguna');}

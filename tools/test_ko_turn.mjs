@@ -21,8 +21,8 @@ for(const opn of ['trigger','extract','jailbreak'])for(let seed=1;seed<=14;seed+
    T(PL.deck.length>0||PL.reserve!=null,'2114 mazo y reserva vacíos al empezar el Turno (debería haberse Renovado)');
    // 2107: ninguna Unidad con Lesiones ≥ Durabilidad sigue en juego entre Turnos
    for(const o of [0,1])for(const U of Object.values(g.players[o].units)){if(U.virtual)continue;T(!(U.injuries>=U.durability&&!U.defeated),'2107 Unidad con Lesiones=Durabilidad sin Derrotar: '+U.name);}
-   // 2097: ninguna carta de Orden de una Unidad Derrotada queda en mazo/reserva
-   for(const c of [...PL.deck,...(PL.reserve?[PL.reserve]:[])])if(c.unit&&PL.units[c.unit]&&PL.units[c.unit].defeated&&!c.hidden)T(false,'2097 carta de Unidad Derrotada sigue en el mazo');
+   // 2097 (KO p.4 / 398): la carta de una Unidad Derrotada que está EN el mazo se retira al REVELARLA (no antes; auditoría 11); en descarte/reserva no queda
+   for(const c of [...PL.discard,...(PL.reserve?[PL.reserve]:[])])if(c.unit&&PL.units[c.unit]&&PL.units[c.unit].defeated&&!c.hidden)T(false,'2097 carta de Unidad Derrotada sigue en descarte/reserva');
   }
   if(g.op&&g.op.stage!==lastStage){stages++;lastStage=g.op.stage;}
   const rq=pd.sub&&pd.sub.request;const ch=pol.choose(g,la,P,{request:rq,char:rq&&rq.char},Math.random,true);apply(g,la[ch.idx]);}

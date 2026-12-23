@@ -13,7 +13,7 @@ export const INV={
   'acciones-max':{ids:[],t:'Una activación tiene como máximo 2 acciones (3 con Skulk) y no se repite la misma acción salvo Combate.'},
   'peanas-no-solapan':{ids:[],t:'Dos peanas no pueden solaparse al terminar un movimiento.'},
   'tablero':{ids:[],t:'Todo personaje colocado está dentro del campo de batalla.'},
-  'carta-derrotada':{ids:[2097],t:'La carta de Orden de una Unidad Derrotada no está en el mazo, descarte ni reserva (regla 2097).'},
+  'carta-derrotada':{ids:[2097],t:'La carta de Orden de una Unidad Derrotada no está en el descarte ni en la reserva; si está EN el mazo se retira al revelarla (SWP01 «Becoming Defeated»).'},
   'mazo-conservado':{ids:[],t:'Las cartas de Orden (mazo+descarte+reserva+revelada+retiradas) se conservan durante la partida.'},
   'sin-bloqueo':{ids:[],t:'Siempre hay al menos una acción legal mientras la partida no ha terminado.'},
   'accion-rechazada':{ids:[],t:'Toda acción ofrecida por legalActions() la acepta apply().'},
@@ -68,7 +68,7 @@ export function makeAuditor(label,{board=[0,0,900,900]}={}){
         outer:for(let i=0;i<chs.length;i++)for(let j=i+1;j<chs.length;j++){const a1=chs[i],b1=chs[j];if(Math.abs(a1.z-b1.z)>1&&false)continue;const d=Math.hypot(a1.x-b1.x,a1.y-b1.y);if(d<a1.r+b1.r-1.5){bad('peanas-no-solapan',`${a1.id}↔${b1.id} d=${d.toFixed(1)} < ${(a1.r+b1.r).toFixed(1)}`);break outer;}}
         ok('peanas-no-solapan');}
       // regla 2097: carta de Unidad Derrotada fuera del juego
-      if(!g.le)g.players.forEach((P,pi)=>{if(!P.deck)return;let ko=false;for(const c of [...P.deck,...P.discard,...(P.reserve?[P.reserve]:[])])if(c.kind==='unit'&&P.units[c.unit]&&P.units[c.unit].defeated&&!c.hidden){ko=true;bad('carta-derrotada',`jugador ${pi+1}: ${c.unit} derrotada con su carta aún en mazo/descarte/reserva`);}if(!ko)ok('carta-derrotada');});
+      if(!g.le)g.players.forEach((P,pi)=>{if(!P.deck)return;let ko=false;for(const c of [...P.discard,...(P.reserve?[P.reserve]:[])])if(c.kind==='unit'&&P.units[c.unit]&&P.units[c.unit].defeated&&!c.hidden){ko=true;bad('carta-derrotada',`jugador ${pi+1}: ${c.unit} derrotada con su carta aún en descarte/reserva`);}if(!ko)ok('carta-derrotada');});
       // mazo conservado
       g.players.forEach((P,pi)=>{if(!P.deck||g.deploy&&!g.deployed)return;const t=cardTotal(P);
         if(st.total[pi]==null){if(!P.revealed)st.total[pi]=t;return;}
