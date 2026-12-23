@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-# Prueba de mutación del ORÁCULO 15: rompe una regla del motor a propósito y comprueba que el oráculo la detecta.
-# Uso: MUT_N=30 MUT_SEED=91 python3 mutate15.py [M1 ...]   (NUNCA a la vez que otra auditoría: comparten ficheros del motor)
+# Prueba de mutación del ORÁCULO 16: rompe una regla del motor a propósito y comprueba que el oráculo la detecta.
+# Uso: MUT_N=30 MUT_SEED=91 python3 mutate16.py [M1 ...]   (NUNCA a la vez que otra auditoría: comparten ficheros del motor)
 import os,sys,json,subprocess,shutil
-U='/home/claude/work/ui/';B='/tmp/bak15/'
+U='/home/claude/work/ui/';B='/tmp/bak16/'
 M=[
  ('M1 la fila de la Tabla excluye el límite inferior','engine/attack.js',"n>=lo&&n<=hi","n>lo&&n<=hi",'tabla-'),
  ('M2 los bloqueos restan también éxitos críticos','engine/attack.js',"let successes=crits+hits;","let successes=Math.max(0,crits+hits-Math.max(0,blocks-0));",'exitos-suma|tabla-exitos'),

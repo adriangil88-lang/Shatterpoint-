@@ -2,7 +2,7 @@ import * as Geo from './geometry.js';
 import {jailAdvance,jailAbility,jailMoved} from './jailbreak.js';
 import {sliceOptions,sliceApply,pressOptions,pressApply,jailGuard} from './ops.js';
 import {attackFlow,moveEndReact,targetedDmgOrJump,condGain} from './attack.js';
-import {pushChar} from './push.js';
+import {pushChar,pushDest} from './push.js';
 import {RNG} from './rng.js';
 import {rollAttack,rollDefense} from './dice.js';
 import {fpay,fok} from './fpay.js';
@@ -618,8 +618,10 @@ export function legalActionsAct(g){
         if(!s.attacked&&!s.reaction&&s.fixedAtk==null&&s.atkUnit===undefined&&!s.meleeOnly&&!jailGuard(g,p)&&!isEngaged(g,ch)&&!noRanged(g,o)&&fortReady(g,p,ch)&&Geo.inRange(ox,o,EMPLACED.range)&&Geo.hasLOS(ox,o,g.terrain||[]))out.push({type:'ATTACK',kind:'ranged',target:o.id,fort:true,label:'Ataque con Fortified Position (7 dados, G5)'});}}
     if(s.action==='RECOVER'){ if(U.damage>0&&!U.wounded)out.push({type:'HEAL_CHAR',what:'damage'});
       for(const st of Object.keys(U.status))out.push({type:'HEAL_CHAR',what:st});}
-    if(s.action==='COVER'){for(let i=0;i<8;i++){const a=i*Math.PI/4,d={x:ch.x+Math.cos(a)*Geo.rangeMM(1),y:ch.y+Math.sin(a)*Geo.rangeMM(1)};
-      if(Geo.inField({...ch,...d})&&!chars(g).some(o=>o.id!==ch.id&&Math.hypot(o.x-d.x,o.y-d.y)<o.r+ch.r))out.push({type:'COVER_CHAR',dest:d});}}
+    if(s.action==='COVER'){ // «Take Cover»: el personaje PUEDE ser Empujado Alcance 1 (512-515, 538): la peana se detiene al tocar terreno/personajes de nivel ≥ o el borde del campo; también puede quedarse
+      const seen=new Set();for(let i=0;i<8;i++){const a=i*Math.PI/4,d=pushDest(g,ch,Math.cos(a),Math.sin(a),1);const k=Math.round(d.x*10)+','+Math.round(d.y*10);if(seen.has(k))continue;seen.add(k);
+        if(Math.hypot(d.x-ch.x,d.y-ch.y)<1e-6)continue;out.push({type:'COVER_CHAR',dest:{x:d.x,y:d.y}});}
+      out.push({type:'COVER_CHAR',dest:{x:ch.x,y:ch.y}});}
     return out;}
   if(pd.tactics&&pd.tactics.length)return tacOrder(U,pd.tactics).map(id=>({type:'TACTIC',id})).concat(!pd.flipped&&U.stances&&Object.keys(U.stances).length>1?Object.keys(U.stances).filter(k=>k!==U.stanceKey).map(k=>({type:'FLIP',key:k})):[]);
   if(pd.freeActive){const fab=usableAbilities(g,p,pd,U,true).find(x=>x.id===pd.freeActive);if(fab)return[{type:'USE_ABILITY',id:fab.id,free:true}];pd.freeActive=null;}

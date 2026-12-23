@@ -4,7 +4,12 @@ import * as Geo from './geometry.js';
 export function pushChar(g,ch,origin,n,mode){const pre={x:ch.x,y:ch.y,z:ch.z};const r=pushChar0(g,ch,origin,n,mode);if(globalThis.__ORPUSH)globalThis.__ORPUSH(g,ch,origin,n,mode,pre,r);return r;}
 function pushChar0(g,ch,origin,n,mode){ // mode 'away'|'toward'
   if(ch.frozen)return{x:ch.x,y:ch.y}; // Captured / Off Duty: no pueden ser movidos
-  const L=Geo.rangeMM(n);let dx=ch.x-origin.x,dy=ch.y-origin.y;const m=Math.hypot(dx,dy)||1;dx/=m;dy/=m;if(mode==='toward'){dx=-dx;dy=-dy;}
+  let dx=ch.x-origin.x,dy=ch.y-origin.y;const m=Math.hypot(dx,dy)||1;dx/=m;dy/=m;if(mode==='toward'){dx=-dx;dy=-dy;}
+  const last=pushDest(g,ch,dx,dy,n);ch.x=last.x;ch.y=last.y;return last;
+}
+// Destino de un Empujón de Alcance n en la dirección (dx,dy) (vector unitario) SIN mover al personaje: se detiene al tocar terreno de nivel ≥, otro objeto de nivel ≥ o el borde del campo.
+export function pushDest(g,ch,dx,dy,n){
+  const L=Geo.rangeMM(n);
   const others=Object.values(g.chars).filter(o=>o.id!==ch.id&&!o.defeated);  // una peana de personaje Derrotado ya no está en el campo
   let last={x:ch.x,y:ch.y};const step=1;
   for(let d=step;d<=L+step-1e-9;d+=step){if(d>L)d=L; // última iteración exactamente en la longitud completa de la plantilla
@@ -19,5 +24,5 @@ function pushChar0(g,ch,origin,n,mode){ // mode 'away'|'toward'
     if(blocked)break;
     last={x:t.x,y:t.y};if(d>=L)break;
   }
-  ch.x=last.x;ch.y=last.y;return last;
+  return last;
 }

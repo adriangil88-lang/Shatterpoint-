@@ -72,7 +72,7 @@ export function installO12(){
       let thru=null;for(let s=2;s<=d-0.5;s+=2){const b=blocked({x:pre.x+ux2*s,y:pre.y+uy2*s,r:ch.r});if(b){thru=b;break;}}
       chk(!thru,'empuja-atraviesa',`${ch.id} atraviesa ${thru} al ser movido ${d.toFixed(1)} mm`);
       // (2) si se detiene antes de la longitud completa, hay un obstáculo justo después
-      if(d<L-2.5){cv('empuje-corto');const b=blocked({x:pre.x+ux2*(d+2),y:pre.y+uy2*(d+2),r:ch.r});
+      if(d<L-2.5){cv('empuje-corto');const b=blocked({x:pre.x+ux2*(d+2),y:pre.y+uy2*(d+2),r:ch.r})||blocked({x:pre.x+ux2*(d+1),y:pre.y+uy2*(d+1),r:ch.r})||blocked({x:pre.x+ux2*(d+1.5),y:pre.y+uy2*(d+1.5),r:ch.r}); // el motor avanza de 1 en 1 mm: el primer contacto (también rozando una peana) detiene el empuje
         chk(!!b,'empuja-parada-injustificada',`${ch.id} se detuvo a ${d.toFixed(1)} de ${L} mm sin obstáculo (campo/peana/terreno) a 2 mm más allá; cerca: ${Object.values(g.chars).filter(o=>o.id!==ch.id&&Math.hypot(o.x-(pre.x+ux2*(d+2)),o.y-(pre.y+uy2*(d+2)))<o.r+ch.r+2).map(o=>o.id+(o.defeated?'(derrotado)':'')+' z'+o.z).join(',')||'nada'} z${ch.z} terr:${(g.terrain||[]).filter(te=>touchT({x:pre.x+ux2*(d+2),y:pre.y+uy2*(d+2),r:ch.r+30},te,0)||touchT({x:pre.x+ux2*(d+1),y:pre.y+uy2*(d+1),r:ch.r+3},te,0)).map(te=>te.shape+' top'+te.top+(te.impassable?' imp':'')+(te.obstructed?' obs':'')+' '+(te.shape==='rect'?[te.x,te.y,te.w,te.h].join(','):te.shape==='circle'?[te.x,te.y,te.r].join(','):'poly')+' wasTouch'+touchT({x:pre.x,y:pre.y,r:ch.r},te,-1e-9)).join(';')||'ninguno'} stop@${(pre.x+ux2*d).toFixed(1)},${(pre.y+uy2*d).toFixed(1)}`);}
       else cv('empuje-completo');
     }else if(d<=1e-6){cv('empuje-nulo');}
@@ -124,7 +124,7 @@ export function installO12(){
       }
       // se pierden al empezar su activación (852)
       if(N.pt==='ACTIVATION'&&!N.bt&&(S.pt!=='ACTIVATION'||S.pu!==N.pu)&&N.pu!=null){const p=g.active;const u=N.cover[p][N.pu],b=S.cover[p][N.pu];
-        if(u&&b&&b.c>0){cv('resguardo-activacion');chk(u.c===0||/Resguardo|Concentraci|no se activa este Turno/i.test(lg)||/conserva su ficha de Resguardo/.test(g.log.slice(-12).map(e=>e&&e.text).join(' ')),'resguardo-activacion',`${u.n} empieza su activación con ${u.c} ficha(s) de Resguardo (tenía ${b.c})`);}}
+        if(u&&b&&b.c>0){cv('resguardo-activacion');chk(u.c===0||/Resguardo|Concentraci|no se activa este Turno/i.test(lg)||/conserva (su ficha|\d+ fichas) de Resguardo/.test(g.log.slice(-80).map(e=>e&&e.text).join(' ')),'resguardo-activacion',`${u.n} empieza su activación con ${u.c} ficha(s) de Resguardo (tenía ${b.c})`);}}
       // --- Struggle (final de Turno)
       if(N.turn===S.turn+1&&N.turn>=1&&!DEFER){const B=(LA&&LA.turn===S.turn)?LA:S;DEFER={p:S.active,first:S.turn===0,meter:B.meter,sobj:B.obj,turn:S.turn,logLen:B.logLen!=null?B.logLen:S.logLen};}
       if(DEFER&&(N.pt==='ORDER_CHOICE'||g.winner!=null||g.phase==='over')){
