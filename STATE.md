@@ -1146,3 +1146,5 @@ No verificables: Baylan Skoll B (la imagen de stance_items es la de Lord Maul B,
 - tools/oracle12.mjs + tools/mutate12.py. 4 fallos reales corregidos (empujes y movimiento bloqueados por peanas de Derrotados, solape círculo–rectángulo con cuadrado envolvente, Herida no reevaluada tras quitar daño); cura personal anunciada en el registro.
 - 0 violaciones en 7 semillas; smoke 12 EXIT 0; mutaciones 12/13 detectadas (M9 queda en NO_VERIFICADO12).
 - Sin publicar artefacto ni subir a GitHub: sólo commit local; copia en /mnt/user-data/outputs/backup_auditorias.
+
+PASO 90: auditoría 13 (oráculo 13, Fuerza y acciones). 4 fallos reales corregidos; mutaciones 12/12; commit local, sin push.

@@ -11,6 +11,16 @@ Resultado: 0 violaciones reales del motor en 5 semillas (≈150 000 pasos). Fals
 Mutaciones M1–M7 (`tools/mutate10.py`, `MUT_N=30 MUT_SEED=91`): las 7 detectadas (M2 tras reforzar `turno-alterna`).
 Límites (dentro del oráculo, `NO_VERIFICADO10`): capacidades que tocan mazo/reserva (peek, Sumergirse, Sabacc, Decoy…); orden del barajado; qué hace la Renovación con la carta en reserva; reservar la ÚLTIMA carta del mazo (el libro no lo cubre); efectos de inicio/fin de Turno y de activación salvo Herida→Lesión; Hunker y Tácticas; acciones concedidas; KO/LE.
 
+## Decimotercera auditoría (PASO 90): oráculo 13 — Fuerza y acciones de la activación
+
+Reglas 260-266, 440-441, 446-469, 470-493, 773/776, 308. Libro de cuentas de Fuerza desde el log, coste de capacidades (con Heridas/Lesiones y descuentos), recuento de «refresca por objetivos», acciones por activación (máx. 2/3, sin repetir), Concentración (+1 dado, no persiste), Ponerse a cubierto (empuje ≤ Alcance 1, ficha de Resguardo), datos estáticos y escenario sintético de descuentos.
+
+Fallos reales corregidos: (1) Concentración sin gastar persistía a activaciones posteriores; (2) Ponerse a cubierto sin empujar no daba el Resguardo; (3) descuentos de coste (Krennic/Ki-Adi) devolvían Fuerza aunque la capacidad fuera gratis/pagada por daño o Impulso; (4) efectos en cola («Payday») ofrecidos sin Fuerza suficiente.
+
+Mutaciones M1–M12: 12/12 detectadas (M3 por escenario sintético, M10 por recuento de objetivos). Regresión 7 semillas (~215 000 pasos): sin violaciones. Sin avisos SLOW.
+
+NO VERIFICADO (dentro del oráculo, NO_VERIFICADO13): coste extra por fichas en capacidades de coste variable de Dooku (ruta no confirmada ni refutada), entre otras 10 entradas.
+
 ## Duodécima auditoría (PASO 89): oráculo 12 (`tools/oracle12.mjs`) — Empujar/Atraer, Resguardo, Struggle y Alcances
 Fuente: SWP01 «Range Tools», Push/Pull (reglas 272-279, 339-383), Cover/Hunker y Engaged (494-596, 610-617, 836-853), Struggle y Momentum (776-780). Gancho `__ORPUSH` en `pushChar` y encadenado en `__O4STEP/__ORACLE0/__ORACLE`.
 Dinámica: `empuja-inmovil/longitud/direccion/atraviesa/parada-injustificada` (geometría propia, muestras de 2 mm), `cobertura-fichas`, `resguardo-no-negativo/sube-anunciado/enzarzada/activacion`, libro de cuentas del Struggle (`struggle-fin-turno/reclama-una/reinicio/reinicio-control/fin-partida`, con First Contact, Challenging the Odds, Anakin y bono prioritario).

@@ -519,6 +519,7 @@ function momReducers(g,src){ // Krennic (id 5): otra Unidad aliada que NO está 
     for(const ab of (u.abilityImpl||[]))if(ab.status==='auto'&&ab.impl&&ab.impl.type==='reduce_opp_momentum'&&P.force.cur>=(ab.force||0))out.push({unit:u.id,ab:ab.id,cost:ab.force||0,name:ab.name});}
   return out;}
 function endActivation(g){
+  for(const c of Object.values(g.chars))if(c.focus)c.focus=false; // SWP01 455: el dado de Concentración vale para el siguiente ataque de «esta activación»; no pasa a la siguiente
   for(const pl of g.players)for(const Ux of Object.values(pl.units))if(Ux.nextAtkBonus)Ux.nextAtkBonus=null;
   // Ventaja «Reset the Clock» (DOC18): al final del primer Turno del Aggressor, retira un Momentum del Struggle Tracker (cada Turno tiene una activación: se pone en cola al terminarla)
   if(g.meter&&g.meter.ko&&g.active===g.aggressor&&!g.aggFirstDone){g.aggFirstDone=true;const V=g.adv&&g.adv[g.aggressor];

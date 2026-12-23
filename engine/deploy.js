@@ -3,7 +3,7 @@ import * as Geo from './geometry.js';
 import {RNG} from './rng.js';
 import {rollAttack} from './dice.js';
 import {STATUS,focusAura} from './effects.js';
-import {xc,xcA} from './xc.js';
+import {xc,xcA,coverDisc} from './xc.js';
 import {candidates,H} from './actions.js';
 import {removeMomentum} from './meter.js';
 import {fok,fpay} from './fpay.js';
@@ -152,7 +152,12 @@ export function revealEffects(g,p){const q=[];const P=g.players[p];
 const shareTargets=(g,p,U)=>Object.values(g.players[p].units).filter(o=>o.id!==U.id&&!o.defeated&&(o.tags||[]).includes('Scoundrel')&&(U.tags||[]).some(t=>!(o.tags||[]).includes(t)));
 const allTags=g=>{const t=new Set();for(const pl of g.players)for(const U of Object.values(pl.units))for(const x of (U.tags||[]))t.add(x);return [...t].sort();};
 export function clearTempTags(g){for(const pl of g.players)for(const U of Object.values(pl.units))if(U.tempTags&&U.tempTags.length){U.tags=(U.tags||[]).filter(t=>!U.tempTags.includes(t));U.tempTags=[];}}
-export function legalEffect(g){const q=g.pending.queue[0],U=g.players[q.p].units[q.unit],ab=U.abilityImpl.find(a=>a.id===q.id);
+// SWP01 265: una capacidad no puede usarse si exige gastar más Fuerza de la que hay Lista (la cola se llena al empezar; la Fuerza puede haber bajado antes de decidir)
+export function legalEffect(g){const out=legalEffect0(g);const q=g.pending.queue[0];
+  if(q.stage==='use'&&out.some(x=>x.type==='EFFECT_USE')){const U=g.players[q.p].units[q.unit],ab=U&&U.abilityImpl.find(a=>a.id===q.id);
+    if(ab&&ab.force){const c=(ab.force||0)+xcA(ab,U);if(c>0&&!fok(g,g.players[q.p],U,c-coverDisc(U,c)))return out.filter(x=>x.type!=='EFFECT_USE');}}
+  return out;}
+function legalEffect0(g){const q=g.pending.queue[0],U=g.players[q.p].units[q.unit],ab=U.abilityImpl.find(a=>a.id===q.id);
   if(q.kind==='adv_token')return tokenSpots(g,q).map(d=>({type:'EFFECT_TOKEN',dest:{x:d.x,y:d.y,z:0},label:`${q.label}: (${Math.round(d.x)}, ${Math.round(d.y)})`}));
   if(q.kind==='hope'){if(q.stage==='use')return[{type:'EFFECT_SKIP'},{type:'EFFECT_USE',unit:q.unit,id:q.id}];
     const T=g.players[q.p].units[q.todo[0]];return Object.keys(T.status).map(st=>({type:'EFFECT_PICK',status:st,label:T.name+': retirar '+(STATUS[st]||st)}));}

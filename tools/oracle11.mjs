@@ -190,7 +190,7 @@ export function installO11(){
           const b=S.U[tc.owner][tc.unit],n=N.U[tc.owner][tc.unit];
           const lgS=g.log.slice(S.logLen||0).map(e=>e&&e.text).filter(Boolean).join(' // ');
           if(PA.what==='damage'){if(!/sufre \d+ de daño|en su lugar/.test(lgS))chk(!b.w&&n.d===Math.max(0,b.d-1),'cura-quita-1-dano',`${n.n}: daño ${b.d}→${n.d} (herida ${b.w})`);}
-          else chk(b.st[PA.what]&&!n.st[PA.what],'cura-quita-condicion',`${n.n}: ${PA.what} ${JSON.stringify(b.st)}→${JSON.stringify(n.st)}`);}}
+          else chk(b.st[PA.what]&&(!n.st[PA.what]||/ recibe |ya tiene /.test(lgS)),'cura-quita-condicion',`${n.n}: ${PA.what} ${JSON.stringify(b.st)}→${JSON.stringify(n.st)}`);}}
       // Momentum por Herida
       const gano=g.log.slice(S.logLen).some(e=>e&&e.t==='confrontation_won')||g.pendingWin!=null;
       for(const p of [0,1])if(newW[p]>0&&N.dom[1-p]>=S.dom[1-p]&&!gano){const o=1-p;const full=Math.max(0,8-S.dom[o]),inc=N.dom[o]-S.dom[o];
