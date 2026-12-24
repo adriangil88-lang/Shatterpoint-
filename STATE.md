@@ -1187,3 +1187,5 @@ PASO 107 (auditoría 30, oracle30 reactivas): fix Relax (attack.js) y activation
 PASO 108 (auditoría 31, oracle31 Activas): sin fallos reales del motor; FPs de oracle28/31 corregidos; ver RULESAUDIT.md.
 
 PASO 109 (auditoría 32, oracle32 Trabado/Once per Turn): sin fallos del motor; mutaciones 3/5; ver RULESAUDIT.md.
+
+PASO 110 (auditoría 33, ampliación oracle32: estático datos, FORCEU, aplazo RES_REACT en Hunting Horn): sin fallos del motor; ver RULESAUDIT.md.

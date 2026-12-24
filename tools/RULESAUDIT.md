@@ -11,6 +11,9 @@ Resultado: 0 violaciones reales del motor en 5 semillas (≈150 000 pasos). Fals
 Mutaciones M1–M7 (`tools/mutate10.py`, `MUT_N=30 MUT_SEED=91`): las 7 detectadas (M2 tras reforzar `turno-alterna`).
 Límites (dentro del oráculo, `NO_VERIFICADO10`): capacidades que tocan mazo/reserva (peek, Sumergirse, Sabacc, Decoy…); orden del barajado; qué hace la Renovación con la carta en reserva; reservar la ÚLTIMA carta del mazo (el libro no lo cubre); efectos de inicio/fin de Turno y de activación salvo Herida→Lesión; Hunker y Tácticas; acciones concedidas; KO/LE.
 
+## Trigésima tercera auditoría (PASO 110): cierre de límites de la 32 (ampliación de oracle32)
+Ampliación de oracle32.mjs: (1) estático `staticAudit32` datos↔texto (once_per_turn de disparos por herida, `not_engaged` de Reactivas y su inverso —Hondo usa el flag para «no terminar Trabado»—, datos de Hunting Horn); verificado con mutación de datos (detecta Han&Chewie y Cad Bane alterados). (2) Variables de entorno FORCEU0/FORCEU1 (separador `|`) en audit_selfplay.mjs para forzar unidades raras en los equipos. (3) FP corregido: Hunting Horn evaluado mientras la cola de condiciones esperaba una Reactiva `cond_replace` (RES_REACT) → ahora se aplaza. 0 violaciones reales, sin cambios de motor. Regresión 7 semillas limpia, smoke 12 EXIT 0, 0 SLOW. Quedan en NO_VERIFICADO32 los lados dinámicos de M4/M5.
+
 ## Trigésima segunda auditoría (PASO 109): Trabado (Engaged) y Once per Turn
 oracle32.mjs (independiente; usa engagedOracle de oracle23): (A) Reactivas «not Engaged», (B) pares «Engaged» de Active (Low Blow, For the Empire), (C) Hunting Horn PIN/EXPOSE, (D) Once per Turn en U/I disparadas. Trabado es geométrico y NO excluye Unidades Heridas (regla 614): FP corregido en el oráculo. 0 violaciones reales, sin cambios de motor. Mutación (mutate32.py): M1, M2, M3 detectadas; M4 y M5 no (documentadas en NO_VERIFICADO32). Regresión 7 semillas limpia, smoke 12 EXIT 0, 0 SLOW.
 

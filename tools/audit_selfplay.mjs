@@ -23,7 +23,7 @@ import {installO26,O26,NO_VERIFICADO26,staticAudit26} from './oracle26.mjs';
 import {installO27,O27,NO_VERIFICADO27,staticAudit27} from './oracle27.mjs';
 import {installO28,O28,NO_VERIFICADO28,staticAudit28} from './oracle28.mjs';
 import {installO30,O30,NO_VERIFICADO30} from './oracle30.mjs';
-import {installO32,O32,NO_VERIFICADO32} from './oracle32.mjs';
+import {installO32,O32,NO_VERIFICADO32,staticAudit32} from './oracle32.mjs';
 import {installO31,O31,NO_VERIFICADO31,staticAudit31} from './oracle31.mjs';
 import {installO29,O29,NO_VERIFICADO29,staticAudit29} from './oracle29.mjs';
 import * as FKO from '/home/claude/work/ui/engine/ai/features_ko.js';
@@ -54,6 +54,7 @@ const allNames=Object.keys(D).filter(n=>D[n].role&&D[n].stances.length&&D[n].sta
 const INFO={};for(const n of allNames){const d=D[n];INFO[n]={role:d.role,points:d.squad.points,kind:d.squad.kind,eras:d.squad.eras,unique:d.unique};}
 let TEAMS=null;
 const OBJ=()=>[{id:'c',x:450,y:450,z:0,active:true,control:null},{id:'l',x:250,y:450,z:0,active:false,control:null},{id:'r',x:650,y:450,z:0,active:false,control:null}];
+const FORCEU=(T0,T1)=>{for(const [T,k] of [[T0,'FORCEU0'],[T1,'FORCEU1']]){const e=process.env[k];if(e&&T[0])for(const nm of e.split('|').filter(x=>x&&!T.some(q=>q.names.includes(x))))T[0].names=[...T[0].names,nm];}};
 const mkStd=seed=>{const pl=TEAMS.map(t=>({units:t.flatMap((q,k)=>q.names.map(n=>({...UU(n),squad:k}))),force:3}));const ids=['ntmto','ss','fc','sp','stp'];return newGame({seed,players:pl,objectives:OBJ(),objectiveSets:[['c']],terrain:TERR,mission:ids[seed%5],missionSets:[ids[seed%5],ids[(seed*7+3)%5]]});};
 const REPORT={fecha:new Date().toISOString(),modo:MODE,ntrain:NTRAIN,naud:NAUD,secciones:[]};
 const stepHook=A=>(g,la,a,when)=>{if(when==='before'){if(globalThis.__O4STEP)globalThis.__O4STEP(g,la,a);A.before(g,la,a);if(g.pending)decStat(g,la,F0,g.pending.player,{request:g.pending.sub&&g.pending.sub.request});}else if(when==='after'){if(globalThis.__O4AFT)globalThis.__O4AFT(g,a);A.after(g,a,null)}else if(when==='end')A.end(g);};
@@ -62,12 +63,12 @@ function runStd(){
   const base=pol.games;const A=makeAuditor('std');const evalVsRandom=(P,n,seed0)=>{let w=0,l=0;for(let i=0;i<n;i++){const T0=randomTeam(INFO,rng),T1=randomTeam(INFO,rng);TEAMS=i%2?[T1,T0]:[T0,T1];const pols=i%2?[null,P]:[P,null];const r=playGame({mk:mkStd,policies:pols,seed:seed0+i,rng,learn:false});const me=i%2?1:0;if(r.winner===me)w++;else if(r.winner!=null)l++;}return `${w}/${l} de ${n}`;};
   const before=evalVsRandom(pol,NAUD,880000);
   const t0=Date.now();let errs=0;
-  for(let i=0;i<NTRAIN;i++){const T0=pol.squads.choose(INFO,rng,[]),nm0=T0.flatMap(q=>q.names),T1=pol.squads.choose(INFO,rng,nm0);TEAMS=[T0,T1];A.start(SEED0*1000+i);
+  for(let i=0;i<NTRAIN;i++){const T0=pol.squads.choose(INFO,rng,[]),nm0=T0.flatMap(q=>q.names),T1=pol.squads.choose(INFO,rng,nm0);FORCEU(T0,T1);TEAMS=[T0,T1];A.start(SEED0*1000+i);
     try{playGame({mk:mkStd,policies:[pol,pol],seed:SEED0*1000+i,rng,learn:true,onStep:stepHook(A)});}catch(e){errs++;A.after({players:[],chars:{},log:[]},{type:'EXC'},e);}}
   const after=evalVsRandom(pol,NAUD,880000);
   fs.writeFileSync('/home/claude/work/ui/data/policy_audit.json',JSON.stringify(pol.toJSON()));
   // partidas de auditoría con la política ya aprendida (ambos lados)
-  for(let i=0;i<NAUD;i++){const T0=pol.squads.choose(INFO,rng,[]),nm0=T0.flatMap(q=>q.names),T1=pol.squads.choose(INFO,rng,nm0);TEAMS=[T0,T1];A.start(990000+i);
+  for(let i=0;i<NAUD;i++){const T0=pol.squads.choose(INFO,rng,[]),nm0=T0.flatMap(q=>q.names),T1=pol.squads.choose(INFO,rng,nm0);FORCEU(T0,T1);TEAMS=[T0,T1];A.start(990000+i);
     try{playGame({mk:mkStd,policies:[pol,pol],seed:990000+i,rng,learn:false,onStep:stepHook(A)});}catch(e){A.after({players:[],chars:{},log:[]},{type:'EXC'},e);}}
   const r=A.report();r.aprendizaje={partidasPrevias:base,partidasTrasEntrenar:pol.games,vsAzarAntes:before,vsAzarDespues:after,segundos:Math.round((Date.now()-t0)/1000),excepciones:errs};REPORT.secciones.push(r);}
 // ---- Key Operations: las tres operaciones con Ventajas de campaña (DOC18+DOC23)
@@ -121,6 +122,7 @@ await staticAudit28();REPORT.oraculo28=O28;REPORT.noVerificado28=NO_VERIFICADO28
 REPORT.oraculo30=O30;REPORT.noVerificado30=NO_VERIFICADO30;console.log('ORÁCULO 30 pasos:',O30.n,'ok',JSON.stringify(O30.ok),'cov',JSON.stringify(O30.cov),'VIOLACIONES',JSON.stringify(O30.V));for(const [k,v] of Object.entries(O30.ex))console.log('  O30',k,JSON.stringify(v));
 await staticAudit29();REPORT.oraculo29=O29;REPORT.noVerificado29=NO_VERIFICADO29;console.log('ORÁCULO 29 pasos:',O29.n,'ok',JSON.stringify(O29.ok),'cov',JSON.stringify(O29.cov),'VIOLACIONES',JSON.stringify(O29.V));for(const [k,v] of Object.entries(O29.ex))console.log('  O29',k,JSON.stringify(v));
 await staticAudit31();REPORT.oraculo31=O31;REPORT.noVerificado31=NO_VERIFICADO31;console.log('ORÁCULO 31 pasos:',O31.n,'ok',JSON.stringify(O31.ok),'cov',JSON.stringify(O31.cov),'VIOLACIONES',JSON.stringify(O31.V));for(const [k,v] of Object.entries(O31.ex))for(const e of v)console.log('  O31',k,JSON.stringify([e]).slice(0,1400));
+await staticAudit32();
 REPORT.oraculo32=O32;REPORT.noVerificado32=NO_VERIFICADO32;console.log('ORÁCULO 32 pasos:',O32.n,'ok',JSON.stringify(O32.ok),'cov',JSON.stringify(O32.cov),'VIOLACIONES',JSON.stringify(O32.V));for(const [k,v] of Object.entries(O32.ex))for(const e of v)console.log('  O32',k,JSON.stringify([e]).slice(0,1400));
 const out=`/home/claude/work/data/audit_selfplay_${MODE}.json`;fs.writeFileSync(out,JSON.stringify(REPORT,null,1));
 for(const s of REPORT.secciones){console.log(`== ${s.label}: ${s.games} partidas, ${s.steps} pasos, ${s.attacks} ataques ==`);if(s.aprendizaje)console.log('aprendizaje',JSON.stringify(s.aprendizaje));if(s.operaciones)console.log('operaciones',JSON.stringify(s.operaciones));

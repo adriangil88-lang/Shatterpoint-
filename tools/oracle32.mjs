@@ -9,8 +9,8 @@ const bad=(k,m)=>{O32.V[k]=(O32.V[k]||0)+1;(O32.ex[k]=O32.ex[k]||[]).length<6&&O
 const good=k=>{O32.ok[k]=(O32.ok[k]||0)+1;};const cv=k=>{O32.cov[k]=(O32.cov[k]||0)+1;};
 const chk=(c,k,m)=>{if(c)good(k);else bad(k,typeof m==='function'?m():m);};
 export const NO_VERIFICADO32=[
-  'Mutación M4 (Once per Turn sin marcar en Wounds-trigger): no la detecta e-once-por-turno (solo la ve oferta-valida/t-fuerza-cota de otros oráculos); falta contador de usos en disparos por herida.',
-  'Mutación M5 (Reactiva «not Engaged» ofrecida trabada): cobertura e-reactiva-ofrecida=0 (rara en autojuego); no se ha podido forzar.',
+  'Mutación M4 (Once per Turn sin marcar en disparo por herida): sólo el lado DATOS está cubierto (s-wound-once-dato, detecta mutación de datos); el lado dinámico exige que Han&Chewie/Ahsoka Fulcrum Hieran dos veces en un Turno (raro incluso con FORCEU0/FORCEU1).',
+  'Mutación M5 (Reactiva «not Engaged» ofrecida trabada): sólo el lado DATOS (s-notengaged-dato); cobertura dinámica e-reactiva-ofrecida=0 (Cad Bane casi nunca ofrecido).',
   'Trabado en los límites «borde» (distancia, nivel o LOS en el umbral): se aceptan ambas respuestas; sólo se exige lo que es «sí» seguro y se prohíbe lo que es «no» seguro.',
   'Precondición «if this Unit is not Engaged» sólo se verifica sobre Reactivas OFRECIDAS (validez), no la completitud de la oferta (falta de oferta cuando no está trabada).',
   'Condiciones de Postura Activa («if its Active Stance is…») en efectos de Activas/Reactivas: la Postura la verifica oracle22; su efecto aquí no se recalcula.',
@@ -60,12 +60,12 @@ export function installO32(){
       const n=(OPT.get(key)||0)+1;OPT.set(key,n);cv('e-once-activacion');chk(n<=1,'e-once-por-turno',()=>`«${m[2]}» de ${m[1]} se activa ${n} veces en el Turno ${g.turn}: ${tx.slice(0,120)}`);}
     LP=g.log.length;
 
-    if(HORN&&(!pd||!pd.tac)&&a.type==='USE_ABILITY'||HORN&&a.type!=='USE_ABILITY'){const h=HORN;HORN=null;
+    if(HORN&&!(pd&&pd.sub&&pd.sub.action==='RES_REACT')&&((!pd||!pd.tac)&&a.type==='USE_ABILITY'||a.type!=='USE_ABILITY')){const h=HORN;HORN=null;
       const lines=g.log.slice(h.ll).map(e=>e&&e.text).filter(Boolean).join(' // ');
       for(const [id,s] of Object.entries(h.snap)){const V=g.players[1-h.p].units[id];if(!V||s.amb)continue;cv('e-horn-unidad');
-        const imm=lines.includes(s.name)&&/inmune|no puede recibir|previene/.test(lines);const st=stOf(V);
-        if(s.eng==='no'){chk(st.includes('PIN')||s.st0.includes('PIN')||imm||V.defeated,'e-horn-pin',()=>`${s.name} no trabada a [RANGE]3 sin PIN: ${st} // ${lines.slice(0,300)}`);}
-        else if(s.eng==='si'){chk(st.includes('EXPOSE')||s.st0.includes('EXPOSE')||imm||V.defeated,'e-horn-expose',()=>`${s.name} trabada a [RANGE]3 sin EXPOSE: ${st} // ${lines.slice(0,300)}`);}}}
+        const imm=lines.includes(s.name)&&/inmune|no puede recibir|previene|en lugar de ganar/.test(lines);const st=stOf(V);
+        if(s.eng==='no'){chk(st.includes('PIN')||s.st0.includes('PIN')||imm||V.defeated,'e-horn-pin',()=>`${s.name} no trabada a [RANGE]3 sin PIN: ${st} // ${lines.slice(0,1400)}`);}
+        else if(s.eng==='si'){chk(st.includes('EXPOSE')||s.st0.includes('EXPOSE')||imm||V.defeated,'e-horn-expose',()=>`${s.name} trabada a [RANGE]3 sin EXPOSE: ${st} // ${lines.slice(0,1400)}`);}}}
     if(!pd||!pd.tac||!pd.tac.ab||pd.tac.ab.kind!=='A'||!pd.sub||pd.sub.action!=='TACTIC_CHOOSE'||!pd.sub.options||SEEN.has(pd.sub))return;
     const ab=pd.tac.ab,txt=ab.text||'';
     const p=pd.activePlayer??pd.player;
@@ -79,4 +79,17 @@ export function installO32(){
       if(!c0){cv('e-par-sin-elegido');return;}const e=engInfo(g,c0);const got=new Set(opts);
       chk([...e.sure].every(x=>got.has(x))&&[...got].every(x=>e.sure.has(x)||e.maybe.has(x)),'e-par-enemigo',()=>`«${ab.name}» enemigos trabados con ${chs.id}: esperados ${[...e.sure]}(+borde ${[...e.maybe]}) ofrecidos ${opts}`);}
   }catch(e){console.log('O32ERR',e.stack||e);}};
+}
+
+// ESTÁTICO 32: datos ↔ texto de las capacidades (cierra el lado «datos» de M4/M5 de la mutación)
+export async function staticAudit32(){
+  const fs=await import('fs');const D=JSON.parse(fs.readFileSync('/home/claude/work/ui/data/game_data.json','utf8'));
+  const part=(ab)=>{const im=ab.impl;if(!im)return null;return im.type==='multi'?(im.parts||[]).find(x=>x.type==='reactive'&&x.event==='wounds'):(im.type==='reactive'&&im.event==='wounds'?im:null);};
+  for(const [u,v] of Object.entries(D))for(const ab of (v.abilityImpl||[])){
+    const tx=ab.text||'',p=part(ab);
+    if(p&&ab.kind!=='R'){cv('s-wound-U');chk(!!p.once_per_turn===/Once per [Tt]urn/.test(tx),'s-wound-once-dato',()=>`${u} «${ab.name}»: once_per_turn=${p.once_per_turn} vs texto «${tx.slice(0,80)}»`);}
+    if(ab.kind==='R'&&ab.impl&&ab.impl.type==='reactive'&&/(?:if|While|while) this Unit is not Engaged/.test(tx)){cv('s-notengaged-R');chk(!!ab.impl.not_engaged,'s-notengaged-dato',()=>`${u} «${ab.name}»: impl sin not_engaged aunque el texto lo exige`);}
+    if(ab.impl&&ab.impl.type!=='multi'&&ab.impl.not_engaged&&ab.kind==='R'){cv('s-notengaged-inv');chk(/not Engaged|not end this movement Engaged/.test(tx),'s-notengaged-inverso',()=>`${u} «${ab.name}»: not_engaged en impl sin texto`);}
+    if(ab.name==='Hunting Horn'){const o=(ab.impl.ops||[]).find(x=>x.op==='area_status_enemy_units');cv('s-horn');chk(o&&o.range===3&&o.free==='PIN'&&o.engaged==='EXPOSE'&&/not Engaged gains \[PIN\]/.test(tx)&&/is Engaged gains \[EXPOSE\]/.test(tx),'s-horn-dato',()=>`Hunting Horn: ${JSON.stringify(ab.impl).slice(0,200)}`);}
+  }
 }
