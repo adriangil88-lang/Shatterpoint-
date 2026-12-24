@@ -35,7 +35,7 @@ export function installO13(){
     if(!stdOnly(g))return;
     const ch=g.chars[ctx.attacker.char];const A=g.players[ctx.attacker.owner].units[ctx.attacker.unit];
     const st=ctx.attacker.stance&&(ctx.attacker.stance[ctx.kind]);
-    LK.set(ctx.attacker,{dis:!!(A.status&&A.status.DISARM),focus:!!(S&&S.C&&S.C[ctx.attacker.char]&&S.C[ctx.attacker.char].fo)&&!!ctx.attacker.combatAction,comb:!!ctx.attacker.combatAction,fixed:ctx.attacker.fixedAtk!=null,base:st?st.atk:null,logIdx:g.log.length,an:A.name,
+    LK.set(ctx.attacker,{dis:!!(A.status&&A.status.DISARM),focus:!!(S&&S.C&&S.C[ctx.attacker.char]&&S.C[ctx.attacker.char].fo)&&!!ctx.attacker.combatAction&&!(S&&S.a&&S.a.type==='END_ACTIVATION'),comb:!!ctx.attacker.combatAction,fixed:ctx.attacker.fixedAtk!=null,base:st?st.atk:null,logIdx:g.log.length,an:A.name,
       dn:g.players[ctx.defender.owner].units[ctx.defender.unit].name,kind:ctx.kind,ch:ctx.attacker.char});
   }catch(e){bad('oraculo13-excepcion',String(e&&e.stack||e).slice(0,260));}};
   globalThis.__ORACLE=(g,res,ctx)=>{if(p1)p1(g,res,ctx);try{

@@ -1172,3 +1172,5 @@ PASO 98: auditoría 21 (oráculo 21, reglas de Misión). 2 fallos reales corregi
 - PASO 101 (auditoría 24, efectos de las opciones del árbol): oracle24.mjs + mutate24.py (8/8). Sin cambios en el motor. Local, sin push.
 
 - PASO 102 (auditoría 25, vuelta de Postura FLIP forzada): oracle25.mjs + mutate25.py (9/9); gancho __FORCEACT en ai/selfplay.js; fix attack.js (ataque a distancia trabado tras DASH de reacción) y anuncio del coste de reactivas por aliado Herido; falsos positivos en oracle/10/11. Local, sin push.
+
+- PASO 103 (auditoría 26, decisiones opcionales forzadas): oracle26.mjs + mutate26.py (9/9); sin cambios en el motor; falsos positivos corregidos en oracle13, oracle.mjs (Pathfinders) y audit_lib. Local, sin push.

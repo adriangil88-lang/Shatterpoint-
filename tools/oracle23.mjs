@@ -48,7 +48,7 @@ const baseOverlaps=(o,t)=>{
   if(t.shape==='circle')return Math.hypot(o.x-t.x,o.y-t.y)<=t.r+o.r;
   if(ptIn(o,t))return true;const P=shapePts(t);let m=1e9;for(let i=0;i<P.length;i++)m=Math.min(m,dSeg(o,P[i],P[(i+1)%P.length]));return m<=o.r;};
 const perim=(o,n,k=1)=>{const out=[{x:o.x,y:o.y}];for(let i=0;i<n;i++){const a=2*Math.PI*i/n;out.push({x:o.x+k*o.r*Math.cos(a),y:o.y+k*o.r*Math.sin(a)});}return out;};
-const gap=(a,b)=>Math.hypot(a.x-b.x,a.y-b.y)-a.r-b.r;
+export const gap=(a,b)=>Math.hypot(a.x-b.x,a.y-b.y)-a.r-b.r;
 // línea de visión de a a b (spec 165)
 export function los(a,b,terr,n=32,k=1){
   const az=a.z||0,bz=b.z||0;
@@ -67,7 +67,7 @@ function engagedV(a,b,terr){
   if(lv3<0)return'no';
   return(rng===1&&lv===1&&lv3===1)?'si':'borde';}
 export const engagedOracle=(a,b,terr)=>engagedV(a,b,terr);
-const rangedOK=(a,b,G,terr)=>{const gp=gap(a,b);const rng=gp<=rmm(G)-0.5?1:gp<=rmm(G)+0.5?0:-1;if(rng<0)return'no';
+export const rangedOK=(a,b,G,terr)=>{const gp=gap(a,b);const rng=gp<=rmm(G)-0.5?1:gp<=rmm(G)+0.5?0:-1;if(rng<0)return'no';
   const l1=los(a,b,terr,32,1),l2=los(a,b,terr,16,0.98),l3=los(a,b,terr,48,1.02);const l=l1&&l2&&l3?1:(!l1&&!l2&&!l3)?-1:0;if(l<0)return'no';return(rng===1&&l===1)?'si':'borde';};
 // ---------- instalación ----------
 const stdOnly=g=>!(g.meter&&g.meter.ko)&&!g.le&&!!g.mission&&!(g.op&&g.op.id==='jailbreak');
