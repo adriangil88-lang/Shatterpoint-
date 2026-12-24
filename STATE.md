@@ -1166,3 +1166,5 @@ PASO 97: auditoría 20 (oráculo 20, medidor de Confrontación y victoria). Sin 
 PASO 98: auditoría 21 (oráculo 21, reglas de Misión). 2 fallos reales corregidos (fichas prioritarias sobre objetivos inactivos; Dooku sin recargo por Herida/Lesión); 1 falso positivo de O10; mutaciones 12/12; commit local, sin push.
 
 - PASO 99 (auditoría 22, Posturas): oracle22.mjs + mutate22.py. Fixes: ranged_def en defensa a distancia sin ataque a distancia; Paploo cambia la tabla de pericia (no el árbol); Unidad Herida no retira daño (deploy.js/actions.js). Ajustes de oráculos O11/O12/O18/O19 y audit_lib (lesiones-derrota paso 10). Local, sin push.
+
+- PASO 100 (auditoría 23, blancos/LOS/trabado): oracle23.mjs + mutate23.py (11/11). Fix: hasLOS usa también los 2 puntos perpendiculares extremos de cada peana (regla «cualquier parte de la peana»). Local, sin push.

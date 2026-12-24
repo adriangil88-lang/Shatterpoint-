@@ -11,6 +11,13 @@ Resultado: 0 violaciones reales del motor en 5 semillas (≈150 000 pasos). Fals
 Mutaciones M1–M7 (`tools/mutate10.py`, `MUT_N=30 MUT_SEED=91`): las 7 detectadas (M2 tras reforzar `turno-alterna`).
 Límites (dentro del oráculo, `NO_VERIFICADO10`): capacidades que tocan mazo/reserva (peek, Sumergirse, Sabacc, Decoy…); orden del barajado; qué hace la Renovación con la carta en reserva; reservar la ÚLTIMA carta del mazo (el libro no lo cubre); efectos de inicio/fin de Turno y de activación salvo Herida→Lesión; Hunker y Tácticas; acciones concedidas; KO/LE.
 
+## Vigésima tercera auditoría (PASO 100): oráculo 23 (`tools/oracle23.mjs`) — Selección de blancos, Línea de visión y Trabado (§16-17, §25)
+- Modelo propio (geometría y LOS PROPIOS, 33 puntos por peana, sin geometry.js): trabado = enemigo a Alcance 2, mismo nivel y con LOS; ataque a distancia = dentro de G, con LOS y sin estar trabado con una Unidad enemiga NO herida. Comprueba la lista COMPLETA de ataques ofrecida en cada decisión de combate estándar (`blancos-sobra/falta-melee/distancia`, `blancos-no-enemigo`, `ataque-blanco-legal`), la oferta de Avanzar/Trepar trabado/libre (`trabado-oferta-*`, `libre-oferta-avanzar`) y 4000 escenas de LOS/trabado + 1500 escenas con el MOTOR REAL (terreno obstruido, niveles, muros entre atacante y blanco).
+- Fallo REAL corregido: `hasLOS` (geometry.js) sólo probaba el centro y 8 puntos del perímetro; la regla dice «cualquier parte de la peana», así que un muro estrecho entre dos peanas bloqueaba la visión aunque existiera una recta tangente libre. Ahora añade los 2 puntos extremos perpendiculares a la línea de centros.
+- Mutaciones M1-M11 (`mutate23.py`): 11/11 detectadas (M1, M2, M6, M10 y M11 sólo gracias a las escenas con el motor real: la IA rara vez crea esas situaciones en partida).
+- Regresión 7 semillas: O1 y O9–O23 sin violaciones; smoke 12 EXIT 0, 0 SLOW.
+- Sin verificar (dentro del oráculo, `NO_VERIFICADO23`): longitudes físicas de plantillas, puntuaciones/G de la Postura (oráculo 22), blancos restringidos por capacidades (Interceder, no_ranged_*, ocultos, alcance prestado, Fortified Position), z del terreno (oráculo 17), bordes ±1 mm, KO/LE/Jailbreak, condición exacta de capacidades que permiten Avanzar/Trepar trabado.
+
 ## Vigésima segunda auditoría (PASO 99)
 Oráculo `oracle22.mjs` (Posturas/Stances): datos de carta vs motor, cambio de Postura solo por causa (CHOOSE_STANCE/FLIP/capacidad), elección inicial, oferta de FLIP, dados y árbol de ataque/defensa según la Postura activa, y auditoría estática de las 136 unidades. Mutaciones `mutate22.py`: M1,M2,M5,M6,M7,M8 detectadas por O22; M3 no ejercitada (la IA nunca usa FLIP), M4/M9 detectadas por otros oráculos.
 Bugs reales corregidos:

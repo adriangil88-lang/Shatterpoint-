@@ -37,7 +37,11 @@ const pts=o=>[{x:o.x,y:o.y},...Array.from({length:8},(_,i)=>({x:o.x+o.r*Math.cos
 // Línea de visión (§25): bloquea terreno obstruido de nivel superior al observador, salvo que el observador se solape con él.
 export function hasLOS(a,b,terrain=[]){
   const blockers=terrain.filter(t=>t.obstructed&&t.top>a.z+rangeMM(CFG.levelDiff)&&!overlaps(a,t)&&!(b.z>=t.top-rangeMM(CFG.levelDiff)));
-  for(const p of pts(a))for(const q of pts(b))if(!blockers.some(t=>segHitsShape(p,q,t)))return true;
+  // «cualquier parte de la peana» (§25): además del centro y 8 puntos del perímetro, los 2 puntos extremos perpendiculares a la línea de centros (las rectas tangentes paralelas)
+  const dx=b.x-a.x,dy=b.y-a.y,L=Math.hypot(dx,dy)||1,nx=-dy/L,ny=dx/L;
+  const ext=o=>[{x:o.x+nx*o.r,y:o.y+ny*o.r},{x:o.x-nx*o.r,y:o.y-ny*o.r}];
+  const PA=[...pts(a),...ext(a)],PB=[...pts(b),...ext(b)];
+  for(const p of PA)for(const q of PB)if(!blockers.some(t=>segHitsShape(p,q,t)))return true;
   return false;
 }
 // Trabado (§16 Trabarse): enemigo a alcance 2, mismo nivel y con LOS.
