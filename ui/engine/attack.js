@@ -625,6 +625,12 @@ export function* attackFlow(g,{attacker,defender,kind}){
           if(!V&&!(A.id===U2.id&&Object.values(g.players[attacker.owner].units).some(W=>!W.defeated&&W.id!==U2.id&&(W.tags||[]).includes(i.tag)&&W.role===i.role&&eng(W))))continue;
           if(A.id!==U2.id&&!V)continue;
           nA+=i.dice;announce(g,`${U2.name} («${ab.name}»): +${i.dice} dados al ataque cuerpo a cuerpo.`);}}}}
+  // 271 Crosshair «Relax, I'll Handle This» (R, §Capacidades 118-122/133): ANTES de tirar los dados la Unidad PUEDE USAR la Reactiva (un uso por Turno, una Reactiva por suceso); sólo entonces, durante este ataque a distancia, cada HEAL puede sustituirse por quitar una condición.
+  let relaxOn=false;
+  if(kind==='ranged'&&!A.defeated){const Pa=g.players[attacker.owner];const ab=(A.abilityImpl||[]).find(x=>x.kind==='R'&&x.status==='auto'&&x.impl&&x.impl.type==='heal_to_cond');
+    if(ab&&!usedT(g,attacker.owner,attacker.unit,ab)&&fok(g,Pa,A,(ab.force||0)+xcA(ab,A))){
+      const ch=yield{type:'REACTION',player:attacker.owner,options:[ab.id],kind:'pre'};
+      if(ch&&ch.id===ab.id){const cst=(ab.force||0)+xcA(ab,A);fpay(g,Pa,A,cst);markT(g,attacker.owner,attacker.unit,ab);relaxOn=true;announce(g,`${A.name} usa la reactiva «${ab.name}» (coste ${cst} de Fuerza): durante este ataque, cada HEAL puede sustituirse por quitar una condición.`);}}}
   // Reactivas opcionales del atacante que añaden dados («este Unidad puede usar esta capacidad. Añade 2 dados a la tirada de ataque»): coste de Fuerza + 1 por Herida y Lesión
   {const Pa=g.players[attacker.owner];const cost=ab=>(ab.force||0)+xcA(ab,A);
    const opts=(A.abilityImpl||[]).filter(ab=>ab.kind==='R'&&ab.status!=='todo'&&ab.impl&&ab.impl.type==='attack_modifier'&&ab.impl.kind==='add_dice'&&ab.impl.cond&&(ab.impl.cond.target_role||ab.impl.cond.target_contesting||ab.impl.cond.per_enemy_engaged||ab.impl.cond.role_dice)&&(!ab.impl.cond.target_role||D.role===ab.impl.cond.target_role)&&(!ab.impl.cond.attack_kind||ab.impl.cond.attack_kind===kind)&&dicePre(g,attacker,defender,ab,A,D)>0&&(!ab.impl.cond.target_contesting||(g.objectives||[]).some(o=>o.active&&contesting(g,o)[defender.owner].some(c=>c.id===defender.char)))&&fok(g,Pa,A,cost(ab))&&!usedT(g,attacker.owner,attacker.unit,ab));
@@ -854,7 +860,7 @@ export function* attackFlow(g,{attacker,defender,kind}){
   // Efectos personales (después de dirigidos y daño): movimiento/curación/activa; el jugador atacante decide cada uno
   for(const e of result.effects.filter(e=>PERSONAL.has(e.token))){
     // 271 (Crosshair): cada vez que fuera a resolver un HEAL, puede en su lugar quitar una condición de una Unidad aliada Enzarzada con el personaje defensor
-    if(e.token==='HEAL'&&!A.defeated&&(A.abilityImpl||[]).some(x=>x.status==='auto'&&x.impl&&x.impl.type==='heal_to_cond')){const dc2=g.chars[defender.char];
+    if(e.token==='HEAL'&&relaxOn&&!A.defeated){const dc2=g.chars[defender.char];
       const ol=[];if(dc2)for(const UA of Object.values(g.players[attacker.owner].units)){if(UA.defeated||!Object.keys(UA.status).length)continue;
         if(Object.values(g.chars).some(c=>c.owner===attacker.owner&&c.unit===UA.id&&!c.defeated&&GeoB.engagedWith(c,dc2,g.terrain||[])))for(const st of Object.keys(UA.status))ol.push({id:'c:'+UA.id+':'+st,label:`Quitar ${STATUS[st]||st} a ${UA.name}`});}
       if(ol.length){const c9=yield{type:'TARGET_CHOICE',player:attacker.owner,kind:'choice',options:[{id:'heal',label:'Resolver el HEAL normal'},...ol]};

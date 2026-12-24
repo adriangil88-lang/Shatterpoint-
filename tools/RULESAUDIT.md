@@ -11,6 +11,16 @@ Resultado: 0 violaciones reales del motor en 5 semillas (≈150 000 pasos). Fals
 Mutaciones M1–M7 (`tools/mutate10.py`, `MUT_N=30 MUT_SEED=91`): las 7 detectadas (M2 tras reforzar `turno-alterna`).
 Límites (dentro del oráculo, `NO_VERIFICADO10`): capacidades que tocan mazo/reserva (peek, Sumergirse, Sabacc, Decoy…); orden del barajado; qué hace la Renovación con la carta en reserva; reservar la ÚLTIMA carta del mazo (el libro no lo cubre); efectos de inicio/fin de Turno y de activación salvo Herida→Lesión; Hunker y Tácticas; acciones concedidas; KO/LE.
 
+## Trigésima auditoría (PASO 107): reactivas (R), disparador y completitud de la oferta
+Oráculo `oracle30.mjs` (independiente; gramática propia del texto de cada habilidad R: clase attack/defends/targets/targeted/wounded/wounds/move/reserve, momento pre/modify/after, sujeto, tipo de ataque, rol/bando del objetivo, alcance borde a borde, "no Herido", coste de Fuerza + recargo Herido/Lesión, límite por Turno). Comprueba: oferta-valida, clase-momento, tipo-suceso-vs-ataque, tipo-ataque-texto, sujeto-ok, alcance-ok, rol-objetivo-ok, completitud-pre (toda R simple cuyo disparador se cumple antes de los dados se ofrece), uso-anunciado, uso-unidad-correcta. ~750-1000 ofertas/semilla.
+**Fallos reales corregidos:**
+1. Crosshair «Relax, I'll Handle This» se aplicaba automáticamente en cada HEAL (sin oferta, sin coste, sin límite por Turno). Ahora es una reactiva previa a los dados: se ofrece, cuesta Fuerza, 1 vez por Turno y se anuncia (attack.js).
+2. `g.activationEnded` obsoleto: tras terminar una activación el flag quedaba a true y, al empezar un turno con Táctica de Batalla pendiente, `legalActionsAct` devolvía sólo END_ACTIVATION saltándose la elección de objetivo de la Táctica. Se reinicia en endActivation y al abrir fase de activación/orden (game.js).
+**Falsos positivos corregidos:** oracle24 efecto-desplaza-derrotado (derrota juzgada al ofrecer el empuje), oracle29 t-fuerza-cota (Fuerza recuperada por otras unidades/Ventaja), parser/contextos de oracle30.
+**Mutación (mutate30.py, 8):** detectadas M1,M2,M5,M6,M7 (5/8). NO detectadas M3 (Twice the Pride sin alcance), M4 (Plo Koon Herido), M8 (Relax sin límite) en N=60/100 partidas: situaciones raras; quedan en NO_VERIFICADO30.
+**Regresión:** 7 semillas (81,83,84,85,91,92,93) sin violaciones; smoke.sh 12 EXIT 0, 0 SLOW.
+**NO_VERIFICADO30 (dentro del oráculo):** efectos de las reactivas, condiciones a nivel de efecto, disparadores compuestos/Struggle/Order Card/Momentum, precondiciones Engaged/Stance, referencia de alcance, I/U sólo clase+sujeto, nombres espejo ambiguos, reutilización de 'modify', KO/LE, mutaciones M3/M4/M8 sin detectar.
+
 ## Vigésima novena auditoría (PASO 106) — Habilidades Tácticas (kind 'T') al inicio de la activación
 Oráculo independiente `tools/oracle29.mjs` (gramática propia que lee el TEXTO de las 65 Tácticas; no usa `chooseOptions` ni el motor para el valor esperado).
 - **t-elegir-conjunto**: el conjunto de objetivos ofrecido por «choose …» (aliado/enemigo, rol, etiquetas, no Herido, «another», alcance) coincide exactamente con el calculado desde el texto (≈450 comparaciones por semilla).

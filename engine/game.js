@@ -234,13 +234,13 @@ export function legalActions(g){refreshExempt(g);if(g.pending&&g.pending.type===
 function btStart(g,p,c){const P=g.players[p];const def=BT_CARDS[c.card];P.discard.push(c);P.revealed=c;
   const src=P.units[c.src]&&!P.units[c.src].defeated?c.src:(Object.values(P.units).find(u=>!u.defeated)||{id:c.src}).id;
   announce(g,`Jugador ${p+1} revela una Táctica de Batalla: «${def.name}».`);announce(g,def.text);
-  g.phase='activation';g.current=null;
+  g.phase='activation';g.current=null;g.activationEnded=false;
   const ops=def.modes?[{op:'mode',options:def.modes.map(m=>({label:m.label,ops:m.ops}))}]:def.ops;
   g.pending={type:'ACTIVATION',player:p,unit:src,actionsUsed:[],abilUsed:{},tactics:[],bt:c.card,tac:{ab:{id:'bt:'+c.card,name:def.name,impl:{ops}},i:0,chosen:null}};
   advanceTactic(g,g.pending);}
 H.veersStart=(g,p,U,ab,pd)=>startVeersAtStart(g,p,U,ab,pd);
 H.btEnd=(g,pd)=>{const p=pd.player,P=g.players[p];announce(g,`Termina la Táctica de Batalla «${BT_CARDS[pd.bt].name}».`);
-  g.phase='choose_order';P.revealed=null;g.current=null;
+  g.phase='choose_order';P.revealed=null;g.current=null;g.activationEnded=false;
   g.pending={type:'ORDER_CHOICE',player:p,canReserve:P.reserve!==null&&!!pd.btAlt,btNext:true,deckEmpty:P.deck.length===0};};
 function drawNext(g,p){
   const P=g.players[p];
@@ -520,6 +520,7 @@ function momReducers(g,src){ // Krennic (id 5): otra Unidad aliada que NO está 
     for(const ab of (u.abilityImpl||[]))if(ab.status==='auto'&&ab.impl&&ab.impl.type==='reduce_opp_momentum'&&P.force.cur>=(ab.force||0))out.push({unit:u.id,ab:ab.id,cost:ab.force||0,name:ab.name});}
   return out;}
 function endActivation(g){
+  g.activationEnded=false;
   for(const c of Object.values(g.chars))if(c.focus)c.focus=false; // SWP01 455: el dado de Concentración vale para el siguiente ataque de «esta activación»; no pasa a la siguiente
   for(const pl of g.players)for(const Ux of Object.values(pl.units))if(Ux.nextAtkBonus)Ux.nextAtkBonus=null;
   // Ventaja «Reset the Clock» (DOC18): al final del primer Turno del Aggressor, retira un Momentum del Struggle Tracker (cada Turno tiene una activación: se pone en cola al terminarla)
