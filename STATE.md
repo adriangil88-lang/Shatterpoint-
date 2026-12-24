@@ -1168,3 +1168,5 @@ PASO 98: auditoría 21 (oráculo 21, reglas de Misión). 2 fallos reales corregi
 - PASO 99 (auditoría 22, Posturas): oracle22.mjs + mutate22.py. Fixes: ranged_def en defensa a distancia sin ataque a distancia; Paploo cambia la tabla de pericia (no el árbol); Unidad Herida no retira daño (deploy.js/actions.js). Ajustes de oráculos O11/O12/O18/O19 y audit_lib (lesiones-derrota paso 10). Local, sin push.
 
 - PASO 100 (auditoría 23, blancos/LOS/trabado): oracle23.mjs + mutate23.py (11/11). Fix: hasLOS usa también los 2 puntos perpendiculares extremos de cada peana (regla «cualquier parte de la peana»). Local, sin push.
+
+- PASO 101 (auditoría 24, efectos de las opciones del árbol): oracle24.mjs + mutate24.py (8/8). Sin cambios en el motor. Local, sin push.
