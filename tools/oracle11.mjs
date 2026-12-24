@@ -116,7 +116,7 @@ export function installO11(){
     const healTok=ch.some(id=>/HEAL/.test(String(tree&&tree.nodes&&tree.nodes[id]&&tree.nodes[id][2])));
     if(P.A.st.STRAIN&&!P.A.w&&!P.A.df&&!healTok&&!P.nested){cv('extenuado');
       chk(!A.status.STRAIN||/Extenuado/.test(logTxt.replace(/ya tiene Extenuado/g,'')),'extenuado-se-pierde','sigue Extenuada tras atacar');
-      if(!/puede curar|se cura|retira todo su daño|retira \d+ de daño/.test(logTxt))chk(A.wounded||A.defeated||A.damage>=P.A.d+3,'extenuado-3-dano',`Extenuada: daño ${P.A.d}→${A.damage} (<+3)`);}
+      if(!/puede curar|se cura|retira todo su daño|retira \d+ de daño|retira la condición STRAIN|pierde (?:el estado )?Extenuado/.test(logTxt))chk(A.wounded||A.defeated||A.damage>=P.A.d+3,'extenuado-3-dano',`Extenuada: daño ${P.A.d}→${A.damage} (<+3)`);}
     // Reserva de Daño: cota inferior = suma D del árbol elegido + D de la tabla de pericia + 1 por condición repetida
     if(tree&&tree.nodes&&!ctx.defender.armored){
       let lb=0;for(const id of ch)lb+=dOf(tree.nodes[id]&&tree.nodes[id][2]);

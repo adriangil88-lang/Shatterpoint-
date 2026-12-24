@@ -186,7 +186,7 @@ function* woundedByReact(g,attacker,defender,wasWounded,atkKind){
     const tc=g.chars[attacker.char];if(!tc||A.defeated)return;
     const st=D.stance;let kind=null;
     if(st.melee&&GeoB.engagedWith(mover,tc,g.terrain||[]))kind='melee';
-    else if(st.ranged&&GeoB.inRange(mover,tc,st.ranged.range)&&GeoB.hasLOS(mover,tc,g.terrain||[]))kind='ranged';
+    else if(st.ranged&&GeoB.inRange(mover,tc,st.ranged.range)&&GeoB.hasLOS(mover,tc,g.terrain||[])&&!Object.values(g.chars).some(o=>o.owner!==defender.owner&&!o.defeated&&!g.players[o.owner].units[o.unit].wounded&&GeoB.engagedWith(mover,o,g.terrain||[])))kind='ranged'; // §17: trabado con enemigos de Unidades no Heridas no puede atacar a distancia
     if(!kind){announce(g,`${D.name}: el personaje no puede atacar al agresor.`);continue;}
     const save=g.lastAtkTarget;
     yield* attackFlow(g,{attacker:{owner:defender.owner,unit:D.id,char:mover.id,stance:st,extraDice:0,hadFocus:false,fixedAtk:ab.impl.dice},defender:{owner:attacker.owner,unit:A.id,char:attacker.char,stance:A.stance,extraDice:0},kind});
@@ -205,7 +205,7 @@ function* allyWoundsReact(g,attacker,defender,wasWounded){
     for(const ab of (U2.abilityImpl||[])){const i=ab.status!=='auto'||!ab.impl?null:(ab.impl.type==='reactive'&&ab.impl.event==='ally_wounds'?ab.impl:(ab.impl.type==='multi'?ab.impl.parts.find(q=>q.type==='reactive'&&q.event==='ally_wounds')||null:null));
       if(!i||(i.ally_tag&&!(A.tags||[]).includes(i.ally_tag))||(i.ally_roles&&!i.ally_roles.includes(A.role)))continue;
       if(i.optional){const cst0=(ab.kind==='R'?(ab.force?+ab.force:0):0)+xcA(ab,U2);if(!fok(g,P,U2,cst0))continue;const mine0=Object.values(g.chars).filter(x=>x.owner===attacker.owner&&x.unit===U2.id&&!x.defeated);if(!mine0.length)continue;
-        const ch0=yield{type:'REACTION',player:attacker.owner,options:[ab.id],kind:'ally_wounds'};if(!(ch0&&ch0.id===ab.id))continue;fpay(g,P,U2,cst0);}
+        const ch0=yield{type:'REACTION',player:attacker.owner,options:[ab.id],kind:'ally_wounds'};if(!(ch0&&ch0.id===ab.id))continue;fpay(g,P,U2,cst0);if(ab.kind==='R')announce(g,`${U2.name} usa la reactiva «${ab.name}» (coste ${cst0} de Fuerza).`);}
       announce(g,`${U2.name}: «${ab.name}» se activa.`);
       for(const op of i.ops){
         if(op.if_target_tag&&!(D.tags||[]).includes(op.if_target_tag))continue;
@@ -304,7 +304,7 @@ function* allyWoundedByReact(g,attacker,defender,wasWounded,akind){
       if(pt.range&&!mine.some(m=>Object.values(g.chars).some(d=>d.owner===defender.owner&&d.unit===D.id&&!d.defeated&&GeoB.inRange(m,d,pt.range))))continue;
       const cost=(x=>(x.kind==='R'?(x.force?+x.force:0):0)+xcA(x,U2))(ab);
       if(ab.kind==='R'){if(!fok(g,P,U2,cost))continue;
-        const ch=yield{type:'REACTION',player:defender.owner,options:[ab.id],kind:'ally_wounded'};if(!(ch&&ch.id===ab.id))continue;fpay(g,P,U2,cost);}
+        const ch=yield{type:'REACTION',player:defender.owner,options:[ab.id],kind:'ally_wounded'};if(!(ch&&ch.id===ab.id))continue;fpay(g,P,U2,cost);announce(g,`${U2.name} usa la reactiva «${ab.name}» (coste ${cost} de Fuerza).`);}
       if(!pt.no_mark)markT(g,defender.owner,U2.id,ab0);announce(g,`${U2.name}: «${ab.name}» se activa.`);
       if(pt.die_roll){const r=rngOf(g);const f=rollAttack(r,1)[0];g.rngState=r.s;announce(g,`${U2.name} («${ab.name}»): tira un dado de ataque: ${f}.`);
         const chs=Object.values(g.chars).filter(c=>c.owner===defender.owner&&c.unit===U2.id&&!c.defeated);

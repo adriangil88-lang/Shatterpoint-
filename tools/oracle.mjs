@@ -162,7 +162,7 @@ export function installAtk(label=''){
     else if(ctx.kind==='ranged'){
       const rng=ctx.attacker.stance&&ctx.attacker.stance.ranged&&ctx.attacker.stance.ranged.range;
       const gap=Math.max(0,Math.hypot(b.x-d.x,b.y-d.y)-b.r-d.r);
-      if(rng!=null&&R[rng]!==undefined&&gap>R[rng]+1e-6)lbad('ranged-fuera-de-alcance-624',`${label} ${A.id}→${D.id} gap ${gap.toFixed(1)} > G${rng}`);else lgood('ranged-alcance-624');
+      if(rng!=null&&R[rng]!==undefined&&gap>R[rng]+1e-6&&!g.log.slice(-8).some(e=>e&&/alcance y LOS se miden desde/.test(e.text||'')))lbad('ranged-fuera-de-alcance-624',`${label} ${A.id}→${D.id} gap ${gap.toFixed(1)} > G${rng}`);else lgood('ranged-alcance-624');
       if(!oracleLOS(b,d,snap.terrain))lbad('ranged-sin-LOS-624',`${label} ${A.id}→${D.id}`);else lgood('ranged-LOS-624');
       const eng=[...snap.ch.values()].filter(e=>e.owner!==b.owner&&!e.hidden&&!snap.w.get(e.owner+':'+e.unit)&&oracleEngaged(b,e,snap.terrain));
       if(eng.length)lbad('ranged-trabado-610',`${label} ${A.id} dispara estando Trabado con ${eng[0].id}`);else lgood('ranged-libre-610');}};}

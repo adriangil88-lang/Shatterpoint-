@@ -52,7 +52,7 @@ export function installO10(){
       if(pa.type==='REVEAL'&&S.pt==='ORDER_CHOICE'){cv('revelar');
         if(B.deck.length>0){
           let top=B.deck[0],i=0;const rem=[];
-          if(top==='BT'){cv('revelar-tactica-batalla');chk(A.deck.length===B.deck.length-1,'revelar-bt','Táctica de Batalla: mazo '+B.deck.length+'→'+A.deck.length);}else{
+          if(top==='BT'){cv('revelar-tactica-batalla');chk(A.deck.length===B.deck.length-1||(A.deck.length<B.deck.length-1&&g.log.slice(-40).some(e=>e&&/Táctica de Batalla de la unidad derrotada .* se retira de la partida/.test(e.text||''))),'revelar-bt','Táctica de Batalla: mazo '+B.deck.length+'→'+A.deck.length);}else{
           while(top&&top!=='SP'&&S.P[p].U[top]&&S.P[p].U[top].df){rem.push(top);i++;top=B.deck[i];}
           if(top===undefined){cv('revelar-vacio');}
           else if(top==='SP'){chk((A.rv==='SP'||true)&&A.discard[A.discard.length-1]==='SP'&&A.deck.length===B.deck.length-1-i,'revelar-pdf','SP: pend '+N.pt+' mazo '+A.deck.length+' antes '+B.deck.length);}

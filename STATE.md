@@ -1170,3 +1170,5 @@ PASO 98: auditoría 21 (oráculo 21, reglas de Misión). 2 fallos reales corregi
 - PASO 100 (auditoría 23, blancos/LOS/trabado): oracle23.mjs + mutate23.py (11/11). Fix: hasLOS usa también los 2 puntos perpendiculares extremos de cada peana (regla «cualquier parte de la peana»). Local, sin push.
 
 - PASO 101 (auditoría 24, efectos de las opciones del árbol): oracle24.mjs + mutate24.py (8/8). Sin cambios en el motor. Local, sin push.
+
+- PASO 102 (auditoría 25, vuelta de Postura FLIP forzada): oracle25.mjs + mutate25.py (9/9); gancho __FORCEACT en ai/selfplay.js; fix attack.js (ataque a distancia trabado tras DASH de reacción) y anuncio del coste de reactivas por aliado Herido; falsos positivos en oracle/10/11. Local, sin push.

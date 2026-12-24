@@ -12,6 +12,7 @@ export function playGame({mk,policies,seed,maxSteps=900,maxTurns=60,rng=Math.ran
     else{const ctx={request:reqOf(g),char:reqOf(g)&&reqOf(g).char};const ch=pol.choose(g,la,p,ctx,rng,learn);a=la[ch.idx];
       if(ch.record){rec[p].push(ch.record);rew[p].push(0);}
       policies[1-p]&&policies[1-p].opp.observe(a);}
+    if(!learn&&globalThis.__FORCEACT){const fa=globalThis.__FORCEACT(g,la,a);if(fa)a=fa;} // sólo auditoría: fuerza acciones que la IA nunca elige (inerte sin el gancho)
     onStep&&onStep(g,la,a,'before');
     const dmg0=[dmgOf(g,0),dmgOf(g,1)];const cl0=[g.meter.claimed[0],g.meter.claimed[1]];
     apply(g,a);
