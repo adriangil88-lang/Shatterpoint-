@@ -137,10 +137,10 @@ export function installO13(){
         chk(drop>=+m[3]+extra-(hasDisc?b.cov:0)-lines2.filter(x=>/se reduce en \d+ de Fuerza/.test(x)).length,'coste-variable-extra',`${m[1]} «${m[2]}» (${ab.kind}) gasta ${m[3]} con ${extra} ficha(s) de Herida/Lesión: la reserva baja ${drop} (esperado ≥ ${+m[3]+extra})`);}}
     // ---- B3) «refresca 1 por cada objetivo Activo controlado por otro jugador» (Hondo): recuento propio desde el estado de los objetivos
     if(S){for(const t of g.log.slice(S.logLen).map(e=>e&&e.text).filter(Boolean)){const m=/^(.+?): recupera (\d+) de Fuerza \((\d+) calculados; objetivos activos controlados por el rival\)/.exec(t);if(!m)continue;
-      const p=[0,1].find(q=>Object.values(g.players[q].units).some(u=>u.name===m[1]));if(p==null)continue;
+      const p=Object.values(g.players[S.active].units).some(u=>u.name===m[1])?S.active:[0,1].find(q=>Object.values(g.players[q].units).some(u=>u.name===m[1]));if(p==null)continue; // espejo: ambos jugadores pueden tener la misma Unidad; la táctica es de la activación del jugador activo
       const n=S.O.filter(o=>o.a&&o.c!=null&&o.c!==p).length;cv('refresca-por-objetivos');
-      chk(+m[3]===n,'refresca-recuento-objetivos',`${m[1]}: «${m[3]} calculados» pero el rival controla ${n} objetivo(s) Activo(s)`);
-      chk(+m[2]===Math.min(+m[3],S.m[p]-S.f[p]),'refresca-recortado',`${m[1]}: recupera ${m[2]} con ${m[3]} calculados y ${S.m[p]-S.f[p]} Gastadas`);}}
+      const nNow=(g.objectives||[]).filter(o=>o.active&&o.control!=null&&o.control!==p).length;chk(+m[3]===n||+m[3]===nNow,'refresca-recuento-objetivos',`${m[1]}: «${m[3]} calculados» pero el rival controla ${n} objetivo(s) Activo(s)`);
+      chk(+m[2]===Math.min(+m[3],S.m[p]-S.f[p])||g.log.slice(S.logLen).some(e=>e&&e.text&&/renueva su mazo de Orden y su reserva de Fuerza/.test(e.text)),'refresca-recortado',`${m[1]}: recupera ${m[2]} con ${m[3]} calculados y ${S.m[p]-S.f[p]} Gastadas`);}}
     // ---- C) acciones de la activación
     const inAct=N.pt==='ACTIVATION'&&!N.bt&&pd&&pd.unit!=null;
     const key=inAct?`${N.turn}|${N.active}|${N.pu}`:null;

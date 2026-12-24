@@ -11,6 +11,17 @@ Resultado: 0 violaciones reales del motor en 5 semillas (≈150 000 pasos). Fals
 Mutaciones M1–M7 (`tools/mutate10.py`, `MUT_N=30 MUT_SEED=91`): las 7 detectadas (M2 tras reforzar `turno-alterna`).
 Límites (dentro del oráculo, `NO_VERIFICADO10`): capacidades que tocan mazo/reserva (peek, Sumergirse, Sabacc, Decoy…); orden del barajado; qué hace la Renovación con la carta en reserva; reservar la ÚLTIMA carta del mazo (el libro no lo cubre); efectos de inicio/fin de Turno y de activación salvo Herida→Lesión; Hunker y Tácticas; acciones concedidas; KO/LE.
 
+## Vigésima séptima auditoría (PASO 104): oráculo 27 (`tools/oracle27.mjs`) — decisiones de inicio/fin de turno y Struggle que la IA casi nunca toma, forzadas con `__FORCEACT`
+
+- Dominio: Hedged Bets (HEDGE_*; se inyecta una condición aliada para ejercitar HEDGE_ALLY), Sabacc Shift (SABACC), Patience / Opportunistic Usurper / Submerge (SUBMERGE_TOP/BOTTOM), «Well, I Guess I'm in Charge, Now» (PUT_BOTTOM), poner en reserva, Struggle (STRUGGLE_FORCE/MOM/NO) y Challenging the Odds (CHALLENGE_USE). Más un sondeo de escenario con `legalActions` (restaura el estado).
+- Comprobaciones: `hedge-oferta/cantidad/aliado/enemigo/fin`, `sabacc-oferta/efecto/una-vez/no-reserva`, `reserva-oferta/coste/efecto`, `bottom-efecto`, `submerge-oferta/efecto`, `struggle-oferta/efecto`, `challenge-oferta/uso`.
+- **Fallos reales del motor corregidos (2):**
+  1. Sabacc Shift: «si se revela una carta de Unidad, no puede ponerse en reserva» — el motor seguía ofreciendo SUBMERGE_TOP/BOTTOM (Patience, Opportunistic Usurper, Aqua Droids) tras Sabacc. Ahora `!P.noReserveNow` también en la oferta de Submerge (game.js).
+  2. «Decoy» (Sabé): la colocación con `free()` sólo miraba campo y peanas; podía dejar a Queen Padmé Amidala sobre terreno Infranqueable. Ahora comprueba Elevación (groundZ), terreno Infranqueable, peana colgando y solape a la misma Elevación, con más anillos/ángulos de búsqueda.
+- Falsos positivos corregidos en oráculos: oracle13 `refresca-recuento-objetivos`/`refresca-recortado` (Unidad espejo en ambos bandos → se usa el jugador activo; el paso encadena renovación de Fuerza), oracle24 `efecto-desplaza-sobra/derrotado` (empujes/atracciones de habilidades reactivas como SHOVE de Kit Fisto; el defensor derrotado después de ser empujado), audit_lib `lesiones-derrota` (reacción del rival al final de la activación: la Derrota espera), oracle27 propios (renovación de mazo en la reserva, Fuerza refrescada en Hedged/Challenge, REVEAL tras Carta de Táctica reabre la reserva).
+- Mutaciones: 12/12.
+- NO_VERIFICADO27 (dentro del oráculo): coste de Submerge/Patience, azar de la nueva Carta de Confrontación en Struggle, disparo de Struggle/Challenging the Odds (O20/O21), Curar/Saltar de Patience (O11/O17), KO/LE.
+
 ## Vigésima sexta auditoría (PASO 103): oráculo 26 (`tools/oracle26.mjs`) — decisiones opcionales que la IA nunca elige, forzadas con `__FORCEACT` (§Resguardo/Concentración inmediatos, Impulso de combate, alcance desde aliado, rechazos)
 
 - Dominio: COVFOC_COVER/FOCUS/NONE, PAYFOCUS_NO, COMBAT_BOOST, RANGE_FROM, CHALLENGE_SKIP, END_SKIP (se fuerzan al 50 %; RANGE_FROM al 90 % eligiendo el aliado más lejano).

@@ -188,8 +188,9 @@ export function legalActions(g){refreshExempt(g);if(g.pending&&g.pending.type===
     if(!P.reservedThisTurn&&P.reserve===null&&P.force.cur>=reserveCost(P,P.units[P.revealed.unit],g)&&!noRes&&!P.noReserveNow){a.push({type:'PUT_IN_RESERVE'});
       const ru=P.revealed&&P.revealed.kind==='unit'&&P.units[P.revealed.unit];
       if(g.viewer===undefined&&ru&&(ru.abilityImpl||[]).some(ab=>ab.status==='auto'&&ab.impl&&ab.impl.type==='reserve_bottom'))a.push({type:'PUT_BOTTOM'});}
+    // 244 Sabacc Shift: la carta revelada tras Sabacc no puede ponerse en reserva, tampoco con Submerge/Patience/Opportunistic Usurper
     // 458 (Aqua Droids): al revelar su carta, si la carta en reserva es de otra Unidad aliada Aquatic, puede ponerla arriba o abajo del mazo y poner esta carta en reserva
-    if(ru0&&P.reserve&&P.reserve.kind==='unit'&&P.reserve.unit!==ru0.id&&(ru0.abilityImpl||[]).some(ab=>ab.status==='auto'&&ab.impl&&ab.impl.type==='submerge')){
+    if(ru0&&!P.noReserveNow&&P.reserve&&P.reserve.kind==='unit'&&P.reserve.unit!==ru0.id&&(ru0.abilityImpl||[]).some(ab=>ab.status==='auto'&&ab.impl&&ab.impl.type==='submerge')){
       const sub=ru0.abilityImpl.find(ab=>ab.impl&&ab.impl.type==='submerge').impl,RU=P.units[P.reserve.unit];if(RU&&!RU.defeated&&(sub.any_reserve||(RU.tags||[]).includes('Aquatic'))){a.push({type:'SUBMERGE_TOP'});a.push({type:'SUBMERGE_BOTTOM'});}}
     // 244 (Lando, Sabacc Shift): una vez por Turno, al revelar su carta, puede ganar una condición que no tenga
     {const sab=ru0&&(ru0.abilityImpl||[]).find(ab=>ab.status==='auto'&&ab.impl&&ab.impl.type==='sabacc_shift');
@@ -440,8 +441,8 @@ function apply0(g,act){
           if(M.damage>0||Object.keys(M.status).length)g.pending.sub={action:'TACTIC_HEAL',queue:[M.id,M.id,M.id],seq:['any','any','any'],seqI:0,dmgN:1};}}}
       break;}
     case'DECOY':{const D=P.units[act.unit],o=(g.objectives||[]).find(x=>x.id===act.obj),pc=g.chars[act.char];
-      const free=(c,cx,cy)=>{const L=GeoG.rangeMM(1);for(const f of [0.6,0.35,0.85,1]){for(let i=0;i<16;i++){const an=i*Math.PI/8,d={x:cx+Math.cos(an)*L*f,y:cy+Math.sin(an)*L*f,r:c.r};
-        if(GeoG.inField(d)&&!Object.values(g.chars).some(x=>x.id!==c.id&&!x.defeated&&x.placed!==false&&Math.hypot(x.x-d.x,x.y-d.y)<x.r+c.r)){c.x=d.x;c.y=d.y;return true;}}}return false;};
+      const free=(c,cx,cy)=>{const L=GeoG.rangeMM(1);for(const f of [0.6,0.35,0.85,1,0.2,0.5,0.75]){for(let i=0;i<24;i++){const an=i*Math.PI/12,d={x:cx+Math.cos(an)*L*f,y:cy+Math.sin(an)*L*f,r:c.r};
+        d.z=GeoG.groundZ(d,g.terrain||[]);if(GeoG.inField(d)&&!(g.terrain||[]).some(t=>t.impassable&&GeoG.overlapsT(d,t))&&!GeoG.hangs(d,g.terrain||[])&&!Object.values(g.chars).some(x=>x.id!==c.id&&!x.defeated&&x.placed!==false&&Math.abs((x.z||0)-d.z)<=GeoG.rangeMM(GeoG.CFG.levelDiff)+1e-9&&Math.hypot(x.x-d.x,x.y-d.y)<x.r+c.r)){c.x=d.x;c.y=d.y;c.z=d.z;return true;}}}return false;};
       announce(g,`${D.name} («Decoy»): se elige el objetivo ${o.id} y a ${P.units[pc.unit].name}; los personajes de ${D.name} se colocan a Alcance 1 de él y después él se coloca a Alcance 1 del objetivo.`);
       // primero los personajes de la Unidad señuelo junto al Primary y después el Primary junto al objetivo
       const mv=Object.values(g.chars).filter(c=>c.owner===g.active&&c.unit===D.id&&!c.defeated&&c.placed!==false&&c.id!==pc.id);

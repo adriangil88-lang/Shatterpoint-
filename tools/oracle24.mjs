@@ -84,9 +84,9 @@ export function installO24(){
     {const n=cnt('DISPLACE');if(n){cv('efectos-desplaza');
       const inm=lines.filter(l=>/inmune a Desplazamiento/.test(l)).length,ten=lines.filter(l=>/Tenaz\) no es movido/.test(l)).length;
       const exp=n-inm-ten;
-      if(D.defeated||dpersAllDead(g,ctx)){cv('efectos-desplaza-defensor-derrotado');if(T.disp.length)bad('efecto-desplaza-derrotado',`${D.name} derrotado y el motor ofrece ${T.disp.length} empujes`);else good('efecto-desplaza-derrotado');}
+      if(D.defeated||dpersAllDead(g,ctx)){cv('efectos-desplaza-defensor-derrotado');if(T.disp.length&&!lines.some(l=>l.includes(D.name)&&/es empujado/.test(l)))bad('efecto-desplaza-derrotado',`${D.name} derrotado y el motor ofrece ${T.disp.length} empujes :: ${lines.slice(0,14).join(' // ').slice(0,700)}`);else good('efecto-desplaza-derrotado');}
       else{chk(T.disp.length>=exp,'efecto-desplaza-falta',`${n}×DISPLACE elegidos (inmune ${inm}, tenaz ${ten}) y el motor ofreció ${T.disp.length} :: ${lines.slice(0,10).join(' // ').slice(0,300)}`);
-        chk(T.disp.length<=n+1,'efecto-desplaza-sobra',`${n}×DISPLACE elegidos y el motor ofreció ${T.disp.length} peticiones de empuje`);}}}
+        chk(T.disp.length<=n+1+lines.filter(l=>/es empujado por |es atraído hacia|\[SHOVE\]/.test(l)).length,'efecto-desplaza-sobra',`${n}×DISPLACE elegidos y el motor ofreció ${T.disp.length} peticiones de empuje :: ${lines.slice(0,14).join(' // ').slice(0,700)}`);}}}
     // ---- daño de la reserva aplicado exactamente (cota coherente con el motor sólo si no hay reductores)
     if(!A.defeated||true){const pool=flat.filter(x=>/^D\d+$/.test(x)).reduce((s,x)=>s+(+x.slice(1)),0);
       if(pool===0&&res.dmg===0&&!D.defeated){cv('efectos-sin-dano');}
