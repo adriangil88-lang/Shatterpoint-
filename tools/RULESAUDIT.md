@@ -11,6 +11,16 @@ Resultado: 0 violaciones reales del motor en 5 semillas (≈150 000 pasos). Fals
 Mutaciones M1–M7 (`tools/mutate10.py`, `MUT_N=30 MUT_SEED=91`): las 7 detectadas (M2 tras reforzar `turno-alterna`).
 Límites (dentro del oráculo, `NO_VERIFICADO10`): capacidades que tocan mazo/reserva (peek, Sumergirse, Sabacc, Decoy…); orden del barajado; qué hace la Renovación con la carta en reserva; reservar la ÚLTIMA carta del mazo (el libro no lo cubre); efectos de inicio/fin de Turno y de activación salvo Herida→Lesión; Hunker y Tácticas; acciones concedidas; KO/LE.
 
+## Vigésima novena auditoría (PASO 106) — Habilidades Tácticas (kind 'T') al inicio de la activación
+Oráculo independiente `tools/oracle29.mjs` (gramática propia que lee el TEXTO de las 65 Tácticas; no usa `chooseOptions` ni el motor para el valor esperado).
+- **t-elegir-conjunto**: el conjunto de objetivos ofrecido por «choose …» (aliado/enemigo, rol, etiquetas, no Herido, «another», alcance) coincide exactamente con el calculado desde el texto (≈450 comparaciones por semilla).
+- **t-mover-personajes / -uno / -tipo / -tipo-extra / -hacia**: quién mueve (esta Unidad, Unidad/personaje elegido), uno vs cada uno, tipo (DASH/JUMP/ADVANCE/CLIMB/REPOSITION) y «Toward».
+- **t-fuerza-cota**: la Fuerza no sube más de lo que permite «refresh [FORCE]N» durante la Táctica (ventana cerrada por cambio de ronda).
+- **t-dano-inesperado**: ningún daño en la ventana de la Táctica salvo el causado por el texto, ataque, Extenuado, condición repetida, o capacidades de otras Unidades.
+- Resultado: 0 violaciones reales en 7 semillas (81,83,84,85,91,92,93); 0 cambios de motor. Falsos positivos del oráculo corregidos: frases condicionales «Then, if…», «that Unit», reposition≡advance, personajes mixtos (esta Unidad + elegida), daño de «No Mercy»/condición repetida/avanzar en lugar de correr, refresco de Fuerza por fin de ronda.
+- Mutación: `mutate29.py` 10/10 detectadas.
+- NO_VERIFICADO29 (dentro del oráculo): Trick Shot, Detain, Run, Lead The Charge, We've Got a Big Problem… (cláusulas con LOS/Enzarzado/objetivo no parseadas), Wookiee Loyalty y Bulldoze (sin cláusula «choose»), efectos concretos (cantidad exacta de curación, STRAIN/PIN, Resguardo) solo acotados, no verificados uno a uno.
+
 ## Vigésima octava auditoría (PASO 105): oráculo 28 (`tools/oracle28.mjs`) — Tácticas de Batalla (Trampas Ewok, «Vuelve su fuerza contra ellos», «A veces la brutalidad…», «Espero resultados…»)
 
 Esperado = texto de cada carta (`btactics.js` BT_CARDS) + reglas de Condiciones/Daño. El arnés fuerza (`__FORCEACT`, sólo partidas de auditoría sin aprendizaje) lo que la IA casi nunca produce: adelanta/cambia la Táctica en el Mazo, rota la cara del dado de Trampas, coloca un enemigo disputando el objetivo (con/sin Inmovilizado previo), elige modos A/B al azar, responde «Sí» a la opción de 2 de daño, activa de la reserva tras la Táctica y fija fichas de Resguardo para comprobar su retirada.
