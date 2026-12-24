@@ -1183,3 +1183,5 @@ PASO 98: auditoría 21 (oráculo 21, reglas de Misión). 2 fallos reales corregi
 oracle29.mjs + mutate29.py (10/10). 0 violaciones reales, sin cambios de motor. Commit local, sin push, sin publicar artefacto.
 
 PASO 107 (auditoría 30, oracle30 reactivas): fix Relax (attack.js) y activationEnded obsoleto (game.js); ver RULESAUDIT.md.
+
+PASO 108 (auditoría 31, oracle31 Activas): sin fallos reales del motor; FPs de oracle28/31 corregidos; ver RULESAUDIT.md.

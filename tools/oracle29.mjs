@@ -55,7 +55,7 @@ export function parseMoves(text){const out=[];
 // ---- esperado sobre el estado ----
 const alive=c=>!c.defeated&&!c.mounted&&c.x!=null&&c.placed!==false;
 const tagsOf=U=>(U.tags||[]).map(t=>String(t).toLowerCase());
-function expected(g,p,unitId,cl){const mine=Object.values(g.chars).filter(c=>alive(c)&&c.owner===p&&c.unit===unitId);const ids=new Set();let unitMode=false;
+export function expected(g,p,unitId,cl){const mine=Object.values(g.chars).filter(c=>alive(c)&&c.owner===p&&c.unit===unitId);const ids=new Set();let unitMode=false;
   for(const al of cl.alts){if(al.noun==='unit')unitMode=true;
     for(const c of Object.values(g.chars)){if(!alive(c))continue;const U=g.players[c.owner].units[c.unit];if(U.defeated)continue;const own=c.owner===p&&c.unit===unitId;
       if(al.self){if(own)ids.add(al.noun==='unit'?p+':'+unitId:c.id);continue;}

@@ -43,8 +43,8 @@ export function installO28(){
         if(Object.values(g.chars).some(o=>o.id!==c.id&&!o.defeated&&Math.abs((o.z||0)-z)<1&&Math.hypot(o.x-d0.x,o.y-d0.y)<(o.r||20)+d0.r+1))continue;
         c.x=d0.x;c.y=d0.y;c.z=z;const UU=g.players[c.owner].units[c.unit];if(rnd()<0.4&&!(UU.immune&&UU.immune.PIN)&&!/immun/i.test(JSON.stringify(UU.abilityImpl||[])+JSON.stringify(UU.abilities||[])+JSON.stringify(UU.keywords||'')))UU.status.PIN=true;break;}}
     return null;}catch(e){console.log('O28ERR',e.stack||e);return null;}};
-  let CUR=null,B=null,MODE={},TR={},LAST={},STP=null,GBS=null;
-  globalThis.__O4STEP=(g,la,a)=>{if(prs)prs(g,la,a);try{B=null;STP=null;GBS=null;if(!std(g))return;if(CUR!==g){CUR=g;O28.n++;MODE={};TR={};LAST={};STP=null;}
+  let CUR=null,B=null,MODE={},TR={},LAST={},STP=null,STPD=null,GBS=null;
+  globalThis.__O4STEP=(g,la,a)=>{if(prs)prs(g,la,a);try{B=null;STP=STPD;STPD=null;GBS=null;if(!std(g))return;if(CUR!==g){CUR=g;O28.n++;MODE={};TR={};LAST={};STP=null;STPD=null;}
     if(g.btBuff&&g.btBuff.kind==='gambit')GBS={o:g.btBuff.owner,ll:g.log.length,U0:{0:Object.fromEntries(Object.values(g.players[0].units).map(u=>[u.name,{dmg:u.damage,w:!!u.wounded,d:!!u.defeated}])),1:Object.fromEntries(Object.values(g.players[1].units).map(u=>[u.name,{dmg:u.damage,w:!!u.wounded,d:!!u.defeated}]))}};
     const pd0=g.pending;
     if(pd0&&pd0.type==='ORDER_CHOICE'&&pd0.btNext&&!pd0.deckEmpty&&LAST[pd0.player]){const lb=LAST[pd0.player],P0=g.players[pd0.player];cv('bt-reserva-oferta');
@@ -84,9 +84,10 @@ export function installO28(){
         chk(/sufre 3 de daño\.$/.test(gl[0]),'bt-gambit-dano',()=>`daño propio anunciado distinto de 3: ${gl[0]}`);const nm=gl[0].replace(/^«Apuesta temeraria»: /,'').replace(/ sufre \d+ de daño\.$/,'');const u0=q.U0[q.o][nm];const u1=Object.values(g.players[q.o].units).find(u=>u.name===nm);
         if(u0&&u1)chk(u0.w||u0.d||u1.damage-u0.dmg>=3||u1.wounded||u1.defeated,'bt-gambit-dano',()=>`${nm} daño ${u0.dmg}→${u1.damage} esperado +3`);
         chk(lines.some(l=>/Apuesta temeraria|empuj/i.test(l)),'bt-gambit-empuje',()=>'sin empuje en el registro');}}
+if(STP&&g===CUR&&std(g)&&g.pending&&g.pending.sub&&g.pending.sub.action==='MOVE'&&STP.bt==='GS_BRUTAL'){STPD=STP;STP=null;cv('bt-brutal-diferido');}
 if(STP&&g===CUR&&std(g)){const q=STP;STP=null;const lines=g.log.slice(q.ll).map(e=>e&&e.text).filter(Boolean);const s=lines.join(' // ');const T=TR[q.kT];
       const now=pp=>Object.fromEntries(Object.values(g.players[pp].units).map(u=>[u.id,{dmg:u.damage,cov:u.cover||0,w:!!u.wounded,d:!!u.defeated,st:stOf(u)}]));
-      if(q.bt==='GS_BRUTAL'&&/retira todas sus fichas de Resguardo/.test(s)&&T&&T.ob){cv('bt-brutal-dano');
+      if(q.bt==='GS_BRUTAL'&&/retira todas sus fichas de Resguardo/.test(s)&&T&&T.ob&&/"id":"obj:/.test(q.a)){cv('bt-brutal-dano');
         const ob=T.ob;const inR=new Set(Object.values(g.chars).filter(c=>!c.defeated&&gp(c,{x:ob.x,y:ob.y,r:0})<=R2+1e-9).map(c=>c.owner+':'+c.unit));
         const post=[now(0),now(1)];const mentioned=new Set([...s.matchAll(/«[^»]*»: (.+?) sufre 2 de daño y retira/g)].map(m=>m[1]));
         for(const pp of [0,1])for(const [uid,u0] of Object.entries(q.U0[pp])){const k=pp+':'+uid,po=post[pp][uid];
