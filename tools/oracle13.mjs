@@ -93,7 +93,9 @@ export function installO13(){
       {let k=lines.filter(t=>/se gasta 1 Momentum en su lugar|en lugar de gastar \d+ de Fuerza/.test(t)).length;for(let i=0;i<evs.length&&k>0;i++)if(evs[i].k==='spend'&&evs[i].cost){evs.splice(i,1);i--;k--;}} // «The Time to Fight Is Now» (Jyn Erso, 396) / Reckless: se paga con Momentum, no con Fuerza
       // reparto de eventos sin propietario: gastos → jugador cuya Fuerza bajó; ganancias → el que subió
       const ng=[0,0];for(const e of evs)if(e.p!=null&&e.k==='gain')ng[e.p]+=e.n;
-      for(const e of evs)if(e.p==null){const d0=N.f[0]-S.f[0],d1=N.f[1]-S.f[1];const r0=d0-ng[0],r1=d1-ng[1];e.p=(e.k==='spend'||e.k==='disc')?(d0<0?0:(d1<0?1:S.active)):(r0>0&&r1<=0?0:(r1>0&&r0<=0?1:(d0>0?0:(d1>0?1:S.active))));if(e.k==='gain')ng[e.p]+=e.n;}
+            for(const e of evs)if(e.p==null&&e.k!=='disc'){const d0=N.f[0]-S.f[0],d1=N.f[1]-S.f[1];const r0=d0-ng[0],r1=d1-ng[1];e.p=(e.k==='spend'||e.k==='disc')?(d0<0?0:(d1<0?1:S.active)):(r0>0&&r1<=0?0:(r1>0&&r0<=0?1:(d0>0?0:(d1>0?1:S.active))));if(e.k==='gain')ng[e.p]+=e.n;}
+      for(const e of evs)if(e.p==null&&e.k==='disc'){const sp=evs.find(x=>x.k==='spend'&&x.p!=null);const d0=N.f[0]-S.f[0],d1=N.f[1]-S.f[1];e.p=sp?sp.p:(d0<0?0:(d1<0?1:S.active));} // FP audit 28: el descuento (Ki-Adi) lo cobra el dueño de la capacidad pagada aunque no sea el jugador activo
+      for(const e of evs)if(e.k==='disc'){const bm=/capacidad de (.+?) se reduce/.exec(e.t||'');const sp=bm&&evs.find(x=>x.k==='spend'&&x.p!=null&&(x.t||'').startsWith(bm[1]));if(sp&&sp.p!==e.p){const ok=q=>S.f[q]>=sp.n;if(ok(e.p)&&!ok(sp.p))sp.p=e.p;else e.p=sp.p;}} // FP audit 28: unidades espejo (mismo nombre en ambos bandos): el descuento se atribuye al pago de esa misma Unidad
       for(const p of [0,1]){
         if(E[p]==null)E[p]=S.f[p];
         let cur=E[p],insuf=null;const M=N.m[p];

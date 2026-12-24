@@ -11,6 +11,15 @@ Resultado: 0 violaciones reales del motor en 5 semillas (≈150 000 pasos). Fals
 Mutaciones M1–M7 (`tools/mutate10.py`, `MUT_N=30 MUT_SEED=91`): las 7 detectadas (M2 tras reforzar `turno-alterna`).
 Límites (dentro del oráculo, `NO_VERIFICADO10`): capacidades que tocan mazo/reserva (peek, Sumergirse, Sabacc, Decoy…); orden del barajado; qué hace la Renovación con la carta en reserva; reservar la ÚLTIMA carta del mazo (el libro no lo cubre); efectos de inicio/fin de Turno y de activación salvo Herida→Lesión; Hunker y Tácticas; acciones concedidas; KO/LE.
 
+## Vigésima octava auditoría (PASO 105): oráculo 28 (`tools/oracle28.mjs`) — Tácticas de Batalla (Trampas Ewok, «Vuelve su fuerza contra ellos», «A veces la brutalidad…», «Espero resultados…»)
+
+Esperado = texto de cada carta (`btactics.js` BT_CARDS) + reglas de Condiciones/Daño. El arnés fuerza (`__FORCEACT`, sólo partidas de auditoría sin aprendizaje) lo que la IA casi nunca produce: adelanta/cambia la Táctica en el Mazo, rota la cara del dado de Trampas, coloca un enemigo disputando el objetivo (con/sin Inmovilizado previo), elige modos A/B al azar, responde «Sí» a la opción de 2 de daño, activa de la reserva tras la Táctica y fija fichas de Resguardo para comprobar su retirada.
+- Reglas verificadas: `bt-objetivo` (sólo objetivos Activos), `bt-trampas-dado/-disputan/-estado/-dano/-empuje/-ajena` (por cada cara: CRIT, HIT, XP, MISS), `bt-descarte`, `bt-reserva-oferta` (activar de la reserva sólo si el modo A lo permite), `bt-brutal-dano/-resguardo/-ajena` (2 de daño y retirar Resguardo a cada Unidad a Alcance 2), `bt-unidad-oferta` (Galactic Empire y rol de apoyo/secundaria), `bt-brutal-b-dano/-herida`, `bt-turn-b-extenuado`, `bt-resultados-b`, `bt-gambit-*` (Apuesta temeraria: 3 de daño propio y empuje).
+- **Fallo real del motor corregido:** «A veces la brutalidad…» B: una Unidad Herida (o derrotada/Captured) «sufría» 2 de daño sin efecto y aun así sus personajes hacían DASH; ahora no hay daño → no se cumple «si lo hace» → no hay DASH.
+- Falsos positivos corregidos: oracle13 (descuento de Fuerza de Ki-Adi-Mundi con Unidades espejo/jugador no activo), oracle27 (Hedged Bets/Sabacc sobre Unidad con Inmunidad; PUT_BOTTOM con Mazo vacío).
+- Mutaciones: `tools/mutate28.py` 14/14 detectadas (M1–M14, con semillas 81/91/93).
+- Sin verificar (también dentro del oráculo, `NO_VERIFICADO28`): tirada aleatoria exacta del dado; prevención/inmunidades en el daño; movimiento DASH/ADVANCE/REPOSITION concedido; reemplazo de XP de «Vuelve su fuerza» A y su Extenuado; Alcance 5 desde Thrawn; modos KO/LE.
+
 ## Vigésima séptima auditoría (PASO 104): oráculo 27 (`tools/oracle27.mjs`) — decisiones de inicio/fin de turno y Struggle que la IA casi nunca toma, forzadas con `__FORCEACT`
 
 - Dominio: Hedged Bets (HEDGE_*; se inyecta una condición aliada para ejercitar HEDGE_ALLY), Sabacc Shift (SABACC), Patience / Opportunistic Usurper / Submerge (SUBMERGE_TOP/BOTTOM), «Well, I Guess I'm in Charge, Now» (PUT_BOTTOM), poner en reserva, Struggle (STRUGGLE_FORCE/MOM/NO) y Challenging the Odds (CHALLENGE_USE). Más un sondeo de escenario con `legalActions` (restaura el estado).

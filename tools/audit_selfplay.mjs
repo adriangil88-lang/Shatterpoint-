@@ -21,6 +21,7 @@ import {installO24,O24,NO_VERIFICADO24,staticAudit24} from './oracle24.mjs';
 import {installO25,O25,NO_VERIFICADO25,staticAudit25} from './oracle25.mjs';
 import {installO26,O26,NO_VERIFICADO26,staticAudit26} from './oracle26.mjs';
 import {installO27,O27,NO_VERIFICADO27,staticAudit27} from './oracle27.mjs';
+import {installO28,O28,NO_VERIFICADO28,staticAudit28} from './oracle28.mjs';
 import * as FKO from '/home/claude/work/ui/engine/ai/features_ko.js';
 import {makeAuditor,INV} from './audit_lib.mjs';
 import {decStat,DEC,FORCED} from './dec_lib.mjs';
@@ -100,7 +101,7 @@ function runLE(){
     catch(e){errs++;A.after(g,{type:'EXC le'},e);}
     if(g.winner==null)fin.sinFin++;else if(g.winner===0)fin.cadres++;else fin.legend++;}
   const r=A.report();r.resultados=fin;r.excepciones=errs;REPORT.secciones.push(r);}
-installO9();installO10();installO11();installO12();installO13();installO14();installO15();installO16();installO17();installO18();installO19();installO20();installO21();installO22();installO23();installO24();installO25();installO26();installO27();
+installO9();installO10();installO11();installO12();installO13();installO14();installO15();installO16();installO17();installO18();installO19();installO20();installO21();installO22();installO23();installO24();installO25();installO26();installO27();installO28();
 if(MODE==='std'||MODE==='all')runStd();
 if(MODE==='ko'||MODE==='all')runKO();
 if(MODE==='le'||MODE==='all')runLE();
@@ -112,6 +113,7 @@ await staticAudit14();REPORT.oraculo14=O14;REPORT.noVerificado14=NO_VERIFICADO14
 await staticAudit25();REPORT.oraculo25=O25;REPORT.noVerificado25=NO_VERIFICADO25;console.log('ORÁCULO 25 pasos:',O25.n,'ok',JSON.stringify(O25.ok),'cov',JSON.stringify(O25.cov),'VIOLACIONES',JSON.stringify(O25.V));for(const [k,v] of Object.entries(O25.ex))console.log('  O25',k,JSON.stringify(v).slice(0,1800));
 await staticAudit26();REPORT.oraculo26=O26;REPORT.noVerificado26=NO_VERIFICADO26;console.log('ORÁCULO 26 pasos:',O26.n,'ok',JSON.stringify(O26.ok),'cov',JSON.stringify(O26.cov),'VIOLACIONES',JSON.stringify(O26.V));for(const [k,v] of Object.entries(O26.ex))console.log('  O26',k,JSON.stringify(v).slice(0,1800));
 await staticAudit27();REPORT.oraculo27=O27;REPORT.noVerificado27=NO_VERIFICADO27;console.log('ORÁCULO 27 pasos:',O27.n,'ok',JSON.stringify(O27.ok),'cov',JSON.stringify(O27.cov),'VIOLACIONES',JSON.stringify(O27.V));for(const [k,v] of Object.entries(O27.ex))console.log('  O27',k,JSON.stringify(v).slice(0,1500));
+await staticAudit28();REPORT.oraculo28=O28;REPORT.noVerificado28=NO_VERIFICADO28;console.log('ORÁCULO 28 pasos:',O28.n,'ok',JSON.stringify(O28.ok),'cov',JSON.stringify(O28.cov),'VIOLACIONES',JSON.stringify(O28.V));for(const [k,v] of Object.entries(O28.ex))console.log('  O28',k,JSON.stringify(v));
 const out=`/home/claude/work/data/audit_selfplay_${MODE}.json`;fs.writeFileSync(out,JSON.stringify(REPORT,null,1));
 for(const s of REPORT.secciones){console.log(`== ${s.label}: ${s.games} partidas, ${s.steps} pasos, ${s.attacks} ataques ==`);if(s.aprendizaje)console.log('aprendizaje',JSON.stringify(s.aprendizaje));if(s.operaciones)console.log('operaciones',JSON.stringify(s.operaciones));
   console.log('invariantes comprobadas:',JSON.stringify(s.seen));console.log('violaciones:',Object.keys(s.violaciones).length?JSON.stringify(s.violaciones,null,1):'ninguna');}

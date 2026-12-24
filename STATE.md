@@ -1176,3 +1176,5 @@ PASO 98: auditoría 21 (oráculo 21, reglas de Misión). 2 fallos reales corregi
 - PASO 103 (auditoría 26, decisiones opcionales forzadas): oracle26.mjs + mutate26.py (9/9); sin cambios en el motor; falsos positivos corregidos en oracle13, oracle.mjs (Pathfinders) y audit_lib. Local, sin push.
 
 - PASO 104 (auditoría 27, Hedged Bets/Sabacc/Submerge/PUT_BOTTOM/Struggle/Challenge forzados): oracle27.mjs + mutate27.py (12/12); 2 fallos reales del motor corregidos (Submerge tras Sabacc; colocación de «Decoy» sobre terreno Infranqueable); falsos positivos en oracle13/oracle24/audit_lib. Local, sin push.
+
+- PASO 105 (auditoría 28, Tácticas de Batalla): oracle28.mjs + mutate28.py (14/14); 1 fallo real del motor corregido (Táctica «brutalidad» B sobre Unidad Herida); falsos positivos en oracle13 y oracle27. Local, sin push.

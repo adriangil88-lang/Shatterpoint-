@@ -263,6 +263,8 @@ function advanceTactic0(g,pd){
     if(op.op==='bt_gs2b'){const ch0=t.chosen,foe=t.foe;if(!ch0||ch0.kind!=='unit'||!foe)continue; // t.foe = personaje enemigo elegido
       pd.sub={action:'TACTIC_MODE',modes:[{id:'yes',label:'Sí: la Unidad sufre 2 de daño y cada personaje puede hacer DASH hacia el enemigo',ops:[{op:'bt_gs2b_do'}]},{id:'no',label:'No',ops:[]}],queue:[]};return;}
     if(op.op==='bt_gs2b_do'){const ch0=t.chosen,foe=t.foe;const fc=foe&&g.chars[foe.id];if(!ch0||!fc)continue;const U3=g.players[ch0.owner].units[ch0.unit];
+      const can2=!U3.wounded&&!U3.defeated&&!(U3.captured);
+      if(!can2){announce(g,`«${ab.name}»: ${U3.name} no puede sufrir daño (Herida, derrotada o Captured): no se cumple «si lo hace», no hay DASH.`);continue;}
       announce(g,`«${ab.name}»: ${U3.name} sufre 2 de daño.`);applyDamage(g,ch0.owner,ch0.unit,2);
       const ids=unitChars(g,ch0.owner,ch0.unit).map(c=>c.id);if(!ids.length)continue;
       pd.sub={action:'MOVE',queue:ids,kinds:['run'],tactic:true,reaction:true,toward:'chosen',towardPos:{x:fc.x,y:fc.y},byChar:true};return;}

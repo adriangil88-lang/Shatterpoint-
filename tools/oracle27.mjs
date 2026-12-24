@@ -74,7 +74,7 @@ export function installO27(){
       const A=b.t==='HEDGE_ENEMY'?1-b.p:b.p,pre=A===0?b.u0:b.u1,post=nowU(A);const other=1-A===0?b.u0:b.u1,otherNow=nowU(1-A);
       if(b.t==='HEDGE_ALLY'){const id=b.a.unit,s=b.a.st;chk(JSON.stringify(post[id].st)===JSON.stringify(pre[id].st.filter(x=>x!==s)),'hedge-aliado',()=>`${id}: condiciones ${pre[id].st}→${post[id].st} (quitar ${s})`);
         chk(Object.keys(pre).every(k=>k===id||JSON.stringify(pre[k].st)===JSON.stringify(post[k].st))&&JSON.stringify(Object.entries(other).map(([k,v])=>[k,v.st]))===JSON.stringify(Object.entries(otherNow).map(([k,v])=>[k,v.st])),'hedge-aliado',()=>'otras Unidades cambian de condiciones');}
-      if(b.t==='HEDGE_ENEMY'){const id=b.a.unit,s=b.a.st;chk(JSON.stringify(post[id].st)===JSON.stringify([...pre[id].st,s].sort()),'hedge-enemigo',()=>`${id}: condiciones ${pre[id].st}→${post[id].st} (ganar ${s})`);
+      if(b.t==='HEDGE_ENEMY'){const id=b.a.unit,s=b.a.st;const UI=g.players[A].units[id];const immU=(UI.immune&&UI.immune[s])||new RegExp('Immunity\\s*\\[?\\s*'+s,'i').test(JSON.stringify(UI.abilityImpl||[])+JSON.stringify(UI.abilities||[]));if(immU)cv('hedge-enemigo-inmune');chk(immU||JSON.stringify(post[id].st)===JSON.stringify([...pre[id].st,s].sort()),'hedge-enemigo',()=>`${id}: condiciones ${pre[id].st}→${post[id].st} (ganar ${s})`);
         chk(Object.keys(pre).every(k=>k===id||JSON.stringify(pre[k].st)===JSON.stringify(post[k].st))&&JSON.stringify(Object.entries(other).map(([k,v])=>[k,v.st]))===JSON.stringify(Object.entries(otherNow).map(([k,v])=>[k,v.st])),'hedge-enemigo',()=>'otras Unidades cambian de condiciones');}
       const fin=b.t==='HEDGE_SKIP'||b.left-1<=0;if(!fin)chk(P.force.cur===b.f,'hedge-cantidad',()=>`la Fuerza cambia ${b.f}→${P.force.cur} al elegir`);
       if(fin){cv('hedge-fin');chk(g.turn===b.turn+1&&g.active===1-b.p&&!(g.pending&&g.pending.type==='HEDGED'),'hedge-fin',()=>`tras Hedged Bets: turno ${b.turn}→${g.turn}, activo ${b.active}→${g.active}, pendiente ${g.pending&&g.pending.type}`);
@@ -82,7 +82,7 @@ export function installO27(){
       else chk(g.pending&&g.pending.type==='HEDGED'&&g.pending.left===b.left-1,'hedge-cantidad',()=>`pendiente tras elegir: ${g.pending&&g.pending.type} left ${g.pending&&g.pending.left} esperado ${b.left-1}`);}
     // --- Sabacc
     else if(b.t==='SABACC'){const id=b.rv,s=b.a.st;const post=nowU(b.p)[id],pre=(b.p===0?b.u0:b.u1)[id];
-      chk(JSON.stringify(post.st)===JSON.stringify([...pre.st,s].sort())||/ya (tiene|está)/.test(lines),'sabacc-efecto',()=>`${id}: condiciones ${pre.st}→${post.st} (ganar ${s})`);
+      chk(JSON.stringify(post.st)===JSON.stringify([...pre.st,s].sort())||/ya (tiene|está)/.test(lines)||/inmune/i.test(lines)||(()=>{const UI=g.players[b.p].units[id];return(UI.immune&&UI.immune[s])||new RegExp('Immunity\\s*\\[?\\s*'+s,'i').test(JSON.stringify(UI.abilityImpl||[])+JSON.stringify(UI.abilities||[]));})(),'sabacc-efecto',()=>`${id}: condiciones ${pre.st}→${post.st} (ganar ${s})`);
       chk(P.force.cur===Math.min(b.fm,b.f+2),'sabacc-efecto',()=>`Fuerza ${b.f}→${P.force.cur} (esperado ${Math.min(b.fm,b.f+2)}, máx ${b.fm})`);
       chk(!!(g.used&&g.used[b.p+':'+id+':244']),'sabacc-una-vez',()=>`Sabacc Shift no queda marcado como usado ${JSON.stringify(g.used&&Object.keys(g.used).filter(k=>/244/.test(k)))}`);
       // la carta se baraja en el mazo y se revela la siguiente: tamaño del mazo = antes (+1 −1), salvo renovación
@@ -93,7 +93,7 @@ export function installO27(){
       const renov=/renueva su mazo|se baraja en el nuevo Mazo/.test(lines);chk(m&&+m[1]>=0&&+m[1]<=2&&(renov||+m[1]===d),'reserva-coste',()=>`Fuerza ${b.f}→${P.force.cur}; anuncio ${m&&m[1]} :: ${lines.slice(0,200)}`);
       chk(P.reservedThisTurn===true,'reserva-efecto',()=>'no marca «reservada este Turno»');
       if(renov){good('reserva-efecto');}else if(b.t==='PUT_IN_RESERVE')chk(P.reserve&&P.reserve.unit===b.rv&&(b.deck===0||P.deck.length<=b.deck-1),'reserva-efecto',()=>`reserva ${JSON.stringify(P.reserve)} (esperada ${b.rv}); mazo ${b.deck}→${P.deck.length}`);
-      else if(!renov){cv('bottom-efecto');chk(P.reserve===null&&b.deck>=1&&P.deck.length===b.deck&&P.deck[P.deck.length-1]&&P.deck[P.deck.length-1].unit===b.rv,'bottom-efecto',()=>`PUT_BOTTOM: reserva ${JSON.stringify(P.reserve)}, mazo ${b.deck}→${P.deck.length}, última ${P.deck.length&&P.deck[P.deck.length-1].unit} (esperada ${b.rv})`);}}
+      else if(!renov){cv('bottom-efecto');chk(P.reserve===null&&((b.deck>=1&&P.deck.length===b.deck&&P.deck[P.deck.length-1]&&P.deck[P.deck.length-1].unit===b.rv)||(b.deck===0&&P.deck.length===0&&P.revealed&&P.revealed.unit===b.rv)),'bottom-efecto',()=>`PUT_BOTTOM: reserva ${JSON.stringify(P.reserve)}, mazo ${b.deck}→${P.deck.length}, última ${P.deck.length&&P.deck[P.deck.length-1].unit} (esperada ${b.rv})`);}}
     else if(b.t==='SUBMERGE_TOP'||b.t==='SUBMERGE_BOTTOM'){const top=b.t==='SUBMERGE_TOP',R=b.res.unit,V=b.rv;cv('submerge-efecto');
       chk(P.force.cur===b.f,'submerge-efecto',()=>`Fuerza ${b.f}→${P.force.cur}`);
       if(b.rt){chk(P.reserve===null&&P.deck.length===b.deck+1&&(top?P.deck[0].unit===R:P.deck[P.deck.length-1].unit===R),'submerge-efecto',()=>`ya reservada este Turno: reserva ${JSON.stringify(P.reserve)}, mazo ${b.deck}→${P.deck.length}`);}
