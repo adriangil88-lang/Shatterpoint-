@@ -1207,3 +1207,4 @@ PASO 112 (auditoría 35, oracle35 cambio de Postura por capacidad): sin fallos d
 ## PASO 118 — Auditoría 41 (oracle41): Resguardo/Hunker (dados exactos, melee sin cover, Trabado sin fichas). 0 fallos del motor; mutaciones 5/6. Artefacto actualizado antes (v1798227876-a437) por orden «Publica». Commit local, sin push.
 PASO 119: auditoría 42 (oracle42 movimiento: alcance, elevación, muro, Trabado); 0 fallos motor; mutaciones M1-M5 detectadas; regresión 7 semillas limpia.
 PASO 120: auditoría 43 (oracle43 Tenaz/Steadfast con fuentes condicionales); 0 fallos motor; mutaciones M1-M7 detectadas; regresión 7 semillas limpia.
+PASO 121: auditoría 44 (oracle44 Inmunidad a estados, 14 fuentes); 0 fallos motor; mutaciones M1-M8 detectadas; regresión 7 semillas limpia.
