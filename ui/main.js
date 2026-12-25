@@ -346,10 +346,22 @@ addEventListener('pagehide',saveNow);document.addEventListener('visibilitychange
 if('serviceWorker' in navigator&&location.protocol.startsWith('http')){const hadCtl=!!navigator.serviceWorker.controller;
   navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(reg=>{const chk=()=>reg.update().catch(()=>{});
     document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')chk();});window.addEventListener('pageshow',chk);setInterval(chk,30*60*1000);}).catch(()=>{});
-  navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!hadCtl||document.getElementById('updBar'))return;
+  // Actualización automática (escritorio y móvil): al llegar una versión nueva se recarga sola si estás en el menú; en partida sale el aviso y se recarga al volver al menú (nunca a mitad de una partida).
+  let reloading=false;const inMenu=()=>{const m=document.getElementById('menu');return !m||!m.classList.contains('hide');};
+  const doReload=()=>{if(reloading)return;reloading=true;location.reload();};
+  const bar=()=>{if(document.getElementById('updBar'))return;
     const b=document.createElement('div');b.id='updBar';b.style.cssText='position:fixed;left:8px;right:8px;bottom:calc(8px + env(safe-area-inset-bottom));z-index:99999;background:#16203a;border:2px solid #f0c24b;border-radius:12px;padding:10px 12px;display:flex;align-items:center;gap:10px;color:#eef;font-size:15px';
-    b.innerHTML='<span style="flex:1">Hay una versión nueva</span><button id="updGo" style="background:#f0c24b;color:#111;border:0;border-radius:8px;padding:8px 14px;font-weight:700">Actualizar</button><button id="updX" style="background:none;border:0;color:#aab;font-size:20px;padding:4px 8px">✕</button>';
-    document.body.appendChild(b);b.querySelector('#updGo').onclick=()=>location.reload();b.querySelector('#updX').onclick=()=>b.remove();});}
+    b.innerHTML='<span style="flex:1">Hay una versión nueva (se aplicará al volver al menú)</span><button id="updGo" style="background:#f0c24b;color:#111;border:0;border-radius:8px;padding:8px 14px;font-weight:700">Actualizar</button><button id="updX" style="background:none;border:0;color:#aab;font-size:20px;padding:4px 8px">✕</button>';
+    document.body.appendChild(b);b.querySelector('#updGo').onclick=doReload;b.querySelector('#updX').onclick=()=>b.remove();};
+  let pendingUpd=false;
+  navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!hadCtl)return;if(inMenu())doReload();else{pendingUpd=true;bar();}});
+  setInterval(()=>{if(pendingUpd&&inMenu())doReload();},2000);}
+// Modo sin conexión: indicador y descarga silenciosa del paquete esencial (código, datos, mapas, cartas) la primera vez y tras cada versión nueva, para poder jugar sin red sin pasar por el menú.
+(()=>{if(!('serviceWorker' in navigator)||!location.protocol.startsWith('http'))return;
+  const badge=()=>{let b=document.getElementById('offBadge');if(!navigator.onLine){if(!b){b=document.createElement('div');b.id='offBadge';b.textContent='📴 Sin conexión · jugando con lo descargado';b.style.cssText='position:fixed;top:calc(4px + env(safe-area-inset-top));left:50%;transform:translateX(-50%);z-index:99998;background:#3a2a16;border:1px solid #f0c24b;color:#fde9b0;border-radius:10px;padding:3px 10px;font-size:12px;pointer-events:none';document.body.appendChild(b);}}else if(b)b.remove();};
+  window.addEventListener('online',()=>{badge();silent();});window.addEventListener('offline',badge);
+  async function silent(){try{if(!navigator.onLine)return;const reg=await navigator.serviceWorker.ready;const w=reg.active||navigator.serviceWorker.controller;if(!w)return;const L=(await (await fetch('precache.json',{cache:'no-cache'})).json()).core;if(!L||!L.length)return;w.postMessage({t:'precache',urls:L,silent:1});}catch(e){}}
+  window.addEventListener('load',()=>{badge();setTimeout(silent,4000);});})();
 async function offlinePopup(){if(!('serviceWorker' in navigator)||!location.protocol.startsWith('http')){await ok(T('Este navegador no permite el modo sin conexión (hace falta abrir el juego desde su dirección web).'));return;}
   const st=navigator.storage&&navigator.storage.estimate?await navigator.storage.estimate():null;const free=st?`${((st.quota-st.usage)/1048576)|0} MB ${T('libres')}`:'';
   const v=await popup(T('Jugar sin conexión'),`<div>${T('Esencial')}: ${T('código, datos de unidades, mapas y cartas (unos 40 MB).')}</div><div>${T('Completo')}: ${T('además modelos 3D y texturas (unos 360 MB). Los PDF de reglas y la calidad máxima no se descargan; lo que veas se guarda solo.')}</div><div style="color:var(--mu)">${free}</div>`,[{label:T('Cancelar'),v:0},{label:T('Esencial'),v:'core'},{label:T('Completo'),pri:1,v:'full'}],true);if(!v)return;
