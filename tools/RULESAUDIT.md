@@ -11,6 +11,12 @@ Resultado: 0 violaciones reales del motor en 5 semillas (≈150 000 pasos). Fals
 Mutaciones M1–M7 (`tools/mutate10.py`, `MUT_N=30 MUT_SEED=91`): las 7 detectadas (M2 tras reforzar `turno-alterna`).
 Límites (dentro del oráculo, `NO_VERIFICADO10`): capacidades que tocan mazo/reserva (peek, Sumergirse, Sabacc, Decoy…); orden del barajado; qué hace la Renovación con la carta en reserva; reservar la ÚLTIMA carta del mazo (el libro no lo cubre); efectos de inicio/fin de Turno y de activación salvo Herida→Lesión; Hunker y Tácticas; acciones concedidas; KO/LE.
 
+## Trigésima octava auditoría (PASO 115): reactiva «I'll Cover the Rear» de Paz Vizsla (oracle38)
+- `oracle38.mjs`: oferta sólo en Heavy Firepower, con Unidad viva y Fuerza suficiente (`r-oferta-*`); coste anunciado y pagado = 1 + recargo por Herida/Lesión salvo exención «Our Survival Is Our Strength» de The Armorer (`r-coste`); el ataque disparador va contra un aliado (`r-aliado`); el ataque es a distancia, de 5 dados exactos y contra el personaje atacante (`r-ataque-5`, `r-ataque-objetivo`); estático de las reactivas `ally_targeted` (Postura, dados, alcance).
+- Resultado: 0 violaciones, sin fallo del motor; regresión 7 semillas limpia; smoke 12 EXIT 0, 0 SLOW. Falsos positivos descartados: Desarmado quita los dados de pericia de la tirada; el disparador debe ser el último ataque ENEMIGO (no la reactiva «Go. There Are Too Many» de Paz); exención de recargo por The Armorer; la reactiva 15 también ataca con 5 dados fijos.
+- Mutaciones (`mutate38.py`): 5/5 detectadas (sin Postura, 4 dados, sin recargo, sin Fuerza, cuerpo a cuerpo).
+- NO_VERIFICADO38 (dentro del oráculo): alcance 2, movimiento JUMP, Trabado/LOS que cancela el ataque, no oferta cuando el objetivo no está a alcance, reactivas anidadas/espejo.
+
 ## Trigésima séptima auditoría (PASO 114): cota superior de los dados de ataque (oracle37)
 - `oracle37.mjs`: cuando todas las fuentes de dados del equipo están enumeradas desde los datos (sin cond_dice/combat_boost/ally_attack_dice/etc.), el ataque lanza EXACTAMENTE Ataque de la Postura + Concentración (1 + Sharpshooter/Impact estático y de Postura) + aura de Padmé (`d-exacto`). Cierra la sobreaplicación que la auditoría 36 no medía.
 - Resultado: 0 violaciones, sin fallo del motor; regresión 7 semillas `V37 {} OTROS {} O1 {}`; smoke 12 EXIT 0, 0 SLOW. Falso positivo corregido: la capacidad `combat_boost` (Rebel Pathfinders «Cloak and Dagger», +3 dados) ahora cierra la puerta de exactitud.

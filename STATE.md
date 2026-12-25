@@ -1197,3 +1197,5 @@ PASO 112 (auditoría 35, oracle35 cambio de Postura por capacidad): sin fallos d
 ## PASO 113 — Auditoría 36 (oracle36): auras/palabras clave por Postura (Padmé, Baze). 0 violaciones, sin fallo del motor; mutaciones 3/5 (M1/M3 cota superior no medida). Regresión y smoke OK. Commit local, sin push.
 
 ## PASO 114 — Auditoría 37 (oracle37): cota superior exacta de dados de ataque. 0 violaciones; M1 detectada, M3 no (rara). Commit local, sin push.
+
+## PASO 115 — Auditoría 38 (oracle38): reactiva Paz «I'll Cover the Rear». 0 violaciones; mutaciones 5/5. Commit local, sin push.
