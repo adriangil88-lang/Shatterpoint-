@@ -11,6 +11,12 @@ Resultado: 0 violaciones reales del motor en 5 semillas (≈150 000 pasos). Fals
 Mutaciones M1–M7 (`tools/mutate10.py`, `MUT_N=30 MUT_SEED=91`): las 7 detectadas (M2 tras reforzar `turno-alterna`).
 Límites (dentro del oráculo, `NO_VERIFICADO10`): capacidades que tocan mazo/reserva (peek, Sumergirse, Sabacc, Decoy…); orden del barajado; qué hace la Renovación con la carta en reserva; reservar la ÚLTIMA carta del mazo (el libro no lo cubre); efectos de inicio/fin de Turno y de activación salvo Herida→Lesión; Hunker y Tácticas; acciones concedidas; KO/LE.
 
+## Trigésima séptima auditoría (PASO 114): cota superior de los dados de ataque (oracle37)
+- `oracle37.mjs`: cuando todas las fuentes de dados del equipo están enumeradas desde los datos (sin cond_dice/combat_boost/ally_attack_dice/etc.), el ataque lanza EXACTAMENTE Ataque de la Postura + Concentración (1 + Sharpshooter/Impact estático y de Postura) + aura de Padmé (`d-exacto`). Cierra la sobreaplicación que la auditoría 36 no medía.
+- Resultado: 0 violaciones, sin fallo del motor; regresión 7 semillas `V37 {} OTROS {} O1 {}`; smoke 12 EXIT 0, 0 SLOW. Falso positivo corregido: la capacidad `combat_boost` (Rebel Pathfinders «Cloak and Dagger», +3 dados) ahora cierra la puerta de exactitud.
+- Mutaciones (`mutate37.py`): M1 (aura de Padmé sin exigir Postura) detectada (semilla 84); M3 (aura con Padmé Herida) NO detectada: situación demasiado rara en las semillas; M4 no detectada con la semilla 92 (la cota inferior ya la cubre oracle36).
+- NO_VERIFICADO37 (dentro del oráculo): combinaciones con otras fuentes de dados, aura con Padmé Herida, Cover/Steadfast, C-3PO trepar Trabado, Paz «I'll Cover the Rear», ataques anidados/fijos/Desarmado.
+
 ## Trigésima sexta auditoría (PASO 113): auras y palabras clave condicionadas por Postura (oracle36)
 - `oracle36.mjs`: (A) Baze y Chirrut «Guardians of the Whills»: Sharpshooter 1 (a distancia) / Impact 1 (cuerpo a cuerpo) tras Concentración → dados ≥ Ataque+1+X (`k-condicionada-dados`); (B) aura de dados de Padmé «Servant of the People» (Aggressive Negotiations, no Herida, Supporting Galactic Republic) → dados ≥ Ataque(+1 Concentración)+1 (`p-aura-dados`); (C) estático: nombres de Postura de los impl existen en la carta y aparecen en el texto.
 - Resultado: 0 violaciones; regresión 7 semillas `V36 {} OTROS {} O1 {}`; smoke 12 EXIT 0, 0 SLOW. Sin fallo del motor.
