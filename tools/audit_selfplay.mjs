@@ -23,6 +23,7 @@ import {installO26,O26,NO_VERIFICADO26,staticAudit26} from './oracle26.mjs';
 import {installO27,O27,NO_VERIFICADO27,staticAudit27} from './oracle27.mjs';
 import {installO28,O28,NO_VERIFICADO28,staticAudit28} from './oracle28.mjs';
 import {installO30,O30,NO_VERIFICADO30} from './oracle30.mjs';
+import {installO40,O40,NO_VERIFICADO40,staticAudit40} from './oracle40.mjs';
 import {installO39,O39,NO_VERIFICADO39,staticAudit39} from './oracle39.mjs';
 import {installO38,O38,NO_VERIFICADO38,staticAudit38} from './oracle38.mjs';
 import {installO37,O37,NO_VERIFICADO37,staticAudit37} from './oracle37.mjs';
@@ -61,7 +62,7 @@ const INFO={};for(const n of allNames){const d=D[n];INFO[n]={role:d.role,points:
 let TEAMS=null;
 const OBJ=()=>[{id:'c',x:450,y:450,z:0,active:true,control:null},{id:'l',x:250,y:450,z:0,active:false,control:null},{id:'r',x:650,y:450,z:0,active:false,control:null}];
 const FORCEU=(T0,T1)=>{for(const [T,k] of [[T0,'FORCEU0'],[T1,'FORCEU1']]){const e=process.env[k];if(e&&T[0])for(const nm of e.split('|').filter(x=>x&&!T.some(q=>q.names.includes(x))))T[0].names=[...T[0].names,nm];}};
-const mkStd=seed=>{const pl=TEAMS.map(t=>({units:t.flatMap((q,k)=>q.names.map(n=>({...UU(n),squad:k}))),force:3}));const ids=['ntmto','ss','fc','sp','stp'];return newGame({seed,players:pl,objectives:OBJ(),objectiveSets:[['c']],terrain:TERR,mission:ids[seed%5],missionSets:[ids[seed%5],ids[(seed*7+3)%5]]});};
+const mkStd=seed=>{const pl=TEAMS.map(t=>({units:t.flatMap((q,k)=>q.names.map(n=>({...UU(n),squad:k}))),force:3}));const ids=['ntmto','ss','fc','sp','stp'];return newGame({seed,players:pl,objectives:OBJ(),objectiveSets:[['c']],terrain:(process.env.O40MAP?(()=>{const L=process.env.O40MAP.split(',');const m=JSON.parse(fs.readFileSync('/home/claude/work/ui/data/maps/m'+String(L[seed%L.length]).padStart(3,'0')+'.json'));return m.terrain;})():TERR),mission:ids[seed%5],missionSets:[ids[seed%5],ids[(seed*7+3)%5]]});};
 const REPORT={fecha:new Date().toISOString(),modo:MODE,ntrain:NTRAIN,naud:NAUD,secciones:[]};
 const stepHook=A=>(g,la,a,when)=>{if(when==='before'){if(globalThis.__O4STEP)globalThis.__O4STEP(g,la,a);A.before(g,la,a);if(g.pending)decStat(g,la,F0,g.pending.player,{request:g.pending.sub&&g.pending.sub.request});}else if(when==='after'){if(globalThis.__O4AFT)globalThis.__O4AFT(g,a);A.after(g,a,null)}else if(when==='end')A.end(g);};
 function runStd(){
@@ -112,7 +113,7 @@ function runLE(){
     catch(e){errs++;A.after(g,{type:'EXC le'},e);}
     if(g.winner==null)fin.sinFin++;else if(g.winner===0)fin.cadres++;else fin.legend++;}
   const r=A.report();r.resultados=fin;r.excepciones=errs;REPORT.secciones.push(r);}
-installO9();installO10();installO11();installO12();installO13();installO14();installO15();installO16();installO17();installO18();installO19();installO20();installO21();installO22();installO23();installO24();installO25();installO26();installO27();installO28();installO29();installO31();installO32();installO34();installO35();installO36();installO37();installO38();installO39();installO30();
+installO9();installO10();installO11();installO12();installO13();installO14();installO15();installO16();installO17();installO18();installO19();installO20();installO21();installO22();installO23();installO24();installO25();installO26();installO27();installO28();installO29();installO31();installO32();installO34();installO35();installO36();installO37();installO38();installO39();if(!process.env.O40OFF)installO40();installO30();
 if(MODE==='std'||MODE==='all')runStd();
 if(MODE==='ko'||MODE==='all')runKO();
 if(MODE==='le'||MODE==='all')runLE();
@@ -136,6 +137,7 @@ staticAudit36();REPORT.oraculo36=O36;REPORT.noVerificado36=NO_VERIFICADO36;conso
 staticAudit37();REPORT.oraculo37=O37;REPORT.noVerificado37=NO_VERIFICADO37;console.log('ORÁCULO 37 pasos:',O37.n,'ok',JSON.stringify(O37.ok),'cov',JSON.stringify(O37.cov),'VIOLACIONES',JSON.stringify(O37.V));for(const [k,v] of Object.entries(O37.ex))for(const e of v)console.log('  O37',k,JSON.stringify([e]).slice(0,1100));
 staticAudit38();REPORT.oraculo38=O38;REPORT.noVerificado38=NO_VERIFICADO38;console.log('ORÁCULO 38 pasos:',O38.n,'ok',JSON.stringify(O38.ok),'cov',JSON.stringify(O38.cov),'VIOLACIONES',JSON.stringify(O38.V));for(const [k,v] of Object.entries(O38.ex))for(const e of v)console.log('  O38',k,JSON.stringify([e]).slice(0,1100));
 staticAudit39();REPORT.oraculo39=O39;REPORT.noVerificado39=NO_VERIFICADO39;console.log('ORÁCULO 39 pasos:',O39.n,'ok',JSON.stringify(O39.ok),'cov',JSON.stringify(O39.cov),'VIOLACIONES',JSON.stringify(O39.V));for(const [k,v] of Object.entries(O39.ex))for(const e of v)console.log('  O39',k,JSON.stringify([e]).slice(0,1300));
+await staticAudit40();REPORT.oraculo40=O40;REPORT.noVerificado40=NO_VERIFICADO40;console.log('ORÁCULO 40 pasos:',O40.n,'ok',JSON.stringify(O40.ok),'cov',JSON.stringify(O40.cov),'VIOLACIONES',JSON.stringify(O40.V));for(const [k,v] of Object.entries(O40.ex))for(const e of v)console.log('  O40',k,JSON.stringify([e]).slice(0,1100));
 const out=`/home/claude/work/data/audit_selfplay_${MODE}.json`;fs.writeFileSync(out,JSON.stringify(REPORT,null,1));
 for(const s of REPORT.secciones){console.log(`== ${s.label}: ${s.games} partidas, ${s.steps} pasos, ${s.attacks} ataques ==`);if(s.aprendizaje)console.log('aprendizaje',JSON.stringify(s.aprendizaje));if(s.operaciones)console.log('operaciones',JSON.stringify(s.operaciones));
   console.log('invariantes comprobadas:',JSON.stringify(s.seen));console.log('violaciones:',Object.keys(s.violaciones).length?JSON.stringify(s.violaciones,null,1):'ninguna');}

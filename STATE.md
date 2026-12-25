@@ -1201,3 +1201,5 @@ PASO 112 (auditoría 35, oracle35 cambio de Postura por capacidad): sin fallos d
 ## PASO 115 — Auditoría 38 (oracle38): reactiva Paz «I'll Cover the Rear». 0 violaciones; mutaciones 5/5. Commit local, sin push.
 
 ## PASO 116 — Auditoría 39 (oracle39): cierra los límites de 36–38 (alcance Paz, Tenaz/Cover condicionados, trepar C-3PO, Padmé Herida). 0 violaciones; mutaciones 5/5. Commit local, sin push.
+
+## PASO 117 — Auditoría 40 (oracle40): LOS/Trabado/Cobertura con edificios reales. 3 fallos del motor corregidos (LOS 72 puntos, muestreo de reserva de Avanzar, empuje colgando); mutaciones 7/8. Commit local, sin push.

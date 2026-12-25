@@ -63,13 +63,13 @@ export function installO17(){
     const terr=g.terrain||[];const acc=g.access||[];
     const cambiadas=PREV?chars.filter(c=>{const p=PREV[c.id];return !p||Math.abs(p.x-c.x)>1e-6||Math.abs(p.y-c.y)>1e-6||Math.abs(p.z-(c.z||0))>1e-6;}):chars;
     cv('posiciones-comprobadas');
-    for(const c of cambiadas){cv('peana');const E=invariantes(c,chars,terr,acc,FIELD);
+    for(const c of cambiadas){cv('peana');const E=invariantes(c,chars,terr,acc,FIELD);if(process.env.O17DBG&&E.length)console.log('O17DBG',JSON.stringify({E:E.map(e=>e[0]),c:[c.id,c.x,c.y,c.z,c.r],prev:PREV&&PREV[c.id],last:globalThis.__LA17,pend:g.pending&&g.pending.type,sub:g.pending&&g.pending.sub&&{a:g.pending.sub.action,k:g.pending.sub.kinds,ab:!!g.pending.sub.ability},terr:terr.filter(t=>Math.hypot((t.x||0)-c.x,(t.y||0)-c.y)<260).map(t=>[t.shape,t.x|0,t.y|0,t.top,t.impassable,t.roof,t.pts&&t.pts.map(p=>[p.x|0,p.y|0])])}));
       for(const k of ['campo','solape-peanas','sobre-infranqueable','z-flotante','cuelga'])chk(!E.some(e=>e[0]===k),k,E.filter(e=>e[0]===k).map(e=>e[1]).join(' ; '));
       // P6 radio
       const U=g.players[c.owner]&&g.players[c.owner].units[c.unit];if(U&&U.base>0){chk(Math.abs(c.r-U.base/2)<=0.6,'radio-peana',`${c.id}: radio ${c.r} ≠ base/2 de la carta (${U.base/2})`);}
       // P7 avanzar/correr no sube
       const p=PREV&&PREV[c.id];if(p&&a&&c.z!=null&&(a.type==='MOVE_CHAR')&&(a.kind==='advance'||a.kind==='run'))cv('mov-un-paso');}
-    PREV=Object.fromEntries(chars.map(c=>[c.id,{x:c.x,y:c.y,z:c.z||0}]));
+    PREV=Object.fromEntries(chars.map(c=>[c.id,{x:c.x,y:c.y,z:c.z||0}]));globalThis.__LA17=a;
   }catch(e){bad('oraculo17-excepcion',String(e&&e.stack||e).slice(0,260));}};
 }
 export async function staticAudit17(){

@@ -5,7 +5,7 @@ export function pushChar(g,ch,origin,n,mode){const pre={x:ch.x,y:ch.y,z:ch.z};co
 function pushChar0(g,ch,origin,n,mode){ // mode 'away'|'toward'
   if(ch.frozen)return{x:ch.x,y:ch.y}; // Captured / Off Duty: no pueden ser movidos
   let dx=ch.x-origin.x,dy=ch.y-origin.y;const m=Math.hypot(dx,dy)||1;dx/=m;dy/=m;if(mode==='toward'){dx=-dx;dy=-dy;}
-  const last=pushDest(g,ch,dx,dy,n);ch.x=last.x;ch.y=last.y;return last;
+  const last=pushDest(g,ch,dx,dy,n);ch.x=last.x;ch.y=last.y;if((g.terrain||[]).length)ch.z=Geo.groundZ(ch,g.terrain||[],ch);return last;
 }
 // Destino de un Empujón de Alcance n en la dirección (dx,dy) (vector unitario) SIN mover al personaje: se detiene al tocar terreno de nivel ≥, otro objeto de nivel ≥ o el borde del campo.
 export function pushDest(g,ch,dx,dy,n){
@@ -24,5 +24,10 @@ export function pushDest(g,ch,dx,dy,n){
     if(blocked)break;
     last={x:t.x,y:t.y};if(d>=L)break;
   }
+  // Reglas 514-515, 525-526 y 537 (auditoría 40): si el objeto terminara el Empujón solapando PARCIALMENTE una parte de terreno de su Elevación (colgando del borde de la plataforma, o apoyándose a medias sobre ella), se detiene en la última posición de la plantilla en la que no lo estaba
+  const T=g.terrain||[];const hz=(x,y)=>{const d={...ch,x,y};d.z=Geo.groundZ(d,T,ch);return d;};
+  if(T.length&&Geo.hangs(hz(last.x,last.y),T)){const sx=ch.x,sy=ch.y,len=Math.hypot(last.x-sx,last.y-sy);
+    let ok={x:sx,y:sy};for(let d=Math.floor(len);d>=1;d-=1){const x=sx+(last.x-sx)*d/len,y=sy+(last.y-sy)*d/len;if(!Geo.hangs(hz(x,y),T)){ok={x,y};break;}}
+    last=ok;}
   return last;
 }

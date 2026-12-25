@@ -42,6 +42,12 @@ const segT=(p,q,t)=>{
   return inPoly(p,P)||inPoly(q,P)||P.some((a,i)=>segInt(p,q,a,P[(i+1)%P.length]));};
 const ring=(o,n=16)=>[{x:o.x,y:o.y},...Array.from({length:n},(_,i)=>({x:o.x+o.r*Math.cos(2*Math.PI*i/n),y:o.y+o.r*Math.sin(2*Math.PI*i/n)}))];
 const gapC=(a,b)=>Math.max(0,Math.hypot(a.x-b.x,a.y-b.y)-a.r-b.r);
+
+// Regla 514-515/525-526/537: terminar el empuje solapando PARCIALMENTE una parte de terreno de la misma Elevación detiene el movimiento en la última posición que no lo hacía
+const ptInT=(x,y,t)=>t.shape==='circle'?Math.hypot(x-t.x,y-t.y)<=t.r+1e-9:t.shape==='rect'?(x>=t.x-1e-9&&x<=t.x+t.w+1e-9&&y>=t.y-1e-9&&y<=t.y+t.h+1e-9):dPoly({x,y,r:0},t.pts)<=1e-9;
+const colgando=(p,terr,zc)=>{for(const te of terr){if(!(te.top>0))continue;if(te.impassable&&!te.roof)continue;if(Math.abs(te.top-zc)>76.2+1e-9)continue;if(!touchT(p,te,-1e-9))continue;
+  let ent=ptInT(p.x,p.y,te);for(let k=0;k<48&&ent;k++){const a=k*Math.PI/24;if(!ptInT(p.x+(p.r-0.01)*Math.cos(a),p.y+(p.r-0.01)*Math.sin(a),te))ent=false;}if(!ent)return true;}return false;};
+const zEn=(p,terr)=>{let z=0;for(const te of terr)if(!te.impassable&&ptInT(p.x,p.y,te))z=Math.max(z,te.top);return z;};
 const inFld=o=>o.x-o.r>=-1e-6&&o.y-o.r>=-1e-6&&o.x+o.r<=FIELD+1e-6&&o.y+o.r<=FIELD+1e-6;
 // Cobertura de terreno (843-849): defensor a Alcance 1 de partes de igual/mayor Elevación que el atacante y línea de cualquier parte de su peana a cualquier parte de la otra a través de ellas
 const terrCover=(att,def,terr)=>{for(const t of terr||[]){if(!(t.top>=(att.z||0)-LV-1e-9))continue;if(!(touchT(def,t,RANGE[1])))continue;
@@ -73,7 +79,8 @@ export function installO12(){
       chk(!thru,'empuja-atraviesa',`${ch.id} atraviesa ${thru} al ser movido ${d.toFixed(1)} mm`);
       // (2) si se detiene antes de la longitud completa, hay un obstáculo justo después
       if(d<L-2.5){cv('empuje-corto');const b=blocked({x:pre.x+ux2*(d+2),y:pre.y+uy2*(d+2),r:ch.r})||blocked({x:pre.x+ux2*(d+1),y:pre.y+uy2*(d+1),r:ch.r})||blocked({x:pre.x+ux2*(d+1.5),y:pre.y+uy2*(d+1.5),r:ch.r}); // el motor avanza de 1 en 1 mm: el primer contacto (también rozando una peana) detiene el empuje
-        chk(!!b,'empuja-parada-injustificada',`${ch.id} se detuvo a ${d.toFixed(1)} de ${L} mm sin obstáculo (campo/peana/terreno) a 2 mm más allá; cerca: ${Object.values(g.chars).filter(o=>o.id!==ch.id&&Math.hypot(o.x-(pre.x+ux2*(d+2)),o.y-(pre.y+uy2*(d+2)))<o.r+ch.r+2).map(o=>o.id+(o.defeated?'(derrotado)':'')+' z'+o.z).join(',')||'nada'} z${ch.z} terr:${(g.terrain||[]).filter(te=>touchT({x:pre.x+ux2*(d+2),y:pre.y+uy2*(d+2),r:ch.r+30},te,0)||touchT({x:pre.x+ux2*(d+1),y:pre.y+uy2*(d+1),r:ch.r+3},te,0)).map(te=>te.shape+' top'+te.top+(te.impassable?' imp':'')+(te.obstructed?' obs':'')+' '+(te.shape==='rect'?[te.x,te.y,te.w,te.h].join(','):te.shape==='circle'?[te.x,te.y,te.r].join(','):'poly')+' wasTouch'+touchT({x:pre.x,y:pre.y,r:ch.r},te,-1e-9)).join(';')||'ninguno'} stop@${(pre.x+ux2*d).toFixed(1)},${(pre.y+uy2*d).toFixed(1)}`);}
+        const cuelga=!b&&[d+1,d+2,d+1.5].some(q=>{const P={x:pre.x+ux2*q,y:pre.y+uy2*q,r:ch.r};return colgando(P,terr,zEn(P,terr))||colgando(P,terr,pre.z||0);});if(cuelga)cv('empuje-corto-cuelga');
+        chk(!!b||cuelga,'empuja-parada-injustificada',`${ch.id} se detuvo a ${d.toFixed(1)} de ${L} mm sin obstáculo (campo/peana/terreno) a 2 mm más allá; cerca: ${Object.values(g.chars).filter(o=>o.id!==ch.id&&Math.hypot(o.x-(pre.x+ux2*(d+2)),o.y-(pre.y+uy2*(d+2)))<o.r+ch.r+2).map(o=>o.id+(o.defeated?'(derrotado)':'')+' z'+o.z).join(',')||'nada'} z${ch.z} terr:${(g.terrain||[]).filter(te=>touchT({x:pre.x+ux2*(d+2),y:pre.y+uy2*(d+2),r:ch.r+30},te,0)||touchT({x:pre.x+ux2*(d+1),y:pre.y+uy2*(d+1),r:ch.r+3},te,0)).map(te=>te.shape+' top'+te.top+(te.impassable?' imp':'')+(te.obstructed?' obs':'')+' '+(te.shape==='rect'?[te.x,te.y,te.w,te.h].join(','):te.shape==='circle'?[te.x,te.y,te.r].join(','):'poly')+' wasTouch'+touchT({x:pre.x,y:pre.y,r:ch.r},te,-1e-9)).join(';')||'ninguno'} stop@${(pre.x+ux2*d).toFixed(1)},${(pre.y+uy2*d).toFixed(1)}`);}
       else cv('empuje-completo');
     }else if(d<=1e-6){cv('empuje-nulo');}
   }catch(e){bad('oraculo12-excepcion',String(e&&e.stack||e).slice(0,260));}};

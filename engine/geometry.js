@@ -42,6 +42,11 @@ export function hasLOS(a,b,terrain=[]){
   const ext=o=>[{x:o.x+nx*o.r,y:o.y+ny*o.r},{x:o.x-nx*o.r,y:o.y-ny*o.r}];
   const PA=[...pts(a),...ext(a)],PB=[...pts(b),...ext(b)];
   for(const p of PA)for(const q of PB)if(!blockers.some(t=>segHitsShape(p,q,t)))return true;
+  if(!blockers.length)return false;
+  // Segunda pasada (auditoría 40): «desde cualquier parte de la peana» (libro p.37): con el muestreo básico de 11 puntos se perdían líneas libres que pasan rozando una esquina de un edificio; se muestrea el perímetro de ambas peanas con 72 puntos
+  const ring=o=>Array.from({length:72},(_,i)=>({x:o.x+o.r*Math.cos(i*Math.PI/36),y:o.y+o.r*Math.sin(i*Math.PI/36)}));
+  const RA=ring(a),RB=ring(b);
+  for(const p of RA)for(const q of RB)if(!blockers.some(t=>segHitsShape(p,q,t)))return true;
   return false;
 }
 // Trabado (§16 Trabarse): enemigo a alcance 2, mismo nivel y con LOS.

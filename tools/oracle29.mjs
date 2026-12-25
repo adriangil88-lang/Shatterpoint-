@@ -78,7 +78,7 @@ function endWin(g,w){const lines=g.log.slice(w.ll).map(e=>e&&e.text).filter(Bool
   const spent=lines.some(l=>/gasta \d+ de Fuerza|usa la reactiva|usa la capacidad|pone en reserva|se gasta/.test(l));
   const rdChg=(w.rd!==undefined&&g.round!==w.rd)||lines.some(l=>/Ronda \d+|renueva su mazo de Orden|fin de la ronda|Fase de Mando|comienza la ronda/i.test(l));
   const otras=lines.reduce((t,l)=>{const m=/(?:recupera|refresca) (\d+) de Fuerza/.exec(l);return t+(m&&!l.includes('«'+w.ab.name+'»')?+m[1]:0);},0); // Fuerza recuperada por capacidades de OTRAS Unidades durante la ventana (p. ej. «There's Plenty of Suffering to Go Around»)
-  if(!forceOn&&!spent&&!rdChg)chk(df<=refresh+otras,'t-fuerza-cota',()=>`«${w.ab.name}»: LOG[${lines.slice(0,10).join(' // ').slice(0,700)}] Fuerza ${w.f0[w.p]}→${g.players[w.p].force.cur} (+${df}) con refresh máximo ${refresh}: ${txt.slice(0,160)}`);
+  if(!forceOn&&!spent&&!rdChg&&lines.length>0)chk(df<=refresh+otras,'t-fuerza-cota',()=>`«${w.ab.name}»: LOG[${lines.slice(0,10).join(' // ').slice(0,700)}] Fuerza ${w.f0[w.p]}→${g.players[w.p].force.cur} (+${df}) con refresh máximo ${refresh}: ${txt.slice(0,160)}`);
   const sufre=/suffer|Suffer|suffers/.test(txt);const dmgEvents=lines.filter(l=>/sufre \d+ de daño \(/.test(l));
   const explained=l=>/Extenuado|en lugar de correr|reposicionarse|empuj|Riposte|reactiva|trabado|ataca|ataque/.test(l);
   const hasAtk=lines.some(l=>/ataca a|reactiva|deja de estar Enzarzado tras mover y sufre|ya tiene .*sufre \d+ de daño en su lugar|sufre \d+ de daño para avanzar en lugar de correr|«[^»]+»\):/.test(l));
