@@ -429,16 +429,7 @@ function apply0(g,act){
       if(g.mission){const cs=g.mission.deck[g.mission.conf];if(cs&&cs.ssAbility){UA.abilityImpl=(UA.abilityImpl||[]).filter(x=>!x.ssTemp);UA.abilityImpl.push(JSON.parse(JSON.stringify(cs.ssAbility)));
         announce(g,`«${g.mission.name||'Sabotage Showdown'}»: ${UA.name} gana la habilidad «${cs.ssAbility.name}» de la carta «${cs.name}» hasta el final del Turno.`);}}
       startActivation(g,act.unit);
-      // 468 (Hera): si fue elegida para activarse con una carta de Punto de fractura, resuelve el efecto sin gastar Momentum
-      {const UAh=P.units[act.unit],hab=(UAh.abilityImpl||[]).find(x=>x.status==='auto'&&x.impl&&x.impl.type==='we_have_hope');
-       if(hab&&g.pending&&g.pending.type==='ACTIVATION'){g.resume=g.pending;g.pending={type:'EFFECT_OPT',player:p,queue:[{p,unit:UAh.id,id:hab.id,kind:'hope',stage:'use',free:true}]};announce(g,`${UAh.name} se activa con una carta de Punto de fractura: puede resolver «${hab.name}» sin gastar Momentum.`);}}
-      // 175 (Mace Windu, Shatterpoint): antes de que la Unidad elegida se active, efecto según la Postura activa de Mace
-      {const M=Object.values(P.units).find(h=>!h.defeated&&(h.abilityImpl||[]).some(ab=>ab.status==='auto'&&ab.impl&&ab.impl.type==='shatter_stance_effect'));
-       if(M&&g.pending&&g.pending.type==='ACTIVATION'&&!g.pending.sub){const mc=Object.values(g.chars).filter(c=>c.owner===p&&c.unit===M.id&&!c.defeated).map(c=>c.id),sn=M.stance&&M.stance.stance;
-        if(mc.length&&sn==='Form VII Vaapad'){announce(g,`${M.name} («Shatterpoint»): antes de activar a ${UA.name}, un personaje de ${M.name} puede hacer DASH y luego un ataque de 5 dados.`);
-          g.pending.sub={action:'MOVE',queue:mc,kinds:['run'],tactic:true,reaction:true,onePick:true,thenAttack:{dice:5,meleeOnly:false,sameTargets:false,maxRange:null,atkUnit:M.id}};}
-        else if(mc.length&&sn==='Jedi Master'){P.force.cur=Math.min(P.force.max,P.force.cur+2);announce(g,`${M.name} («Shatterpoint»): antes de activar a ${UA.name}, recupera 2 de Fuerza y un personaje de ${M.name} puede curar 3.`);
-          if(M.damage>0||Object.keys(M.status).length)g.pending.sub={action:'TACTIC_HEAL',queue:[M.id,M.id,M.id],seq:['any','any','any'],seqI:0,dmgN:1};}}}
+      shatterPickEffects(g,p,act.unit,false);
       break;}
     case'DECOY':{const D=P.units[act.unit],o=(g.objectives||[]).find(x=>x.id===act.obj),pc=g.chars[act.char];
       const free=(c,cx,cy)=>{const L=GeoG.rangeMM(1);for(const f of [0.6,0.35,0.85,1,0.2,0.5,0.75]){for(let i=0;i<24;i++){const an=i*Math.PI/12,d={x:cx+Math.cos(an)*L*f,y:cy+Math.sin(an)*L*f,r:c.r};
@@ -467,12 +458,30 @@ function apply0(g,act){
     announce(g,`Jugador ${g.pending.player+1} no tiene unidades que activar: su turno pasa.`);g.current=null;endActivation(g);}
   return g;
 }
+// Efectos de «cuando una Unidad aliada es elegida para activarse con una carta de Punto de fractura» (Hera «We Have Hope», Mace Windu «Shatterpoint»).
+// Se resuelven al abrirse la activación (pending ACTIVATION sin sub). Si startActivation dejó otro pending antes (Herida con varios estados, Resguardo, etc.), se aplazan a enterActivation (auditoría 34).
+function shatterPickEffects(g,p,unitId,deferred){
+  const P=g.players[p],UA=P.units[unitId];
+  if(!(g.pending&&g.pending.type==='ACTIVATION'&&!g.pending.sub)){if(!deferred)g.shatterDef={p,unit:unitId};return;}
+  g.shatterDef=null;
+      // 175 (Mace Windu, Shatterpoint): antes de que la Unidad elegida se active, efecto según la Postura activa de Mace
+      {const M=Object.values(P.units).find(h=>!h.defeated&&(h.abilityImpl||[]).some(ab=>ab.status==='auto'&&ab.impl&&ab.impl.type==='shatter_stance_effect'));
+       if(M&&g.pending&&g.pending.type==='ACTIVATION'&&!g.pending.sub){const mc=Object.values(g.chars).filter(c=>c.owner===p&&c.unit===M.id&&!c.defeated).map(c=>c.id),sn=M.stance&&M.stance.stance;
+        if(mc.length&&sn==='Form VII Vaapad'){announce(g,`${M.name} («Shatterpoint»): antes de activar a ${UA.name}, un personaje de ${M.name} puede hacer DASH y luego un ataque de 5 dados.`);
+          g.pending.sub={action:'MOVE',queue:mc,kinds:['run'],tactic:true,reaction:true,onePick:true,thenAttack:{dice:5,meleeOnly:false,sameTargets:false,maxRange:null,atkUnit:M.id}};}
+        else if(mc.length&&sn==='Jedi Master'){P.force.cur=Math.min(P.force.max,P.force.cur+2);announce(g,`${M.name} («Shatterpoint»): antes de activar a ${UA.name}, recupera 2 de Fuerza y un personaje de ${M.name} puede curar 3.`);
+          if(M.damage>0||Object.keys(M.status).length)g.pending.sub={action:'TACTIC_HEAL',queue:[M.id,M.id,M.id],seq:['any','any','any'],seqI:0,dmgN:1};}}}
+      // 468 (Hera): si fue elegida para activarse con una carta de Punto de fractura, resuelve el efecto sin gastar Momentum
+      {const UAh=P.units[unitId],hab=(UAh.abilityImpl||[]).find(x=>x.status==='auto'&&x.impl&&x.impl.type==='we_have_hope');
+       if(hab&&g.pending&&g.pending.type==='ACTIVATION'){g.resume=g.pending;g.pending={type:'EFFECT_OPT',player:p,queue:[{p,unit:UAh.id,id:hab.id,kind:'hope',stage:'use',free:true}]};announce(g,`${UAh.name} se activa con una carta de Punto de fractura: puede resolver «${hab.name}» sin gastar Momentum.`);}}
+}
 function enterActivation(g,unitId){
   {const bb=g.btBuff,Ua=g.players[g.active].units[unitId];
    if(bb&&bb.pending&&bb.owner===g.active&&Ua){bb.pending=false;
      if(bb.kind==='gambit'){Ua.abilityImpl=[...(Ua.abilityImpl||[]),{...GAMBIT}];announce(g,`${Ua.name} gana «Apuesta temeraria» durante esta activación.`);}
      else{bb.active=true;bb.unit=unitId;}}}
-  g.actWoundedEnemy=false;g.actAttacked=false;g.actWoundedRoles=[];for(const c of Object.values(g.chars)){c.bonusAtk=0;c.bonusExpose=false;}g.pending={type:'ACTIVATION',player:g.active,unit:unitId,actionsUsed:[],abilUsed:{},tactics:tacticsFor(g,g.active,unitId).map(a=>a.id)};}
+  g.actWoundedEnemy=false;g.actAttacked=false;g.actWoundedRoles=[];for(const c of Object.values(g.chars)){c.bonusAtk=0;c.bonusExpose=false;}g.pending={type:'ACTIVATION',player:g.active,unit:unitId,actionsUsed:[],abilUsed:{},tactics:tacticsFor(g,g.active,unitId).map(a=>a.id)};
+  if(g.shatterDef&&g.shatterDef.unit===unitId&&g.shatterDef.p===g.active){const d=g.shatterDef;g.shatterDef=null;shatterPickEffects(g,d.p,unitId,true);}}
 export function startActivation(g,unitId){
   const P=g.players[g.active],u=P.units[unitId];strikeGrant(g,g.active,unitId);
   if(jailCaptured(g,u)){jailLockedUp(g,unitId);return;}

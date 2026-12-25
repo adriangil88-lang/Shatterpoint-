@@ -1189,3 +1189,5 @@ PASO 108 (auditoría 31, oracle31 Activas): sin fallos reales del motor; FPs de 
 PASO 109 (auditoría 32, oracle32 Trabado/Once per Turn): sin fallos del motor; mutaciones 3/5; ver RULESAUDIT.md.
 
 PASO 110 (auditoría 33, ampliación oracle32: estático datos, FORCEU, aplazo RES_REACT en Hunting Horn): sin fallos del motor; ver RULESAUDIT.md.
+
+PASO 111 (auditoría 34, oracle34 Posturas): bug real corregido en game.js (Shatterpoint de Mace/Hera con pending distinto de ACTIVATION → shatterPickEffects aplazado a enterActivation); mutaciones 6/6; ver RULESAUDIT.md.
