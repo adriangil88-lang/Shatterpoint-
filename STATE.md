@@ -1199,3 +1199,5 @@ PASO 112 (auditoría 35, oracle35 cambio de Postura por capacidad): sin fallos d
 ## PASO 114 — Auditoría 37 (oracle37): cota superior exacta de dados de ataque. 0 violaciones; M1 detectada, M3 no (rara). Commit local, sin push.
 
 ## PASO 115 — Auditoría 38 (oracle38): reactiva Paz «I'll Cover the Rear». 0 violaciones; mutaciones 5/5. Commit local, sin push.
+
+## PASO 116 — Auditoría 39 (oracle39): cierra los límites de 36–38 (alcance Paz, Tenaz/Cover condicionados, trepar C-3PO, Padmé Herida). 0 violaciones; mutaciones 5/5. Commit local, sin push.
