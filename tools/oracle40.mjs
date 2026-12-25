@@ -119,3 +119,4 @@ export async function staticAudit40(){
        if(any)chk(la.some(a=>a.type==='MOVE_CHAR'&&a.kind==='advance'),'m-avanzar-ofrecido',()=>`mapa ${mid}: char (${att.x.toFixed(1)},${att.y.toFixed(1)}) no Trabado con destinos legales de Avanzar y el motor no ofrece Avanzar`);}}}
 }
 export {coverT,engaged,losAny,gap as gap40,blockers};
+export {hits,overlap as overlap40,R2 as R240};
