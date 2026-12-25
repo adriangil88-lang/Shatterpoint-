@@ -118,3 +118,4 @@ export async function staticAudit40(){
        cv('m-escena-avanzar');if(any)cv('m-escena-avanzar-posible');
        if(any)chk(la.some(a=>a.type==='MOVE_CHAR'&&a.kind==='advance'),'m-avanzar-ofrecido',()=>`mapa ${mid}: char (${att.x.toFixed(1)},${att.y.toFixed(1)}) no Trabado con destinos legales de Avanzar y el motor no ofrece Avanzar`);}}}
 }
+export {coverT,engaged,losAny,gap as gap40,blockers};
