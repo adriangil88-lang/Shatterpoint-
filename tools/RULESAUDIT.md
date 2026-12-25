@@ -11,6 +11,13 @@ Resultado: 0 violaciones reales del motor en 5 semillas (≈150 000 pasos). Fals
 Mutaciones M1–M7 (`tools/mutate10.py`, `MUT_N=30 MUT_SEED=91`): las 7 detectadas (M2 tras reforzar `turno-alterna`).
 Límites (dentro del oráculo, `NO_VERIFICADO10`): capacidades que tocan mazo/reserva (peek, Sumergirse, Sabacc, Decoy…); orden del barajado; qué hace la Renovación con la carta en reserva; reservar la ÚLTIMA carta del mazo (el libro no lo cubre); efectos de inicio/fin de Turno y de activación salvo Herida→Lesión; Hunker y Tácticas; acciones concedidas; KO/LE.
 
+## Trigésima sexta auditoría (PASO 113): auras y palabras clave condicionadas por Postura (oracle36)
+- `oracle36.mjs`: (A) Baze y Chirrut «Guardians of the Whills»: Sharpshooter 1 (a distancia) / Impact 1 (cuerpo a cuerpo) tras Concentración → dados ≥ Ataque+1+X (`k-condicionada-dados`); (B) aura de dados de Padmé «Servant of the People» (Aggressive Negotiations, no Herida, Supporting Galactic Republic) → dados ≥ Ataque(+1 Concentración)+1 (`p-aura-dados`); (C) estático: nombres de Postura de los impl existen en la carta y aparecen en el texto.
+- Resultado: 0 violaciones; regresión 7 semillas `V36 {} OTROS {} O1 {}`; smoke 12 EXIT 0, 0 SLOW. Sin fallo del motor.
+- Mejora de los oráculos 34/35/36: el nombre de Postura se busca por `stanceKey` (antes fallaba con acentos, p. ej. «Padmé»).
+- Mutaciones (`mutate36.py`): M2 (filtro de rol), M4 (Sharpshooter condicionado) y M5 (0 dados) detectadas; M1/M3 (aplicar el aura sin Postura de la fuente / con Padmé Herida) NO detectadas: el oráculo sólo comprueba cota inferior.
+- NO_VERIFICADO36 (dentro del oráculo): Cover/Steadfast condicionados, sobreaplicación (cota superior), C-3PO trepar Trabado, ataques anidados/fijos/Desarmado.
+
 ## Trigésima quinta auditoría (PASO 112): cambio de Postura por capacidad (oracle35)
 Oráculo `oracle35.mjs` (independiente; Posturas desde `stanceData`): oferta CHANGE_STANCE = sólo caras distintas de la activa (≈100–150 por semilla forzada), cambio = exactamente una Unidad, a la cara pedida, con anuncio y nombre de Postura de la carta; Anakin «I'm Going to End This» (coste 2 + 1 por ficha de Herida/Lesión, una vez por Turno, cambio de Postura antes del ataque CaC); Gran Inquisidor «The Temple Records» (dados de defensa ≥ puntuación de la Postura resultante + 2 si el atacante es Force User). Forzador `__FORCEACT` de REACT_USE/AFTER_USE (prob. 0.9) para estas dos capacidades; `FORCEU0/FORCEU1` meten las unidades en los equipos. 0 violaciones reales, sin cambios de motor.
 Falsos positivos corregidos: recargo de coste por fichas de Herida/Lesión (+1 por ficha), texto de log «usa la capacidad»/«usa «…»», ventana de la reacción del Inquisidor (se registra antes del ataque).

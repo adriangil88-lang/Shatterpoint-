@@ -1193,3 +1193,5 @@ PASO 110 (auditoría 33, ampliación oracle32: estático datos, FORCEU, aplazo R
 PASO 111 (auditoría 34, oracle34 Posturas): bug real corregido en game.js (Shatterpoint de Mace/Hera con pending distinto de ACTIVATION → shatterPickEffects aplazado a enterActivation); mutaciones 6/6; ver RULESAUDIT.md.
 
 PASO 112 (auditoría 35, oracle35 cambio de Postura por capacidad): sin fallos del motor; mutaciones 5/5; ver RULESAUDIT.md.
+
+## PASO 113 — Auditoría 36 (oracle36): auras/palabras clave por Postura (Padmé, Baze). 0 violaciones, sin fallo del motor; mutaciones 3/5 (M1/M3 cota superior no medida). Regresión y smoke OK. Commit local, sin push.

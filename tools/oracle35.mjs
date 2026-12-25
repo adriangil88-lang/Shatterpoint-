@@ -15,7 +15,7 @@ const bad=(k,m)=>{O35.V[k]=(O35.V[k]||0)+1;(O35.ex[k]=O35.ex[k]||[]).length<6&&O
 const good=k=>{O35.ok[k]=(O35.ok[k]||0)+1;};const cv=k=>{O35.cov[k]=(O35.cov[k]||0)+1;};
 const chk=(c,k,m)=>{if(c)good(k);else bad(k,typeof m==='function'?m():m);};
 const D=JSON.parse(fs.readFileSync('/home/claude/work/ui/data/game_data.json','utf8'));
-const stn=U=>{const d=D[U.name||U.id];const s=d&&d.stanceData&&d.stanceData[(U.name||U.id)+'|'+U.stanceKey];return s?s.stance:null;};
+const stn=U=>{const d=D[U.name||U.id];if(!d||!d.stanceData)return null;const e=Object.entries(d.stanceData).find(([k])=>k.endsWith('|'+U.stanceKey));return e?e[1].stance:null;};
 const defScore=(U,kind)=>{const d=D[U.name||U.id];const s=d&&d.stanceData&&d.stanceData[(U.name||U.id)+'|'+U.stanceKey];if(!s)return null;if(kind==='melee')return s.melee?+s.melee.def:null;return s.ranged?+s.ranged.def:(s.ranged_def!=null?+s.ranged_def:null);};
 const mirror=(g,name)=>g.players[0].units[name]&&g.players[1].units[name];
 export function installO35(){

@@ -19,7 +19,7 @@ const bad=(k,m)=>{O34.V[k]=(O34.V[k]||0)+1;(O34.ex[k]=O34.ex[k]||[]).length<6&&O
 const good=k=>{O34.ok[k]=(O34.ok[k]||0)+1;};const cv=k=>{O34.cov[k]=(O34.cov[k]||0)+1;};
 const chk=(c,k,m)=>{if(c)good(k);else bad(k,typeof m==='function'?m():m);};
 const D=JSON.parse(fs.readFileSync('/home/claude/work/ui/data/game_data.json','utf8'));
-const stn=U=>{const d=D[U.name||U.id];const s=d&&d.stanceData&&d.stanceData[(U.name||U.id)+'|'+U.stanceKey];return s?s.stance:null;};
+const stn=U=>{const d=D[U.name||U.id];if(!d||!d.stanceData)return null;const e=Object.entries(d.stanceData).find(([k])=>k.endsWith('|'+U.stanceKey));return e?e[1].stance:null;};
 const alive=c=>!c.defeated&&!c.mounted&&c.x!=null&&c.placed!==false;
 const gap=(a,b)=>Math.max(0,Math.hypot(a.x-b.x,a.y-b.y)-(a.r||0)-(b.r||0));
 const G2=76.2;
