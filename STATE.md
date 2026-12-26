@@ -1209,3 +1209,5 @@ PASO 119: auditoría 42 (oracle42 movimiento: alcance, elevación, muro, Trabado
 PASO 120: auditoría 43 (oracle43 Tenaz/Steadfast con fuentes condicionales); 0 fallos motor; mutaciones M1-M7 detectadas; regresión 7 semillas limpia.
 PASO 121: auditoría 44 (oracle44 Inmunidad a estados, 14 fuentes); 0 fallos motor; mutaciones M1-M8 detectadas; regresión 7 semillas limpia.
 PASO 122: auditoría 45 (oracle45 palabras clave temporales hasta fin de Turno); 0 fallos motor; mutaciones M1-M6 detectadas; regresión 7 semillas limpia.
+
+PASO 123: auditoría 46 (oráculo 46, oferta de tipos de movimiento). Corregido: aura Scale de C-3PO/R2-D2 (datos) y anuncio «recibe <Estado>» previo a Inmunidad (attack.js). FPs oracle32/oracle41. Mutaciones M1–M7 OK, regresión 7 semillas limpia, smoke OK.

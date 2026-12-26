@@ -219,7 +219,7 @@ function* allyWoundsReact(g,attacker,defender,wasWounded){
             if(eu.length>1){const c2=yield{type:'TARGET_CHOICE',player:attacker.owner,kind:'unit',options:eu.map(e=>({id:'u:'+e.id,label:e.name}))};E=eu.find(e=>'u:'+e.id===(c2&&c2.id))||eu[0];}
             let st=op.statuses[0];
             if(op.statuses.length>1){const c3=yield{type:'TARGET_CHOICE',player:attacker.owner,kind:'status',options:op.statuses.map(x=>({id:'s:'+x,label:STATUS[x]||x}))};const f=op.statuses.find(x=>'s:'+x===(c3&&c3.id));if(f)st=f;}
-            announce(g,`${E.name} recibe ${STATUS[st]||st}.`);yield* condGain(g,1-attacker.owner,E.id,st);}}
+            yield* condGain(g,1-attacker.owner,E.id,st);}}
         if(op.op==='personal_attacker_char'){if(g.chars[attacker.char]&&!A.defeated)yield{type:'PERSONAL',player:attacker.owner,token:op.token,char:attacker.char};}
         if(op.op==='jedi_reposition_dash'){
           const js=Object.values(P.units).filter(x=>!x.defeated&&(x.tags||[]).includes(op.tag)&&Object.values(g.chars).some(c=>c.owner===attacker.owner&&c.unit===x.id&&!c.defeated));
@@ -489,7 +489,7 @@ function* allyReact(g,attacker,defender,timing){if(defender.armored)return;
     const ab=ch&&ch.id!==undefined?opts.find(o=>o.id===ch.id):null;if(!ab)continue;
     fpay(g,P,U2,cost(ab));markT(g,attacker.owner,U2.id,ab);announce(g,`${U2.name} usa la reactiva «${ab.name}» (coste ${cost(ab)} de Fuerza): ${ab.text}`);
     for(const op of ab.impl.ops){
-      if(op.op==='status_target'){announce(g,`${D.name} recibe ${STATUS[op.status]}.`);yield* condGain(g,defender.owner,defender.unit,op.status);}
+      if(op.op==='status_target'){yield* condGain(g,defender.owner,defender.unit,op.status);}
       if(op.op==='damage_target'){announce(g,`${D.name} sufre ${op.n} de daño.`);applyDamage(g,defender.owner,defender.unit,op.n);}
       if(op.op==='personal_unit'&&mine.length)yield{type:'PERSONAL',player:attacker.owner,token:op.token,char:mine[0].id,chars:mine.map(x=>x.id)};
       if(op.op==='reposition_engaged_focus'){const el=mine.filter(x=>GeoB.engagedWith(x,dc,g.terrain||[]));if(el.length){const b0=Object.fromEntries(el.map(x=>[x.id,x.x+','+x.y]));

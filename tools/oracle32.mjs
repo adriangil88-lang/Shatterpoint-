@@ -54,7 +54,7 @@ export function installO32(){
     if(g.turn!==TN){TN=g.turn;OPT=new Map();LP=g.log.length;}
     for(let i=LP;i<g.log.length;i++){const t=g.log[i]&&g.log[i].text;if(!t)continue;const m=/^(.+?): «(.+?)» se activa\.$/.exec(t);if(!m)continue;
       const key=m[1]+'|'+m[2],tx=ABT.get(key);if(!tx)continue;
-      const trig=(tx.match(/(?:^|\. )(?:Once per [Tt]urn, )?(?:When|After|At) /g)||[]).length,once=(tx.match(/Once per [Tt]urn/g)||[]).length;
+      const trig=(tx.match(/(?:^|\. )(?:Once per [Tt]urn, )?(?:[Ww]hen|[Aa]fter|[Aa]t) /g)||[]).length,once=(tx.match(/Once per [Tt]urn/g)||[]).length;
       if(once!==1||trig!==1){cv('e-once-no-simple');continue;}
       if(g.players[0].units&&Object.values(g.players[0].units).some(u=>u.name===m[1])&&Object.values(g.players[1].units).some(u=>u.name===m[1])){cv('e-once-espejo');continue;}
       const n=(OPT.get(key)||0)+1;OPT.set(key,n);cv('e-once-activacion');chk(n<=1,'e-once-por-turno',()=>`«${m[2]}» de ${m[1]} se activa ${n} veces en el Turno ${g.turn}: ${tx.slice(0,120)}`);}

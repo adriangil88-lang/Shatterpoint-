@@ -11,7 +11,7 @@ export const NO_VERIFICADO41=[
  'Fuentes de dados de defensa enumeradas (cond_dice, aura_dice, add_defense_dice…): con ellas sólo se comprueba la cota inferior (dados ≥ Defensa + Resguardo).',
  'Excepciones «mantiene Resguardo estando Trabado» (coverWhileEngaged/Impatience): no se auditan; esas Unidades se excluyen de h-trabado-sin-fichas.',
  'Ganancia de fichas (acción Concentración/Resguardo) y pérdida al inicio de la activación: no se recalculan aquí (cubiertas por oráculos 13-14).',
- 'Estados forzados por el arnés del oráculo 28 (fichas de Resguardo dadas a Unidades ya Trabadas) se excluyen de h-trabado-sin-fichas.',
+ 'Estados forzados por el arnés del oráculo 28 (fichas de Resguardo dadas a Unidades ya Trabadas; enemigos recolocados junto al objetivo antes de TACTIC_CHOOSE de «Trampas Ewok») se excluyen de h-trabado-sin-fichas.',
  'Mutación M6 (reduce_cover de Aqua Droids): sólo 10 casos aplicables por 20 partidas con equipos forzados y suele coincidir con fuentes de dados; sin detección demostrada.',
  'Atacante con rangeFrom (Paz y similares): se usa la posición real del personaje atacante.',
 ];
@@ -29,7 +29,8 @@ export function installO41(){
   const p0=globalThis.__ORACLE0,p1=globalThis.__ORACLE,ps=globalThis.__O4STEP;const std=g=>!(g.meter&&g.meter.ko)&&!g.le&&!!g.mission;let CUR=null;const LK=new WeakMap();let k=0;
   globalThis.__O4STEP=(g,la,a)=>{if(ps)ps(g,la,a);try{if(!std(g))return;if(CUR!==g){CUR=g;O41.n++;k=0;}
     for(const p of [0,1])for(const U of Object.values(g.players[p].units)){if(U.defeated)continue;const c=U.cover||0;cv('h-unidad');chk(Number.isInteger(c)&&c>=0,'h-ficha-no-negativa',()=>`${U.name}: fichas ${c}`);}
-    if((++k)%3!==0)return;const T=g.terrain||[];
+    if((++k)%3!==0)return;if(a&&a.type==='TACTIC_CHOOSE'&&g.pending&&g.pending.bt==='PRIM')return; // el arnés del oráculo 28 recoloca (teletransporta) a un enemigo junto al objetivo justo antes de esta decisión: estado forzado
+const T=g.terrain||[];
     for(const p of [0,1])for(const U of Object.values(g.players[p].units)){if(U.defeated||!(U.cover>0))continue;
       if(imp(U).some(i=>/keep|while_engaged|cover_discount/.test(i.type||'')||/Impatience/.test(JSON.stringify(i).slice(0,300))))continue;
       if(Object.values(g.players[p].units).some(V=>!V.defeated&&imp(V).some(i=>(i.type==='cover_engaged'&&(!i.self_only||V.id===U.id))||(i.cover_engaged_tag&&(U.tags||[]).includes(i.cover_engaged_tag)))))continue;
