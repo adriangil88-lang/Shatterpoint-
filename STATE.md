@@ -1217,3 +1217,5 @@ PASO 124: auditoría 47 (oráculo 47, Ventajas de Campaña en KO). Corregido: di
 PASO 125: auditoría 48 (oráculo 48, Ventajas KO sin dados). Motor sin cambios; 0 violaciones reales; mutaciones OK; smoke EXIT 0 / 0 SLOW.
 
 PASO 126: auditoría 49 (oráculo 49, Ventajas KO: Provide Intel, Fortified Position, Escape Lines, Skulk, Hidden Cache, Reckless). Motor sin cambios; 0 violaciones reales; mutaciones OK; smoke EXIT 0 / 0 SLOW.
+
+PASO 127: auditoría 50 (oráculo 50, Ventajas KO: Covert Operations, Lie in Wait, Sleeper Agent, Deft, Operator, Silver Tongued). Motor sin cambios; 0 violaciones reales; mutaciones 10/10; smoke EXIT 0 / 0 SLOW.
