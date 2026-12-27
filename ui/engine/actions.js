@@ -164,8 +164,9 @@ export function tacticsFor(g,p,unitId){
       (o.op!=='heal_or_cond'||(selOk(o.who)&&o.who.unit&&o.who.all&&o.who.rel==='allied'&&o.who.range!=null&&o.dmg===1))));
 }
 // «A or an B»: el texto del selector con alternativas se interpreta alternativa a alternativa (cada una con sus propias etiquetas/rol); los datos aplanan etiquetas y roles y se perdía la unión.
+const ALTS=new WeakMap();   // caché FUERA del selector: escribir _alts en los datos alteraba el estado serializado/hasheado (desincronía de Deshacer/Repetir y de PvP)
 function selAlts(sel){
-  if(sel._alts!==undefined)return sel._alts;const raw=sel.raw||'';let res=null;
+  if(ALTS.has(sel))return ALTS.get(sel);const raw=sel.raw||'';let res=null;
   if((/ or (?:an?|another|this) /i.test(raw)||(sel.tags||[]).some(t=>/ (?:Primary|Secondary|Supporting)$/.test(t)))&&!/Engaged|\bLOS\b|of (?:two|that)/i.test(raw)){
     res=raw.split(/ or (?=(?:an?|another|this)\b)/i).map(part=>{part=part.trim();
       if(/^this Unit$/i.test(part)||/^a character in this Unit$/i.test(part))return {self:true};
@@ -174,7 +175,7 @@ function selAlts(sel){
       body=body.replace(/\b(?:Primary|Secondary|Supporting)\b/g,'').trim();
       return {self:false,roles,tagsAny:body?body.split(/ or /).map(t=>t.trim()).filter(Boolean):[]};});
     if(res.some(a=>!a.self&&!a.tagsAny.length&&!a.roles.length))res=null;}
-  sel._alts=res;return res;}
+  ALTS.set(sel,res);return res;}
 function chooseOptions(g,p,unitId,sel,refChar){
   const out=[],me=refChar?[refChar]:unitChars(g,p,unitId);
   const rel=sel.rel==='allied'||sel.rel==='other'?'ally':sel.rel==='enemy'?'enemy':'any';

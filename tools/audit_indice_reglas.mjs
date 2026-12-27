@@ -1,0 +1,89 @@
+// ORÁCULO DEL ÍNDICE FRASE A FRASE (auditoría 53). Comprueba sin intervención humana, contra el reglamento español (PDF), que:
+//  1) toda frase del índice tiene estado (cubierta | no_normativa | hueco) y que cubierta ⇒ tiene anclas;
+//  2) cada ancla citada existe y pasa: R:<id> (tests/test_rules_*.mjs → /tmp/ruleres), S:<etiqueta> (tools/test_sentences.mjs), O<nn>#<clave> (aserción nominal de un oráculo
+//     de partidas en data/audit_selfplay_std.json: ok[clave]>0 y V vacío; sin número: ''=oraculo, L=oraculoLos, C=oraculoCtl, M=oraculoMov);
+//  3) el reglamento no ha cambiado: se re-extrae el PDF y se compara huella por frase (frase nueva/distinta ⇒ error);
+//  4) el propio índice detecta sus corrupciones (autoprueba con 8 corrupciones).
+// Uso: node tools/audit_indice_reglas.mjs   (escribe audit/audit_indice_reglas.json; exit 1 si hay errores)
+import fs from 'fs';
+import {spawnSync} from 'child_process';
+const W='/home/claude/work',IDX=W+'/audit/rules_index.json',PDF='/mnt/user-data/uploads/0a1f1221-Reglas_Shatterpoint-1.pdf';
+const idx0=JSON.parse(fs.readFileSync(IDX));
+const sh=(c,a,o)=>spawnSync(c,a,{cwd:W+'/tools',encoding:'utf8',maxBuffer:1<<26,...o});
+// --- ejecutar las pruebas citadas (R: y S:)
+fs.rmSync('/tmp/ruleres',{recursive:true,force:true});fs.rmSync('/tmp/sentres',{recursive:true,force:true});
+const runs=[];
+const tests=fs.readdirSync(W+'/tools').filter(f=>/^test_rules_.*\.mjs$|^test_sentences\.mjs$|^test_end_order\.mjs$|^test_ops_order\.mjs$|^test_squad_rules\.mjs$|^test_movement_rules\.mjs$/.test(f));
+for(const t of tests){const r=sh('node',[t]);runs.push({t,status:r.status});}
+const passR=new Set(),failR=new Set();
+for(const f of fs.existsSync('/tmp/ruleres')?fs.readdirSync('/tmp/ruleres'):[]){const o=JSON.parse(fs.readFileSync('/tmp/ruleres/'+f));o.ok.forEach(i=>passR.add(String(i)));o.fail.forEach(i=>failR.add(String(i)));}
+const sres=fs.existsSync('/tmp/sentres/sentences.json')?JSON.parse(fs.readFileSync('/tmp/sentres/sentences.json')):{ok:[],fail:[]};
+const passS=new Set(sres.ok);
+const passT=new Set();for(const t of runs)if(t.status===0)passT.add(t.t.replace(/\.mjs$/,''));
+const OR=JSON.parse(fs.readFileSync(W+'/data/audit_selfplay_std.json'));
+const MAP={'':'oraculo',L:'oraculoLos',C:'oraculoCtl',M:'oraculoMov'};
+function anchorOk(a){let m;
+ if((m=a.match(/^R:(\d+)$/)))return passR.has(m[1])&&!failR.has(m[1])?null:`R:${m[1]} no pasa o no existe`;
+ if((m=a.match(/^T:(.+)$/)))return passT.has(m[1])?null:`T:${m[1]} no existe o sale con error`;
+ if((m=a.match(/^S:(.+)$/)))return passS.has(m[1])?null:`S:${m[1]} no existe o no pasa`;
+ if((m=a.match(/^O([LCM]?)(\d*)#(.+)$/))){const nom=m[2]?'oraculo'+m[2]:MAP[m[1]],o=OR[nom];if(!o)return `oráculo ${nom} no existe`;
+  if(o.V&&o.V.length)return `${nom} tiene violaciones`;if(!(o.ok&&o.ok[m[3]]>0))return `${nom}#${m[3]} no existe o 0 aserciones`;return null;}
+ return `ancla mal formada ${a}`;}
+// --- núcleo de comprobación (se reutiliza en la autoprueba)
+function check(idx,cur){const err=[];const seen=new Set();
+ for(const e of idx){
+  if(!['cubierta','no_normativa','hueco'].includes(e.st))err.push(`frase ${e.i}: estado inválido «${e.st}»`);
+  if(seen.has(e.i))err.push(`frase ${e.i}: duplicada`);seen.add(e.i);
+  if(e.st==='cubierta'){if(!e.a||!e.a.length)err.push(`frase ${e.i}: cubierta sin anclas`);else for(const a of e.a){const r=anchorOk(a);if(r)err.push(`frase ${e.i}: ${r}`);}}
+  if(e.st==='no_normativa'&&!e.why)err.push(`frase ${e.i}: no_normativa sin motivo`);}
+ const byI=new Map(idx.map(e=>[e.i,e]));
+ for(const c of cur){const e=byI.get(c.i);if(!e)err.push(`frase ${c.i} del reglamento no está en el índice (sin clasificar)`);else if(e.h!==c.h)err.push(`frase ${c.i}: huella distinta (reglamento cambiado)`);}
+ if(idx.length!==cur.length)err.push(`nº de frases: índice ${idx.length} vs reglamento ${cur.length}`);
+ return err;}
+// --- re-extracción del reglamento
+let cur=[],extractErr=null;
+if(fs.existsSync(PDF)){const r=sh('python3',['-W','ignore',W+'/audit/extract_rules.py','/tmp/re_sent.json'],{cwd:W+'/audit'});
+ if(r.status===0)cur=JSON.parse(fs.readFileSync('/tmp/re_sent.json')).map(s=>({i:s.i,h:s.h}));else extractErr='fallo al re-extraer el PDF';}
+else extractErr='PDF del reglamento no encontrado';
+const errors=check(idx0,cur);if(extractErr)errors.push(extractErr);
+for(const t of runs)if(t.status!==0)errors.push(`prueba ${t.t} sale con código ${t.status}`);
+// --- autoprueba: 8 corrupciones, cada una debe producir ≥1 error
+const clone=()=>JSON.parse(JSON.stringify(idx0));const firstCub=i=>i.findIndex(e=>e.st==='cubierta');
+const CORR=[
+ ['estado vacío',i=>{i[5].st='';}],
+ ['frase borrada',i=>{i.splice(300,1);}],
+ ['huella alterada',i=>{i[400].h='000000000000';}],
+ ['ancla R inexistente',i=>{i[firstCub(i)].a.push('R:99999');}],
+ ['ancla de oráculo inexistente',i=>{i[firstCub(i)].a.push('O11#no-existe-esta-clave');}],
+ ['ancla S inexistente',i=>{i[firstCub(i)].a.push('S:NO.existe');}],
+ ['cubierta sin anclas',i=>{i[firstCub(i)].a=[];}],
+ ['estado desconocido',i=>{i[700].st='tal-vez';}]];
+const base=cur.length?cur:idx0.map(x=>({i:x.i,h:x.h}));
+const self=CORR.map(([n,f])=>{const c=clone();f(c);const e=check(c,base);return{corrupcion:n,detectada:e.length>0};});
+for(const s of self)if(!s.detectada)errors.push('autoprueba: no detecta «'+s.corrupcion+'»');
+// --- medidas
+const cub=idx0.filter(e=>e.st==='cubierta'),cnt={};for(const e of cub)for(const a of new Set(e.a))cnt[a]=(cnt[a]||0)+1;
+const broad=a=>cnt[a]>6;
+const soloAmplias=cub.filter(e=>e.a.every(broad)).length,conEstrecha=cub.length-soloAmplias,conPropia=cub.filter(e=>e.own&&e.own.length).length;
+const porEstado={};for(const e of idx0)porEstado[e.st]=(porEstado[e.st]||0)+1;
+const noNorm={};for(const e of idx0)if(e.st==='no_normativa')noNorm[e.why]=(noNorm[e.why]||0)+1;
+const huecos=idx0.filter(e=>e.st==='hueco').map(e=>({i:e.i,pg:e.pg,w:e.w,cl:e.cl,why:e.why}));
+const rep={fecha:new Date().toISOString(),frases:idx0.length,porEstado,noNormativaPorMotivo:noNorm,huecos,
+ cubiertas:cub.length,conAnclaEstrecha:conEstrecha,soloAnclasAmplias:soloAmplias,conAserciónPuestaAEsaFrase:conPropia,
+ anclasDistintas:Object.keys(cnt).length,anclasAmplias:Object.keys(cnt).filter(broad).length,
+ pruebasEjecutadas:runs.length,autoprueba:self,errores:errors,
+ dudas:[
+  {frases:'1349-1356',tema:'Mismo nivel de altura cuando la distancia vertical es EXACTAMENTE Alcance 2',decision:'el motor lo trata como mismo nivel (≤ G2)',prueba:'S:NIV.igual-g2-duda',pregunta:'En una mesa real, ¿se considera mismo nivel cuando la altura coincide justo con la plantilla de Alcance 2?'},
+  {frases:'734-737, 1051-1064',tema:'Longitud de las plantillas de movimiento (avance/carrera): el libro no da medidas',decision:'avance 150 mm y carrera 84,1 mm (mediciones publicadas de las herramientas del mod)',prueba:'S:MOV.avance-plantilla',pregunta:'¿Coinciden estas longitudes con tus plantillas físicas (avance y carrera)?'},
+  {frases:'1380-1383, 1362-1372',tema:'«Cualquier parte de la peana» para la línea de visión: se muestrea el perímetro (72 puntos) en vez de resolverlo de forma exacta',decision:'muestreo de 11 puntos y, si falla, 72 puntos por peana',prueba:'O40#l-los-motor-vs-oraculo',pregunta:'¿Hay algún caso real de LOS rozando una esquina que el motor resuelva distinto de la mesa?'}],
+ limites:[
+  'La cobertura de la mayoría de frases se ancla por CLÚSTER/tema (sección del reglamento), no una aserción por frase: '+soloAmplias+' de '+cub.length+' frases cubiertas dependen solo de anclas citadas por más de 6 frases; '+conEstrecha+' tienen algún ancla estrecha y solo '+conPropia+' tienen una aserción puesta a mano a esa frase (tools/test_sentences.mjs). Esto NO demuestra una aserción por frase.',
+  'La asignación frase→clúster procede de rangos de índice puestos a mano (audit/clusters.py) tras leer todo el reglamento; un error de rango asignaría anclas del tema equivocado y este oráculo no lo detecta.',
+  'Las anclas O<nn># leen el último audit_selfplay_std.json; el oráculo del índice no relanza las partidas IA vs IA (se ejecutan en cada auditoría).',
+  'Las '+(porEstado.no_normativa||0)+' frases no_normativa se clasifican por heurística (págs. 1-5, pies, arte, ejemplos con personajes concretos, narrativa, fragmentos <18 caracteres y la hoja de referencia p.40 que repite otras secciones); una frase normativa mal marcada como ejemplo quedaría sin vigilar.',
+  'ORDEN-EFECTOS 1394-1397 (reactivas simultáneas, orden entre jugadores, atacante primero): sin prueba por frase; hueco declarado. Solo 1398 (el jugador elige el orden de sus propios efectos) tiene prueba (T:test_end_order, T:test_ops_order).',
+  'La extracción del PDF puede partir o unir frases de otro modo si cambia la versión de PyMuPDF; el oráculo lo marcaría como reglamento cambiado (error), no como fallo del motor.',
+  'No se han suministrado registros de partidas reales (mesa o Tabletop Simulator): no se ha comparado el motor con partidas reales.']};
+fs.writeFileSync(W+'/audit/audit_indice_reglas.json',JSON.stringify(rep,null,1));
+console.log(JSON.stringify({frases:rep.frases,porEstado,cubiertas:rep.cubiertas,conAnclaEstrecha:conEstrecha,soloAmplias,aserciónPorFrase:conPropia,huecos:huecos.length,autoprueba:self.filter(s=>s.detectada).length+'/8',errores:errors.length},null,1));
+errors.slice(0,40).forEach(e=>console.log('ERR',e));process.exit(errors.length?1:0);

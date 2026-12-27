@@ -1,0 +1,104 @@
+import json,re
+from clusters import RANGES,EJEMPLOS,NARRATIVA
+S=json.load(open('rules_sentences_full.json'))
+cl={}
+for a,b,c in RANGES:
+    for i in range(a,b+1): cl[i]=c
+inr=lambda i,L:any(a<=i<=b for a,b in L)
+O=lambda n,*k:[f'O{n}#{x}' for x in k]
+Rr=lambda *k:[f'R:{x}' for x in k]
+Ss=lambda *k:[f'S:{x}' for x in k]
+CA={
+'MISION-SET':O(21,'mision-fases','mision-ids','mision-tamano'),
+'VICTORIA':O(20,'victoria-cuenta','victoria-partida','victoria-uno'),
+'MISION-PRIORITARIO':O(21,'prioridad-tirada','prioridad-fase1','prioridad-dos','prioridad-ficha','prioridad-una-sp'),
+'CARTAS-MISION':O(21,'mision-cartas-fase','mision-iconos','reveal-carta','reveal-opciones','mision-simetria'),
+'OBJ-FICHAS':O(21,'reveal-ficha','reveal-control','ploy-obj-control')+Rr(346),
+'MEDIDOR-DEF':O(20,'medidor-casillas','medidor-ficha-rango','medidor-contiguo'),
+'DEF-UNIDADES':O(9,'esc-composicion','esc-3-unidades','esc-unico','esc-era','esc-puntos','esc-6-unidades')+Rr(309),
+'PERFIL-DATOS':O(11,'datos-aguante','datos-resistencia','datos-tabla-rangos')+O(13,'datos-aguante-entero'),
+'ORDEN-MAZO':O(10,'cartas-conserva','revelar-top','revelar-pdf')+Rr(113,397),
+'CAPACIDADES':Rr(118,119,120,124,126,127,135)+O(13,'datos-tipo-capacidad','datos-innata-sin-coste')+O(15,'datos-activas-reactivas','tactica-tipo'),
+'FUERZA-COSTE':O(13,'coste-capacidad','coste-variable-extra','fuerza-rango')+O(15,'uso-limite-turno','reactiva-una-por-evento'),
+'POSTURA':O(22,'postura-inicial-opciones','postura-flip-una-vez','postura-flip-oferta')+O(25,'flip-una-vez','flip-cara','flip-no-accion-ni-fuerza'),
+'POSTURA-DATOS':O(22,'postura-datos-motor','postura-estatico-caras','postura-estatico-alcance','postura-estatico-arbol','postura-estatico-puntuacion'),
+'PERICIA-TABLAS':O(16,'tabla-exitos','tabla-criticos','tabla-impactos','tabla-bloqueos','tabla-cambios-anunciados','tabla-efectos-presentes','datos-tabla-orden'),
+'EFECTOS-GENERAL':Rr(233,236,237,244,245,246,248,250)+O(24,'efecto-estado-falta','efecto-desplaza-falta','efecto-personal-orden','efecto-estado-duplicado'),
+'FUERZA-RESERVA':Rr(260,261,263,265,266)+O(13,'fuerza-reserva-constante','fuerza-libro-cuentas'),
+'MEDICION':Ss('MED.vertical-ignorada','MED.desde-peana','MED.alcance1-grosor','MED.alcances-2-5','MED.contacto-cuenta','MED.dentro-de-si-mismo','MED.banda-minima')+Rr(283,285)+O(12,'datos-cinco-alcances'),
+'EQUIPO-ESCUADRAS':O(9,'esc-composicion','esc-era','esc-puntos','esc-unico','esc-3-unidades'),
+'INICIAL':Rr(312,313,314,315,316)+O(9,'primer-tirada','ini-fuerza','ini-lucha-0','ini-momentum','ini-reclamadas'),
+'MISION-PREP':O(21,'mision-fases','mision-cartas-fase','mision-ids','reveal-carta'),
+'CAMPO-TERRENO':Ss('CAMPO.90cm')+O(17,'escenario-campo','escenario-solape-peanas','escenario-sobre-infranqueable','campo'),
+'OBJ-CONTROL':['OC#control-objetivo']+Rr(767)+O(21,'ploy-obj-control'),
+'MEDIDOR':Rr(358,366,376,378,381)+O(20,'medidor-movimiento','medidor-duplicado','victoria-reinicio','medidor-escenario-reset'),
+'PREDOMINIO':O(20,'predominio-cuenta','medidor-ficha-sobre-predominio','medidor-escenario-predominio')+Rr(414),
+'PREPARACION-PARTIDA':O(9,'despl-elige-set','despl-elige-lado','despl-alterna','despl-primaria-primero','despl-primaria-borde','despl-resto-g1','despl-dentro','postura-tras-despliegue','despl-4-escuadras'),
+'TURNO':O(10,'turno-alterna','activar-descarte','revelar-top')+O(9,'turno1-numero','turno1-primer-jugador','turno1-sin-marcador')+Rr(414,420,425,426),
+'ORDEN-RESERVA':O(10,'reserva-condiciones','reserva-guarda','reserva-coste','reserva-una-por-turno','reserva-revela-siguiente','reserva-tomar-ok')+Rr(428,429,430,439,443,444,449),
+'ORDEN-RENOVAR':O(10,'refresco-fuerza','refresco-mazo')+Rr(437,441,465,476,477),
+'ACCIONES':O(13,'acciones-max','accion-repetida','accion-habilidad-ledger','habilidad-accion-una','concentracion-dado','concentracion-fichas','concentracion-no-persiste')+Rr(459,461,469),
+'ACTIVACION':O(10,'activ-herida','activ-acciones')+Rr(769,774,901,903,904,928)+O(11,'herida-termina-activacion'),
+'MULTI-PERSONAJE':Rr(490,491,493,1004,1002),
+'MOV-TIPOS':Rr(500,501,502,503,505,507)+['OL#trabado-avanza-502','OL#no-trepar-trabado-505']+['OM#mov-elevacion','OM#mov-campo']+Ss('MOV.avance-no-termina-mas-alto'),
+'MOV-EMPUJAR':Rr(512,513,578,579,583,584)+O(12,'empuja-longitud','empuja-direccion','empuja-atraviesa','empuja-parada-injustificada'),
+'MOV-GENERAL':Rr(527,539)+Ss('MOV.dentro-campo')+O(12,'empuja-escenario-vivo'),
+'SOLAPAMIENTO':Rr(525,526,530,532)+O(17,'escenario-solape-peanas','escenario-peana-rechazado','escenario-peana-otra-elevacion')+Ss('MOV.no-solapa-peana'),
+'MOV-PLANTILLAS':Rr(547,550,555,558,564,571)+['OM#mov-distancia']+Ss('MOV.avance-plantilla','MOV.carrera-plantilla'),
+'MOV-COLOCAR':Rr(599,600,601),
+'ATAQUE-GENERAL':Rr(603,606,607,618),
+'ATAQUE-TIPOS-TRABAR':Rr(609,610,612,613,614,615,616,617,619,622,623,624)+['OL#ranged-LOS-624','OL#ranged-alcance-624','OL#ranged-libre-610','OL#melee-enzarzado-612','OL#trabado-motor-vs-oraculo']+Ss('TRAB.alcance2-nivel-los','TRAB.sin-los-no-trabado'),
+'DADOS':O(11,'dados-caras','dados-distribucion')+O(18,'dados-ataque-exacto','dados-ataque-minimo')+O(37,'d-exacto'),
+'PUNTUACIONES':O(16,'exitos-suma','bloqueos-cuenta','criticos-cuenta','impactos-restantes')+Rr(709,710,711,712),
+'ARBOL':Rr(652,656,657,659,660)+O(19,'arbol-inicio','arbol-izquierda','arbol-camino','arbol-repite','arbol-dano-exacto'),
+'ICONOS-EFECTOS':Rr(670,671,672,673,674)+O(24,'efecto-desplaza-falta','efecto-desplaza-sobra','efecto-estado-falta','efecto-personal-falta','estatico-dirigidos-exactos'),
+'ATAQUE-SECUENCIA':Rr(684,685,689,690,691,694,695,697,698,701,709,710,711,712,713)+['O#paso7-exitos','O#paso7-bloqueos'],
+'DANO-HERIDA':Rr(678,679,680,681,683)+O(11,'dano-aplicado-ok','dano-reserva-cota','herida-umbral','herida-momentum','herida-sin-dano'),
+'LESION':Rr(774)+O(11,'herida-aguante')+O(10,'activ-herida'),
+'DERROTA':Rr(420,777,778,779,780)+O(11,'derrota-personajes','derrota-carta-mazo','derrota-lesiones','derrota-carta'),
+'ESTADOS':Rr(785,787,788,793,794,795,796,797,798,799,801,802)+O(14,'cond-claves','extenuado-escenario-3','extenuado-pago-quita','inmov-intento-consume')+O(11,'desarmado-sin-pericia','expuesto-sin-pericia'),
+'TERRENO-NIVELES':Ss('NIV.menor-g2-mismo','NIV.mayor-g2-distinto')+O(40,'s-nivel')+O(42,'m-elevacion'),
+'TERRENO-CUALIDADES':Ss('TERR.obstruida-bloquea-LOS','TERR.despejada-no-bloquea','TERR.nivel-propio-ve')+O(17,'sobre-infranqueable','escenario-muro-rechazado')+O(23,'oraculo-muro-bloquea','oraculo-despejado'),
+'PUNTOS-ACCESO':Rr(834,835,836,838,839,840,841)+O(14,'ingress-escenario-elevacion','ingress-escenario-destino','ingress-escenario-lejos','ingress-escenario-justo'),
+'LOS':Ss('TERR.libre-ve','TERR.obstruida-bloquea-LOS')+O(40,'l-los-motor-vs-oraculo','l-los-centro','l-los-simetrico-nivel')+['OL#los-motor-vs-oraculo'],
+'COBERTURA':Rr(904)+O(12,'cobertura-fichas','resguardo-no-negativo','resguardo-sube-anunciado','resguardo-enzarzada','resguardo-activacion')+O(40,'l-cobertura-terreno')+O(41,'c-exacto-dados','c-melee-sin-cover'),
+'PALABRAS-CLAVE':Rr(941,942,944,947)+O(18,'datos-seis-claves','datos-clave-texto','inmunidad-condicion','tenaz-sin-clave')+O(43,'t-tenaz-total')+O(44,'i-estado-inmune'),
+}
+# clústeres no cubiertos por prueba propia: se declaran HUECO (no se disfrazan)
+HUECO_CL={'ORDEN-EFECTOS':'orden de resolución de efectos simultáneos entre jugadores/reactivas (1394-1397): sin prueba por frase; solo 1398 (orden propio) vigilada'}
+# clústeres que repiten reglas ya vigiladas en otras secciones
+RESUMEN={'REFERENCIA-P40':'hoja de referencia: repite secciones ya vigiladas (pasos del ataque 684-713 y turno); no añade regla nueva'}
+NOTNORM_CL={'ART','MOV-EJEMPLOS','EJEMPLO-ATAQUE'}
+# anclas PROPIAS por rango de frases (sección 'S:'): frases que una aserción concreta vigila
+OWN=[(1398,1398,['T:test_end_order','T:test_ops_order']),(727,728,['S:MED.vertical-ignorada']),(730,730,['S:MED.contacto-cuenta']),(731,733,['S:MED.alcance1-grosor','S:MED.alcances-2-5']),(739,740,['S:MED.desde-peana']),(742,743,['S:MED.dentro-de-si-mismo','S:MED.contacto-cuenta']),
+(799,799,['S:CAMPO.90cm']),(1349,1352,['S:NIV.mayor-g2-distinto']),(1355,1355,['S:NIV.menor-g2-mismo']),(1356,1356,['S:NIV.mayor-g2-distinto']),(1362,1362,['S:TERR.despejada-no-bloquea']),(1364,1364,['S:TERR.obstruida-bloquea-LOS']),(1372,1372,['S:TERR.despejada-no-bloquea']),
+(1119,1119,['S:TRAB.alcance2-nivel-los']),(1045,1047,['S:MOV.no-solapa-peana']),(1040,1041,['S:MOV.dentro-campo']),(312,316,['R:312','R:313','R:314','R:315','R:316']),
+(1005,1006,['S:MOV.avance-no-termina-mas-alto']),(1056,1057,['S:MOV.avance-plantilla']),(1062,1064,['S:MOV.carrera-plantilla'])]
+VERB=re.compile(r'\b(puede|pueden|debe|deben|no|se|es|son|tiene|tienen|cada|cuando|si|tras|al|el|la|los|las|un|una)\b',re.I)
+idx=[]
+for s in S:
+    i=s['i'];c=cl.get(i)
+    w=' '.join(s['t'].split()[:6])
+    st='hueco';why=''
+    if s['pg']<=5: st,why='no_normativa','créditos/componentes (págs. 1-5)'
+    elif s['blk']=='pie': st,why='no_normativa','pie de página'
+    elif c is None: st,why='no_normativa','fuera de las secciones de reglas'
+    elif c in NOTNORM_CL: st,why='no_normativa','ejemplo/ilustración/arte'
+    elif inr(i,EJEMPLOS): st,why='no_normativa','frase de ejemplo con personajes concretos'
+    elif inr(i,NARRATIVA): st,why='no_normativa','narrativa o remisión de página'
+    elif len(s['t'])<18: st,why='no_normativa','fragmento (<18 caracteres)'
+    elif c in RESUMEN: st,why='no_normativa',RESUMEN[c]
+    elif c in HUECO_CL and not any(a<=i<=b for a,b,L in OWN if any(x.startswith('T:') for x in L)): st,why='hueco',HUECO_CL[c]
+    elif c in CA: st='cubierta'
+    elif c in HUECO_CL: st='cubierta'
+    e={'i':i,'pg':s['pg'],'h':s['h'],'w':w,'cl':c,'st':st}
+    if why:e['why']=why
+    if st=='cubierta':
+        own=[x for a,b,L in OWN if a<=i<=b for x in L]
+        e['a']=own+CA.get(c,[])
+        e['own']=own
+    idx.append(e)
+json.dump(idx,open('rules_index.json','w'),ensure_ascii=False,indent=0)
+from collections import Counter
+print(Counter(e['st'] for e in idx));print(Counter(e['cl'] for e in idx if e['st']=='hueco'))
+print('con ancla propia',sum(1 for e in idx if e.get('own')))

@@ -1221,3 +1221,4 @@ PASO 126: auditoría 49 (oráculo 49, Ventajas KO: Provide Intel, Fortified Posi
 PASO 127: auditoría 50 (oráculo 50, Ventajas KO: Covert Operations, Lie in Wait, Sleeper Agent, Deft, Operator, Silver Tongued). Motor sin cambios; 0 violaciones reales; mutaciones 10/10; smoke EXIT 0 / 0 SLOW.
 PASO 128: auditoría 51 (oráculo de selectores choose/damage_up_to); fallo real corregido en chooseOptions (selAlts); commit local, sin push.
 PASO 129: auditoría 52 (oráculo de objetivos choose_obj/contesting/near_own); 0 violaciones reales; commit local, sin push.
+PASO 130: auditoría 53 FRASE A FRASE (índice de 1616 frases del PDF español; oráculo audit_indice_reglas.mjs, autoprueba 8/8, test_sentences.mjs 22 aserciones, mutaciones 13/13). Fallo real: caché `_alts` de selAlts alteraba el estado hasheado (test_undo 9/44 divergencias) → WeakMap; fallo de UI: menú cortado en horizontal 844×390 corregido. Commit local, sin push, sin publicar.

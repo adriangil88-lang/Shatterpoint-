@@ -1,0 +1,39 @@
+// Aserciones por frase (auditoría frase a frase del reglamento en español, PDF de 40 págs.). Cada A(etiqueta,cond,msg) documenta entre paréntesis los índices de frase
+// de audit/rules_sentences_full.json que vigila. Escribe /tmp/sentres/sentences.json {ok:[etiquetas],fail:[...]}; el oráculo del índice (audit_indice_reglas.mjs) cita estas etiquetas.
+import fs from 'fs';
+import {CFG,rangeMM,gap,rangeBand,inRange,sameLevel,hasLOS,inField,engagedWith,coverFromTerrain,canMoveTo} from '../ui/engine/geometry.js';
+const ok=new Set(),bad=new Set();
+export const A=(t,c,m)=>{if(c)ok.add(t);else{bad.add(t);console.log('FALLO',t,m||'');}};
+const ch=(x,y,z=0,r=20)=>({id:x+'_'+y+'_'+z,x,y,z,r});
+// MEDICIÓN (726-746)
+A('MED.vertical-ignorada',gap(ch(100,100,0),ch(200,100,500))===gap(ch(100,100,0),ch(200,100,0)),'727: la distancia vertical no cuenta al medir (726-728)');
+A('MED.desde-peana',Math.abs(gap(ch(100,100),ch(200,100))-(100-40))<1e-9,'740: se mide desde la peana (borde a borde)');
+A('MED.alcance1-grosor',Math.abs(rangeMM(1)-25.4)<1e-9,'733: alcance 1 = grosor de plantilla (1")');
+A('MED.alcances-2-5',[2,3,4,5].every((n,i)=>Math.abs(rangeMM(n)-[76.2,152.4,203.2,254][i])<1e-9),'732: 4 plantillas de alcance 2..5 (3",6",8",10")');
+A('MED.contacto-cuenta',inRange(ch(0,0),ch(40+rangeMM(2),0),2)&&!inRange(ch(0,0),ch(40+rangeMM(2)+1,0),2),'739/742/746: contacto con la plantilla = dentro del alcance');
+A('MED.dentro-de-si-mismo',inRange(ch(10,10),ch(10,10),1),'743: un objeto está dentro de alcance de sí mismo');
+A('MED.banda-minima',rangeBand(ch(0,0),ch(40+30,0))===2&&rangeBand(ch(0,0),ch(40+rangeMM(5)+5,0))===null,'731: alcance mínimo que cubre la distancia; >5 → ninguno');
+// CAMPO (799)
+A('CAMPO.90cm',CFG.field===900&&inField(ch(20,20))&&!inField(ch(10,20)),'799: campo de 90x90 cm; la peana debe quedar dentro');
+// NIVELES DE ALTURA (1349-1356, 1367-1368)
+A('NIV.menor-g2-mismo',sameLevel(ch(0,0,0),ch(0,0,rangeMM(2)-1)),'1355: distancia vertical menor de G2 = mismo nivel');
+A('NIV.mayor-g2-distinto',!sameLevel(ch(0,0,0),ch(0,0,rangeMM(2)+1)),'1356/1351: mayor de G2 = nivel distinto');
+A('NIV.igual-g2-duda',sameLevel(ch(0,0,0),ch(0,0,rangeMM(2))),'DUDA 1355/1356: exactamente G2 no lo cubre el libro; el motor lo trata como mismo nivel (≤ G2)');
+// TERRENO: despejado/obstruido (1361-1364, 1372)
+{const muro={shape:'rect',x:150,y:50,w:20,h:100,top:rangeMM(2)*3,obstructed:true,impassable:true},desp={...muro,obstructed:false,impassable:false};
+ A('TERR.obstruida-bloquea-LOS',!hasLOS(ch(100,100,0),ch(220,100,0),[muro]),'1364: parte obstruida no permite trazar LOS');
+ A('TERR.despejada-no-bloquea',hasLOS(ch(100,100,0),ch(220,100,0),[desp]),'1362/1372: parte despejada no bloquea LOS');
+ A('TERR.libre-ve',hasLOS(ch(100,100,0),ch(220,100,0),[]),'LOS sin terreno');
+ A('TERR.nivel-propio-ve',hasLOS(ch(100,100,rangeMM(2)*3),ch(220,100,0),[muro]),'LOS desde mayor nivel que el obstáculo');}
+// TRABADO (1119): alcance 2, mismo nivel, LOS
+A('TRAB.alcance2-nivel-los',engagedWith(ch(0,0),ch(40+rangeMM(2),0),[])&&!engagedWith(ch(0,0),ch(40+rangeMM(2)+2,0),[])&&!engagedWith(ch(0,0,0),ch(60,0,rangeMM(2)+5),[]),'1119: trabado = enemigo a alcance 2 y mismo nivel con LOS');
+{const muro={shape:'rect',x:150,y:0,w:20,h:300,top:rangeMM(2)*3,obstructed:true,impassable:true};A('TRAB.sin-los-no-trabado',!engagedWith(ch(100,100),ch(200,100),[muro])&&engagedWith(ch(100,100),ch(200,100),[]),'1119: sin línea de visión no hay trabado');}
+// MOVIMIENTO sobre peanas (1044-1050, 1036-1037)
+A('MOV.no-solapa-peana',!canMoveTo(ch(100,100),{x:150,y:100},'advance',[ch(100,100),ch(150,100)],[]).ok&&canMoveTo(ch(100,100),{x:190,y:100},'advance',[ch(100,100),ch(150,100)],[]).ok,'1045-1047: no terminar solapando otra peana al mismo nivel');
+A('MOV.dentro-campo',!canMoveTo(ch(30,100),{x:5,y:100},'advance',[ch(30,100)],[]).ok,'1040-1041: no terminar fuera del campo');
+A('MOV.avance-plantilla',canMoveTo(ch(300,300),{x:300+150+40,y:300},'advance',[],[]).ok&&!canMoveTo(ch(300,300),{x:300+150+41,y:300},'advance',[],[]).ok,'1051-1057: avance limitado por la plantilla (+ radios)');
+A('MOV.carrera-plantilla',canMoveTo(ch(300,300),{x:300+84.1+40,y:300},'run',[],[]).ok&&!canMoveTo(ch(300,300),{x:300+84.1+41,y:300},'run',[],[]).ok,'1058-1064: carrera limitada por la plantilla');
+{const alto={shape:'rect',x:400,y:250,w:100,h:100,top:rangeMM(2)*2,obstructed:false,impassable:false};
+ A('MOV.avance-no-termina-mas-alto',!canMoveTo(ch(380,300),{x:420,y:300},'advance',[],[alto]).ok&&canMoveTo(ch(380,300),{x:420,y:300},'climb',[],[alto]).ok,'1000-1006: avanzar/correr no puede acabar a mayor elevación; trepar sí');}
+fs.mkdirSync('/tmp/sentres',{recursive:true});fs.writeFileSync('/tmp/sentres/sentences.json',JSON.stringify({ok:[...ok].filter(t=>!bad.has(t)),fail:[...bad]}));
+console.log('sentences:',ok.size,'ok',bad.size,'fail');process.exit(bad.size?1:0);

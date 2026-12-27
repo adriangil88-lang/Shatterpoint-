@@ -1,0 +1,122 @@
+{
+ "fecha": "2026-12-27T21:18:33.976Z",
+ "frases": 1616,
+ "porEstado": {
+  "no_normativa": 851,
+  "cubierta": 761,
+  "hueco": 4
+ },
+ "noNormativaPorMotivo": {
+  "créditos/componentes (págs. 1-5)": 260,
+  "narrativa o remisión de página": 49,
+  "ejemplo/ilustración/arte": 89,
+  "pie de página": 186,
+  "fragmento (<18 caracteres)": 188,
+  "frase de ejemplo con personajes concretos": 69,
+  "hoja de referencia: repite secciones ya vigiladas (pasos del ataque 684-713 y turno); no añade regla nueva": 10
+ },
+ "huecos": [
+  {
+   "i": 1394,
+   "pg": 38,
+   "w": "ORDEN DE EFECTOS Si los jugadores",
+   "cl": "ORDEN-EFECTOS",
+   "why": "orden de resolución de efectos simultáneos entre jugadores/reactivas (1394-1397): sin prueba por frase; solo 1398 (orden propio) vigilada"
+  },
+  {
+   "i": 1395,
+   "pg": 38,
+   "w": "Si, en cualquier momento en que",
+   "cl": "ORDEN-EFECTOS",
+   "why": "orden de resolución de efectos simultáneos entre jugadores/reactivas (1394-1397): sin prueba por frase; solo 1398 (orden propio) vigilada"
+  },
+  {
+   "i": 1396,
+   "pg": 38,
+   "w": "Después de que todos los efectos",
+   "cl": "ORDEN-EFECTOS",
+   "why": "orden de resolución de efectos simultáneos entre jugadores/reactivas (1394-1397): sin prueba por frase; solo 1398 (orden propio) vigilada"
+  },
+  {
+   "i": 1397,
+   "pg": 38,
+   "w": "Si un jugador está atacando, el",
+   "cl": "ORDEN-EFECTOS",
+   "why": "orden de resolución de efectos simultáneos entre jugadores/reactivas (1394-1397): sin prueba por frase; solo 1398 (orden propio) vigilada"
+  }
+ ],
+ "cubiertas": 761,
+ "conAnclaEstrecha": 62,
+ "soloAnclasAmplias": 699,
+ "conAserciónPuestaAEsaFrase": 35,
+ "anclasDistintas": 388,
+ "anclasAmplias": 319,
+ "pruebasEjecutadas": 20,
+ "autoprueba": [
+  {
+   "corrupcion": "estado vacío",
+   "detectada": true
+  },
+  {
+   "corrupcion": "frase borrada",
+   "detectada": true
+  },
+  {
+   "corrupcion": "huella alterada",
+   "detectada": true
+  },
+  {
+   "corrupcion": "ancla R inexistente",
+   "detectada": true
+  },
+  {
+   "corrupcion": "ancla de oráculo inexistente",
+   "detectada": true
+  },
+  {
+   "corrupcion": "ancla S inexistente",
+   "detectada": true
+  },
+  {
+   "corrupcion": "cubierta sin anclas",
+   "detectada": true
+  },
+  {
+   "corrupcion": "estado desconocido",
+   "detectada": true
+  }
+ ],
+ "errores": [],
+ "dudas": [
+  {
+   "frases": "1349-1356",
+   "tema": "Mismo nivel de altura cuando la distancia vertical es EXACTAMENTE Alcance 2",
+   "decision": "el motor lo trata como mismo nivel (≤ G2)",
+   "prueba": "S:NIV.igual-g2-duda",
+   "pregunta": "En una mesa real, ¿se considera mismo nivel cuando la altura coincide justo con la plantilla de Alcance 2?"
+  },
+  {
+   "frases": "734-737, 1051-1064",
+   "tema": "Longitud de las plantillas de movimiento (avance/carrera): el libro no da medidas",
+   "decision": "avance 150 mm y carrera 84,1 mm (mediciones publicadas de las herramientas del mod)",
+   "prueba": "S:MOV.avance-plantilla",
+   "pregunta": "¿Coinciden estas longitudes con tus plantillas físicas (avance y carrera)?"
+  },
+  {
+   "frases": "1380-1383, 1362-1372",
+   "tema": "«Cualquier parte de la peana» para la línea de visión: se muestrea el perímetro (72 puntos) en vez de resolverlo de forma exacta",
+   "decision": "muestreo de 11 puntos y, si falla, 72 puntos por peana",
+   "prueba": "O40#l-los-motor-vs-oraculo",
+   "pregunta": "¿Hay algún caso real de LOS rozando una esquina que el motor resuelva distinto de la mesa?"
+  }
+ ],
+ "limites": [
+  "La cobertura de la mayoría de frases se ancla por CLÚSTER/tema (sección del reglamento), no una aserción por frase: 699 de 761 frases cubiertas dependen solo de anclas citadas por más de 6 frases; 62 tienen algún ancla estrecha y solo 35 tienen una aserción puesta a mano a esa frase (tools/test_sentences.mjs). Esto NO demuestra una aserción por frase.",
+  "La asignación frase→clúster procede de rangos de índice puestos a mano (audit/clusters.py) tras leer todo el reglamento; un error de rango asignaría anclas del tema equivocado y este oráculo no lo detecta.",
+  "Las anclas O<nn># leen el último audit_selfplay_std.json; el oráculo del índice no relanza las partidas IA vs IA (se ejecutan en cada auditoría).",
+  "Las 851 frases no_normativa se clasifican por heurística (págs. 1-5, pies, arte, ejemplos con personajes concretos, narrativa, fragmentos <18 caracteres y la hoja de referencia p.40 que repite otras secciones); una frase normativa mal marcada como ejemplo quedaría sin vigilar.",
+  "ORDEN-EFECTOS 1394-1397 (reactivas simultáneas, orden entre jugadores, atacante primero): sin prueba por frase; hueco declarado. Solo 1398 (el jugador elige el orden de sus propios efectos) tiene prueba (T:test_end_order, T:test_ops_order).",
+  "La extracción del PDF puede partir o unir frases de otro modo si cambia la versión de PyMuPDF; el oráculo lo marcaría como reglamento cambiado (error), no como fallo del motor.",
+  "No se han suministrado registros de partidas reales (mesa o Tabletop Simulator): no se ha comparado el motor con partidas reales."
+ ]
+}

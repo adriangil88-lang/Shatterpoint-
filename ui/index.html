@@ -27,9 +27,11 @@ button{background:#232c3f;color:var(--tx);border:1px solid #38445c;border-radius
 #mbox{background:var(--pn);border:1px solid #38445c;border-radius:12px;padding:16px;max-width:min(92vw,520px);max-height:84vh;overflow:auto}
 #mbox h3{margin:0 0 8px;color:var(--ac)}#mrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;justify-content:flex-end}
 .stk{display:flex;gap:8px;align-items:center;padding:6px;border:1px solid var(--bd);border-radius:8px;margin:4px 0}.stk img{width:90px;border-radius:4px}
-#menu{position:fixed;inset:0;z-index:30;background:linear-gradient(#0b0d12,#162036);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:20px;text-align:center;overflow:auto}
+#menu{position:fixed;inset:0;z-index:30;background:linear-gradient(#0b0d12,#162036);display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:10px;padding:20px;text-align:center;overflow:auto;-webkit-overflow-scrolling:touch}#menu>:first-child{margin-top:auto}#menu>:last-child{margin-bottom:auto}
 #menu .grid{display:grid;grid-template-columns:repeat(2,minmax(150px,1fr));gap:8px;width:min(92vw,520px)}#menu .grid button{width:100%}#menu .wide{grid-column:1/-1}
 #menu h1{margin:0;color:var(--ac);font-size:2em;letter-spacing:.06em}#menu textarea{width:min(92vw,520px);height:90px;background:#0f1522;color:var(--tx);border:1px solid #38445c;border-radius:8px;font-size:11px}
+/* horizontal bajo (móvil 844×390): el menú se centraba y se cortaba arriba y abajo sin poder desplazarse → arriba alineado, desplazable y rejilla de 3 columnas */
+@media (orientation:landscape) and (max-height:520px){#menu{padding:8px 12px;gap:6px}#menu h1{font-size:1.4em}#menu .grid{grid-template-columns:repeat(3,minmax(120px,1fr));width:min(96vw,760px)}}
 .hide{display:none!important}
 #toasts{position:fixed;left:50%;bottom:calc(max(6px,env(safe-area-inset-bottom)) + 38vh);transform:translateX(-50%);display:flex;flex-direction:column;gap:4px;align-items:center;z-index:20;pointer-events:none}
 .toast{background:#0c1220ee;border:1px solid var(--ac);border-radius:18px;padding:6px 14px;max-width:88vw;animation:tin .25s}@keyframes tin{from{opacity:0;transform:translateY(8px)}}
