@@ -163,6 +163,18 @@ export function tacticsFor(g,p,unitId){
       (o.op!=='remove_all_dmg_cond'||o.who.raw==='if it does not have [STRAIN], it')&&
       (o.op!=='heal_or_cond'||(selOk(o.who)&&o.who.unit&&o.who.all&&o.who.rel==='allied'&&o.who.range!=null&&o.dmg===1))));
 }
+// «A or an B»: el texto del selector con alternativas se interpreta alternativa a alternativa (cada una con sus propias etiquetas/rol); los datos aplanan etiquetas y roles y se perdía la unión.
+function selAlts(sel){
+  if(sel._alts!==undefined)return sel._alts;const raw=sel.raw||'';let res=null;
+  if((/ or (?:an?|another|this) /i.test(raw)||(sel.tags||[]).some(t=>/ (?:Primary|Secondary|Supporting)$/.test(t)))&&!/Engaged|\bLOS\b|of (?:two|that)/i.test(raw)){
+    res=raw.split(/ or (?=(?:an?|another|this)\b)/i).map(part=>{part=part.trim();
+      if(/^this Unit$/i.test(part)||/^a character in this Unit$/i.test(part))return {self:true};
+      let body=part.replace(/^(?:another|an?)\s+/i,'').replace(/^(?:allied|enemy)\s+/i,'').replace(/\b(?:character|Unit)s?\b.*$/i,'');
+      const roles=['Primary','Secondary','Supporting'].filter(r=>new RegExp('\\b'+r+'\\b').test(body));
+      body=body.replace(/\b(?:Primary|Secondary|Supporting)\b/g,'').trim();
+      return {self:false,roles,tagsAny:body?body.split(/ or /).map(t=>t.trim()).filter(Boolean):[]};});
+    if(res.some(a=>!a.self&&!a.tagsAny.length&&!a.roles.length))res=null;}
+  sel._alts=res;return res;}
 function chooseOptions(g,p,unitId,sel,refChar){
   const out=[],me=refChar?[refChar]:unitChars(g,p,unitId);
   const rel=sel.rel==='allied'||sel.rel==='other'?'ally':sel.rel==='enemy'?'enemy':'any';
@@ -175,11 +187,13 @@ function chooseOptions(g,p,unitId,sel,refChar){
     if(anotherSelf&&c.owner===p&&c.unit===unitId&&sel.unit)continue;
     if(anotherSelf&&c.owner===p&&c.unit===unitId&&!sel.unit&&c.id===me[0]?.id&&me.length===1)continue;
     const isSelf=/^this Unit or\b/i.test(sel.raw||'')&&c.owner===p&&c.unit===unitId;
-    if(!isSelf&&sel.tags&&sel.tags.length&&!sel.tags.every(t=>tagsOf(U).includes(t)))continue;
+    const alts=selAlts(sel);
+    if(alts&&!alts.some(a=>a.self?(c.owner===p&&c.unit===unitId):((!a.roles.length||a.roles.includes(U.role))&&(!a.tagsAny.length||a.tagsAny.some(t=>tagsOf(U).includes(t))))))continue;
+    if(!alts&&!isSelf&&sel.tags&&sel.tags.length&&!sel.tags.every(t=>tagsOf(U).includes(t)))continue;
     if(sel.not_wounded&&U.wounded)continue;
     if(sel.engaged_other&&!(c.owner===p&&c.unit===unitId)&&!isEngaged(g,c))continue;
-    if(!isSelf&&sel.tags_any&&!sel.tags_any.some(t=>tagsOf(U).includes(t)))continue;
-    if(!isSelf&&sel.role&&sel.role.length&&!sel.role.includes(U.role))continue; // unidad con rol desconocido no coincide
+    if(!alts&&!isSelf&&sel.tags_any&&!sel.tags_any.some(t=>tagsOf(U).includes(t)))continue;
+    if(!alts&&!isSelf&&sel.role&&sel.role.length&&!sel.role.includes(U.role))continue; // unidad con rol desconocido no coincide
     if(sel.near_allies&&chars(g).filter(x=>x.owner===p&&!x.defeated&&(g.players[p].units[x.unit].tags||[]).includes(sel.near_allies.tag)&&Geo.inRange(x,c,sel.near_allies.range)).length<sel.near_allies.min)continue;
     if(sel.range!=null&&!me.some(m=>Geo.inRange(m,c,sel.range)&&(!sel.los||Geo.hasLOS(m,c,g.terrain||[]))))continue;
     if(sel.unit){const k=c.owner+':'+c.unit;if(seen.has(k))continue;seen.add(k);out.push({kind:'unit',owner:c.owner,unit:c.unit,id:k});}
