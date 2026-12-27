@@ -1220,3 +1220,4 @@ PASO 126: auditoría 49 (oráculo 49, Ventajas KO: Provide Intel, Fortified Posi
 
 PASO 127: auditoría 50 (oráculo 50, Ventajas KO: Covert Operations, Lie in Wait, Sleeper Agent, Deft, Operator, Silver Tongued). Motor sin cambios; 0 violaciones reales; mutaciones 10/10; smoke EXIT 0 / 0 SLOW.
 PASO 128: auditoría 51 (oráculo de selectores choose/damage_up_to); fallo real corregido en chooseOptions (selAlts); commit local, sin push.
+PASO 129: auditoría 52 (oráculo de objetivos choose_obj/contesting/near_own); 0 violaciones reales; commit local, sin push.

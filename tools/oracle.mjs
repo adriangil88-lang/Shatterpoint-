@@ -61,7 +61,7 @@ const RX={
   keep:/cannot remove( or replace)? your Control token from an objective that one or more characters in this Unit are contesting/i,
   tie:/if there is a tie(?: and if this Unit's Active Stance is ([^,]+?))?, this Unit's controlling player takes control|si hay empate, el jugador que controla esta Unidad toma el control()/i};
 const alive=c=>!c.defeated&&!c.mounted&&c.placed!==false&&c.x!=null;
-function snapshot(g){const chars=Object.values(g.chars).filter(alive);const uOf=c=>g.players[c.owner].units[c.unit];
+export function snapshot(g){const chars=Object.values(g.chars).filter(alive);const uOf=c=>g.players[c.owner].units[c.unit];
   const stanceName=U=>String((U.stance&&U.stance.stance)||'').toLowerCase();
   const contest=new Map();
   for(const o of g.objectives||[]){const sets=[[],[]];

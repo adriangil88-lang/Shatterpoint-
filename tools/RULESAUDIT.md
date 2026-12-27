@@ -11,6 +11,13 @@ Resultado: 0 violaciones reales del motor en 5 semillas (≈150 000 pasos). Fals
 Mutaciones M1–M7 (`tools/mutate10.py`, `MUT_N=30 MUT_SEED=91`): las 7 detectadas (M2 tras reforzar `turno-alterna`).
 Límites (dentro del oráculo, `NO_VERIFICADO10`): capacidades que tocan mazo/reserva (peek, Sumergirse, Sabacc, Decoy…); orden del barajado; qué hace la Renovación con la carta en reserva; reservar la ÚLTIMA carta del mazo (el libro no lo cubre); efectos de inicio/fin de Turno y de activación salvo Herida→Lesión; Hunker y Tácticas; acciones concedidas; KO/LE.
 
+## Quincuagésima segunda auditoría (PASO 129)
+Oráculo 52 (`tools/oracle52.mjs`, mutaciones `tools/mutate52.py`): objetivos de `choose_obj`, `choose_contesting_enemy`, `choose_enemy_contesting` y `choose_near_own`, derivados del TEXTO de la carta (alcance, «Active objective», «controlled by an opposing player», «that you do not control», «contesting») y del mapa de disputa del oráculo de control (`snapshot` exportado de oracle.mjs). Además comprobación estática de que `range`/`active`/`opp_control`/`not_mine` de cada op coinciden con el texto (`dato-*`).
+- Violaciones reales: 0 (motor y datos sin cambios). Falsos positivos ajustados: `opp_control` implica Activo; mensaje «no hay objetivo válido» emitido también por `choose` (Long Live the Empire); texto español de Trampas Ewok normalizado.
+- Mutaciones M1–M7 todas detectadas (M6 con semilla 62).
+- oraculo30 `oferta-valida` en la semilla 81 (Dark Troopers en ambos bandos, atribución por nombre): falso positivo conocido; el motor sólo recorre las Unidades del defensor.
+- Límites: ver NO_VERIFICADO52 (origen from_stored/from:char, texto por modos de Gran Estrategia, choose_pair/engaged_foe/own/…, vacíos de contesting).
+
 ## Quincuagésima primera auditoría (PASO 128)
 Oráculo 51 (`tools/oracle51.mjs`, mutaciones `tools/mutate51.py`): conjunto de objetivos de las habilidades `choose`/`damage_up_to`, reconstruido desde el TEXTO en inglés del selector (y el alcance «within [RANGE]n» del texto de la carta cuando el selector no lo trae). Compara con las opciones TACTIC_CHOOSE o con «no hay objetivo válido» (`ch-sobra`, `ch-falta`, `ch-vacio`).
 - **Fallo real corregido (motor)**: selectores con alternativas o rol dentro de la etiqueta («an allied Galactic Republic Primary Unit or an allied Jedi Primary Unit» — Race Ya; «an allied Galactic Empire Supporting character» — Marching Orders; «Galactic Empire Secondary Unit or Stormtrooper Unit»; «another allied Galactic Republic character or another allied Mercenary character») se aplanaban en los datos (etiquetas Y, etiquetas con el rol pegado) y no ofrecían objetivos válidos. `chooseOptions` interpreta ahora el texto alternativa a alternativa (`selAlts` en actions.js).
