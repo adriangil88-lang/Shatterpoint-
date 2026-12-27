@@ -23,6 +23,7 @@ import {installO26,O26,NO_VERIFICADO26,staticAudit26} from './oracle26.mjs';
 import {installO27,O27,NO_VERIFICADO27,staticAudit27} from './oracle27.mjs';
 import {installO28,O28,NO_VERIFICADO28,staticAudit28} from './oracle28.mjs';
 import {installO30,O30,NO_VERIFICADO30} from './oracle30.mjs';
+import {installO49,O49,NO_VERIFICADO49} from './oracle49.mjs';
 import {installO48,O48,NO_VERIFICADO48} from './oracle48.mjs';
 import {installO47,O47,NO_VERIFICADO47,staticAudit47} from './oracle47.mjs';
 import {installO46,O46,NO_VERIFICADO46,staticAudit46} from './oracle46.mjs';
@@ -96,7 +97,7 @@ function runKO(){
     const adv=[null,null];adv[ag]={unit:teams[ag][0].id,names:process.env.KOADV_A?process.env.KOADV_A.split(','):pick(AGG,1+Math.floor(rng()*3))};adv[1-ag]={unit:teams[1-ag][1].id,names:process.env.KOADV_S?process.env.KOADV_S.split(','):pick(SENT,1+Math.floor(rng()*3))};
     let g;try{g=startGame(newGame({mode:'keyops',op:opn,aggressor:ag,seed,players:[{units:teams[0],force:3},{units:teams[1],force:3}],objectives:OP.opObjectives(opn),objectiveSets:[],terrain:[],adv}));}catch(e){errs++;A.start(seed);A.after({players:[],chars:{},log:[]},{type:'NEWGAME '+opn},e);continue;}
     A.start(seed);let n=0;
-    try{while(g.winner==null&&n++<9000){const la=legalActions(g);A.before(g,la,null);if(globalThis.__O47STEP)globalThis.__O47STEP(g,la,null);if(!la.length)break;if(g.pending)decStat(g,la,FKO,g.pending.player,{request:g.pending.sub&&g.pending.sub.request});const pd=g.pending,P=pd.player,rq=pd.sub&&pd.sub.request;const pol=P===g.aggressor?polA:polS;const ch=pol.choose(g,la,P,{request:rq,char:rq&&rq.char},rng,false);const a=la[ch.idx];if(globalThis.__O47STEP&&a.type==='ATTACK')globalThis.__O47ATK=a;if(globalThis.__O48PRE)globalThis.__O48PRE(g,a);apply(g,a);A.after(g,a,null);if(globalThis.__O48AFT)globalThis.__O48AFT(g,a);}A.end(g);}
+    try{while(g.winner==null&&n++<9000){const la=legalActions(g);A.before(g,la,null);if(globalThis.__O47STEP)globalThis.__O47STEP(g,la,null);if(globalThis.__O49STEP)globalThis.__O49STEP(g,la);if(!la.length)break;if(g.pending)decStat(g,la,FKO,g.pending.player,{request:g.pending.sub&&g.pending.sub.request});const pd=g.pending,P=pd.player,rq=pd.sub&&pd.sub.request;const pol=P===g.aggressor?polA:polS;const ch=pol.choose(g,la,P,{request:rq,char:rq&&rq.char},rng,false);const a=(process.env.KOFORCE49&&(la.find(x=>x.type==='ATTACK'&&x.fort)||la.find(x=>x.heal)))||la[ch.idx];if(globalThis.__O47STEP&&a.type==='ATTACK')globalThis.__O47ATK=a;if(globalThis.__O48PRE)globalThis.__O48PRE(g,a);if(globalThis.__O49PRE)globalThis.__O49PRE(g,a);apply(g,a);A.after(g,a,null);if(globalThis.__O48AFT)globalThis.__O48AFT(g,a);if(globalThis.__O49AFT)globalThis.__O49AFT(g,a);}A.end(g);}
     catch(e){errs++;A.after(g,{type:'EXC '+opn},e);}
     fin[opn]=fin[opn]||{ganaAgg:0,ganaSen:0,sinFin:0};if(g.winner==null)fin[opn].sinFin++;else if(g.winner===ag)fin[opn].ganaAgg++;else fin[opn].ganaSen++;}
   const r=A.report();r.operaciones=fin;r.excepciones=errs;REPORT.secciones.push(r);}
@@ -121,7 +122,7 @@ function runLE(){
     catch(e){errs++;A.after(g,{type:'EXC le'},e);}
     if(g.winner==null)fin.sinFin++;else if(g.winner===0)fin.cadres++;else fin.legend++;}
   const r=A.report();r.resultados=fin;r.excepciones=errs;REPORT.secciones.push(r);}
-installO9();installO10();installO11();installO12();installO13();installO14();installO15();installO16();installO17();installO18();installO19();installO20();installO21();installO22();installO23();installO24();installO25();installO26();installO27();installO28();installO29();installO31();installO32();installO34();installO35();installO36();installO37();installO38();installO39();if(!process.env.O40OFF)installO40();installO41();installO42();installO43();installO44();installO45();installO46();installO47();installO48();installO30();
+installO9();installO10();installO11();installO12();installO13();installO14();installO15();installO16();installO17();installO18();installO19();installO20();installO21();installO22();installO23();installO24();installO25();installO26();installO27();installO28();installO29();installO31();installO32();installO34();installO35();installO36();installO37();installO38();installO39();if(!process.env.O40OFF)installO40();installO41();installO42();installO43();installO44();installO45();installO46();installO47();installO48();installO49();installO30();
 if(MODE==='std'||MODE==='all')runStd();
 if(MODE==='ko'||MODE==='all')runKO();
 if(MODE==='le'||MODE==='all')runLE();
@@ -154,6 +155,7 @@ staticAudit45();REPORT.oraculo45=O45;REPORT.noVerificado45=NO_VERIFICADO45;conso
 staticAudit46();REPORT.oraculo46=O46;REPORT.noVerificado46=NO_VERIFICADO46;console.log('ORÁCULO 46 pasos:',O46.n,'ok',JSON.stringify(O46.ok),'cov',JSON.stringify(O46.cov),'VIOLACIONES',JSON.stringify(O46.V));for(const [k,v] of Object.entries(O46.ex))for(const e of v)console.log('  O46',k,JSON.stringify([e]).slice(0,1000));
 staticAudit47();REPORT.oraculo47=O47;REPORT.noVerificado47=NO_VERIFICADO47;console.log('ORÁCULO 47 pasos:',O47.n,'ok',JSON.stringify(O47.ok),'cov',JSON.stringify(O47.cov),'VIOLACIONES',JSON.stringify(O47.V));for(const [k,v] of Object.entries(O47.ex))for(const e of v)console.log('  O47',k,JSON.stringify([e]).slice(0,1000));
 REPORT.oraculo48=O48;REPORT.noVerificado48=NO_VERIFICADO48;console.log('ORÁCULO 48 pasos:',O48.n,'ok',JSON.stringify(O48.ok),'cov',JSON.stringify(O48.cov),'VIOLACIONES',JSON.stringify(O48.V));for(const [k,v] of Object.entries(O48.ex))for(const e of v)console.log('  O48',k,JSON.stringify([e]).slice(0,1100));
+REPORT.oraculo49=O49;REPORT.noVerificado49=NO_VERIFICADO49;console.log('ORÁCULO 49 pasos:',O49.n,'ok',JSON.stringify(O49.ok),'cov',JSON.stringify(O49.cov),'VIOLACIONES',JSON.stringify(O49.V));for(const [k,v] of Object.entries(O49.ex))for(const e of v)console.log('  O49',k,JSON.stringify([e]).slice(0,1100));
 const out=`/home/claude/work/data/audit_selfplay_${MODE}.json`;fs.writeFileSync(out,JSON.stringify(REPORT,null,1));
 for(const s of REPORT.secciones){console.log(`== ${s.label}: ${s.games} partidas, ${s.steps} pasos, ${s.attacks} ataques ==`);if(s.aprendizaje)console.log('aprendizaje',JSON.stringify(s.aprendizaje));if(s.operaciones)console.log('operaciones',JSON.stringify(s.operaciones));
   console.log('invariantes comprobadas:',JSON.stringify(s.seen));console.log('violaciones:',Object.keys(s.violaciones).length?JSON.stringify(s.violaciones,null,1):'ninguna');}

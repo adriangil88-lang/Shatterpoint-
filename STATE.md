@@ -1215,3 +1215,5 @@ PASO 123: auditoría 46 (oráculo 46, oferta de tipos de movimiento). Corregido:
 PASO 124: auditoría 47 (oráculo 47, Ventajas de Campaña en KO). Corregido: disparadores de dados evaluados al declarar el ataque (cond.js/attack.js). Mutaciones M1–M10 OK, regresión limpia, smoke OK.
 
 PASO 125: auditoría 48 (oráculo 48, Ventajas KO sin dados). Motor sin cambios; 0 violaciones reales; mutaciones OK; smoke EXIT 0 / 0 SLOW.
+
+PASO 126: auditoría 49 (oráculo 49, Ventajas KO: Provide Intel, Fortified Position, Escape Lines, Skulk, Hidden Cache, Reckless). Motor sin cambios; 0 violaciones reales; mutaciones OK; smoke EXIT 0 / 0 SLOW.
