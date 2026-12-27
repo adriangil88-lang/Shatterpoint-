@@ -557,6 +557,8 @@ export function* attackFlow(g,{attacker,defender,kind}){
   g.atkTrace.push('pools');  // Paso 4: reservas iniciales
   g.lastAtkTarget={owner:defender.owner,unit:defender.unit};(g.actTargets=g.actTargets||[]).includes(defender.char)||g.actTargets.push(defender.char);
   // Ventajas «Nothing to Lose» (ataque CaC: sufre 2 de daño y +3 dados) y «Ruthless» (+3 dados; otro personaje aliado Trabado con el defensor sufre 2 de daño): decisiones del jugador tras elegir objetivo
+  // Las bonificaciones disparadas al declarar el ataque (Bulwark, Driven, Unexpected Attack, Vendetta, Imposing…) se evalúan ANTES de que «Nothing to Lose»/«Ruthless» causen daño (una Unidad que queda Herida por ello no deja de disputar a efectos de esas bonificaciones: el disparador ya ocurrió)
+  const trigA=attacker.fixedAtk!=null?0:condDice(g,attacker.owner,A,attacker.char,'atk',attacker.hadFocus,kind,defender.char,'trig');
   let advDice=0;
   if(attacker.fixedAtk==null&&!A.defeated){
     if(kind==='melee'&&hasPart(A,'nothing_to_lose')){const c=yield{type:'TARGET_CHOICE',player:attacker.owner,kind:'choice',options:[{id:'no',label:'No'},{id:'yes',label:`«Nothing to Lose»: ${A.name} sufre 2 de daño y añade 3 dados al ataque`}]};
@@ -566,7 +568,7 @@ export function* attackFlow(g,{attacker,defender,kind}){
       if(oth.length){const c=yield{type:'TARGET_CHOICE',player:attacker.owner,kind:'choice',options:[{id:'no',label:'No'},{id:'yes',label:'«Ruthless»: añade 3 dados al ataque; otro personaje aliado Trabado con el defensor sufre 2 de daño'}]};
         if(c&&c.id==='yes'){let pk=oth[0];if(oth.length>1){const c2=yield{type:'TARGET_CHOICE',player:attacker.owner,kind:'choice',options:oth.map(o=>({id:o.id,label:'Sufre el daño: '+g.players[o.owner].units[o.unit].name+' ('+o.id+')'}))};pk=oth.find(o=>o.id===(c2&&c2.id))||oth[0];}
           announce(g,`${A.name} («Ruthless»): añade 3 dados; ${g.players[pk.owner].units[pk.unit].name} sufre 2 de daño.`);applyDamage(g,pk.owner,pk.unit,2);advDice+=3;}}}}
-  let nA=(attacker.fixedAtk!=null?attacker.fixedAtk:as.atk)+(attacker.extraDice||0)+advDice+condDice(g,attacker.owner,A,attacker.char,'atk',attacker.hadFocus,kind,defender.char),nD=ds.def+(defender.extraDice||0)+extraDef+condDice(g,defender.owner,D,defender.char,'def',false,kind,attacker.char);
+  let nA=(attacker.fixedAtk!=null?attacker.fixedAtk:as.atk)+(attacker.extraDice||0)+advDice+(attacker.fixedAtk!=null?condDice(g,attacker.owner,A,attacker.char,'atk',attacker.hadFocus,kind,defender.char):trigA+condDice(g,attacker.owner,A,attacker.char,'atk',attacker.hadFocus,kind,defender.char,'pasivas')),nD=ds.def+(defender.extraDice||0)+extraDef+condDice(g,defender.owner,D,defender.char,'def',false,kind,attacker.char);
   if(g.le&&attacker.owner===1&&A.minion&&attacker.char&&g.chars[attacker.char]){const me=g.chars[attacker.char];if(Object.values(g.players[1].units).some(V=>V.minion&&!V.defeated&&V.id!==A.id&&Object.values(g.chars).some(x=>x.owner===1&&x.unit===V.id&&!x.defeated&&GeoB.inRange(x,me,3)))){nA+=1;announce(g,`«Teams of Two»: ${A.name} añade 1 dado (otra Unidad Minion aliada a G3).`);}}
   let sfObj=null;if(g.le&&attacker.owner===1&&(A.abilityImpl||[]).some(x=>x.id==='le:sf')&&g.players[1].force.cur>=1){
     const objs=(g.objectives||[]).filter(o=>o.active&&contesting(g,o)[0].some(x=>x.id===defender.char));

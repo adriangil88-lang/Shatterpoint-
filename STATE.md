@@ -1211,3 +1211,5 @@ PASO 121: auditoría 44 (oracle44 Inmunidad a estados, 14 fuentes); 0 fallos mot
 PASO 122: auditoría 45 (oracle45 palabras clave temporales hasta fin de Turno); 0 fallos motor; mutaciones M1-M6 detectadas; regresión 7 semillas limpia.
 
 PASO 123: auditoría 46 (oráculo 46, oferta de tipos de movimiento). Corregido: aura Scale de C-3PO/R2-D2 (datos) y anuncio «recibe <Estado>» previo a Inmunidad (attack.js). FPs oracle32/oracle41. Mutaciones M1–M7 OK, regresión 7 semillas limpia, smoke OK.
+
+PASO 124: auditoría 47 (oráculo 47, Ventajas de Campaña en KO). Corregido: disparadores de dados evaluados al declarar el ataque (cond.js/attack.js). Mutaciones M1–M10 OK, regresión limpia, smoke OK.
