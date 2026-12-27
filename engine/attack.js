@@ -917,6 +917,17 @@ export function* attackFlow(g,{attacker,defender,kind}){
     for(let h=0;h<blockHeal&&dm.length;h++){if(!(D.damage>0&&!D.wounded)&&!Object.keys(D.status).length)break;yield{type:'PERSONAL',player:defender.owner,token:'HEAL',char:dm[0].id,chars:dm.map(x=>x.id)};}
     const dm2=Object.values(g.chars).filter(c=>c.owner===defender.owner&&c.unit===defender.unit&&!c.defeated);if(dm2.length)yield{type:'PERSONAL',player:defender.owner,token:'JUMP',char:dm2[0].id,chars:dm2.map(x=>x.id)};}
   if(blockDmg>0&&result.fails>0&&!A.defeated){announce(g,`La tirada de ataque contiene resultados de FALLO: ${A.name} sufre ${blockDmg} de daño.`);applyDamage(g,attacker.owner,attacker.unit,blockDmg);}
+  // Regla 1397 (Orden de efectos): si un jugador ataca, el ATACANTE resuelve primero todos sus efectos y luego el defensor los suyos → las reactivas del atacante van antes que las del defensor.
+  // Reactivas del atacante «Cuando un personaje de esta Unidad hace un ataque, después de resolver el efecto…» (after_own_attack)
+  {const Pa=g.players[attacker.owner];const cost=ab=>(ab.force||0)+xcA(ab,A);
+   const opts=A.defeated?[]:(A.abilityImpl||[]).filter(ab=>ab.kind==='R'&&ab.status!=='todo'&&ab.impl&&ab.impl.type==='reactive'&&ab.impl.event==='after_own_attack'&&(!ab.impl.attack||ab.impl.attack===kind)&&fok(g,Pa,A,cost(ab))&&!usedT(g,attacker.owner,attacker.unit,ab));
+   if(opts.length){const ch=yield{type:'REACTION',player:attacker.owner,options:opts.map(o=>o.id),kind:'after_own'};
+     const ab=ch&&ch.id!==undefined?opts.find(o=>o.id===ch.id):null;
+     if(ab){fpay(g,Pa,A,cost(ab));markT(g,attacker.owner,attacker.unit,ab);announce(g,`${A.name} usa la reactiva «${ab.name}» (coste ${cost(ab)} de Fuerza): ${ab.text}`);
+       for(const op of ab.impl.ops){if(op.op==='personal')yield{type:'PERSONAL',player:attacker.owner,token:op.token,char:attacker.char};
+         if(op.op==='damage_engaged_others'){const ac3=g.chars[attacker.char];if(ac3&&!ac3.defeated){const hit=new Set();
+           for(const o of Object.values(g.chars)){if(o.owner===attacker.owner||o.defeated)continue;if(o.owner===defender.owner&&o.unit===defender.unit)continue;if(GeoB.engagedWith(ac3,o,g.terrain||[]))hit.add(o.owner+'|'+o.unit);}
+           for(const k of hit){const [ow,u]=k.split('|');announce(g,`${g.players[+ow].units[u].name} sufre ${op.n} de daño.`);applyDamage(g,+ow,u,op.n);}}}}}}}
   // Reactivas del defensor (Contraataque/Desvío): «Después de que se resuelva un ataque dirigido a un personaje de esta Unidad…» (coste de Fuerza + 1 por Herida y Lesión)
   {const Dn=g.players[defender.owner].units[defender.unit];const Pd=g.players[defender.owner];
    const opts=Dn.defeated?[]:(Dn.abilityImpl||[]).filter(ab=>ab.status!=='todo'&&ab.impl&&ab.impl.type==='reactive'&&ab.impl.event==='after_attack_resolved'&&ab.impl.as==='defender'&&(ab.impl.attack===kind||ab.impl.attack==='any')&&(!ab.impl.cond||!ab.impl.cond.not_wounded||!Dn.wounded)&&(!ab.impl.cond||!ab.impl.cond.has_cover||Dn.cover>0)&&
@@ -930,16 +941,6 @@ export function* attackFlow(g,{attacker,defender,kind}){
            for(const c of mine)yield{type:'PERSONAL',player:defender.owner,token:'DASH',char:c.id};}
          if(op.op==='focus_if_none_engaged'){const mine=Object.values(g.chars).filter(x=>x.owner===defender.owner&&x.unit===defender.unit&&!x.defeated);
            if(!mine.some(m=>Object.values(g.chars).some(o=>o.owner!==defender.owner&&!o.defeated&&!g.players[o.owner].units[o.unit].wounded&&GeoB.engagedWith(m,o,g.terrain||[])))){gainCover(g,defender.owner,defender.unit,1,ab.name);}}}}}}
-  // Reactivas del atacante «Cuando un personaje de esta Unidad hace un ataque, después de resolver el efecto…» (after_own_attack)
-  {const Pa=g.players[attacker.owner];const cost=ab=>(ab.force||0)+xcA(ab,A);
-   const opts=A.defeated?[]:(A.abilityImpl||[]).filter(ab=>ab.kind==='R'&&ab.status!=='todo'&&ab.impl&&ab.impl.type==='reactive'&&ab.impl.event==='after_own_attack'&&(!ab.impl.attack||ab.impl.attack===kind)&&fok(g,Pa,A,cost(ab))&&!usedT(g,attacker.owner,attacker.unit,ab));
-   if(opts.length){const ch=yield{type:'REACTION',player:attacker.owner,options:opts.map(o=>o.id),kind:'after_own'};
-     const ab=ch&&ch.id!==undefined?opts.find(o=>o.id===ch.id):null;
-     if(ab){fpay(g,Pa,A,cost(ab));markT(g,attacker.owner,attacker.unit,ab);announce(g,`${A.name} usa la reactiva «${ab.name}» (coste ${cost(ab)} de Fuerza): ${ab.text}`);
-       for(const op of ab.impl.ops){if(op.op==='personal')yield{type:'PERSONAL',player:attacker.owner,token:op.token,char:attacker.char};
-         if(op.op==='damage_engaged_others'){const ac3=g.chars[attacker.char];if(ac3&&!ac3.defeated){const hit=new Set();
-           for(const o of Object.values(g.chars)){if(o.owner===attacker.owner||o.defeated)continue;if(o.owner===defender.owner&&o.unit===defender.unit)continue;if(GeoB.engagedWith(ac3,o,g.terrain||[]))hit.add(o.owner+'|'+o.unit);}
-           for(const k of hit){const [ow,u]=k.split('|');announce(g,`${g.players[+ow].units[u].name} sufre ${op.n} de daño.`);applyDamage(g,+ow,u,op.n);}}}}}}}
   // 2026 Kit Fisto «I'm Afraid I Must Request Your Surrender» (una vez por Turno cada cláusula): enemigo a Alcance 3 ataca (tirada con MISS) → un personaje puede REPOSICIONARSE; enemigo a Alcance 3 defiende (defensa con MISS) → un personaje puede empujar al defensor
   {const ac4=g.chars[attacker.char],dc4=g.chars[defender.char];
    for(const [own,tgtC,key,rollArr] of [[defender.owner,ac4,'surrender_atk',result.atk],[attacker.owner,dc4,'surrender_def',result.def]]){

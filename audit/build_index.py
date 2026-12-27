@@ -65,12 +65,12 @@ CA={
 'PALABRAS-CLAVE':Rr(941,942,944,947)+O(18,'datos-seis-claves','datos-clave-texto','inmunidad-condicion','tenaz-sin-clave')+O(43,'t-tenaz-total')+O(44,'i-estado-inmune'),
 }
 # clústeres no cubiertos por prueba propia: se declaran HUECO (no se disfrazan)
-HUECO_CL={'ORDEN-EFECTOS':'orden de resolución de efectos simultáneos entre jugadores/reactivas (1394-1397): sin prueba por frase; solo 1398 (orden propio) vigilada'}
+HUECO_CL={'ORDEN-EFECTOS':'orden de resolución de efectos simultáneos entre jugadores/reactivas (1394, 1396): sin prueba; vigiladas 1395 (activo primero), 1397 (atacante primero) y 1398 (orden propio)'}
 # clústeres que repiten reglas ya vigiladas en otras secciones
 RESUMEN={'REFERENCIA-P40':'hoja de referencia: repite secciones ya vigiladas (pasos del ataque 684-713 y turno); no añade regla nueva'}
 NOTNORM_CL={'ART','MOV-EJEMPLOS','EJEMPLO-ATAQUE'}
 # anclas PROPIAS por rango de frases (sección 'S:'): frases que una aserción concreta vigila
-OWN=[(1398,1398,['T:test_end_order','T:test_ops_order']),(727,728,['S:MED.vertical-ignorada']),(730,730,['S:MED.contacto-cuenta']),(731,733,['S:MED.alcance1-grosor','S:MED.alcances-2-5']),(739,740,['S:MED.desde-peana']),(742,743,['S:MED.dentro-de-si-mismo','S:MED.contacto-cuenta']),
+OWN=[(1397,1397,['S:ORD.atacante-primero']),(1395,1395,['S:ORD.activo-primero']),(1398,1398,['T:test_end_order','T:test_ops_order','S:ORD.rival-no-elige-mi-orden']),(727,728,['S:MED.vertical-ignorada']),(730,730,['S:MED.contacto-cuenta']),(731,733,['S:MED.alcance1-grosor','S:MED.alcances-2-5']),(739,740,['S:MED.desde-peana']),(742,743,['S:MED.dentro-de-si-mismo','S:MED.contacto-cuenta']),
 (799,799,['S:CAMPO.90cm']),(1349,1352,['S:NIV.mayor-g2-distinto']),(1355,1355,['S:NIV.menor-g2-mismo']),(1356,1356,['S:NIV.mayor-g2-distinto']),(1362,1362,['S:TERR.despejada-no-bloquea']),(1364,1364,['S:TERR.obstruida-bloquea-LOS']),(1372,1372,['S:TERR.despejada-no-bloquea']),
 (1119,1119,['S:TRAB.alcance2-nivel-los']),(1045,1047,['S:MOV.no-solapa-peana']),(1040,1041,['S:MOV.dentro-campo']),(312,316,['R:312','R:313','R:314','R:315','R:316']),
 (1005,1006,['S:MOV.avance-no-termina-mas-alto']),(1056,1057,['S:MOV.avance-plantilla']),(1062,1064,['S:MOV.carrera-plantilla'])]
@@ -88,7 +88,7 @@ for s in S:
     elif inr(i,NARRATIVA): st,why='no_normativa','narrativa o remisión de página'
     elif len(s['t'])<18: st,why='no_normativa','fragmento (<18 caracteres)'
     elif c in RESUMEN: st,why='no_normativa',RESUMEN[c]
-    elif c in HUECO_CL and not any(a<=i<=b for a,b,L in OWN if any(x.startswith('T:') for x in L)): st,why='hueco',HUECO_CL[c]
+    elif c in HUECO_CL and not any(a<=i<=b for a,b,L in OWN if L): st,why='hueco',HUECO_CL[c]
     elif c in CA: st='cubierta'
     elif c in HUECO_CL: st='cubierta'
     e={'i':i,'pg':s['pg'],'h':s['h'],'w':w,'cl':c,'st':st}

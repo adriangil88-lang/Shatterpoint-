@@ -19799,7 +19799,7 @@
 "w": "ORDEN DE EFECTOS Si los jugadores",
 "cl": "ORDEN-EFECTOS",
 "st": "hueco",
-"why": "orden de resolución de efectos simultáneos entre jugadores/reactivas (1394-1397): sin prueba por frase; solo 1398 (orden propio) vigilada"
+"why": "orden de resolución de efectos simultáneos entre jugadores/reactivas (1394, 1396): sin prueba; vigiladas 1395 (activo primero), 1397 (atacante primero) y 1398 (orden propio)"
 },
 {
 "i": 1395,
@@ -19807,8 +19807,13 @@
 "h": "5d7106479b09",
 "w": "Si, en cualquier momento en que",
 "cl": "ORDEN-EFECTOS",
-"st": "hueco",
-"why": "orden de resolución de efectos simultáneos entre jugadores/reactivas (1394-1397): sin prueba por frase; solo 1398 (orden propio) vigilada"
+"st": "cubierta",
+"a": [
+"S:ORD.activo-primero"
+],
+"own": [
+"S:ORD.activo-primero"
+]
 },
 {
 "i": 1396,
@@ -19817,7 +19822,7 @@
 "w": "Después de que todos los efectos",
 "cl": "ORDEN-EFECTOS",
 "st": "hueco",
-"why": "orden de resolución de efectos simultáneos entre jugadores/reactivas (1394-1397): sin prueba por frase; solo 1398 (orden propio) vigilada"
+"why": "orden de resolución de efectos simultáneos entre jugadores/reactivas (1394, 1396): sin prueba; vigiladas 1395 (activo primero), 1397 (atacante primero) y 1398 (orden propio)"
 },
 {
 "i": 1397,
@@ -19825,8 +19830,13 @@
 "h": "e2c14b40bf9d",
 "w": "Si un jugador está atacando, el",
 "cl": "ORDEN-EFECTOS",
-"st": "hueco",
-"why": "orden de resolución de efectos simultáneos entre jugadores/reactivas (1394-1397): sin prueba por frase; solo 1398 (orden propio) vigilada"
+"st": "cubierta",
+"a": [
+"S:ORD.atacante-primero"
+],
+"own": [
+"S:ORD.atacante-primero"
+]
 },
 {
 "i": 1398,
@@ -19837,11 +19847,13 @@
 "st": "cubierta",
 "a": [
 "T:test_end_order",
-"T:test_ops_order"
+"T:test_ops_order",
+"S:ORD.rival-no-elige-mi-orden"
 ],
 "own": [
 "T:test_end_order",
-"T:test_ops_order"
+"T:test_ops_order",
+"S:ORD.rival-no-elige-mi-orden"
 ]
 },
 {

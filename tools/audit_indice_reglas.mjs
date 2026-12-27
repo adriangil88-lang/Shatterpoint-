@@ -81,7 +81,7 @@ const rep={fecha:new Date().toISOString(),frases:idx0.length,porEstado,noNormati
   'La asignación frase→clúster procede de rangos de índice puestos a mano (audit/clusters.py) tras leer todo el reglamento; un error de rango asignaría anclas del tema equivocado y este oráculo no lo detecta.',
   'Las anclas O<nn># leen el último audit_selfplay_std.json; el oráculo del índice no relanza las partidas IA vs IA (se ejecutan en cada auditoría).',
   'Las '+(porEstado.no_normativa||0)+' frases no_normativa se clasifican por heurística (págs. 1-5, pies, arte, ejemplos con personajes concretos, narrativa, fragmentos <18 caracteres y la hoja de referencia p.40 que repite otras secciones); una frase normativa mal marcada como ejemplo quedaría sin vigilar.',
-  'ORDEN-EFECTOS 1394-1397 (reactivas simultáneas, orden entre jugadores, atacante primero): sin prueba por frase; hueco declarado. Solo 1398 (el jugador elige el orden de sus propios efectos) tiene prueba (T:test_end_order, T:test_ops_order).',
+  'ORDEN-EFECTOS: huecos declarados 1394 (reactivas simultáneas: el activo primero) y 1396 (efectos de ningún jugador, orden elegido por el activo): sin prueba. Vigiladas: 1395 (S:ORD.activo-primero, solo en la cola de fin de activación), 1397 (S:ORD.atacante-primero: solo la pareja Grievous/Ahsoka Fulcrum) y 1398 (orden propio).',
   'La extracción del PDF puede partir o unir frases de otro modo si cambia la versión de PyMuPDF; el oráculo lo marcaría como reglamento cambiado (error), no como fallo del motor.',
   'No se han suministrado registros de partidas reales (mesa o Tabletop Simulator): no se ha comparado el motor con partidas reales.']};
 fs.writeFileSync(W+'/audit/audit_indice_reglas.json',JSON.stringify(rep,null,1));
