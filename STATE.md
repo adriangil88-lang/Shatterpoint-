@@ -1298,3 +1298,4 @@ PASO 195 — Auditoría 118 (POSTURA-DATOS 598-600/602/605/608/614/632/633): ora
 PASO 196: Auditoría 119 (Prioridades cambiantes 275-277): oracle119, 0 violaciones, mutaciones 6/7 (1 equivalente), smoke 3, índice 0 errores 8/8; solo local.
 PASO 197: Auditoría 120 (árbol: 1161, 1164, 1165): oracle120, 0 violaciones, mutaciones 7/7, smoke 3, índice 0 errores 8/8; solo local.
 PASO 198: Auditoría 121 (terreno bajo fichas 804): oracle121, 0 violaciones, mutaciones 6/6, smoke 3, índice 0 errores 8/8; solo local.
+PASO 199: Auditoría 122 (preparación de misión 789-795): oracle122, 0 violaciones, mutaciones 7/7, smoke 3, índice 0 errores 8/8; solo local.

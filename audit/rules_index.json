@@ -9682,12 +9682,15 @@
 "cl": "MISION-PREP",
 "st": "cubierta",
 "a": [
+"T:oracle122",
 "O21#mision-fases",
 "O21#mision-cartas-fase",
 "O21#mision-ids",
 "O21#reveal-carta"
 ],
-"own": []
+"own": [
+"T:oracle122"
+]
 },
 {
 "i": 790,
@@ -9697,12 +9700,15 @@
 "cl": "MISION-PREP",
 "st": "cubierta",
 "a": [
+"T:oracle122",
 "O21#mision-fases",
 "O21#mision-cartas-fase",
 "O21#mision-ids",
 "O21#reveal-carta"
 ],
-"own": []
+"own": [
+"T:oracle122"
+]
 },
 {
 "i": 791,
@@ -9712,12 +9718,15 @@
 "cl": "MISION-PREP",
 "st": "cubierta",
 "a": [
+"T:oracle122",
 "O21#mision-fases",
 "O21#mision-cartas-fase",
 "O21#mision-ids",
 "O21#reveal-carta"
 ],
-"own": []
+"own": [
+"T:oracle122"
+]
 },
 {
 "i": 792,
@@ -9727,12 +9736,15 @@
 "cl": "MISION-PREP",
 "st": "cubierta",
 "a": [
+"T:oracle122",
 "O21#mision-fases",
 "O21#mision-cartas-fase",
 "O21#mision-ids",
 "O21#reveal-carta"
 ],
-"own": []
+"own": [
+"T:oracle122"
+]
 },
 {
 "i": 793,
@@ -9742,12 +9754,15 @@
 "cl": "MISION-PREP",
 "st": "cubierta",
 "a": [
+"T:oracle122",
 "O21#mision-fases",
 "O21#mision-cartas-fase",
 "O21#mision-ids",
 "O21#reveal-carta"
 ],
-"own": []
+"own": [
+"T:oracle122"
+]
 },
 {
 "i": 794,
@@ -9757,12 +9772,15 @@
 "cl": "MISION-PREP",
 "st": "cubierta",
 "a": [
+"T:oracle122",
 "O21#mision-fases",
 "O21#mision-cartas-fase",
 "O21#mision-ids",
 "O21#reveal-carta"
 ],
-"own": []
+"own": [
+"T:oracle122"
+]
 },
 {
 "i": 795,
@@ -9772,12 +9790,15 @@
 "cl": "MISION-PREP",
 "st": "cubierta",
 "a": [
+"T:oracle122",
 "O21#mision-fases",
 "O21#mision-cartas-fase",
 "O21#mision-ids",
 "O21#reveal-carta"
 ],
-"own": []
+"own": [
+"T:oracle122"
+]
 },
 {
 "i": 796,
