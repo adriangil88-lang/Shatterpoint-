@@ -24111,6 +24111,7 @@
 "cl": "PALABRAS-CLAVE",
 "st": "cubierta",
 "a": [
+"T:oracle116",
 "R:941",
 "R:942",
 "R:944",
@@ -24122,7 +24123,9 @@
 "O43#t-tenaz-total",
 "O44#i-estado-inmune"
 ],
-"own": []
+"own": [
+"T:oracle116"
+]
 },
 {
 "i": 1548,
@@ -24171,6 +24174,7 @@
 "cl": "PALABRAS-CLAVE",
 "st": "cubierta",
 "a": [
+"T:oracle116",
 "R:941",
 "R:942",
 "R:944",
@@ -24182,7 +24186,9 @@
 "O43#t-tenaz-total",
 "O44#i-estado-inmune"
 ],
-"own": []
+"own": [
+"T:oracle116"
+]
 },
 {
 "i": 1552,
@@ -24192,6 +24198,7 @@
 "cl": "PALABRAS-CLAVE",
 "st": "cubierta",
 "a": [
+"T:oracle116",
 "R:941",
 "R:942",
 "R:944",
@@ -24203,7 +24210,9 @@
 "O43#t-tenaz-total",
 "O44#i-estado-inmune"
 ],
-"own": []
+"own": [
+"T:oracle116"
+]
 },
 {
 "i": 1553,
@@ -24222,6 +24231,7 @@
 "cl": "PALABRAS-CLAVE",
 "st": "cubierta",
 "a": [
+"T:oracle116",
 "R:941",
 "R:942",
 "R:944",
@@ -24233,7 +24243,9 @@
 "O43#t-tenaz-total",
 "O44#i-estado-inmune"
 ],
-"own": []
+"own": [
+"T:oracle116"
+]
 },
 {
 "i": 1555,
@@ -24294,6 +24306,7 @@
 "cl": "PALABRAS-CLAVE",
 "st": "cubierta",
 "a": [
+"T:oracle116",
 "R:941",
 "R:942",
 "R:944",
@@ -24305,7 +24318,9 @@
 "O43#t-tenaz-total",
 "O44#i-estado-inmune"
 ],
-"own": []
+"own": [
+"T:oracle116"
+]
 },
 {
 "i": 1559,

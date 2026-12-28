@@ -1289,3 +1289,5 @@ PASO 190 — Auditoría 113 (fin de activación 984-986): oracle113, 0 violacion
 PASO 191 — Auditoría 114 (MEDIDOR 308/830/831/837/838 + 839-841 a oracle90): oracle114, 0 violaciones, sin cambios de motor, mutaciones 6/6. Local.
 
 PASO 192 — Auditoría 115 (FUERZA-RESERVA 716/717/722/723 y 434): oracle115, 0 violaciones, sin cambios de motor, mutaciones 6/6. Local.
+
+PASO 193 — Auditoría 116 (PALABRAS-CLAVE 1547/1551/1552/1554/1558): oracle116, 0 violaciones, sin cambios de motor, mutaciones 9/9. Local.

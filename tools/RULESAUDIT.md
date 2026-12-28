@@ -695,3 +695,8 @@ Límites: sólo hay efectos de jugador del jugador activo (no hay del rival ni �
 ## Auditoría 115 — Reserva de Fuerza (434, 716, 717, 722, 723)
 - `tools/oracle115.mjs`: 150 equipos aleatorios reales (reserva = suma de Afinidades, todas preparadas al inicio, ambos jugadores); 48 escenas de Hondo (renovación = objetivos ACTIVOS controlados por el rival, tope en la reserva, objetivo inactivo no cuenta); descuento de coste nunca por debajo de 0 (30 casos). 0 violaciones, sin cambios de motor; mutaciones 6/6.
 - Límites: la Afinidad sale de squad.force y llega al motor como forcePts desde la interfaz (se mide la suma en newGame, no la UI); «boca arriba/abajo» es un contador; 433, 438 y 440 siguen cubiertas por oracle13/15 sin ancla propia. Índice 474 con ancla propia, 0 errores, 8/8.
+
+## Auditoría 116 — Palabras clave (1547, 1551, 1552, 1554, 1558)
+- `tools/oracle116.mjs`: Contundencia/Tirador de primera por diferencia de dados de ataque real con y sin Concentración (32 pares unidad/tipo; el otro tipo no suma); Protección por pares con/sin la palabra clave sobre 6 defensores × 12 semillas (72 casos, todos con diferencia de 1); Inmunidad a cada estado (10 unidades reales) y purga al adquirirla. 0 violaciones, sin cambios de motor; mutaciones 9/9.
+- Límites: Escalar (1549) y Tenaz (1556) sin medir; 1552 sobre purgeImmune con Inmunidad concedida a mano; Impact/Sharpshooter por Postura o temporales los miden oracle36/45; unidades sin Concentración ofrecida tras tácticas se omiten. Índice 479 con ancla propia, 0 errores, 8/8.
+- Incidente de proceso: un `| head` en el script de mutación dejó attack.js mutado; restaurado desde engine/ (diff idem). No volver a usar `| head`.
