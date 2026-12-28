@@ -5091,6 +5091,7 @@
 "cl": "POSTURA",
 "st": "cubierta",
 "a": [
+"T:oracle100",
 "O22#postura-inicial-opciones",
 "O22#postura-flip-una-vez",
 "O22#postura-flip-oferta",
@@ -5098,7 +5099,9 @@
 "O25#flip-cara",
 "O25#flip-no-accion-ni-fuerza"
 ],
-"own": []
+"own": [
+"T:oracle100"
+]
 },
 {
 "i": 452,
@@ -5108,6 +5111,7 @@
 "cl": "POSTURA",
 "st": "cubierta",
 "a": [
+"T:oracle100",
 "O22#postura-inicial-opciones",
 "O22#postura-flip-una-vez",
 "O22#postura-flip-oferta",
@@ -5115,7 +5119,9 @@
 "O25#flip-cara",
 "O25#flip-no-accion-ni-fuerza"
 ],
-"own": []
+"own": [
+"T:oracle100"
+]
 },
 {
 "i": 453,
@@ -5125,6 +5131,7 @@
 "cl": "POSTURA",
 "st": "cubierta",
 "a": [
+"T:oracle100",
 "O22#postura-inicial-opciones",
 "O22#postura-flip-una-vez",
 "O22#postura-flip-oferta",
@@ -5132,7 +5139,9 @@
 "O25#flip-cara",
 "O25#flip-no-accion-ni-fuerza"
 ],
-"own": []
+"own": [
+"T:oracle100"
+]
 },
 {
 "i": 454,
@@ -5826,6 +5835,7 @@
 "cl": "POSTURA",
 "st": "cubierta",
 "a": [
+"T:oracle100",
 "O22#postura-inicial-opciones",
 "O22#postura-flip-una-vez",
 "O22#postura-flip-oferta",
@@ -5833,7 +5843,9 @@
 "O25#flip-cara",
 "O25#flip-no-accion-ni-fuerza"
 ],
-"own": []
+"own": [
+"T:oracle100"
+]
 },
 {
 "i": 531,
@@ -5860,6 +5872,7 @@
 "cl": "POSTURA",
 "st": "cubierta",
 "a": [
+"T:oracle100",
 "O22#postura-inicial-opciones",
 "O22#postura-flip-una-vez",
 "O22#postura-flip-oferta",
@@ -5867,7 +5880,9 @@
 "O25#flip-cara",
 "O25#flip-no-accion-ni-fuerza"
 ],
-"own": []
+"own": [
+"T:oracle100"
+]
 },
 {
 "i": 533,
@@ -5894,6 +5909,7 @@
 "cl": "POSTURA",
 "st": "cubierta",
 "a": [
+"T:oracle100",
 "O22#postura-inicial-opciones",
 "O22#postura-flip-una-vez",
 "O22#postura-flip-oferta",
@@ -5901,7 +5917,9 @@
 "O25#flip-cara",
 "O25#flip-no-accion-ni-fuerza"
 ],
-"own": []
+"own": [
+"T:oracle100"
+]
 },
 {
 "i": 535,
@@ -5911,6 +5929,7 @@
 "cl": "POSTURA",
 "st": "cubierta",
 "a": [
+"T:oracle100",
 "O22#postura-inicial-opciones",
 "O22#postura-flip-una-vez",
 "O22#postura-flip-oferta",
@@ -5918,7 +5937,9 @@
 "O25#flip-cara",
 "O25#flip-no-accion-ni-fuerza"
 ],
-"own": []
+"own": [
+"T:oracle100"
+]
 },
 {
 "i": 536,
@@ -5928,6 +5949,7 @@
 "cl": "POSTURA",
 "st": "cubierta",
 "a": [
+"T:oracle100",
 "O22#postura-inicial-opciones",
 "O22#postura-flip-una-vez",
 "O22#postura-flip-oferta",
@@ -5935,7 +5957,9 @@
 "O25#flip-cara",
 "O25#flip-no-accion-ni-fuerza"
 ],
-"own": []
+"own": [
+"T:oracle100"
+]
 },
 {
 "i": 537,
