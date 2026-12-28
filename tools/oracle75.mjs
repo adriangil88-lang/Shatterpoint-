@@ -7,7 +7,11 @@ import fs from 'fs';
 import {validateSquad,validateTeam} from '/home/claude/work/ui/engine/squad.js';
 import {mkg,D} from './rt.mjs';
 const W='/home/claude/work/data/';const J=n=>JSON.parse(fs.readFileSync(W+n));
-const sq=J('unit_squad.json'),uq=J('unit_unique.json'),roles=J('unit_roles_clean.json');
+const sq={},uq=J('unit_unique.json'),roles=J('unit_roles_clean.json');
+// datos de escuadra y tipo tal como los usa la app (game_data: squad de la API de shatterpoint-miniatures.eu); unit_squad.json/unit_roles_clean.json están desactualizados (faltan 5 unidades)
+for(const n in D){if(D[n].squad)sq[n]=D[n].squad;if(D[n].role&&!roles[n])roles[n]=D[n].role;}
+// datos de escuadra tal como los usa la app (game_data.squad, de la API de shatterpoint-miniatures.eu); unit_squad.json está desactualizado (faltan 5 unidades)
+for(const n in D)if(D[n].squad)sq[n]=D[n].squad;
 const I={};for(const n in D)I[n]={role:D[n].role,unique:D[n].unique,...(sq[n]||{})};
 const names=Object.keys(I).filter(n=>sq[n]&&roles[n]);
 const rolOf=n=>{const r=roles[n];return r==='Support'?'Supporting':r;};

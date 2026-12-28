@@ -1246,3 +1246,4 @@ PASO 151: auditoría 74 (oracle74 MOV-PLANTILLAS): 0 fallos, 6 mutaciones detect
 PASO 152: auditoría 75 (oracle75 PERFIL-DATOS): 0 fallos, 7 mutaciones detectadas (1 equivalente). Commit local, sin push.
 PASO 153: auditoría 76 (oracle76 PERICIA-TABLAS): 0 fallos, 10 mutaciones detectadas. Commit local, sin push.
 PASO 154: auditoría 77 (oracle77 EFECTOS-GENERAL): 0 fallos, 5 mutaciones detectadas (1 equivalente). Commit local, sin push.
+PASO 155: auditoría 78 (oracle78 EQUIPO-ESCUADRAS): 0 fallos en el motor, 8 mutaciones (1 equivalente). Oráculos 75/78 pasan a leer game_data.squad (unit_squad.json desactualizado: faltan 5 unidades). Commit local, sin push.

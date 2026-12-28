@@ -8819,13 +8819,16 @@
 "cl": "EQUIPO-ESCUADRAS",
 "st": "cubierta",
 "a": [
+"T:oracle78",
 "O9#esc-composicion",
 "O9#esc-era",
 "O9#esc-puntos",
 "O9#esc-unico",
 "O9#esc-3-unidades"
 ],
-"own": []
+"own": [
+"T:oracle78"
+]
 },
 {
 "i": 753,
@@ -8835,13 +8838,16 @@
 "cl": "EQUIPO-ESCUADRAS",
 "st": "cubierta",
 "a": [
+"T:oracle78",
 "O9#esc-composicion",
 "O9#esc-era",
 "O9#esc-puntos",
 "O9#esc-unico",
 "O9#esc-3-unidades"
 ],
-"own": []
+"own": [
+"T:oracle78"
+]
 },
 {
 "i": 754,
@@ -8867,13 +8873,16 @@
 "cl": "EQUIPO-ESCUADRAS",
 "st": "cubierta",
 "a": [
+"T:oracle78",
 "O9#esc-composicion",
 "O9#esc-era",
 "O9#esc-puntos",
 "O9#esc-unico",
 "O9#esc-3-unidades"
 ],
-"own": []
+"own": [
+"T:oracle78"
+]
 },
 {
 "i": 756,
@@ -8899,13 +8908,16 @@
 "cl": "EQUIPO-ESCUADRAS",
 "st": "cubierta",
 "a": [
+"T:oracle78",
 "O9#esc-composicion",
 "O9#esc-era",
 "O9#esc-puntos",
 "O9#esc-unico",
 "O9#esc-3-unidades"
 ],
-"own": []
+"own": [
+"T:oracle78"
+]
 },
 {
 "i": 758,
@@ -8915,13 +8927,16 @@
 "cl": "EQUIPO-ESCUADRAS",
 "st": "cubierta",
 "a": [
+"T:oracle78",
 "O9#esc-composicion",
 "O9#esc-era",
 "O9#esc-puntos",
 "O9#esc-unico",
 "O9#esc-3-unidades"
 ],
-"own": []
+"own": [
+"T:oracle78"
+]
 },
 {
 "i": 759,
@@ -8963,13 +8978,16 @@
 "cl": "EQUIPO-ESCUADRAS",
 "st": "cubierta",
 "a": [
+"T:oracle78",
 "O9#esc-composicion",
 "O9#esc-era",
 "O9#esc-puntos",
 "O9#esc-unico",
 "O9#esc-3-unidades"
 ],
-"own": []
+"own": [
+"T:oracle78"
+]
 },
 {
 "i": 762,
@@ -8979,13 +8997,16 @@
 "cl": "EQUIPO-ESCUADRAS",
 "st": "cubierta",
 "a": [
+"T:oracle78",
 "O9#esc-composicion",
 "O9#esc-era",
 "O9#esc-puntos",
 "O9#esc-unico",
 "O9#esc-3-unidades"
 ],
-"own": []
+"own": [
+"T:oracle78"
+]
 },
 {
 "i": 763,
@@ -8995,13 +9016,16 @@
 "cl": "EQUIPO-ESCUADRAS",
 "st": "cubierta",
 "a": [
+"T:oracle78",
 "O9#esc-composicion",
 "O9#esc-era",
 "O9#esc-puntos",
 "O9#esc-unico",
 "O9#esc-3-unidades"
 ],
-"own": []
+"own": [
+"T:oracle78"
+]
 },
 {
 "i": 764,
@@ -9011,13 +9035,16 @@
 "cl": "EQUIPO-ESCUADRAS",
 "st": "cubierta",
 "a": [
+"T:oracle78",
 "O9#esc-composicion",
 "O9#esc-era",
 "O9#esc-puntos",
 "O9#esc-unico",
 "O9#esc-3-unidades"
 ],
-"own": []
+"own": [
+"T:oracle78"
+]
 },
 {
 "i": 765,
@@ -9027,13 +9054,16 @@
 "cl": "EQUIPO-ESCUADRAS",
 "st": "cubierta",
 "a": [
+"T:oracle78",
 "O9#esc-composicion",
 "O9#esc-era",
 "O9#esc-puntos",
 "O9#esc-unico",
 "O9#esc-3-unidades"
 ],
-"own": []
+"own": [
+"T:oracle78"
+]
 },
 {
 "i": 766,
@@ -9093,13 +9123,16 @@
 "cl": "EQUIPO-ESCUADRAS",
 "st": "cubierta",
 "a": [
+"T:oracle78",
 "O9#esc-composicion",
 "O9#esc-era",
 "O9#esc-puntos",
 "O9#esc-unico",
 "O9#esc-3-unidades"
 ],
-"own": []
+"own": [
+"T:oracle78"
+]
 },
 {
 "i": 771,
@@ -9109,13 +9142,16 @@
 "cl": "EQUIPO-ESCUADRAS",
 "st": "cubierta",
 "a": [
+"T:oracle78",
 "O9#esc-composicion",
 "O9#esc-era",
 "O9#esc-puntos",
 "O9#esc-unico",
 "O9#esc-3-unidades"
 ],
-"own": []
+"own": [
+"T:oracle78"
+]
 },
 {
 "i": 772,
