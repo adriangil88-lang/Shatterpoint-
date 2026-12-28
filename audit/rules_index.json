@@ -20309,6 +20309,7 @@
 "cl": "TERRENO-CUALIDADES",
 "st": "cubierta",
 "a": [
+"T:oracle107",
 "S:TERR.obstruida-bloquea-LOS",
 "S:TERR.despejada-no-bloquea",
 "S:TERR.nivel-propio-ve",
@@ -20317,7 +20318,9 @@
 "O23#oraculo-muro-bloquea",
 "O23#oraculo-despejado"
 ],
-"own": []
+"own": [
+"T:oracle107"
+]
 },
 {
 "i": 1362,
@@ -20327,6 +20330,7 @@
 "cl": "TERRENO-CUALIDADES",
 "st": "cubierta",
 "a": [
+"T:oracle107",
 "S:TERR.despejada-no-bloquea",
 "S:TERR.obstruida-bloquea-LOS",
 "S:TERR.despejada-no-bloquea",
@@ -20337,6 +20341,7 @@
 "O23#oraculo-despejado"
 ],
 "own": [
+"T:oracle107",
 "S:TERR.despejada-no-bloquea"
 ]
 },
@@ -20357,6 +20362,7 @@
 "cl": "TERRENO-CUALIDADES",
 "st": "cubierta",
 "a": [
+"T:oracle107",
 "S:TERR.obstruida-bloquea-LOS",
 "S:TERR.obstruida-bloquea-LOS",
 "S:TERR.despejada-no-bloquea",
@@ -20367,6 +20373,7 @@
 "O23#oraculo-despejado"
 ],
 "own": [
+"T:oracle107",
 "S:TERR.obstruida-bloquea-LOS"
 ]
 },
@@ -20378,6 +20385,7 @@
 "cl": "TERRENO-CUALIDADES",
 "st": "cubierta",
 "a": [
+"T:oracle107",
 "S:TERR.obstruida-bloquea-LOS",
 "S:TERR.despejada-no-bloquea",
 "S:TERR.nivel-propio-ve",
@@ -20386,7 +20394,9 @@
 "O23#oraculo-muro-bloquea",
 "O23#oraculo-despejado"
 ],
-"own": []
+"own": [
+"T:oracle107"
+]
 },
 {
 "i": 1366,
@@ -20405,6 +20415,7 @@
 "cl": "TERRENO-CUALIDADES",
 "st": "cubierta",
 "a": [
+"T:oracle107",
 "S:TERR.obstruida-bloquea-LOS",
 "S:TERR.despejada-no-bloquea",
 "S:TERR.nivel-propio-ve",
@@ -20413,7 +20424,9 @@
 "O23#oraculo-muro-bloquea",
 "O23#oraculo-despejado"
 ],
-"own": []
+"own": [
+"T:oracle107"
+]
 },
 {
 "i": 1368,
@@ -20423,6 +20436,7 @@
 "cl": "TERRENO-CUALIDADES",
 "st": "cubierta",
 "a": [
+"T:oracle107",
 "S:TERR.obstruida-bloquea-LOS",
 "S:TERR.despejada-no-bloquea",
 "S:TERR.nivel-propio-ve",
@@ -20431,7 +20445,9 @@
 "O23#oraculo-muro-bloquea",
 "O23#oraculo-despejado"
 ],
-"own": []
+"own": [
+"T:oracle107"
+]
 },
 {
 "i": 1369,
@@ -20441,6 +20457,7 @@
 "cl": "TERRENO-CUALIDADES",
 "st": "cubierta",
 "a": [
+"T:oracle107",
 "S:TERR.obstruida-bloquea-LOS",
 "S:TERR.despejada-no-bloquea",
 "S:TERR.nivel-propio-ve",
@@ -20449,7 +20466,9 @@
 "O23#oraculo-muro-bloquea",
 "O23#oraculo-despejado"
 ],
-"own": []
+"own": [
+"T:oracle107"
+]
 },
 {
 "i": 1370,
@@ -20459,6 +20478,7 @@
 "cl": "TERRENO-CUALIDADES",
 "st": "cubierta",
 "a": [
+"T:oracle107",
 "S:TERR.obstruida-bloquea-LOS",
 "S:TERR.despejada-no-bloquea",
 "S:TERR.nivel-propio-ve",
@@ -20467,7 +20487,9 @@
 "O23#oraculo-muro-bloquea",
 "O23#oraculo-despejado"
 ],
-"own": []
+"own": [
+"T:oracle107"
+]
 },
 {
 "i": 1371,
@@ -20477,6 +20499,7 @@
 "cl": "TERRENO-CUALIDADES",
 "st": "cubierta",
 "a": [
+"T:oracle107",
 "S:TERR.obstruida-bloquea-LOS",
 "S:TERR.despejada-no-bloquea",
 "S:TERR.nivel-propio-ve",
@@ -20485,7 +20508,9 @@
 "O23#oraculo-muro-bloquea",
 "O23#oraculo-despejado"
 ],
-"own": []
+"own": [
+"T:oracle107"
+]
 },
 {
 "i": 1372,
@@ -20495,6 +20520,7 @@
 "cl": "TERRENO-CUALIDADES",
 "st": "cubierta",
 "a": [
+"T:oracle107",
 "S:TERR.despejada-no-bloquea",
 "S:TERR.obstruida-bloquea-LOS",
 "S:TERR.despejada-no-bloquea",
@@ -20505,6 +20531,7 @@
 "O23#oraculo-despejado"
 ],
 "own": [
+"T:oracle107",
 "S:TERR.despejada-no-bloquea"
 ]
 },
