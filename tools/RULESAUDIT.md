@@ -686,3 +686,8 @@ Límites: sólo hay efectos de jugador del jugador activo (no hay del rival ni �
 - `tools/oracle113.mjs` (48 escenas, activo en jugador 0 y 1; «Forest Dwellers» propio, «Dead or Alive» del rival según rol Primary/Secondary; con y sin Fuerza): no hay efectos de fin mientras se actúa; al terminar la activación el efecto del jugador activo se resuelve antes que el del rival; cada efecto lo decide su dueño; el rival no reordena; sin la unidad/rol no hay efecto; la activación termina tras el paso 4. 0 violaciones, sin cambios de motor; mutaciones 5/5.
 - Falso positivo del oráculo corregido: «Dead or Alive» cuesta 0 de Fuerza.
 - Límites: 987/988 (efectos que no son de ningún jugador) no existen en el motor en ese paso: no anclados; 979/980/982 sin anclar; sólo dos efectos de fin medidos aquí. Índice 465 con ancla propia, 0 errores, 8/8.
+
+## Auditoría 114 — Medidor de Confrontación: preparación y reinicio (308, 830, 831, 837, 838; 839-841 vía oracle90)
+- `tools/oracle114.mjs` (8 partidas, victoria forzada con Predominio y Control ensuciados): estado inicial (ficha en 0, 1 Predominio por jugador en su 8), casillas ±1..8, y tras reclamar: ficha en 0, Predominio sólo 1 por jugador en su 8, sin fichas de Control, carta siguiente. 0 violaciones, sin cambios de motor; mutaciones 6/6.
+- 839-841 (siguiente carta, elige el perdedor entre 2 mapas, activas las del mapa) se anclan a oracle90 (C3), que ya las mide.
+- Límites: orientación/colocación física de la carta (839, 843) no comprobable; sin caras de objetivo en el motor; la victoria por recorrido la mide oracle20. Índice 469 con ancla propia, 0 errores, 8/8.
