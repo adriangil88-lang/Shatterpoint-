@@ -4198,13 +4198,16 @@
 "cl": "ORDEN-MAZO",
 "st": "cubierta",
 "a": [
+"T:oracle88",
 "O10#cartas-conserva",
 "O10#revelar-top",
 "O10#revelar-pdf",
 "R:113",
 "R:397"
 ],
-"own": []
+"own": [
+"T:oracle88"
+]
 },
 {
 "i": 402,
@@ -4214,13 +4217,16 @@
 "cl": "ORDEN-MAZO",
 "st": "cubierta",
 "a": [
+"T:oracle88",
 "O10#cartas-conserva",
 "O10#revelar-top",
 "O10#revelar-pdf",
 "R:113",
 "R:397"
 ],
-"own": []
+"own": [
+"T:oracle88"
+]
 },
 {
 "i": 403,
@@ -4230,13 +4236,16 @@
 "cl": "ORDEN-MAZO",
 "st": "cubierta",
 "a": [
+"T:oracle88",
 "O10#cartas-conserva",
 "O10#revelar-top",
 "O10#revelar-pdf",
 "R:113",
 "R:397"
 ],
-"own": []
+"own": [
+"T:oracle88"
+]
 },
 {
 "i": 404,
@@ -4246,13 +4255,16 @@
 "cl": "ORDEN-MAZO",
 "st": "cubierta",
 "a": [
+"T:oracle88",
 "O10#cartas-conserva",
 "O10#revelar-top",
 "O10#revelar-pdf",
 "R:113",
 "R:397"
 ],
-"own": []
+"own": [
+"T:oracle88"
+]
 },
 {
 "i": 405,
@@ -4262,13 +4274,16 @@
 "cl": "ORDEN-MAZO",
 "st": "cubierta",
 "a": [
+"T:oracle88",
 "O10#cartas-conserva",
 "O10#revelar-top",
 "O10#revelar-pdf",
 "R:113",
 "R:397"
 ],
-"own": []
+"own": [
+"T:oracle88"
+]
 },
 {
 "i": 406,
@@ -4278,13 +4293,16 @@
 "cl": "ORDEN-MAZO",
 "st": "cubierta",
 "a": [
+"T:oracle88",
 "O10#cartas-conserva",
 "O10#revelar-top",
 "O10#revelar-pdf",
 "R:113",
 "R:397"
 ],
-"own": []
+"own": [
+"T:oracle88"
+]
 },
 {
 "i": 407,
@@ -4294,13 +4312,16 @@
 "cl": "ORDEN-MAZO",
 "st": "cubierta",
 "a": [
+"T:oracle88",
 "O10#cartas-conserva",
 "O10#revelar-top",
 "O10#revelar-pdf",
 "R:113",
 "R:397"
 ],
-"own": []
+"own": [
+"T:oracle88"
+]
 },
 {
 "i": 408,
@@ -4351,13 +4372,16 @@
 "cl": "ORDEN-MAZO",
 "st": "cubierta",
 "a": [
+"T:oracle88",
 "O10#cartas-conserva",
 "O10#revelar-top",
 "O10#revelar-pdf",
 "R:113",
 "R:397"
 ],
-"own": []
+"own": [
+"T:oracle88"
+]
 },
 {
 "i": 412,
@@ -12193,13 +12217,16 @@
 "cl": "ORDEN-MAZO",
 "st": "cubierta",
 "a": [
+"T:oracle88",
 "O10#cartas-conserva",
 "O10#revelar-top",
 "O10#revelar-pdf",
 "R:113",
 "R:397"
 ],
-"own": []
+"own": [
+"T:oracle88"
+]
 },
 {
 "i": 944,
@@ -12209,13 +12236,16 @@
 "cl": "ORDEN-MAZO",
 "st": "cubierta",
 "a": [
+"T:oracle88",
 "O10#cartas-conserva",
 "O10#revelar-top",
 "O10#revelar-pdf",
 "R:113",
 "R:397"
 ],
-"own": []
+"own": [
+"T:oracle88"
+]
 },
 {
 "i": 945,
@@ -12225,13 +12255,16 @@
 "cl": "ORDEN-MAZO",
 "st": "cubierta",
 "a": [
+"T:oracle88",
 "O10#cartas-conserva",
 "O10#revelar-top",
 "O10#revelar-pdf",
 "R:113",
 "R:397"
 ],
-"own": []
+"own": [
+"T:oracle88"
+]
 },
 {
 "i": 946,
