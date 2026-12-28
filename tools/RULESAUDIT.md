@@ -706,3 +706,7 @@ Límites: sólo hay efectos de jugador del jugador activo (no hay del rival ni �
 - Falso positivo del oráculo corregido: defensores con auras/Resguardo (Ahsoka, Hera) añaden dados; el filtro «limpio» los excluye del absoluto.
 - 855 (mazo de Orden = cartas de unidad + Punto de fractura) se ancla a oracle88 (misma comprobación que 944); 857-858 (ficha en 0, Predominio en el 8) a oracle114.
 - Límites: tablas de Pericia (1139-1140, 1145-1146) sin ancla (se mezclan con el árbol); sólo la primera Postura de cada unidad. Índice 485 con ancla propia, 0 errores, 8/8.
+
+## Auditoría 118 — Anatomía de la carta de Postura (598-600, 602, 605, 608, 614, 632, 633)
+- `tools/oracle118.mjs`: 184 caras de combate (7 de relleno excluidas): nombre de unidad y postura, arma en cada ataque (322), tabla de pericia por ataque y de defensa (506 tablas, filas a / a-b / a+, última abierta), puntuaciones enteras, árbol de combate (184); y `lookupTable` del motor contra un modelo propio para n=0..14 (7 590 consultas). 0 violaciones, sin cambios de motor; mutaciones: 4 de motor (3 detectadas, 1 equivalente: quitar `n<=0` no cambia nada porque ninguna tabla empieza en 0) y 2 de datos detectadas. El fichero de datos se restauró (idéntico al del repositorio).
+- 601 no se ancla (que el motor use la tabla del arma correcta al atacar sólo se mide de forma indirecta). Índice 494 con ancla propia, 0 errores, 8/8.
