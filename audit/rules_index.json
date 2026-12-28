@@ -20579,6 +20579,7 @@
 "cl": "COBERTURA",
 "st": "cubierta",
 "a": [
+"T:oracle99",
 "R:904",
 "O12#cobertura-fichas",
 "O12#resguardo-no-negativo",
@@ -20589,7 +20590,9 @@
 "O41#c-exacto-dados",
 "O41#c-melee-sin-cover"
 ],
-"own": []
+"own": [
+"T:oracle99"
+]
 },
 {
 "i": 1385,
@@ -20599,6 +20602,7 @@
 "cl": "COBERTURA",
 "st": "cubierta",
 "a": [
+"T:oracle99",
 "R:904",
 "O12#cobertura-fichas",
 "O12#resguardo-no-negativo",
@@ -20609,7 +20613,9 @@
 "O41#c-exacto-dados",
 "O41#c-melee-sin-cover"
 ],
-"own": []
+"own": [
+"T:oracle99"
+]
 },
 {
 "i": 1386,
@@ -20619,6 +20625,7 @@
 "cl": "COBERTURA",
 "st": "cubierta",
 "a": [
+"T:oracle99",
 "R:904",
 "O12#cobertura-fichas",
 "O12#resguardo-no-negativo",
@@ -20629,7 +20636,9 @@
 "O41#c-exacto-dados",
 "O41#c-melee-sin-cover"
 ],
-"own": []
+"own": [
+"T:oracle99"
+]
 },
 {
 "i": 1387,
@@ -20639,6 +20648,7 @@
 "cl": "COBERTURA",
 "st": "cubierta",
 "a": [
+"T:oracle99",
 "R:904",
 "O12#cobertura-fichas",
 "O12#resguardo-no-negativo",
@@ -20649,7 +20659,9 @@
 "O41#c-exacto-dados",
 "O41#c-melee-sin-cover"
 ],
-"own": []
+"own": [
+"T:oracle99"
+]
 },
 {
 "i": 1388,
@@ -20659,6 +20671,7 @@
 "cl": "COBERTURA",
 "st": "cubierta",
 "a": [
+"T:oracle99",
 "R:904",
 "O12#cobertura-fichas",
 "O12#resguardo-no-negativo",
@@ -20669,7 +20682,9 @@
 "O41#c-exacto-dados",
 "O41#c-melee-sin-cover"
 ],
-"own": []
+"own": [
+"T:oracle99"
+]
 },
 {
 "i": 1389,
@@ -20679,6 +20694,7 @@
 "cl": "COBERTURA",
 "st": "cubierta",
 "a": [
+"T:oracle99",
 "R:904",
 "O12#cobertura-fichas",
 "O12#resguardo-no-negativo",
@@ -20689,7 +20705,9 @@
 "O41#c-exacto-dados",
 "O41#c-melee-sin-cover"
 ],
-"own": []
+"own": [
+"T:oracle99"
+]
 },
 {
 "i": 1390,
@@ -20719,6 +20737,7 @@
 "cl": "COBERTURA",
 "st": "cubierta",
 "a": [
+"T:oracle99",
 "R:904",
 "O12#cobertura-fichas",
 "O12#resguardo-no-negativo",
@@ -20729,7 +20748,9 @@
 "O41#c-exacto-dados",
 "O41#c-melee-sin-cover"
 ],
-"own": []
+"own": [
+"T:oracle99"
+]
 },
 {
 "i": 1392,
@@ -20739,6 +20760,7 @@
 "cl": "COBERTURA",
 "st": "cubierta",
 "a": [
+"T:oracle99",
 "R:904",
 "O12#cobertura-fichas",
 "O12#resguardo-no-negativo",
@@ -20749,7 +20771,9 @@
 "O41#c-exacto-dados",
 "O41#c-melee-sin-cover"
 ],
-"own": []
+"own": [
+"T:oracle99"
+]
 },
 {
 "i": 1393,
