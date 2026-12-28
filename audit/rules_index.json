@@ -15202,11 +15202,14 @@
 "cl": "MOV-COLOCAR",
 "st": "cubierta",
 "a": [
+"T:oracle106",
 "R:599",
 "R:600",
 "R:601"
 ],
-"own": []
+"own": [
+"T:oracle106"
+]
 },
 {
 "i": 1097,
@@ -15216,11 +15219,14 @@
 "cl": "MOV-COLOCAR",
 "st": "cubierta",
 "a": [
+"T:oracle106",
 "R:599",
 "R:600",
 "R:601"
 ],
-"own": []
+"own": [
+"T:oracle106"
+]
 },
 {
 "i": 1098,
@@ -15230,11 +15236,14 @@
 "cl": "MOV-COLOCAR",
 "st": "cubierta",
 "a": [
+"T:oracle106",
 "R:599",
 "R:600",
 "R:601"
 ],
-"own": []
+"own": [
+"T:oracle106"
+]
 },
 {
 "i": 1099,
@@ -15244,11 +15253,14 @@
 "cl": "MOV-COLOCAR",
 "st": "cubierta",
 "a": [
+"T:oracle106",
 "R:599",
 "R:600",
 "R:601"
 ],
-"own": []
+"own": [
+"T:oracle106"
+]
 },
 {
 "i": 1100,
@@ -15258,11 +15270,14 @@
 "cl": "MOV-COLOCAR",
 "st": "cubierta",
 "a": [
+"T:oracle106",
 "R:599",
 "R:600",
 "R:601"
 ],
-"own": []
+"own": [
+"T:oracle106"
+]
 },
 {
 "i": 1101,

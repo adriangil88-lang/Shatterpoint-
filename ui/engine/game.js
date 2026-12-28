@@ -163,6 +163,18 @@ function toOrderChoice(g){
   g.phase='choose_order';
   g.pending={type:'ORDER_CHOICE',player:g.active,canReserve:g.players[g.active].reserve!==null,deckEmpty:g.players[g.active].deck.length===0};
 }
+function decoyRef(g,q){return q.ref.startsWith('obj:')?(()=>{const o=(g.objectives||[]).find(x=>x.id===q.ref.slice(4));return{x:o.x,y:o.y,r:0};})():g.chars[q.ref];}
+function decoyOk(g,q,x,y){const c=g.chars[q.id],ref=decoyRef(g,q),LV=GeoG.rangeMM(GeoG.CFG.levelDiff)+1e-9,d={x,y,r:c.r};d.z=GeoG.groundZ(d,g.terrain||[]);
+  if(!(GeoG.inField(d)&&GeoG.gap(d,{x:ref.x,y:ref.y,r:ref.r||0})<=GeoG.rangeMM(1)+1e-9&&!(g.terrain||[]).some(t=>t.impassable&&GeoG.overlapsT(d,t))&&!GeoG.hangs(d,g.terrain||[])&&!Object.values(g.chars).some(o=>o.id!==c.id&&!o.defeated&&o.placed!==false&&Math.abs((o.z||0)-d.z)<=LV&&Math.hypot(o.x-d.x,o.y-d.y)<o.r+c.r)))return null;return d;}
+function decoyOpts(g){const dp=g.pending&&g.pending.decoyPlace;if(!dp||!dp.queue.length)return[];const q=dp.queue[0],c=g.chars[q.id],ref=decoyRef(g,q),out=[],L=GeoG.rangeMM(1);
+  for(const f of[0.05,0.2,0.35,0.5,0.65,0.8,0.95])for(let i=0;i<24;i++){const an=i*Math.PI/12,R=(ref.r||0)+c.r+L*f,x=Math.round((ref.x+Math.cos(an)*R)*10)/10,y=Math.round((ref.y+Math.sin(an)*R)*10)/10,d=decoyOk(g,q,x,y);
+    if(d&&!out.some(o=>o.x===x&&o.y===y))out.push({type:'DECOY_PLACE',char:c.id,x,y,z:d.z});}
+  // zonas estrechas (terreno, peanas): barrido fino por sectores de 30° y 3 distancias, para que «en cualquier sitio» no quede reducido a un muestreo
+  for(let k=0;k<12;k++)for(const f of[0.15,0.5,0.9]){const R=(ref.r||0)+c.r+L*f;if(out.some(o=>{const a2=((Math.atan2(o.y-ref.y,o.x-ref.x)*180/Math.PI)+360)%360;return Math.floor(a2/30)===k&&Math.abs(Math.hypot(o.x-ref.x,o.y-ref.y)-R)<L*0.12;}))continue;
+    for(let a2=k*30;a2<k*30+30;a2+=1){const an=a2*Math.PI/180,x=Math.round((ref.x+Math.cos(an)*R)*10)/10,y=Math.round((ref.y+Math.sin(an)*R)*10)/10,d=decoyOk(g,q,x,y);if(d){out.push({type:'DECOY_PLACE',char:c.id,x,y,z:d.z});break;}}}
+  return out;}
+function decoyAdvance(g,skip){const dp=g.pending.decoyPlace;while(dp.queue.length){if(skip){announce(g,'«Decoy»: no hay espacio libre suficiente para colocar a '+dp.queue[0].id+'.');}dp.queue.shift();skip=false;if(!dp.queue.length||decoyOpts(g).length)break;skip=true;}
+  if(!dp.queue.length){delete g.pending.decoyPlace;g.pending.decoyDone=true;g.log.push({t:'announce',text:`Colocación de «Decoy» resuelta.`});}}
 export function legalActions(g){refreshExempt(g);if(g.pending&&g.pending.type==='ADV_ASK')return advLegal(g.pending);
   const P=g.players[g.active];const pd=g.pending;if(!pd)return[];
   if(pd.type&&pd.type.startsWith('LE_'))return leLegal(g);
@@ -197,6 +209,7 @@ export function legalActions(g){refreshExempt(g);if(g.pending&&g.pending.type===
     {const sab=ru0&&(ru0.abilityImpl||[]).find(ab=>ab.status==='auto'&&ab.impl&&ab.impl.type==='sabacc_shift');
      if(sab&&!((g.used&&g.used[g.active+':'+ru0.id+':'+sab.id])||0))for(const st of ['STRAIN','DISARM','EXPOSE','PIN'])if(!ru0.status[st])a.push({type:'SABACC',st});}
     return a;}
+  if(pd.type==='SHATTERPOINT'&&pd.decoyPlace)return decoyOpts(g);
   if(pd.type==='SHATTERPOINT'){
     const a=Object.values(P.units).filter(u=>!u.defeated&&(!g.le||g.active!==0||u.cadre===g.le.cur)).map(u=>({type:'PICK_UNIT',unit:u.id})); // LE: la carta Shatterpoint de un cadre solo elige Unidades de su propio cadre
     if(g.owtf)for(const u of Object.values(P.units)){if(u.defeated||!owtfHasPart(u,'owtf_control')||!cardInDeckOrReserve(g,pd.player,u.id)||!P.deck.some(c=>c.kind==='unit'&&c.unit===u.id))continue;a.push({type:'OWTF_CONTROL',unit:u.id});}
@@ -433,15 +446,15 @@ function apply0(g,act){
       shatterPickEffects(g,p,act.unit,false);
       break;}
     case'DECOY':{const D=P.units[act.unit],o=(g.objectives||[]).find(x=>x.id===act.obj),pc=g.chars[act.char];
-      const free=(c,cx,cy)=>{const L=GeoG.rangeMM(1);for(const f of [0.6,0.35,0.85,1,0.2,0.5,0.75]){for(let i=0;i<24;i++){const an=i*Math.PI/12,d={x:cx+Math.cos(an)*L*f,y:cy+Math.sin(an)*L*f,r:c.r};
-        d.z=GeoG.groundZ(d,g.terrain||[]);if(GeoG.inField(d)&&!(g.terrain||[]).some(t=>t.impassable&&GeoG.overlapsT(d,t))&&!GeoG.hangs(d,g.terrain||[])&&!Object.values(g.chars).some(x=>x.id!==c.id&&!x.defeated&&x.placed!==false&&Math.abs((x.z||0)-d.z)<=GeoG.rangeMM(GeoG.CFG.levelDiff)+1e-9&&Math.hypot(x.x-d.x,x.y-d.y)<x.r+c.r)){c.x=d.x;c.y=d.y;c.z=d.z;return true;}}}return false;};
-      announce(g,`${D.name} («Decoy»): se elige el objetivo ${o.id} y a ${P.units[pc.unit].name}; los personajes de ${D.name} se colocan a Alcance 1 de él y después él se coloca a Alcance 1 del objetivo.`);
-      // primero los personajes de la Unidad señuelo junto al Primary y después el Primary junto al objetivo
-      const mv=Object.values(g.chars).filter(c=>c.owner===g.active&&c.unit===D.id&&!c.defeated&&c.placed!==false&&c.id!==pc.id);
-      let ok1=true;for(const m of mv)if(!free(m,pc.x,pc.y))ok1=false;
-      const ok2=free(pc,o.x,o.y);
-      if(!ok1||!ok2)announce(g,`${D.name}: no hay espacio libre suficiente para completar la colocación.`);
-      g.pending.decoyDone=true;g.log.push({t:'announce',text:`Colocación de «Decoy» resuelta.`});break;}
+      // 1096-1100 (MOV-COLOCAR): el objeto se coloca EN CUALQUIER SITIO dentro del alcance indicado, medido desde el objeto de referencia; elige el jugador (no el motor)
+      announce(g,`${D.name} («Decoy»): se elige el objetivo ${o.id} y a ${P.units[pc.unit].name}; los personajes de ${D.name} se colocan a Alcance 1 de él y después él se coloca a Alcance 1 del objetivo. El jugador elige dónde.`);
+      const mv=Object.values(g.chars).filter(c=>c.owner===g.active&&c.unit===D.id&&!c.defeated&&c.placed!==false&&c.id!==pc.id).map(c=>c.id);
+      g.pending.decoyPlace={queue:[...mv.map(id=>({id,ref:pc.id})),{id:pc.id,ref:'obj:'+o.id}]};
+      if(!decoyOpts(g).length)decoyAdvance(g,true);
+      break;}
+    case'DECOY_PLACE':{const q=g.pending.decoyPlace&&g.pending.decoyPlace.queue[0];if(!q||act.char!==q.id)throw new Error('colocación de Decoy fuera de orden');
+      const ok=decoyOk(g,q,act.x,act.y);if(!ok)throw new Error('colocación de Decoy ilegal (fuera de alcance 1 o sin hueco)');
+      const c=g.chars[q.id];c.x=act.x;c.y=act.y;c.z=ok.z;decoyAdvance(g,false);break;}
     case'SPEND_FORCE_REROLL':{revealedNow=true; // alternativa del Punto de fractura (p.22): 1 Fuerza, REVELA la siguiente carta del mazo y LUEGO devuelve la de Punto de fractura al mazo y baraja
       P.force.cur-=1;const sp=P.discard.pop();
       let c=(P.deck.length||P.discard.length)?drawNext(g,p):null;

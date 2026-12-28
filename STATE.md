@@ -1274,3 +1274,4 @@ PASO 179: auditoría 102 (oracle102 DAÑO-HERIDA/DERROTA): 0 fallos en el motor,
 PASO 180: auditoría 103 (oracle103 PREDOMINIO/medidor): 0 fallos en el motor, 9 mutaciones detectadas. Sin cambios de motor. Commit local, sin push.
 PASO 181: auditoría 104 (oracle104 INICIAL/LESIÓN): 0 fallos en el motor, 9 mutaciones detectadas. Sin cambios de motor. Commit local, sin push.
 PASO 182: auditoría 105 (oracle105 MULTI-PERSONAJE): FALLO REAL corregido: el jugador elige el orden de los personajes de una Unidad (acción CHAR_FIRST, 990). Regresión OK. Commit local, sin push; el cambio NO está en el artefacto.
+PASO 183: auditoría 106 (oracle106 MOV-COLOCAR): FALLO REAL corregido: Decoy ya no elige el motor el punto, lo elige el jugador (DECOY_PLACE, 1096-1100). game.js, main.js. Commit local, sin push; el cambio NO está en el artefacto.
