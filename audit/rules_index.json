@@ -13245,6 +13245,7 @@
 "cl": "MOV-EMPUJAR",
 "st": "cubierta",
 "a": [
+"T:oracle79",
 "R:512",
 "R:513",
 "R:578",
@@ -13256,7 +13257,9 @@
 "O12#empuja-atraviesa",
 "O12#empuja-parada-injustificada"
 ],
-"own": []
+"own": [
+"T:oracle79"
+]
 },
 {
 "i": 1015,
@@ -13266,6 +13269,7 @@
 "cl": "MOV-EMPUJAR",
 "st": "cubierta",
 "a": [
+"T:oracle79",
 "R:512",
 "R:513",
 "R:578",
@@ -13277,7 +13281,9 @@
 "O12#empuja-atraviesa",
 "O12#empuja-parada-injustificada"
 ],
-"own": []
+"own": [
+"T:oracle79"
+]
 },
 {
 "i": 1016,
@@ -13287,6 +13293,7 @@
 "cl": "MOV-EMPUJAR",
 "st": "cubierta",
 "a": [
+"T:oracle79",
 "R:512",
 "R:513",
 "R:578",
@@ -13298,7 +13305,9 @@
 "O12#empuja-atraviesa",
 "O12#empuja-parada-injustificada"
 ],
-"own": []
+"own": [
+"T:oracle79"
+]
 },
 {
 "i": 1017,
@@ -13308,6 +13317,7 @@
 "cl": "MOV-EMPUJAR",
 "st": "cubierta",
 "a": [
+"T:oracle79",
 "R:512",
 "R:513",
 "R:578",
@@ -13319,7 +13329,9 @@
 "O12#empuja-atraviesa",
 "O12#empuja-parada-injustificada"
 ],
-"own": []
+"own": [
+"T:oracle79"
+]
 },
 {
 "i": 1018,
@@ -13329,6 +13341,7 @@
 "cl": "MOV-EMPUJAR",
 "st": "cubierta",
 "a": [
+"T:oracle79",
 "R:512",
 "R:513",
 "R:578",
@@ -13340,7 +13353,9 @@
 "O12#empuja-atraviesa",
 "O12#empuja-parada-injustificada"
 ],
-"own": []
+"own": [
+"T:oracle79"
+]
 },
 {
 "i": 1019,
@@ -13350,6 +13365,7 @@
 "cl": "MOV-EMPUJAR",
 "st": "cubierta",
 "a": [
+"T:oracle79",
 "R:512",
 "R:513",
 "R:578",
@@ -13361,7 +13377,9 @@
 "O12#empuja-atraviesa",
 "O12#empuja-parada-injustificada"
 ],
-"own": []
+"own": [
+"T:oracle79"
+]
 },
 {
 "i": 1020,
@@ -14403,6 +14421,7 @@
 "cl": "MOV-EMPUJAR",
 "st": "cubierta",
 "a": [
+"T:oracle79",
 "R:512",
 "R:513",
 "R:578",
@@ -14414,7 +14433,9 @@
 "O12#empuja-atraviesa",
 "O12#empuja-parada-injustificada"
 ],
-"own": []
+"own": [
+"T:oracle79"
+]
 },
 {
 "i": 1080,
@@ -14424,6 +14445,7 @@
 "cl": "MOV-EMPUJAR",
 "st": "cubierta",
 "a": [
+"T:oracle79",
 "R:512",
 "R:513",
 "R:578",
@@ -14435,7 +14457,9 @@
 "O12#empuja-atraviesa",
 "O12#empuja-parada-injustificada"
 ],
-"own": []
+"own": [
+"T:oracle79"
+]
 },
 {
 "i": 1081,
@@ -14445,6 +14469,7 @@
 "cl": "MOV-EMPUJAR",
 "st": "cubierta",
 "a": [
+"T:oracle79",
 "R:512",
 "R:513",
 "R:578",
@@ -14456,7 +14481,9 @@
 "O12#empuja-atraviesa",
 "O12#empuja-parada-injustificada"
 ],
-"own": []
+"own": [
+"T:oracle79"
+]
 },
 {
 "i": 1082,
@@ -14466,6 +14493,7 @@
 "cl": "MOV-EMPUJAR",
 "st": "cubierta",
 "a": [
+"T:oracle79",
 "R:512",
 "R:513",
 "R:578",
@@ -14477,7 +14505,9 @@
 "O12#empuja-atraviesa",
 "O12#empuja-parada-injustificada"
 ],
-"own": []
+"own": [
+"T:oracle79"
+]
 },
 {
 "i": 1083,
@@ -14487,6 +14517,7 @@
 "cl": "MOV-EMPUJAR",
 "st": "cubierta",
 "a": [
+"T:oracle79",
 "R:512",
 "R:513",
 "R:578",
@@ -14498,7 +14529,9 @@
 "O12#empuja-atraviesa",
 "O12#empuja-parada-injustificada"
 ],
-"own": []
+"own": [
+"T:oracle79"
+]
 },
 {
 "i": 1084,

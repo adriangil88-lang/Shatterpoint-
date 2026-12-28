@@ -16,7 +16,7 @@ export function pushDest(g,ch,dx,dy,n){
    
     const t={...ch,x:ch.x+dx*d,y:ch.y+dy*d};
     if(!Geo.inField(t))break;
-    if(others.some(o=>o.z>=ch.z-Geo.rangeMM(Geo.CFG.levelDiff)&&Math.hypot(o.x-t.x,o.y-t.y)<o.r+t.r))break;
+    if(others.some(o=>o.z>=ch.z-Geo.rangeMM(Geo.CFG.levelDiff)&&Math.hypot(o.x-t.x,o.y-t.y)<o.r+t.r))break; // 512/1016: contacto con un personaje de igual o mayor nivel termina de inmediato; uno más bajo se sobrevuela (se comprueba al terminar, más abajo)
     let blocked=false;
     for(const te of g.terrain||[]){if(te.top<ch.z-Geo.rangeMM(Geo.CFG.levelDiff)-1e-9)continue;if(te.impassable||te.obstructed||te.top>ch.z+Geo.rangeMM(Geo.CFG.levelDiff)){const inT=Geo.overlapsT(t,te,true);
       const wasIn=Geo.overlapsT(ch,te,true);
@@ -25,9 +25,12 @@ export function pushDest(g,ch,dx,dy,n){
     last={x:t.x,y:t.y};if(d>=L)break;
   }
   // Reglas 514-515, 525-526 y 537 (auditoría 40): si el objeto terminara el Empujón solapando PARCIALMENTE una parte de terreno de su Elevación (colgando del borde de la plataforma, o apoyándose a medias sobre ella), se detiene en la última posición de la plantilla en la que no lo estaba
-  const T=g.terrain||[];const hz=(x,y)=>{const d={...ch,x,y};d.z=Geo.groundZ(d,T,ch);return d;};
-  if(T.length&&Geo.hangs(hz(last.x,last.y),T)){const sx=ch.x,sy=ch.y,len=Math.hypot(last.x-sx,last.y-sy);
-    let ok={x:sx,y:sy};for(let d=Math.floor(len);d>=1;d-=1){const x=sx+(last.x-sx)*d/len,y=sy+(last.y-sy)*d/len;if(!Geo.hangs(hz(x,y),T)){ok={x,y};break;}}
+  const T=g.terrain||[];const hz=(x,y)=>({...ch,x,y,z:ch.z}); // Nivel de altura de salida (1031-1032): hasta el final del movimiento se evalúa el solape parcial a ese nivel (1017-1018, 1037)
+  // 1082 (p.28): «o si va a entrar en contacto o solaparse con la peana de otro personaje»: un personaje más bajo se sobrevuela, pero el objeto no puede TERMINAR solapando su peana (1045)
+  const lowerHit=(x,y)=>others.some(o=>o.z<ch.z-Geo.rangeMM(Geo.CFG.levelDiff)&&Math.hypot(o.x-x,o.y-y)<o.r+ch.r-1e-9);
+  const badEnd=(x,y)=>(T.length&&Geo.hangs(hz(x,y),T))||lowerHit(x,y);
+  if(badEnd(last.x,last.y)){const sx=ch.x,sy=ch.y,len=Math.hypot(last.x-sx,last.y-sy);
+    let ok={x:sx,y:sy};for(let d=Math.floor(len);d>=1;d-=1){const x=sx+(last.x-sx)*d/len,y=sy+(last.y-sy)*d/len;if(!badEnd(x,y)){ok={x,y};break;}}
     last=ok;}
   return last;
 }

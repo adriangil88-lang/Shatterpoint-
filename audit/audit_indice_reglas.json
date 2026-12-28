@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-28T16:44:25.321Z",
+ "fecha": "2026-12-28T17:01:11.181Z",
  "frases": 1616,
  "porEstado": {
   "no_normativa": 851,
@@ -27,10 +27,10 @@
  "cubiertas": 764,
  "conAnclaEstrecha": 65,
  "soloAnclasAmplias": 699,
- "conAserciónPuestaAEsaFrase": 204,
- "anclasDistintas": 403,
- "anclasAmplias": 327,
- "pruebasEjecutadas": 31,
+ "conAserciónPuestaAEsaFrase": 215,
+ "anclasDistintas": 404,
+ "anclasAmplias": 328,
+ "pruebasEjecutadas": 32,
  "autoprueba": [
   {
    "corrupcion": "estado vacío",
@@ -75,6 +75,27 @@
    "pregunta": "¿Se pierde Desarmado/Expuesto justo tras el paso 7 (como implementa el motor desde la auditoría 73) o al terminar todo el ataque?"
   },
   {
+   "frases": "1016, 1082 (y regla 512 del registro)",
+   "tema": "Empujar/atraer: ¿detiene el contacto con la peana de un personaje de nivel MÁS BAJO?",
+   "decision": "un personaje más bajo se sobrevuela en el camino (el texto de la p.24 dice «igual o superior»), pero el objeto no puede TERMINAR solapando su peana (p.28: «o si va a entrar en contacto o solaparse con la peana de otro personaje» y 1045): retrocede a la última posición sin solape. Razón: concilia las dos frases sin contradecir el test de la regla 512",
+   "prueba": "T:oracle79",
+   "pregunta": "Un personaje sobre una plataforma es empujado por encima del borde y pasaría por encima de otro personaje que está abajo: ¿se detiene en el borde o puede sobrevolarlo y caer más allá?"
+  },
+  {
+   "frases": "1017-1018",
+   "tema": "Empujar/atraer desde una parte de terreno: sólo se detiene si va a TERMINAR solapando parcialmente; si termina totalmente fuera de la parte (en el suelo) se acepta",
+   "decision": "lectura literal: «va a terminar ese movimiento solapándose parcialmente»; el objeto que sale entero de la plataforma queda en el nivel inferior sin más regla",
+   "prueba": "T:oracle79",
+   "pregunta": "¿Puede un personaje empujado que sale entero de una plataforma bajar al suelo, o debe detenerse siempre en el borde?"
+  },
+  {
+   "frases": "1016, 1082",
+   "tema": "Empujar/atraer contra partes de terreno TRANSITABLES del mismo nivel (que no son sobre las que está)",
+   "decision": "sólo detienen las infranqueables/obstruidas o más altas que Alcance 2; una parte transitable del mismo nivel no detiene (el motor no distingue elementos de terreno, sólo partes)",
+   "prueba": "T:oracle79",
+   "pregunta": "¿Detiene el empujón una parte transitable de otro elemento de terreno situada al mismo nivel que el objeto?"
+  },
+  {
    "frases": "1349-1356",
    "tema": "Mismo nivel de altura cuando la distancia vertical es EXACTAMENTE Alcance 2",
    "decision": "el motor lo trata como mismo nivel (≤ G2). Razón (filosofía de diseño): tres frases dicen «distinto si es MAYOR/SUPERIOR a G2» (1349, 1351, 1356) y solo una «mismo si es MENOR» (1355); la plantilla G2 apoyada en la superficie «alcanza» una parte de altura exactamente G2, que por tanto no es mayor. Ni el reglamento ni las FAQ consultadas cubren el caso exacto",
@@ -97,7 +118,7 @@
   }
  ],
  "limites": [
-  "La cobertura de la mayoría de frases se ancla por CLÚSTER/tema (sección del reglamento), no una aserción por frase: 699 de 764 frases cubiertas dependen solo de anclas citadas por más de 6 frases; 65 tienen algún ancla estrecha y solo 204 tienen una aserción puesta a mano a esa frase (tools/test_sentences.mjs). Esto NO demuestra una aserción por frase.",
+  "La cobertura de la mayoría de frases se ancla por CLÚSTER/tema (sección del reglamento), no una aserción por frase: 699 de 764 frases cubiertas dependen solo de anclas citadas por más de 6 frases; 65 tienen algún ancla estrecha y solo 215 tienen una aserción puesta a mano a esa frase (tools/test_sentences.mjs). Esto NO demuestra una aserción por frase.",
   "La asignación frase→clúster procede de rangos de índice puestos a mano (audit/clusters.py) tras leer todo el reglamento; un error de rango asignaría anclas del tema equivocado y este oráculo no lo detecta.",
   "Las anclas O<nn># leen el último audit_selfplay_std.json; el oráculo del índice no relanza las partidas IA vs IA (se ejecutan en cada auditoría).",
   "Las 851 frases no_normativa se clasifican por heurística (págs. 1-5, pies, arte, ejemplos con personajes concretos, narrativa, fragmentos <18 caracteres y la hoja de referencia p.40 que repite otras secciones); una frase normativa mal marcada como ejemplo quedaría sin vigilar.",
