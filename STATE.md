@@ -1228,3 +1228,4 @@ PASO 133: auditoría 56 (oracle56 LOS): fallo real, muestreo 72 puntos perdía l
 PASO 134: auditoría 57 (oracle57 choose_pair): fallo real, se ofrecía aliado sin enemigo a alcance (actions.js). Commit local, sin push.
 PASO 135: auditoría 58 (oracle58 choose_engaged_foe): 0 fallos, mutación detectada. Commit local, sin push.
 PASO 136: auditoría 59 (oracle59 Paploo/Leia): 0 fallos, 2 mutaciones detectadas. Commit local, sin push.
+PASO 137: auditoría 60 (oracle60 choose_tags): fallo real corregido (Etiquetas de ambas opciones desde el despliegue). Commit local, sin push.

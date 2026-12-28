@@ -200,7 +200,7 @@ export function applyEffect(g,act){const pd=g.pending,q=pd.queue[0],U=g.players[
     if(act.type==='EFFECT_USE'){announce(g,`${U.name} usa «${ab.name}»: la Unidad gana Resguardo.`);
       gainCover(g,q.p,q.unit,1,ab.name);}
     else announce(g,`${U.name} no usa su efecto de fin de preparación.`);}
-  else if(q.kind==='choose_tags'){const c=effChoices(ab)[act.idx];addTags(U,c.tags,false);announce(g,`${U.name} («${ab.name}»): elige «${c.name}» y tiene las Etiquetas ${c.tags.join(', ')}.`);}
+  else if(q.kind==='choose_tags'){const c=effChoices(ab)[act.idx];addTags(U,c.tags,false);U.baseTags=U.baseTags||[];for(const t of c.tags)if(!U.baseTags.includes(t))U.baseTags.push(t);announce(g,`${U.name} («${ab.name}»): elige «${c.name}» y tiene las Etiquetas ${c.tags.join(', ')}.`);}
   else if(q.kind==='copy_tag'){
     if(q.stage==='unit'){q.from=g.players[q.p].units[act.unit];q.stage='tag';done=false;}
     else{addTags(U,[act.tag],false);announce(g,`${U.name} («${ab.name}»): elige la Etiqueta ${act.tag} de ${q.from.name}.`);}}

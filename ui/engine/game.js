@@ -63,7 +63,8 @@ export function newGame({seed,players,terrain,objectives,objectiveSets,viewer,pr
   players.forEach((pl,i)=>{
     for(const u of pl.units){g.players[i].units[u.id]={...u,stance:u.stance||null,damage:0,wounded:false,injuries:0,status:{},cover:0,defeated:false,characters:Array.from({length:u.chars||1},(_,k)=>({k,alive:true}))};}
     for(const u of pl.units)applyStaticKeywords(g.players[i].units[u.id],u.abilityImpl||[]);
-    for(const u of pl.units)g.players[i].units[u.id].baseTags=[...(u.tags||[])];recomputeTags(g,i); // 456
+    for(const u of pl.units){const ch=new Set();for(const ab of (u.abilityImpl||[])){const im=ab.status==='auto'&&ab.impl?(ab.impl.type==='multi'?ab.impl.parts.find(x=>x.type==='triggered'&&x.trigger==='end_setup'):(ab.impl.type==='triggered'&&ab.impl.trigger==='end_setup'?ab.impl:null)):null;const o=im&&im.ops&&im.ops.length===1&&im.ops[0].op==='choose_tags'?im.ops[0]:null;if(o)for(const c of o.choices)for(const t of c.tags)ch.add(t);} // Etiquetas que solo se tienen tras elegir al final de la preparación (Kallus, Boba Fett)
+      g.players[i].units[u.id].baseTags=(u.tags||[]).filter(t=>!ch.has(t));if(ch.size)g.players[i].units[u.id].tags=[...g.players[i].units[u.id].baseTags];}recomputeTags(g,i); // 456
     for(const u of pl.units){if(u.positions&&u.positions.length)u.positions.forEach((pos,k)=>{g.chars[`${i}:${u.id}:${k}`]={id:`${i}:${u.id}:${k}`,owner:i,unit:u.id,x:pos.x,y:pos.y,z:pos.z||0,r:pos.r||(u.base||GeoG.CFG.baseDefault)/2,base:u.base||GeoG.CFG.baseDefault};});
       else{g.deploy=true;for(let k=0;k<(u.chars||1);k++)g.chars[`${i}:${u.id}:${k}`]={id:`${i}:${u.id}:${k}`,owner:i,unit:u.id,x:null,y:null,z:0,r:(u.base||GeoG.CFG.baseDefault)/2,base:u.base||GeoG.CFG.baseDefault,placed:false};}}
     const cards=pl.units.map(u=>({kind:'unit',unit:u.id}));cards.push({kind:'shatterpoint'});for(const bc of btDeckCards(pl))cards.push(bc);
