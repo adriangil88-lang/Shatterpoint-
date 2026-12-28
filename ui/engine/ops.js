@@ -3,7 +3,7 @@ import {advStageStart,advSpecialSurprise,setRunQueue,setContesting,deftHolder,de
 import {RNG} from './rng.js';
 import {rollAttack,rollDefense} from './dice.js';
 import {contesting,controlledBy} from './objectives.js';
-import {giveStatus,STATUS,applyDamage,woundCheck} from './effects.js';
+import {giveStatus,STATUS,applyDamage,woundCheck,movePinned,strainOwners,strainFlush} from './effects.js';
 import * as Geo from './geometry.js';
 import {attackFlow} from './attack.js';
 import {flowOptions,isEngaged,candidates,towardOk} from './actions.js';
@@ -132,7 +132,7 @@ export function opLegal(g){const pd=g.pending;
 export function opApply(g,act){const pd=g.pending,p=pd.player;
   if(pd.type==='OPAGENT'){if(act.type==='OPAGENT_MOVE'){const c=agentPseudo(g),r=Geo.canMoveTo(c,act.dest,act.kind==='advance'||act.kind==='run'?act.kind:'free',Object.values(g.chars),g.terrain||[]);if(!r.ok)throw new Error(r.why);const A=agentObj(g);A.x=r.dest.x;A.y=r.dest.y;announce(g,'El Agente se mueve.');}else announce(g,'El Agente no se mueve.');g.pending=null;return;}
   if(pd.type==='OPDASH'){const c=act.char&&g.chars[act.char];
-    if(act.type==='OPDASH_MOVE'){const r=Geo.canMoveTo(c,act.dest,pd.kind||dashKind(g),Object.values(g.chars),g.terrain||[]);if(!r.ok)throw new Error(r.why);c.x=r.dest.x;c.y=r.dest.y;c.z=r.dest.z;if(pd.moved)pd.moved.push(c.id);announce(g,`${g.players[c.owner].units[c.unit].name} ${pd.label&&/Slip|Distract/.test(pd.label)?'Corre':pd.free?(pd.kind==='advance'?'Avanza':'se Reposiciona'):(g.op.id==='extract'?'Avanza hacia el Escape Ship':'Corre hacia un Shield Generator')}.`);}
+    if(act.type==='OPDASH_MOVE'){const r=Geo.canMoveTo(c,act.dest,pd.kind||dashKind(g),Object.values(g.chars),g.terrain||[]);if(!r.ok)throw new Error(r.why);if(movePinned(g,c)){if(pd.moved)pd.moved.push(c.id);}else{c.x=r.dest.x;c.y=r.dest.y;c.z=r.dest.z;if(pd.moved)pd.moved.push(c.id);announce(g,`${g.players[c.owner].units[c.unit].name} ${pd.label&&/Slip|Distract/.test(pd.label)?'Corre':pd.free?(pd.kind==='advance'?'Avanza':'se Reposiciona'):(g.op.id==='extract'?'Avanza hacia el Escape Ship':'Corre hacia un Shield Generator')}.`);}}
     pd.left=act.type==='OPDASH_MOVE'?pd.left-1:0;if(pd.left<=0||!dashOptions(g,p,pd).length)g.pending=null;if(!g.pending){const afr=jbAfterDash(g,pd);if(afr)return afr==='-'?undefined:afr;if(g.op.q&&g.op.q.length||g.op.ending)runQueue(g);if(!g.pending&&g.op.resume){const r=g.op.resume;g.op.resume=null;return r;}}return;}
   if(pd.type==='OPCHOICE'){g.pending=null;opChoiceDone(g,pd,act.id);if(g.jbSig){const sg=g.jbSig;g.jbSig=null;if(!g.pending||sg!=='wait')return sg==='wait'?undefined:sg;}
   if(!g.pending){if(pd.then==='jcap'||pd.then==='joff')return 'setup';if(pd.begin)return 'begin';if(pd.then==='mount')return 'cover:'+pd.unit;if(g.op.resume){const r=g.op.resume;g.op.resume=null;return r;}}return;}
@@ -143,7 +143,7 @@ export function opApply(g,act){const pd=g.pending,p=pd.player;
     pd.flow=attackFlow(g,{attacker:{owner:p,unit:ch.unit,char:ch.id,stance:AU.stance,extraDice:0,hadFocus:false},defender:{owner:1-p,unit:CORE_ID,char:CORE_ID,stance:defStance(g),armored:true},kind:act.kind});
     pd.stage='flow';return coreStep(g,pd,pd.flow.next());}
   const val=act.type==='TREE_PICK'||act.type==='REACT_USE'||act.type==='TARGET_PICK'?{id:act.id}:(act.type==='DISPLACE_YES'?{yes:true}:(act.type==='CHANGE_STANCE'?{key:act.key}:null));
-  return coreStep(g,pd,pd.flow.next(val));}
+  const sp=act.type==='REACT_USE'?strainOwners(g,pd.request,act.id):null;const rr=pd.flow.next(val);strainFlush(g,sp,rr);return coreStep(g,pd,rr);}
 function coreStep(g,pd,r){
   while(!r.done&&r.value&&r.value.type==='PERSONAL')r=pd.flow.next(null); // sin efectos personales: el objetivo blindado no aplica efectos
   if(!r.done){pd.request=r.value;pd.sub={request:r.value};pd.player=r.value.player!==undefined?r.value.player:pd.player;return;}

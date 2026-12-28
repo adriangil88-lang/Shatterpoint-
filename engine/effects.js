@@ -94,3 +94,7 @@ export function purgeImmune(g){for(const o of [0,1])for(const u of Object.values
   for(const st of Object.keys(u.status)){if((u.immune&&u.immune[st])||auraImmune(g,o,u,st)){delete u.status[st];announce(g,`${u.name} adquiere Inmunidad: retira ${STATUS[st]}.`);}}}}
 
 export const coverWhileEngaged=(g,owner,unitId)=>Object.values(g.players[owner].units).some(U=>!U.defeated&&(U.abilityImpl||[]).some(ab=>ab.status==='auto'&&ab.impl&&(ab.impl.type==='multi'?ab.impl.parts:[ab.impl]).some(q=>q.type==='cover_engaged'&&(!q.self_only||U.id===unitId)||(q.cover_engaged_tag&&((g.players[owner].units[unitId]||{}).tags||[]).includes(q.cover_engaged_tag))))); // 199: las Unidades aliadas no pierden el Resguardo al trabarse
+
+// §23 Extenuado (frase 1332) para flujos fuera del modo estándar: Unidades Extenuadas que usan la capacidad elegida en una REACTION
+export function strainOwners(g,req,id){if(!req||req.type!=='REACTION')return null;const own=[];for(const U of Object.values(g.players[req.player].units))if(!U.defeated&&U.status&&U.status.STRAIN&&(U.abilityImpl||[]).some(ab=>ab.status==='auto'&&String(ab.id)===String(id)))own.push(U.id);return own.length?{p:req.player,units:own}:null;}
+export function strainFlush(g,sp,r){if(sp&&(r.done||(r.value&&r.value.type==='REACTION')))for(const u of sp.units)payStrain(g,sp.p,u);}

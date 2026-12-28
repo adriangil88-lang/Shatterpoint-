@@ -820,9 +820,12 @@ function applyAct0(g,act){
         else{if(tk0==='ADVANCE'||act.kind==='advance')jailAdvance(g,c);jailMoved(g,c);const sn=(tk0==='ADVANCE'||tk0==='DASH')?leaveSnap(g,c):[];c.x=r0.dest.x;c.y=r0.dest.y;c.z=r0.dest.z;if(sn.length)leaveCheck(g,c,sn);}}
       if(act.type==='PERSONAL_HEAL'){const c=g.chars[act.char||s.request.char],Uu=g.players[c.owner].units[c.unit];if(act.what==='damage'){Uu.damage=Math.max(0,Uu.damage-1);announce(g,`${Uu.name}: retira 1 de daño (Curar).`);}else{delete Uu.status[act.what];announce(g,`${Uu.name}: retira la condición ${act.what} (Curar).`);}}
       if(act.type==='REACT_USE'&&s.request&&s.request.type==='REACTION'){const k0=rxKey(s.request);if(k0&&isRxAb(g,s.request.player,act.id)){s.rxUsed=s.rxUsed||{};s.rxUsed[k0]=true;}}
+      // §23 Extenuado (frase 1332): «cuando un personaje de esta Unidad … utilice una capacidad activa o reactiva, tras resolver el efecto, la Unidad sufre 3 de daño»
+      if(act.type==='REACT_USE'&&s.request&&s.request.type==='REACTION'){const pq=s.request.player,own=[];for(const Uq of Object.values(g.players[pq].units))if(!Uq.defeated&&Uq.status&&Uq.status.STRAIN&&(Uq.abilityImpl||[]).some(ab=>ab.status==='auto'&&String(ab.id)===String(act.id)))own.push(Uq.id);if(own.length)s.strainPay={p:pq,units:own};}
       let r=s.flow.next(act.type==='TREE_PICK'||act.type==='REACT_USE'||act.type==='TARGET_PICK'?{id:act.id}:(act.type==='DISPLACE_YES'?{yes:true}:(act.type==='CHANGE_STANCE'?{key:act.key}:null)));
       // reglas 122/134: cada jugador sólo puede usar UNA Reactiva (I) en respuesta a un mismo evento desencadenante → se omiten las demás ofertas del mismo evento
       while(!r.done&&r.value&&r.value.type==='REACTION'&&s.rxUsed&&s.rxUsed[rxKey(r.value)||'-']&&(r.value.options||[]).length&&r.value.options.every(id=>isRxAb(g,r.value.player,id))){announce(g,`Jugador ${r.value.player+1}: ya usó una Reactiva en respuesta a este evento; no puede usar otra.`);r=s.flow.next(null);}
+      if(s.strainPay&&(r.done||(r.value&&r.value.type==='REACTION'))){const sp=s.strainPay;s.strainPay=null;for(const uid of sp.units)payStrain(g,sp.p,uid);}
       if(r.done){s.result=r.value;finish(g,s,next);}else s.request=r.value;break;}
     default:throw new Error('acción desconocida '+act.type);
   }

@@ -2,7 +2,7 @@
 // Galactic Legend + Minions = jugador 1. Reglas: LegendaryEncounters_Rules.pdf (11/15/25) y misiones DOC32.
 import {RNG} from './rng.js';
 import {newGame,startGame,startActivation,beginTurn} from './game.js';
-import {LEH} from './effects.js';
+import {LEH,strainOwners,strainFlush} from './effects.js';
 import {attackFlow} from './attack.js';
 import {flowOptions,isEngaged} from './actions.js';
 import {contesting} from './objectives.js';
@@ -280,7 +280,7 @@ export function leApply(g,act){const pd=g.pending;
       pd.flow=attackFlow(g,{attacker:{owner:0,unit:ch.unit,char:ch.id,stance:AU.stance,extraDice:0,hadFocus:false},defender:{owner:1,unit:GEN_ID,char:GEN_ID,stance:GEN_STANCE,armored:true},kind:act.kind});
       pd.stage='flow';genStep(g,pd,pd.flow.next());return g;}
     const val=act.type==='TREE_PICK'||act.type==='REACT_USE'||act.type==='TARGET_PICK'?{id:act.id}:(act.type==='DISPLACE_YES'?{yes:true}:(act.type==='CHANGE_STANCE'?{key:act.key}:null));
-    genStep(g,pd,pd.flow.next(val));return g;}
+    const sp=act.type==='REACT_USE'?strainOwners(g,pd.request,act.id):null;const rr=pd.flow.next(val);strainFlush(g,sp,rr);genStep(g,pd,rr);return g;}
   throw new Error('Acción LE desconocida');}
 LEH.defeated=(g,owner,u)=>{if(owner===0||!(u.durability==='-'||u.minionDef))angerOnWound(g);}; // Impatient and Unorthodox: también al Derrotar (los Minions ya contaron al quedar Heridos)
 LEH.wounded=(g,owner,unitId,u)=>{leWounded(g,owner,unitId);angerOnWound(g);legendWoundControl(g,owner,unitId);if(owner===1&&(u.durability==='-'||u.minionDef)){u.defeated=true;for(const c of Object.values(g.chars))if(c.owner===1&&c.unit===unitId)c.defeated=true;announce(g,`${u.name} (durabilidad –): queda Derrotada y se retira del campo.`);}};
