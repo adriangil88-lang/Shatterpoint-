@@ -700,3 +700,9 @@ Límites: sólo hay efectos de jugador del jugador activo (no hay del rival ni �
 - `tools/oracle116.mjs`: Contundencia/Tirador de primera por diferencia de dados de ataque real con y sin Concentración (32 pares unidad/tipo; el otro tipo no suma); Protección por pares con/sin la palabra clave sobre 6 defensores × 12 semillas (72 casos, todos con diferencia de 1); Inmunidad a cada estado (10 unidades reales) y purga al adquirirla. 0 violaciones, sin cambios de motor; mutaciones 9/9.
 - Límites: Escalar (1549) y Tenaz (1556) sin medir; 1552 sobre purgeImmune con Inmunidad concedida a mano; Impact/Sharpshooter por Postura o temporales los miden oracle36/45; unidades sin Concentración ofrecida tras tácticas se omiten. Índice 479 con ancla propia, 0 errores, 8/8.
 - Incidente de proceso: un `| head` en el script de mutación dejó attack.js mutado; restaurado desde engine/ (diff idem). No volver a usar `| head`.
+
+## Auditoría 117 — Puntuaciones de ataque y defensa (1150-1152; 855 → oracle88; 857-858 → oracle114)
+- `tools/oracle117.mjs`: datos (322 caras de Postura: Ataque y Defensa enteros), absoluto (105 ataques reales con unidades sin capacidades que cambien dados: dados de ataque = Ataque, dados de defensa = Defensa del defensor contra ese tipo), diferencial (30 escenas: +3 al Ataque/Defensa sube +3 los dados; el otro tipo y el otro lado no influyen). 0 violaciones, sin cambios de motor; mutaciones 6/6.
+- Falso positivo del oráculo corregido: defensores con auras/Resguardo (Ahsoka, Hera) añaden dados; el filtro «limpio» los excluye del absoluto.
+- 855 (mazo de Orden = cartas de unidad + Punto de fractura) se ancla a oracle88 (misma comprobación que 944); 857-858 (ficha en 0, Predominio en el 8) a oracle114.
+- Límites: tablas de Pericia (1139-1140, 1145-1146) sin ancla (se mezclan con el árbol); sólo la primera Postura de cada unidad. Índice 485 con ancla propia, 0 errores, 8/8.
