@@ -13366,6 +13366,7 @@
 "cl": "MOV-TIPOS",
 "st": "cubierta",
 "a": [
+"T:oracle98",
 "R:500",
 "R:501",
 "R:502",
@@ -13378,7 +13379,9 @@
 "OM#mov-campo",
 "S:MOV.avance-no-termina-mas-alto"
 ],
-"own": []
+"own": [
+"T:oracle98"
+]
 },
 {
 "i": 1001,
@@ -13388,6 +13391,7 @@
 "cl": "MOV-TIPOS",
 "st": "cubierta",
 "a": [
+"T:oracle98",
 "R:500",
 "R:501",
 "R:502",
@@ -13400,7 +13404,9 @@
 "OM#mov-campo",
 "S:MOV.avance-no-termina-mas-alto"
 ],
-"own": []
+"own": [
+"T:oracle98"
+]
 },
 {
 "i": 1002,
@@ -13410,6 +13416,7 @@
 "cl": "MOV-TIPOS",
 "st": "cubierta",
 "a": [
+"T:oracle98",
 "R:500",
 "R:501",
 "R:502",
@@ -13422,7 +13429,9 @@
 "OM#mov-campo",
 "S:MOV.avance-no-termina-mas-alto"
 ],
-"own": []
+"own": [
+"T:oracle98"
+]
 },
 {
 "i": 1003,
@@ -13441,6 +13450,7 @@
 "cl": "MOV-TIPOS",
 "st": "cubierta",
 "a": [
+"T:oracle98",
 "R:500",
 "R:501",
 "R:502",
@@ -13453,7 +13463,9 @@
 "OM#mov-campo",
 "S:MOV.avance-no-termina-mas-alto"
 ],
-"own": []
+"own": [
+"T:oracle98"
+]
 },
 {
 "i": 1005,
@@ -13463,6 +13475,7 @@
 "cl": "MOV-TIPOS",
 "st": "cubierta",
 "a": [
+"T:oracle98",
 "S:MOV.avance-no-termina-mas-alto",
 "R:500",
 "R:501",
@@ -13477,6 +13490,7 @@
 "S:MOV.avance-no-termina-mas-alto"
 ],
 "own": [
+"T:oracle98",
 "S:MOV.avance-no-termina-mas-alto"
 ]
 },
@@ -13488,6 +13502,7 @@
 "cl": "MOV-TIPOS",
 "st": "cubierta",
 "a": [
+"T:oracle98",
 "S:MOV.avance-no-termina-mas-alto",
 "R:500",
 "R:501",
@@ -13502,6 +13517,7 @@
 "S:MOV.avance-no-termina-mas-alto"
 ],
 "own": [
+"T:oracle98",
 "S:MOV.avance-no-termina-mas-alto"
 ]
 },
@@ -13522,6 +13538,7 @@
 "cl": "MOV-TIPOS",
 "st": "cubierta",
 "a": [
+"T:oracle98",
 "R:500",
 "R:501",
 "R:502",
@@ -13534,7 +13551,9 @@
 "OM#mov-campo",
 "S:MOV.avance-no-termina-mas-alto"
 ],
-"own": []
+"own": [
+"T:oracle98"
+]
 },
 {
 "i": 1009,
@@ -13544,6 +13563,7 @@
 "cl": "MOV-TIPOS",
 "st": "cubierta",
 "a": [
+"T:oracle98",
 "R:500",
 "R:501",
 "R:502",
@@ -13556,7 +13576,9 @@
 "OM#mov-campo",
 "S:MOV.avance-no-termina-mas-alto"
 ],
-"own": []
+"own": [
+"T:oracle98"
+]
 },
 {
 "i": 1010,
@@ -13575,6 +13597,7 @@
 "cl": "MOV-TIPOS",
 "st": "cubierta",
 "a": [
+"T:oracle98",
 "R:500",
 "R:501",
 "R:502",
@@ -13587,7 +13610,9 @@
 "OM#mov-campo",
 "S:MOV.avance-no-termina-mas-alto"
 ],
-"own": []
+"own": [
+"T:oracle98"
+]
 },
 {
 "i": 1012,
@@ -13597,6 +13622,7 @@
 "cl": "MOV-TIPOS",
 "st": "cubierta",
 "a": [
+"T:oracle98",
 "R:500",
 "R:501",
 "R:502",
@@ -13609,7 +13635,9 @@
 "OM#mov-campo",
 "S:MOV.avance-no-termina-mas-alto"
 ],
-"own": []
+"own": [
+"T:oracle98"
+]
 },
 {
 "i": 1013,
