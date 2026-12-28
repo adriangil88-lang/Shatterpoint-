@@ -20105,12 +20105,15 @@
 "cl": "TERRENO-NIVELES",
 "st": "cubierta",
 "a": [
+"T:oracle108",
 "S:NIV.menor-g2-mismo",
 "S:NIV.mayor-g2-distinto",
 "O40#s-nivel",
 "O42#m-elevacion"
 ],
-"own": []
+"own": [
+"T:oracle108"
+]
 },
 {
 "i": 1347,
@@ -20120,12 +20123,15 @@
 "cl": "TERRENO-NIVELES",
 "st": "cubierta",
 "a": [
+"T:oracle108",
 "S:NIV.menor-g2-mismo",
 "S:NIV.mayor-g2-distinto",
 "O40#s-nivel",
 "O42#m-elevacion"
 ],
-"own": []
+"own": [
+"T:oracle108"
+]
 },
 {
 "i": 1348,
@@ -20216,12 +20222,15 @@
 "cl": "TERRENO-NIVELES",
 "st": "cubierta",
 "a": [
+"T:oracle108",
 "S:NIV.menor-g2-mismo",
 "S:NIV.mayor-g2-distinto",
 "O40#s-nivel",
 "O42#m-elevacion"
 ],
-"own": []
+"own": [
+"T:oracle108"
+]
 },
 {
 "i": 1354,
@@ -20267,12 +20276,15 @@
 "cl": "TERRENO-NIVELES",
 "st": "cubierta",
 "a": [
+"T:oracle108",
 "S:NIV.menor-g2-mismo",
 "S:NIV.mayor-g2-distinto",
 "O40#s-nivel",
 "O42#m-elevacion"
 ],
-"own": []
+"own": [
+"T:oracle108"
+]
 },
 {
 "i": 1358,
