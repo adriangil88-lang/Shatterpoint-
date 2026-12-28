@@ -9466,6 +9466,7 @@
 "cl": "INICIAL",
 "st": "cubierta",
 "a": [
+"T:oracle104",
 "R:312",
 "R:313",
 "R:314",
@@ -9477,7 +9478,9 @@
 "O9#ini-momentum",
 "O9#ini-reclamadas"
 ],
-"own": []
+"own": [
+"T:oracle104"
+]
 },
 {
 "i": 783,
@@ -9487,6 +9490,7 @@
 "cl": "INICIAL",
 "st": "cubierta",
 "a": [
+"T:oracle104",
 "R:312",
 "R:313",
 "R:314",
@@ -9498,7 +9502,9 @@
 "O9#ini-momentum",
 "O9#ini-reclamadas"
 ],
-"own": []
+"own": [
+"T:oracle104"
+]
 },
 {
 "i": 784,
@@ -9508,6 +9514,7 @@
 "cl": "INICIAL",
 "st": "cubierta",
 "a": [
+"T:oracle104",
 "R:312",
 "R:313",
 "R:314",
@@ -9519,7 +9526,9 @@
 "O9#ini-momentum",
 "O9#ini-reclamadas"
 ],
-"own": []
+"own": [
+"T:oracle104"
+]
 },
 {
 "i": 785,
@@ -9529,6 +9538,7 @@
 "cl": "INICIAL",
 "st": "cubierta",
 "a": [
+"T:oracle104",
 "R:312",
 "R:313",
 "R:314",
@@ -9540,7 +9550,9 @@
 "O9#ini-momentum",
 "O9#ini-reclamadas"
 ],
-"own": []
+"own": [
+"T:oracle104"
+]
 },
 {
 "i": 786,
@@ -9550,6 +9562,7 @@
 "cl": "INICIAL",
 "st": "cubierta",
 "a": [
+"T:oracle104",
 "R:312",
 "R:313",
 "R:314",
@@ -9561,7 +9574,9 @@
 "O9#ini-momentum",
 "O9#ini-reclamadas"
 ],
-"own": []
+"own": [
+"T:oracle104"
+]
 },
 {
 "i": 787,
@@ -19363,11 +19378,14 @@
 "cl": "LESION",
 "st": "cubierta",
 "a": [
+"T:oracle104",
 "R:774",
 "O11#herida-aguante",
 "O10#activ-herida"
 ],
-"own": []
+"own": [
+"T:oracle104"
+]
 },
 {
 "i": 1317,
