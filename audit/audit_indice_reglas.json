@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-28T15:38:41.904Z",
+ "fecha": "2026-12-28T15:47:30.152Z",
  "frases": 1616,
  "porEstado": {
   "no_normativa": 851,
@@ -27,10 +27,10 @@
  "cubiertas": 764,
  "conAnclaEstrecha": 65,
  "soloAnclasAmplias": 699,
- "conAserciónPuestaAEsaFrase": 70,
- "anclasDistintas": 396,
- "anclasAmplias": 320,
- "pruebasEjecutadas": 24,
+ "conAserciónPuestaAEsaFrase": 88,
+ "anclasDistintas": 397,
+ "anclasAmplias": 321,
+ "pruebasEjecutadas": 25,
  "autoprueba": [
   {
    "corrupcion": "estado vacío",
@@ -90,7 +90,7 @@
   }
  ],
  "limites": [
-  "La cobertura de la mayoría de frases se ancla por CLÚSTER/tema (sección del reglamento), no una aserción por frase: 699 de 764 frases cubiertas dependen solo de anclas citadas por más de 6 frases; 65 tienen algún ancla estrecha y solo 70 tienen una aserción puesta a mano a esa frase (tools/test_sentences.mjs). Esto NO demuestra una aserción por frase.",
+  "La cobertura de la mayoría de frases se ancla por CLÚSTER/tema (sección del reglamento), no una aserción por frase: 699 de 764 frases cubiertas dependen solo de anclas citadas por más de 6 frases; 65 tienen algún ancla estrecha y solo 88 tienen una aserción puesta a mano a esa frase (tools/test_sentences.mjs). Esto NO demuestra una aserción por frase.",
   "La asignación frase→clúster procede de rangos de índice puestos a mano (audit/clusters.py) tras leer todo el reglamento; un error de rango asignaría anclas del tema equivocado y este oráculo no lo detecta.",
   "Las anclas O<nn># leen el último audit_selfplay_std.json; el oráculo del índice no relanza las partidas IA vs IA (se ejecutan en cada auditoría).",
   "Las 851 frases no_normativa se clasifican por heurística (págs. 1-5, pies, arte, ejemplos con personajes concretos, narrativa, fragmentos <18 caracteres y la hoja de referencia p.40 que repite otras secciones); una frase normativa mal marcada como ejemplo quedaría sin vigilar.",

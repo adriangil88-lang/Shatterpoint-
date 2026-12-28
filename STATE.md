@@ -1240,3 +1240,4 @@ PASO 145: auditoría 68 (oracle68 cantidades de Curar): 0 fallos, mutación dete
 PASO 146: auditoría 69 (oracle69/69b: Inmovilizado en KO y Extenuado en reactivas): 2 fallos reales corregidos, 0 violaciones tras el arreglo. Commit local, sin push.
 PASO 147: auditoría 70 (oracle70 FAQ pregunta a pregunta): 0 fallos, 2 mutaciones detectadas. Commit local, sin push.
 PASO 148: auditoría 71 (oracle71 TURNO): 0 fallos, 3 mutaciones detectadas. Commit local, sin push.
+PASO 149: auditoría 72 (oracle72 ATAQUE-SECUENCIA): 0 fallos, 4 mutaciones detectadas. Commit local, sin push.
