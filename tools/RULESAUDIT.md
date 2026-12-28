@@ -426,3 +426,10 @@ Modelo geométrico independiente (frases 1051-1064 y 1067-1078): M1 alcance (pla
 Mutaciones detectadas: umbral de muro +30 (12), quitar comprobación de acabar más alto en avance (12), trepar tratado como infranqueable (12), sin solapamiento de peanas (12), alcance con 1 radio (12), sin trabado (36).
 Índice: 2 rangos MOV-PLANTILLAS anclados con `T:oracle74`; aserción por frase 116→137.
 Límites: nivel exacto G2, plantillas 150/84,1 mm y muestreo de LOS siguen como `dudas`; no se prueban plantillas curvas reales del tablero físico.
+
+## Septuagésima quinta auditoría (PASO 152): oráculo 75, clúster PERFIL-DATOS (`tools/oracle75.mjs`)
+Modelo independiente (frases 330-334, 374-382, 390-398): P1 escuadra válida = Principal+Secundaria+Apoyo, misma época, sin nombre único repetido, CP(S+A) ≤ PE(P), PE solo en principales (6000 escuadras aleatorias sesgadas a casos frontera, 526 válidas); P2 equipo = 2 escuadras, épocas pueden diferir (1322 pares con épocas distintas), sin unidad ni nombre único repetido (4000 equipos); P3 reserva de Fuerza = suma de Afinidad (60 partidas); P4 datos de carta de las 131 unidades (Vigor, Resistencia, personajes, tipo, calificativos, posturas, PE/CP).
+Resultado: 0 violaciones. `unit_unique.json` no cubre Boushh (Leia Organa) ni Crosshair/CT-9904; el modelo los añade por el nombre de la carta (límite: no hay frase que los nombre; el motor ya los trata como únicos compartidos).
+Mutaciones detectadas: sin nombre único (4), sin comprobar época de Secundaria/Apoyo (1548) y de Primaria (9), tope de PE +1 (183), sin comprobar tipo (56), sin único en equipo (22), equipo de 1 escuadra (1), suma de Fuerza alterada (36). Superviviente equivalente: quitar «nombre repetido» en equipo (lo cubre la comprobación de nombre único).
+Índice: 3 rangos PERFIL-DATOS anclados; aserción por frase 137→160.
+Límites: las frases 397-398 (mención de personajes por tipo) se comprueban en las capacidades que usan «personaje principal/secundario/de apoyo», no aquí; las imágenes de carta (anverso/reverso) no se miden.

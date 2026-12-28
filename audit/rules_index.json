@@ -3319,12 +3319,15 @@
 "cl": "PERFIL-DATOS",
 "st": "cubierta",
 "a": [
+"T:oracle75",
 "O11#datos-aguante",
 "O11#datos-resistencia",
 "O11#datos-tabla-rangos",
 "O13#datos-aguante-entero"
 ],
-"own": []
+"own": [
+"T:oracle75"
+]
 },
 {
 "i": 331,
@@ -3334,12 +3337,15 @@
 "cl": "PERFIL-DATOS",
 "st": "cubierta",
 "a": [
+"T:oracle75",
 "O11#datos-aguante",
 "O11#datos-resistencia",
 "O11#datos-tabla-rangos",
 "O13#datos-aguante-entero"
 ],
-"own": []
+"own": [
+"T:oracle75"
+]
 },
 {
 "i": 332,
@@ -3349,12 +3355,15 @@
 "cl": "PERFIL-DATOS",
 "st": "cubierta",
 "a": [
+"T:oracle75",
 "O11#datos-aguante",
 "O11#datos-resistencia",
 "O11#datos-tabla-rangos",
 "O13#datos-aguante-entero"
 ],
-"own": []
+"own": [
+"T:oracle75"
+]
 },
 {
 "i": 333,
@@ -3364,12 +3373,15 @@
 "cl": "PERFIL-DATOS",
 "st": "cubierta",
 "a": [
+"T:oracle75",
 "O11#datos-aguante",
 "O11#datos-resistencia",
 "O11#datos-tabla-rangos",
 "O13#datos-aguante-entero"
 ],
-"own": []
+"own": [
+"T:oracle75"
+]
 },
 {
 "i": 334,
@@ -3379,12 +3391,15 @@
 "cl": "PERFIL-DATOS",
 "st": "cubierta",
 "a": [
+"T:oracle75",
 "O11#datos-aguante",
 "O11#datos-resistencia",
 "O11#datos-tabla-rangos",
 "O13#datos-aguante-entero"
 ],
-"own": []
+"own": [
+"T:oracle75"
+]
 },
 {
 "i": 335,
@@ -3745,12 +3760,15 @@
 "cl": "PERFIL-DATOS",
 "st": "cubierta",
 "a": [
+"T:oracle75",
 "O11#datos-aguante",
 "O11#datos-resistencia",
 "O11#datos-tabla-rangos",
 "O13#datos-aguante-entero"
 ],
-"own": []
+"own": [
+"T:oracle75"
+]
 },
 {
 "i": 375,
@@ -3760,12 +3778,15 @@
 "cl": "PERFIL-DATOS",
 "st": "cubierta",
 "a": [
+"T:oracle75",
 "O11#datos-aguante",
 "O11#datos-resistencia",
 "O11#datos-tabla-rangos",
 "O13#datos-aguante-entero"
 ],
-"own": []
+"own": [
+"T:oracle75"
+]
 },
 {
 "i": 376,
@@ -3775,12 +3796,15 @@
 "cl": "PERFIL-DATOS",
 "st": "cubierta",
 "a": [
+"T:oracle75",
 "O11#datos-aguante",
 "O11#datos-resistencia",
 "O11#datos-tabla-rangos",
 "O13#datos-aguante-entero"
 ],
-"own": []
+"own": [
+"T:oracle75"
+]
 },
 {
 "i": 377,
@@ -3790,12 +3814,15 @@
 "cl": "PERFIL-DATOS",
 "st": "cubierta",
 "a": [
+"T:oracle75",
 "O11#datos-aguante",
 "O11#datos-resistencia",
 "O11#datos-tabla-rangos",
 "O13#datos-aguante-entero"
 ],
-"own": []
+"own": [
+"T:oracle75"
+]
 },
 {
 "i": 378,
@@ -3805,12 +3832,15 @@
 "cl": "PERFIL-DATOS",
 "st": "cubierta",
 "a": [
+"T:oracle75",
 "O11#datos-aguante",
 "O11#datos-resistencia",
 "O11#datos-tabla-rangos",
 "O13#datos-aguante-entero"
 ],
-"own": []
+"own": [
+"T:oracle75"
+]
 },
 {
 "i": 379,
@@ -3820,12 +3850,15 @@
 "cl": "PERFIL-DATOS",
 "st": "cubierta",
 "a": [
+"T:oracle75",
 "O11#datos-aguante",
 "O11#datos-resistencia",
 "O11#datos-tabla-rangos",
 "O13#datos-aguante-entero"
 ],
-"own": []
+"own": [
+"T:oracle75"
+]
 },
 {
 "i": 380,
@@ -3835,12 +3868,15 @@
 "cl": "PERFIL-DATOS",
 "st": "cubierta",
 "a": [
+"T:oracle75",
 "O11#datos-aguante",
 "O11#datos-resistencia",
 "O11#datos-tabla-rangos",
 "O13#datos-aguante-entero"
 ],
-"own": []
+"own": [
+"T:oracle75"
+]
 },
 {
 "i": 381,
@@ -3850,12 +3886,15 @@
 "cl": "PERFIL-DATOS",
 "st": "cubierta",
 "a": [
+"T:oracle75",
 "O11#datos-aguante",
 "O11#datos-resistencia",
 "O11#datos-tabla-rangos",
 "O13#datos-aguante-entero"
 ],
-"own": []
+"own": [
+"T:oracle75"
+]
 },
 {
 "i": 382,
@@ -3865,12 +3904,15 @@
 "cl": "PERFIL-DATOS",
 "st": "cubierta",
 "a": [
+"T:oracle75",
 "O11#datos-aguante",
 "O11#datos-resistencia",
 "O11#datos-tabla-rangos",
 "O13#datos-aguante-entero"
 ],
-"own": []
+"own": [
+"T:oracle75"
+]
 },
 {
 "i": 383,
@@ -3943,12 +3985,15 @@
 "cl": "PERFIL-DATOS",
 "st": "cubierta",
 "a": [
+"T:oracle75",
 "O11#datos-aguante",
 "O11#datos-resistencia",
 "O11#datos-tabla-rangos",
 "O13#datos-aguante-entero"
 ],
-"own": []
+"own": [
+"T:oracle75"
+]
 },
 {
 "i": 391,
@@ -3958,12 +4003,15 @@
 "cl": "PERFIL-DATOS",
 "st": "cubierta",
 "a": [
+"T:oracle75",
 "O11#datos-aguante",
 "O11#datos-resistencia",
 "O11#datos-tabla-rangos",
 "O13#datos-aguante-entero"
 ],
-"own": []
+"own": [
+"T:oracle75"
+]
 },
 {
 "i": 392,
@@ -3973,12 +4021,15 @@
 "cl": "PERFIL-DATOS",
 "st": "cubierta",
 "a": [
+"T:oracle75",
 "O11#datos-aguante",
 "O11#datos-resistencia",
 "O11#datos-tabla-rangos",
 "O13#datos-aguante-entero"
 ],
-"own": []
+"own": [
+"T:oracle75"
+]
 },
 {
 "i": 393,
@@ -3988,12 +4039,15 @@
 "cl": "PERFIL-DATOS",
 "st": "cubierta",
 "a": [
+"T:oracle75",
 "O11#datos-aguante",
 "O11#datos-resistencia",
 "O11#datos-tabla-rangos",
 "O13#datos-aguante-entero"
 ],
-"own": []
+"own": [
+"T:oracle75"
+]
 },
 {
 "i": 394,
@@ -4003,12 +4057,15 @@
 "cl": "PERFIL-DATOS",
 "st": "cubierta",
 "a": [
+"T:oracle75",
 "O11#datos-aguante",
 "O11#datos-resistencia",
 "O11#datos-tabla-rangos",
 "O13#datos-aguante-entero"
 ],
-"own": []
+"own": [
+"T:oracle75"
+]
 },
 {
 "i": 395,
@@ -4018,12 +4075,15 @@
 "cl": "PERFIL-DATOS",
 "st": "cubierta",
 "a": [
+"T:oracle75",
 "O11#datos-aguante",
 "O11#datos-resistencia",
 "O11#datos-tabla-rangos",
 "O13#datos-aguante-entero"
 ],
-"own": []
+"own": [
+"T:oracle75"
+]
 },
 {
 "i": 396,
@@ -4033,12 +4093,15 @@
 "cl": "PERFIL-DATOS",
 "st": "cubierta",
 "a": [
+"T:oracle75",
 "O11#datos-aguante",
 "O11#datos-resistencia",
 "O11#datos-tabla-rangos",
 "O13#datos-aguante-entero"
 ],
-"own": []
+"own": [
+"T:oracle75"
+]
 },
 {
 "i": 397,
@@ -4048,12 +4111,15 @@
 "cl": "PERFIL-DATOS",
 "st": "cubierta",
 "a": [
+"T:oracle75",
 "O11#datos-aguante",
 "O11#datos-resistencia",
 "O11#datos-tabla-rangos",
 "O13#datos-aguante-entero"
 ],
-"own": []
+"own": [
+"T:oracle75"
+]
 },
 {
 "i": 398,
@@ -4063,12 +4129,15 @@
 "cl": "PERFIL-DATOS",
 "st": "cubierta",
 "a": [
+"T:oracle75",
 "O11#datos-aguante",
 "O11#datos-resistencia",
 "O11#datos-tabla-rangos",
 "O13#datos-aguante-entero"
 ],
-"own": []
+"own": [
+"T:oracle75"
+]
 },
 {
 "i": 399,

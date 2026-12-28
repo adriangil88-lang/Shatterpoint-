@@ -1243,3 +1243,4 @@ PASO 148: auditoría 71 (oracle71 TURNO): 0 fallos, 3 mutaciones detectadas. Com
 PASO 149: auditoría 72 (oracle72 ATAQUE-SECUENCIA): 0 fallos, 4 mutaciones detectadas. Commit local, sin push.
 PASO 150: auditoría 73 (oracle73 ICONOS-EFECTOS): 1 interpretación corregida (Desarmado/Expuesto tras paso 7), 0 violaciones, 3 mutaciones detectadas. Commit local, sin push.
 PASO 151: auditoría 74 (oracle74 MOV-PLANTILLAS): 0 fallos, 6 mutaciones detectadas (alcance, muro infranqueable, acabar más alto, solapamiento, trabado avanzar/trepar). Commit local, sin push.
+PASO 152: auditoría 75 (oracle75 PERFIL-DATOS): 0 fallos, 7 mutaciones detectadas (1 equivalente). Commit local, sin push.
