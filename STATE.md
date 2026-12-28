@@ -1238,3 +1238,4 @@ PASO 143: auditoría 66 (oracle66 Enzarzado con terreno): 0 fallos, 2 mutaciones
 PASO 144: auditoría 67 (oracle67 LOS con niveles): 0 fallos, 4 mutaciones detectadas. Commit local, sin push.
 PASO 145: auditoría 68 (oracle68 cantidades de Curar): 0 fallos, mutación detectada. Commit local, sin push.
 PASO 146: auditoría 69 (oracle69/69b: Inmovilizado en KO y Extenuado en reactivas): 2 fallos reales corregidos, 0 violaciones tras el arreglo. Commit local, sin push.
+PASO 147: auditoría 70 (oracle70 FAQ pregunta a pregunta): 0 fallos, 2 mutaciones detectadas. Commit local, sin push.
