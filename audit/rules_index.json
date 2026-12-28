@@ -13286,13 +13286,16 @@
 "cl": "MULTI-PERSONAJE",
 "st": "cubierta",
 "a": [
+"T:oracle105",
 "R:490",
 "R:491",
 "R:493",
 "R:1004",
 "R:1002"
 ],
-"own": []
+"own": [
+"T:oracle105"
+]
 },
 {
 "i": 990,
@@ -13302,13 +13305,16 @@
 "cl": "MULTI-PERSONAJE",
 "st": "cubierta",
 "a": [
+"T:oracle105",
 "R:490",
 "R:491",
 "R:493",
 "R:1004",
 "R:1002"
 ],
-"own": []
+"own": [
+"T:oracle105"
+]
 },
 {
 "i": 991,
@@ -13318,13 +13324,16 @@
 "cl": "MULTI-PERSONAJE",
 "st": "cubierta",
 "a": [
+"T:oracle105",
 "R:490",
 "R:491",
 "R:493",
 "R:1004",
 "R:1002"
 ],
-"own": []
+"own": [
+"T:oracle105"
+]
 },
 {
 "i": 992,
@@ -13334,13 +13343,16 @@
 "cl": "MULTI-PERSONAJE",
 "st": "cubierta",
 "a": [
+"T:oracle105",
 "R:490",
 "R:491",
 "R:493",
 "R:1004",
 "R:1002"
 ],
-"own": []
+"own": [
+"T:oracle105"
+]
 },
 {
 "i": 993,
@@ -13350,13 +13362,16 @@
 "cl": "MULTI-PERSONAJE",
 "st": "cubierta",
 "a": [
+"T:oracle105",
 "R:490",
 "R:491",
 "R:493",
 "R:1004",
 "R:1002"
 ],
-"own": []
+"own": [
+"T:oracle105"
+]
 },
 {
 "i": 994,
