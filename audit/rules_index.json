@@ -2517,13 +2517,16 @@
 "cl": "MISION-PRIORITARIO",
 "st": "cubierta",
 "a": [
+"T:oracle119",
 "O21#prioridad-tirada",
 "O21#prioridad-fase1",
 "O21#prioridad-dos",
 "O21#prioridad-ficha",
 "O21#prioridad-una-sp"
 ],
-"own": []
+"own": [
+"T:oracle119"
+]
 },
 {
 "i": 276,
@@ -2533,13 +2536,16 @@
 "cl": "MISION-PRIORITARIO",
 "st": "cubierta",
 "a": [
+"T:oracle119",
 "O21#prioridad-tirada",
 "O21#prioridad-fase1",
 "O21#prioridad-dos",
 "O21#prioridad-ficha",
 "O21#prioridad-una-sp"
 ],
-"own": []
+"own": [
+"T:oracle119"
+]
 },
 {
 "i": 277,
@@ -2549,13 +2555,16 @@
 "cl": "MISION-PRIORITARIO",
 "st": "cubierta",
 "a": [
+"T:oracle119",
 "O21#prioridad-tirada",
 "O21#prioridad-fase1",
 "O21#prioridad-dos",
 "O21#prioridad-ficha",
 "O21#prioridad-una-sp"
 ],
-"own": []
+"own": [
+"T:oracle119"
+]
 },
 {
 "i": 278,

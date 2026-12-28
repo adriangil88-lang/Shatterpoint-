@@ -1295,3 +1295,4 @@ PASO 193 — Auditoría 116 (PALABRAS-CLAVE 1547/1551/1552/1554/1558): oracle116
 PASO 194 — Auditoría 117 (PUNTUACIONES 1150-1152; 855→oracle88; 857-858→oracle114): oracle117, 0 violaciones, sin cambios de motor, mutaciones 6/6. Local.
 
 PASO 195 — Auditoría 118 (POSTURA-DATOS 598-600/602/605/608/614/632/633): oracle118, 0 violaciones, sin cambios de motor, mutaciones 5/6 (1 equivalente). Local.
+PASO 196: Auditoría 119 (Prioridades cambiantes 275-277): oracle119, 0 violaciones, mutaciones 6/7 (1 equivalente), smoke 3, índice 0 errores 8/8; solo local.
