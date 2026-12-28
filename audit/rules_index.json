@@ -4822,13 +4822,16 @@
 "cl": "FUERZA-COSTE",
 "st": "cubierta",
 "a": [
+"T:oracle115",
 "O13#coste-capacidad",
 "O13#coste-variable-extra",
 "O13#fuerza-rango",
 "O15#uso-limite-turno",
 "O15#reactiva-una-por-evento"
 ],
-"own": []
+"own": [
+"T:oracle115"
+]
 },
 {
 "i": 435,
@@ -8318,6 +8321,7 @@
 "cl": "FUERZA-RESERVA",
 "st": "cubierta",
 "a": [
+"T:oracle115",
 "R:260",
 "R:261",
 "R:263",
@@ -8326,7 +8330,9 @@
 "O13#fuerza-reserva-constante",
 "O13#fuerza-libro-cuentas"
 ],
-"own": []
+"own": [
+"T:oracle115"
+]
 },
 {
 "i": 717,
@@ -8336,6 +8342,7 @@
 "cl": "FUERZA-RESERVA",
 "st": "cubierta",
 "a": [
+"T:oracle115",
 "R:260",
 "R:261",
 "R:263",
@@ -8344,7 +8351,9 @@
 "O13#fuerza-reserva-constante",
 "O13#fuerza-libro-cuentas"
 ],
-"own": []
+"own": [
+"T:oracle115"
+]
 },
 {
 "i": 718,
@@ -8414,6 +8423,7 @@
 "cl": "FUERZA-RESERVA",
 "st": "cubierta",
 "a": [
+"T:oracle115",
 "R:260",
 "R:261",
 "R:263",
@@ -8422,7 +8432,9 @@
 "O13#fuerza-reserva-constante",
 "O13#fuerza-libro-cuentas"
 ],
-"own": []
+"own": [
+"T:oracle115"
+]
 },
 {
 "i": 723,
@@ -8432,6 +8444,7 @@
 "cl": "FUERZA-RESERVA",
 "st": "cubierta",
 "a": [
+"T:oracle115",
 "R:260",
 "R:261",
 "R:263",
@@ -8440,7 +8453,9 @@
 "O13#fuerza-reserva-constante",
 "O13#fuerza-libro-cuentas"
 ],
-"own": []
+"own": [
+"T:oracle115"
+]
 },
 {
 "i": 724,

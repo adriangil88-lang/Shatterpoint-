@@ -691,3 +691,7 @@ Límites: sólo hay efectos de jugador del jugador activo (no hay del rival ni �
 - `tools/oracle114.mjs` (8 partidas, victoria forzada con Predominio y Control ensuciados): estado inicial (ficha en 0, 1 Predominio por jugador en su 8), casillas ±1..8, y tras reclamar: ficha en 0, Predominio sólo 1 por jugador en su 8, sin fichas de Control, carta siguiente. 0 violaciones, sin cambios de motor; mutaciones 6/6.
 - 839-841 (siguiente carta, elige el perdedor entre 2 mapas, activas las del mapa) se anclan a oracle90 (C3), que ya las mide.
 - Límites: orientación/colocación física de la carta (839, 843) no comprobable; sin caras de objetivo en el motor; la victoria por recorrido la mide oracle20. Índice 469 con ancla propia, 0 errores, 8/8.
+
+## Auditoría 115 — Reserva de Fuerza (434, 716, 717, 722, 723)
+- `tools/oracle115.mjs`: 150 equipos aleatorios reales (reserva = suma de Afinidades, todas preparadas al inicio, ambos jugadores); 48 escenas de Hondo (renovación = objetivos ACTIVOS controlados por el rival, tope en la reserva, objetivo inactivo no cuenta); descuento de coste nunca por debajo de 0 (30 casos). 0 violaciones, sin cambios de motor; mutaciones 6/6.
+- Límites: la Afinidad sale de squad.force y llega al motor como forcePts desde la interfaz (se mide la suma en newGame, no la UI); «boca arriba/abajo» es un contador; 433, 438 y 440 siguen cubiertas por oracle13/15 sin ancla propia. Índice 474 con ancla propia, 0 errores, 8/8.
