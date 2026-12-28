@@ -498,3 +498,10 @@ Mutaciones detectadas (5/5): coste −1, «Acción:» gratis, toda activa consum
 Duda nueva (en el oráculo del índice): 5 activas con coste 0, 53 reactivas con coste 0 y 18 reactivas sin coste en los datos frente al texto «siempre tienen un coste» (417, 420); el motor las trata como gratuitas.
 Índice: 415-417, 423, 426-427, 441 y 447-448 con ancla T:oracle84 (aserción por frase 244→253).
 Límites: sólo se prueban las activas disponibles al inicio de la activación con un enemigo a 120 mm (32 de 147); el coste de reactivas en partida y «una sola reactiva por evento» (421, 431) no se modelan aquí; el descuento por postura/capacidad (coste variable) queda fuera.
+
+## Auditoría 85 — DEF-UNIDADES (frases 310-329) — oracle85
+Modelo independiente: D1 (317, 319, 321, 322) datos de las 136 unidades: sólo tres tipos (43 principales, 50 secundarias, 43 de apoyo); todas con ≥1 personaje; principales y secundarias de un único personaje, apoyo de 1 o 2 (99 de 136 son individuales: «la mayoría»); D2 (318) cada unidad tiene carta de Perfil (imagen) y peana; E1 (324-329) «aliado»/«enemigo»: al elegir objetivo de 27 capacidades activas reales (14 aliadas, 13 enemigas; 48 opciones ofrecidas) todas las opciones son de la parte correcta (misma parte que el jugador / adversario), y cada uno de los 238 personajes creados pertenece al jugador de su unidad.
+Resultado: 0 violaciones. Fallo real del motor: ninguno.
+Mutaciones detectadas (3/3): «aliado» incluye enemigos, «enemigo» incluye aliados, filtro invertido.
+Índice: 317-319, 321-322 y 324-329 con ancla T:oracle85.
+Límites: sólo se prueba la elección de objetivo del primer paso de capacidades activas (27 de las que tienen «elige un aliado/enemigo» y están disponibles en la escena); los efectos aliados/enemigos de reactivas, auras y condiciones no se recorren aquí; 310-312, 320 y 323 son definiciones sin consecuencia mecánica propia.

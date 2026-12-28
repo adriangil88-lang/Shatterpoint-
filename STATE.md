@@ -1253,3 +1253,4 @@ PASO 158: auditoría 81 (oracle81 MEDIDOR): 0 fallos en el motor, 11 mutaciones 
 PASO 159: auditoría 82 (oracle82 POSTURA-DATOS): 0 fallos en el motor, 6 mutaciones detectadas. Sin cambios de motor. Commit local, sin push.
 PASO 160: auditoría 83 (oracle83 ACTIVACION): 0 fallos en el motor, 8 mutaciones detectadas. Sin cambios de motor. Commit local, sin push.
 PASO 161: auditoría 84 (oracle84 CAPACIDADES): 0 fallos en el motor, 5 mutaciones detectadas, 1 duda nueva (costes 0). Sin cambios de motor. Commit local, sin push.
+PASO 162: auditoría 85 (oracle85 DEF-UNIDADES): 0 fallos en el motor, 3 mutaciones detectadas. Sin cambios de motor. Commit local, sin push.
