@@ -483,3 +483,10 @@ Triage: las 27 diferencias iniciales eran capacidades que cambian dados o caras 
 Mutaciones detectadas (6/6): ataque +1, defensa −1, defensa con la cifra de ataque, alcance de carta −1, alcance siempre 5, cuerpo a cuerpo sin trabar.
 Índice: 603-604, 606-607 y 634-635 con ancla T:oracle82.
 Límites: unidades con capacidades que modifican dados quedan sin verificar aquí (cubiertas parcialmente por oráculos de capacidades anteriores); las frases de componentes de la carta (598-602, 605, 608, 614, 632-633) son descripciones sin consecuencia mecánica propia; cartas con rango G1-G2 no se prueban (están trabadas por definición).
+
+## Auditoría 83 — ACTIVACION (frases 963-988, pasos 1-2) — oracle83
+Modelo independiente: S1 al principio de la activación de una unidad herida se da la vuelta a la ficha de Herida (pasa a Lesión: injuries+1 y deja de estar herida), se retiran todas las fichas de Daño y se retira UN estado (si hay varios, elige el jugador activo entre todos los que tiene); una unidad no herida no cambia (968-973); S2 se retiran todas las fichas de Resguardo de la unidad (y sólo de ella) (975); S3 la carta de Orden va a la pila de descartes y se activa su unidad (963, 965); S4 la parte A (Lesión, daño, estado) precede a la B (Resguardo): con varios estados el Resguardo sigue puesto mientras no se elige (967).
+Resultado: 600 escenas (367 heridas, 233 no heridas, 197 con varios estados a elegir, 362 con Resguardo): 0 violaciones. Fallo real del motor: ninguno.
+Mutaciones detectadas (8/8): dos lesiones, daño no retirado, sigue herida, no retira el estado único, retira todos los estados, no retira Resguardo, no herida con daño pasa a lesión, sin descarte de la carta.
+Índice: 963, 965, 967-968, 970-973 y 975 con ancla T:oracle83.
+Límites: se usan unidades sin capacidades de inicio de activación (B1/B2) para aislar la regla; las capacidades tácticas (976), los efectos de jugador y de ningún jugador (977-980, 985-988) y las acciones (982) no se modelan aquí (otros oráculos de orden y efectos).
