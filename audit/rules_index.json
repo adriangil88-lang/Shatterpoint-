@@ -2484,11 +2484,14 @@
 "cl": "VICTORIA",
 "st": "cubierta",
 "a": [
+"T:oracle103",
 "O20#victoria-cuenta",
 "O20#victoria-partida",
 "O20#victoria-uno"
 ],
-"own": []
+"own": [
+"T:oracle103"
+]
 },
 {
 "i": 274,
@@ -10109,6 +10112,7 @@
 "cl": "MEDIDOR",
 "st": "cubierta",
 "a": [
+"T:oracle103",
 "T:oracle81",
 "R:358",
 "R:366",
@@ -10121,6 +10125,7 @@
 "O20#medidor-escenario-reset"
 ],
 "own": [
+"T:oracle103",
 "T:oracle81"
 ]
 },
@@ -10155,6 +10160,7 @@
 "cl": "MEDIDOR",
 "st": "cubierta",
 "a": [
+"T:oracle103",
 "T:oracle81",
 "R:358",
 "R:366",
@@ -10167,6 +10173,7 @@
 "O20#medidor-escenario-reset"
 ],
 "own": [
+"T:oracle103",
 "T:oracle81"
 ]
 },
@@ -10532,12 +10539,15 @@
 "cl": "PREDOMINIO",
 "st": "cubierta",
 "a": [
+"T:oracle103",
 "O20#predominio-cuenta",
 "O20#medidor-ficha-sobre-predominio",
 "O20#medidor-escenario-predominio",
 "R:414"
 ],
-"own": []
+"own": [
+"T:oracle103"
+]
 },
 {
 "i": 847,
@@ -10562,12 +10572,15 @@
 "cl": "PREDOMINIO",
 "st": "cubierta",
 "a": [
+"T:oracle103",
 "O20#predominio-cuenta",
 "O20#medidor-ficha-sobre-predominio",
 "O20#medidor-escenario-predominio",
 "R:414"
 ],
-"own": []
+"own": [
+"T:oracle103"
+]
 },
 {
 "i": 849,
@@ -10577,12 +10590,15 @@
 "cl": "PREDOMINIO",
 "st": "cubierta",
 "a": [
+"T:oracle103",
 "O20#predominio-cuenta",
 "O20#medidor-ficha-sobre-predominio",
 "O20#medidor-escenario-predominio",
 "R:414"
 ],
-"own": []
+"own": [
+"T:oracle103"
+]
 },
 {
 "i": 850,
@@ -10592,12 +10608,15 @@
 "cl": "PREDOMINIO",
 "st": "cubierta",
 "a": [
+"T:oracle103",
 "O20#predominio-cuenta",
 "O20#medidor-ficha-sobre-predominio",
 "O20#medidor-escenario-predominio",
 "R:414"
 ],
-"own": []
+"own": [
+"T:oracle103"
+]
 },
 {
 "i": 851,
@@ -10607,12 +10626,15 @@
 "cl": "PREDOMINIO",
 "st": "cubierta",
 "a": [
+"T:oracle103",
 "O20#predominio-cuenta",
 "O20#medidor-ficha-sobre-predominio",
 "O20#medidor-escenario-predominio",
 "R:414"
 ],
-"own": []
+"own": [
+"T:oracle103"
+]
 },
 {
 "i": 852,
@@ -10622,12 +10644,15 @@
 "cl": "PREDOMINIO",
 "st": "cubierta",
 "a": [
+"T:oracle103",
 "O20#predominio-cuenta",
 "O20#medidor-ficha-sobre-predominio",
 "O20#medidor-escenario-predominio",
 "R:414"
 ],
-"own": []
+"own": [
+"T:oracle103"
+]
 },
 {
 "i": 853,
@@ -10657,6 +10682,7 @@
 "cl": "PREPARACION-PARTIDA",
 "st": "cubierta",
 "a": [
+"T:oracle103",
 "O9#despl-elige-set",
 "O9#despl-elige-lado",
 "O9#despl-alterna",
@@ -10667,7 +10693,9 @@
 "O9#postura-tras-despliegue",
 "O9#despl-4-escuadras"
 ],
-"own": []
+"own": [
+"T:oracle103"
+]
 },
 {
 "i": 855,
