@@ -13,7 +13,7 @@ const sh=(c,a,o)=>spawnSync(c,a,{cwd:W+'/tools',encoding:'utf8',maxBuffer:1<<26,
 // --- ejecutar las pruebas citadas (R: y S:)
 fs.rmSync('/tmp/ruleres',{recursive:true,force:true});fs.rmSync('/tmp/sentres',{recursive:true,force:true});
 const runs=[];
-const tests=fs.readdirSync(W+'/tools').filter(f=>/^test_rules_.*\.mjs$|^test_sentences\.mjs$|^test_end_order\.mjs$|^test_ops_order\.mjs$|^test_squad_rules\.mjs$|^test_movement_rules\.mjs$/.test(f));
+const tests=fs.readdirSync(W+'/tools').filter(f=>/^test_rules_.*\.mjs$|^test_sentences\.mjs$|^oracle55\.mjs$|^test_end_order\.mjs$|^test_ops_order\.mjs$|^test_squad_rules\.mjs$|^test_movement_rules\.mjs$/.test(f));
 for(const t of tests){const r=sh('node',[t]);runs.push({t,status:r.status});}
 const passR=new Set(),failR=new Set();
 for(const f of fs.existsSync('/tmp/ruleres')?fs.readdirSync('/tmp/ruleres'):[]){const o=JSON.parse(fs.readFileSync('/tmp/ruleres/'+f));o.ok.forEach(i=>passR.add(String(i)));o.fail.forEach(i=>failR.add(String(i)));}
@@ -81,7 +81,7 @@ const rep={fecha:new Date().toISOString(),frases:idx0.length,porEstado,noNormati
   'La asignación frase→clúster procede de rangos de índice puestos a mano (audit/clusters.py) tras leer todo el reglamento; un error de rango asignaría anclas del tema equivocado y este oráculo no lo detecta.',
   'Las anclas O<nn># leen el último audit_selfplay_std.json; el oráculo del índice no relanza las partidas IA vs IA (se ejecutan en cada auditoría).',
   'Las '+(porEstado.no_normativa||0)+' frases no_normativa se clasifican por heurística (págs. 1-5, pies, arte, ejemplos con personajes concretos, narrativa, fragmentos <18 caracteres y la hoja de referencia p.40 que repite otras secciones); una frase normativa mal marcada como ejemplo quedaría sin vigilar.',
-  'ORDEN-EFECTOS: huecos declarados 1394 (reactivas simultáneas: el activo primero) y 1396 (efectos de ningún jugador, orden elegido por el activo): sin prueba. Vigiladas: 1395 (S:ORD.activo-primero, solo en la cola de fin de activación), 1397 (S:ORD.atacante-primero: solo la pareja Grievous/Ahsoka Fulcrum) y 1398 (orden propio).',
+  'ORDEN-EFECTOS: huecos declarados 1394 (reactivas simultáneas: el activo primero) y 1396 (efectos de ningún jugador, orden elegido por el activo): sin prueba. Vigiladas: 1395 (S:ORD.activo-primero, solo en la cola de fin de activación), 1397 (S:ORD.atacante-primero y T:oracle55: 20 de 30 parejas atacante×defensor con reactivas de los datos; las 10 restantes, todas con Grievous, no llegan a ofrecer ambas reactivas por sus condiciones) y 1398 (orden propio).',
   'La extracción del PDF puede partir o unir frases de otro modo si cambia la versión de PyMuPDF; el oráculo lo marcaría como reglamento cambiado (error), no como fallo del motor.',
   'No se han suministrado registros de partidas reales (mesa o Tabletop Simulator): no se ha comparado el motor con partidas reales.']};
 fs.writeFileSync(W+'/audit/audit_indice_reglas.json',JSON.stringify(rep,null,1));

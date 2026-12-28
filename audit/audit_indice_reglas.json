@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-27T22:26:36.200Z",
+ "fecha": "2026-12-28T06:26:21.670Z",
  "frases": 1616,
  "porEstado": {
   "no_normativa": 851,
@@ -35,9 +35,9 @@
  "conAnclaEstrecha": 64,
  "soloAnclasAmplias": 699,
  "conAserciónPuestaAEsaFrase": 37,
- "anclasDistintas": 391,
+ "anclasDistintas": 392,
  "anclasAmplias": 319,
- "pruebasEjecutadas": 20,
+ "pruebasEjecutadas": 21,
  "autoprueba": [
   {
    "corrupcion": "estado vacío",
@@ -101,7 +101,7 @@
   "La asignación frase→clúster procede de rangos de índice puestos a mano (audit/clusters.py) tras leer todo el reglamento; un error de rango asignaría anclas del tema equivocado y este oráculo no lo detecta.",
   "Las anclas O<nn># leen el último audit_selfplay_std.json; el oráculo del índice no relanza las partidas IA vs IA (se ejecutan en cada auditoría).",
   "Las 851 frases no_normativa se clasifican por heurística (págs. 1-5, pies, arte, ejemplos con personajes concretos, narrativa, fragmentos <18 caracteres y la hoja de referencia p.40 que repite otras secciones); una frase normativa mal marcada como ejemplo quedaría sin vigilar.",
-  "ORDEN-EFECTOS: huecos declarados 1394 (reactivas simultáneas: el activo primero) y 1396 (efectos de ningún jugador, orden elegido por el activo): sin prueba. Vigiladas: 1395 (S:ORD.activo-primero, solo en la cola de fin de activación), 1397 (S:ORD.atacante-primero: solo la pareja Grievous/Ahsoka Fulcrum) y 1398 (orden propio).",
+  "ORDEN-EFECTOS: huecos declarados 1394 (reactivas simultáneas: el activo primero) y 1396 (efectos de ningún jugador, orden elegido por el activo): sin prueba. Vigiladas: 1395 (S:ORD.activo-primero, solo en la cola de fin de activación), 1397 (S:ORD.atacante-primero y T:oracle55: 20 de 30 parejas atacante×defensor con reactivas de los datos; las 10 restantes, todas con Grievous, no llegan a ofrecer ambas reactivas por sus condiciones) y 1398 (orden propio).",
   "La extracción del PDF puede partir o unir frases de otro modo si cambia la versión de PyMuPDF; el oráculo lo marcaría como reglamento cambiado (error), no como fallo del motor.",
   "No se han suministrado registros de partidas reales (mesa o Tabletop Simulator): no se ha comparado el motor con partidas reales."
  ]

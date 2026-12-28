@@ -70,7 +70,7 @@ HUECO_CL={'ORDEN-EFECTOS':'orden de resolución de efectos simultáneos entre ju
 RESUMEN={'REFERENCIA-P40':'hoja de referencia: repite secciones ya vigiladas (pasos del ataque 684-713 y turno); no añade regla nueva'}
 NOTNORM_CL={'ART','MOV-EJEMPLOS','EJEMPLO-ATAQUE'}
 # anclas PROPIAS por rango de frases (sección 'S:'): frases que una aserción concreta vigila
-OWN=[(1397,1397,['S:ORD.atacante-primero']),(1395,1395,['S:ORD.activo-primero']),(1398,1398,['T:test_end_order','T:test_ops_order','S:ORD.rival-no-elige-mi-orden']),(727,728,['S:MED.vertical-ignorada']),(730,730,['S:MED.contacto-cuenta']),(731,733,['S:MED.alcance1-grosor','S:MED.alcances-2-5']),(739,740,['S:MED.desde-peana']),(742,743,['S:MED.dentro-de-si-mismo','S:MED.contacto-cuenta']),
+OWN=[(1397,1397,['S:ORD.atacante-primero','T:oracle55']),(1395,1395,['S:ORD.activo-primero']),(1398,1398,['T:test_end_order','T:test_ops_order','S:ORD.rival-no-elige-mi-orden']),(727,728,['S:MED.vertical-ignorada']),(730,730,['S:MED.contacto-cuenta']),(731,733,['S:MED.alcance1-grosor','S:MED.alcances-2-5']),(739,740,['S:MED.desde-peana']),(742,743,['S:MED.dentro-de-si-mismo','S:MED.contacto-cuenta']),
 (799,799,['S:CAMPO.90cm']),(1349,1352,['S:NIV.mayor-g2-distinto']),(1355,1355,['S:NIV.menor-g2-mismo']),(1356,1356,['S:NIV.mayor-g2-distinto']),(1362,1362,['S:TERR.despejada-no-bloquea']),(1364,1364,['S:TERR.obstruida-bloquea-LOS']),(1372,1372,['S:TERR.despejada-no-bloquea']),
 (1119,1119,['S:TRAB.alcance2-nivel-los']),(1045,1047,['S:MOV.no-solapa-peana']),(1040,1041,['S:MOV.dentro-campo']),(312,316,['R:312','R:313','R:314','R:315','R:316']),
 (1005,1006,['S:MOV.avance-no-termina-mas-alto']),(1056,1057,['S:MOV.avance-plantilla']),(1062,1064,['S:MOV.carrera-plantilla'])]

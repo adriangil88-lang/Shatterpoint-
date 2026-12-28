@@ -19832,10 +19832,12 @@
 "cl": "ORDEN-EFECTOS",
 "st": "cubierta",
 "a": [
-"S:ORD.atacante-primero"
+"S:ORD.atacante-primero",
+"T:oracle55"
 ],
 "own": [
-"S:ORD.atacante-primero"
+"S:ORD.atacante-primero",
+"T:oracle55"
 ]
 },
 {
