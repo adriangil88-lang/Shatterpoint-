@@ -1232,3 +1232,4 @@ PASO 137: auditoría 60 (oracle60 choose_tags): fallo real corregido (Etiquetas 
 PASO 138: auditoría 61 (oracle61 Han y Chewie): 0 fallos, 2 mutaciones detectadas. Commit local, sin push.
 PASO 139: auditoría 62 (oracle62 Silver Tongued): 0 fallos, 2 mutaciones detectadas. Commit local, sin push.
 PASO 140: auditoría 63 (oracle63 Sleeper Agent): 0 fallos, 2 mutaciones detectadas. Commit local, sin push.
+PASO 141: auditoría 64 (oracle64 Operator ficha devuelta): 0 fallos, 2 mutaciones detectadas. Commit local, sin push.
