@@ -16582,6 +16582,7 @@
 "cl": "ARBOL",
 "st": "cubierta",
 "a": [
+"T:oracle120",
 "R:652",
 "R:656",
 "R:657",
@@ -16593,7 +16594,9 @@
 "O19#arbol-repite",
 "O19#arbol-dano-exacto"
 ],
-"own": []
+"own": [
+"T:oracle120"
+]
 },
 {
 "i": 1162,
@@ -16651,6 +16654,7 @@
 "cl": "ARBOL",
 "st": "cubierta",
 "a": [
+"T:oracle120",
 "R:652",
 "R:656",
 "R:657",
@@ -16662,7 +16666,9 @@
 "O19#arbol-repite",
 "O19#arbol-dano-exacto"
 ],
-"own": []
+"own": [
+"T:oracle120"
+]
 },
 {
 "i": 1165,
@@ -16672,6 +16678,7 @@
 "cl": "ARBOL",
 "st": "cubierta",
 "a": [
+"T:oracle120",
 "R:652",
 "R:656",
 "R:657",
@@ -16683,7 +16690,9 @@
 "O19#arbol-repite",
 "O19#arbol-dano-exacto"
 ],
-"own": []
+"own": [
+"T:oracle120"
+]
 },
 {
 "i": 1166,

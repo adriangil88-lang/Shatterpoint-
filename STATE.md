@@ -1296,3 +1296,4 @@ PASO 194 — Auditoría 117 (PUNTUACIONES 1150-1152; 855→oracle88; 857-858→o
 
 PASO 195 — Auditoría 118 (POSTURA-DATOS 598-600/602/605/608/614/632/633): oracle118, 0 violaciones, sin cambios de motor, mutaciones 5/6 (1 equivalente). Local.
 PASO 196: Auditoría 119 (Prioridades cambiantes 275-277): oracle119, 0 violaciones, mutaciones 6/7 (1 equivalente), smoke 3, índice 0 errores 8/8; solo local.
+PASO 197: Auditoría 120 (árbol: 1161, 1164, 1165): oracle120, 0 violaciones, mutaciones 7/7, smoke 3, índice 0 errores 8/8; solo local.
