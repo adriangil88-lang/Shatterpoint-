@@ -4361,6 +4361,7 @@
 "cl": "CAPACIDADES",
 "st": "cubierta",
 "a": [
+"T:oracle84",
 "R:118",
 "R:119",
 "R:120",
@@ -4373,7 +4374,9 @@
 "O15#datos-activas-reactivas",
 "O15#tactica-tipo"
 ],
-"own": []
+"own": [
+"T:oracle84"
+]
 },
 {
 "i": 416,
@@ -4383,6 +4386,7 @@
 "cl": "CAPACIDADES",
 "st": "cubierta",
 "a": [
+"T:oracle84",
 "R:118",
 "R:119",
 "R:120",
@@ -4395,7 +4399,9 @@
 "O15#datos-activas-reactivas",
 "O15#tactica-tipo"
 ],
-"own": []
+"own": [
+"T:oracle84"
+]
 },
 {
 "i": 417,
@@ -4405,6 +4411,7 @@
 "cl": "CAPACIDADES",
 "st": "cubierta",
 "a": [
+"T:oracle84",
 "R:118",
 "R:119",
 "R:120",
@@ -4417,7 +4424,9 @@
 "O15#datos-activas-reactivas",
 "O15#tactica-tipo"
 ],
-"own": []
+"own": [
+"T:oracle84"
+]
 },
 {
 "i": 418,
@@ -4511,6 +4520,7 @@
 "cl": "CAPACIDADES",
 "st": "cubierta",
 "a": [
+"T:oracle84",
 "R:118",
 "R:119",
 "R:120",
@@ -4523,7 +4533,9 @@
 "O15#datos-activas-reactivas",
 "O15#tactica-tipo"
 ],
-"own": []
+"own": [
+"T:oracle84"
+]
 },
 {
 "i": 424,
@@ -4564,6 +4576,7 @@
 "cl": "CAPACIDADES",
 "st": "cubierta",
 "a": [
+"T:oracle84",
 "R:118",
 "R:119",
 "R:120",
@@ -4576,7 +4589,9 @@
 "O15#datos-activas-reactivas",
 "O15#tactica-tipo"
 ],
-"own": []
+"own": [
+"T:oracle84"
+]
 },
 {
 "i": 427,
@@ -4586,6 +4601,7 @@
 "cl": "CAPACIDADES",
 "st": "cubierta",
 "a": [
+"T:oracle84",
 "R:118",
 "R:119",
 "R:120",
@@ -4598,7 +4614,9 @@
 "O15#datos-activas-reactivas",
 "O15#tactica-tipo"
 ],
-"own": []
+"own": [
+"T:oracle84"
+]
 },
 {
 "i": 428,
@@ -4820,6 +4838,7 @@
 "cl": "CAPACIDADES",
 "st": "cubierta",
 "a": [
+"T:oracle84",
 "R:118",
 "R:119",
 "R:120",
@@ -4832,7 +4851,9 @@
 "O15#datos-activas-reactivas",
 "O15#tactica-tipo"
 ],
-"own": []
+"own": [
+"T:oracle84"
+]
 },
 {
 "i": 442,
@@ -4900,6 +4921,7 @@
 "cl": "CAPACIDADES",
 "st": "cubierta",
 "a": [
+"T:oracle84",
 "R:118",
 "R:119",
 "R:120",
@@ -4912,7 +4934,9 @@
 "O15#datos-activas-reactivas",
 "O15#tactica-tipo"
 ],
-"own": []
+"own": [
+"T:oracle84"
+]
 },
 {
 "i": 448,
@@ -4922,6 +4946,7 @@
 "cl": "CAPACIDADES",
 "st": "cubierta",
 "a": [
+"T:oracle84",
 "R:118",
 "R:119",
 "R:120",
@@ -4934,7 +4959,9 @@
 "O15#datos-activas-reactivas",
 "O15#tactica-tipo"
 ],
-"own": []
+"own": [
+"T:oracle84"
+]
 },
 {
 "i": 449,

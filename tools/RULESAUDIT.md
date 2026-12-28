@@ -490,3 +490,11 @@ Resultado: 600 escenas (367 heridas, 233 no heridas, 197 con varios estados a el
 Mutaciones detectadas (8/8): dos lesiones, daño no retirado, sigue herida, no retira el estado único, retira todos los estados, no retira Resguardo, no herida con daño pasa a lesión, sin descarte de la carta.
 Índice: 963, 965, 967-968, 970-973 y 975 con ancla T:oracle83.
 Límites: se usan unidades sin capacidades de inicio de activación (B1/B2) para aislar la regla; las capacidades tácticas (976), los efectos de jugador y de ningún jugador (977-980, 985-988) y las acciones (982) no se modelan aquí (otros oráculos de orden y efectos).
+
+## Auditoría 84 — CAPACIDADES (frases 415-448) — oracle84
+Modelo independiente: C1 (417, 420, 423, 424, 426, 429, 441) coste en Fuerza por tipo en los datos de las 136 unidades (555 capacidades): las innatas, tácticas e identidad (282) nunca cuestan Fuerza y las activas (147) traen coste numérico; C2 (416, 417) en partida real usar una activa paga exactamente su coste y consume una acción sólo si su texto empieza por «Acción:» (32 capacidades; 3 con coste variable por capacidades de descuento excluidas); C3 (426, 427) usar una táctica no cuesta Fuerza (69 unidades); C4 (447, 448) en 1768 pasos de recorridos aleatorios (262 con USE_ABILITY ofrecida), la capacidad activa sólo se ofrece en el menú de la activación (sin ataque, movimiento, táctica pendiente ni otra capacidad en curso).
+Resultado: 0 violaciones. Fallo real del motor: ninguno.
+Mutaciones detectadas (5/5): coste −1, «Acción:» gratis, toda activa consume acción, activa ofrecida en mitad de otra, táctica con coste. (La variante inicial de M4 en el menú normal era equivalente; se detectó en la rama de tácticas pendientes.)
+Duda nueva (en el oráculo del índice): 5 activas con coste 0, 53 reactivas con coste 0 y 18 reactivas sin coste en los datos frente al texto «siempre tienen un coste» (417, 420); el motor las trata como gratuitas.
+Índice: 415-417, 423, 426-427, 441 y 447-448 con ancla T:oracle84 (aserción por frase 244→253).
+Límites: sólo se prueban las activas disponibles al inicio de la activación con un enemigo a 120 mm (32 de 147); el coste de reactivas en partida y «una sola reactiva por evento» (421, 431) no se modelan aquí; el descuento por postura/capacidad (coste variable) queda fuera.
