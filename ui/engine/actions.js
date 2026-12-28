@@ -454,6 +454,7 @@ function advanceTactic0(g,pd){
       if(bad.length){announce(g,`«${ab.name}»: hay Unidades aliadas a Alcance ${op.range} que no son ${op.tags_any.join(', ')}; no se aplica el resto.`);t.i=ab.impl.ops.length;}continue;}
     if(op.op==='choose_pair'){let mine=unitChars(g,p,pd.unit);
       if(op.engaged)mine=mine.filter(m=>chars(g).some(c=>c.owner!==p&&!c.defeated&&GeoEng(m,c,g.terrain||[])));
+      else mine=mine.filter(m=>chars(g).some(c=>c.owner!==p&&!c.defeated&&!g.players[c.owner].units[c.unit].defeated&&Geo.inRange(m,c,op.range)));   // «Elige un personaje de esta Unidad y un personaje enemigo a Alcance N de ese personaje»: el PAR debe existir; no se ofrece un aliado sin enemigo a ese alcance (auditoría 57)
       if(!mine.length){announce(g,`«${ab.name}»: no hay personaje válido.`);pd.tac=null;return;}
       pd.sub={action:'TACTIC_CHOOSE',into:'own',options:mine.map(c=>({kind:'char',id:c.id})),queue:[],pairRange:op.engaged?'eng':op.range};return;}
     if(op.op==='self_status'){if(giveCondT(g,pd,op.statuses.map(st=>({own:p,un:pd.unit,st}))))return;continue;}

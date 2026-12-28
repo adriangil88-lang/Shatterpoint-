@@ -1225,3 +1225,4 @@ PASO 130: auditoría 53 FRASE A FRASE (índice de 1616 frases del PDF español; 
 PASO 131: auditoría 54 (orden de efectos 1394-1398): fallo real, reactivas del atacante antes que las del defensor (attack.js); índice 763 cubiertas/2 huecos. Commit local, sin push.
 PASO 132: auditoría 55 (oracle55: orden atacante/defensor, 20/30 parejas, 0 violaciones, mutación detectada). Commit local, sin push.
 PASO 133: auditoría 56 (oracle56 LOS): fallo real, muestreo 72 puntos perdía líneas libres → 3ª pasada 360 + caché (geometry.js). Commit local, sin push.
+PASO 134: auditoría 57 (oracle57 choose_pair): fallo real, se ofrecía aliado sin enemigo a alcance (actions.js). Commit local, sin push.
