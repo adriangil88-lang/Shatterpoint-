@@ -1269,3 +1269,4 @@ PASO 174: auditoría 97 (oracle97 FUERZA-RESERVA): 0 fallos en el motor, 4 de 6 
 PASO 175: auditoría 98 (oracle98 MOV-TIPOS): 0 fallos en el motor, 7 mutaciones detectadas. Límite anotado: apply no valida el tipo de MOVE_CHAR fabricado. Sin cambios de motor. Commit local, sin push.
 PASO 176: auditoría 99 (oracle99 COBERTURA): 0 fallos en el motor, 8 mutaciones detectadas. Sin cambios de motor. Commit local, sin push.
 PASO 177: auditoría 100 (oracle100 POSTURA): 0 fallos en el motor, 5 mutaciones detectadas. Sin cambios de motor. Commit local, sin push.
+PASO 178: auditoría 101 (oracle101 ARBOL): 0 fallos en el motor, 7 mutaciones detectadas. Sin cambios de motor. Commit local, sin push.

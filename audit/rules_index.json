@@ -16213,6 +16213,7 @@
 "cl": "ARBOL",
 "st": "cubierta",
 "a": [
+"T:oracle101",
 "R:652",
 "R:656",
 "R:657",
@@ -16224,7 +16225,9 @@
 "O19#arbol-repite",
 "O19#arbol-dano-exacto"
 ],
-"own": []
+"own": [
+"T:oracle101"
+]
 },
 {
 "i": 1155,
@@ -16234,6 +16237,7 @@
 "cl": "ARBOL",
 "st": "cubierta",
 "a": [
+"T:oracle101",
 "R:652",
 "R:656",
 "R:657",
@@ -16245,7 +16249,9 @@
 "O19#arbol-repite",
 "O19#arbol-dano-exacto"
 ],
-"own": []
+"own": [
+"T:oracle101"
+]
 },
 {
 "i": 1156,
@@ -16255,6 +16261,7 @@
 "cl": "ARBOL",
 "st": "cubierta",
 "a": [
+"T:oracle101",
 "R:652",
 "R:656",
 "R:657",
@@ -16266,7 +16273,9 @@
 "O19#arbol-repite",
 "O19#arbol-dano-exacto"
 ],
-"own": []
+"own": [
+"T:oracle101"
+]
 },
 {
 "i": 1157,
@@ -16276,6 +16285,7 @@
 "cl": "ARBOL",
 "st": "cubierta",
 "a": [
+"T:oracle101",
 "R:652",
 "R:656",
 "R:657",
@@ -16287,7 +16297,9 @@
 "O19#arbol-repite",
 "O19#arbol-dano-exacto"
 ],
-"own": []
+"own": [
+"T:oracle101"
+]
 },
 {
 "i": 1158,
@@ -16297,6 +16309,7 @@
 "cl": "ARBOL",
 "st": "cubierta",
 "a": [
+"T:oracle101",
 "R:652",
 "R:656",
 "R:657",
@@ -16308,7 +16321,9 @@
 "O19#arbol-repite",
 "O19#arbol-dano-exacto"
 ],
-"own": []
+"own": [
+"T:oracle101"
+]
 },
 {
 "i": 1159,
@@ -16339,6 +16354,7 @@
 "cl": "ARBOL",
 "st": "cubierta",
 "a": [
+"T:oracle101",
 "R:652",
 "R:656",
 "R:657",
@@ -16350,7 +16366,9 @@
 "O19#arbol-repite",
 "O19#arbol-dano-exacto"
 ],
-"own": []
+"own": [
+"T:oracle101"
+]
 },
 {
 "i": 1161,
@@ -16381,6 +16399,7 @@
 "cl": "ARBOL",
 "st": "cubierta",
 "a": [
+"T:oracle101",
 "R:652",
 "R:656",
 "R:657",
@@ -16392,7 +16411,9 @@
 "O19#arbol-repite",
 "O19#arbol-dano-exacto"
 ],
-"own": []
+"own": [
+"T:oracle101"
+]
 },
 {
 "i": 1163,
@@ -16402,6 +16423,7 @@
 "cl": "ARBOL",
 "st": "cubierta",
 "a": [
+"T:oracle101",
 "R:652",
 "R:656",
 "R:657",
@@ -16413,7 +16435,9 @@
 "O19#arbol-repite",
 "O19#arbol-dano-exacto"
 ],
-"own": []
+"own": [
+"T:oracle101"
+]
 },
 {
 "i": 1164,

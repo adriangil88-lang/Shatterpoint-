@@ -610,3 +610,9 @@ Unidades reales de una peana con carta de Postura de doble cara (46 de 136; cara
 Resultado: 0 violaciones; fallo real: ninguno. Mutaciones 5/5 (no cambia stance, no cambia clave, giro repetible, ofrece la propia cara, ataque con postura inactiva).
 Índice: 451-453, 530, 532, 534-536 con ancla T:oracle100 (531 y 533 son descripción del contenido de la carta; árbol y tablas de pericia de cada cara no se comparan aquí).
 Límites: sólo ataques a distancia y sólo dados (no tablas de pericia ni árbol por cara); «en cualquier momento de su activación» (535) probado en el menú de acciones y en el menú de Tácticas, no en mitad de un ataque; el giro por habilidades (change_stance) queda a oráculos de efectos.
+
+## Auditoría 101 — ARBOL (frases 1154-1158, 1160, 1162-1163) — oracle101.mjs
+Estático: 184 árboles de postura de los datos (todas las aristas van de izquierda a derecha o dentro de columna; opciones iniciales en la columna izquierda; 12 caminos saltan columna). Dinámico: 183 ataques a distancia reales con 425 peticiones de opción: el conjunto ofrecido coincide con el modelo propio (aristas no dirigidas hacia arriba/abajo/derecha, sin repetir, inicio en columna izquierda), cada opción consume un éxito, se puede parar, las opciones elegidas quedan registradas y el daño del ataque ≥ suma de los Dn elegidos (menos 1 si el defensor aplica Protección).
+Resultado: 0 violaciones; fallo real: ninguno. Mutaciones 7/7 (caminos bidireccionales, repetir opción, inicio libre, daño no entra, opción no consume éxito, sin parar, sólo primera arista).
+Índice: 1154-1158, 1160, 1162-1163 con ancla T:oracle101. Sin ancla: 1159 (orden de aplicación de efectos), 1161, 1164-1165 (sólo 4 casos sin salida; la pérdida de éxitos no se mide).
+Límites: sólo árboles con aristas (los 184 las tienen); ataques a distancia; el daño se compara como cota inferior (suma de Dn); unidades con habilidades que alteran el árbol excluidas.
