@@ -1279,3 +1279,5 @@ PASO 184: auditoría 107 (oracle107 TERRENO-CUALIDADES 1361-1372): sin fallos de
 PASO 185: auditoría 108 (oracle108 TERRENO-NIVELES 1346,1347,1353,1357): sin fallos del motor, 5/6 mutaciones (1 equivalente), índice 447. Commit local, sin push.
 PASO 186: auditoría 109 (oracle109 MOV-EMPUJAR 1087-1091): FALLO REAL corregido: el Desplazamiento del árbol de ataque deja elegir la dirección del empujón/atracción en el semiplano (DISPLACE_DIR/DISPLACE_ANGLE; push.js, attack.js, actions.js, le.js, ops.js, main.js). Commit local, sin push; el cambio NO está en el artefacto.
 PASO 187: auditoría 110 (oracle110 ACTIVACION 976-977): FALLO REAL corregido: los efectos de inicio de activación se ofrecen tras Lesión, Resguardo y tácticas (no al revelar); game.js (startFxHook). Commit local, sin push; el cambio NO está en el artefacto.
+
+PASO 188 — Auditoría 111 (PUNTOS-ACCESO 1374/1375/1377/1378): oracle111, 0 violaciones, sin cambios de motor, mutaciones 8/9 (1 equivalente). Local, sin push ni artefacto.

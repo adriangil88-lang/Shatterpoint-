@@ -20607,6 +20607,7 @@
 "cl": "PUNTOS-ACCESO",
 "st": "cubierta",
 "a": [
+"T:oracle111",
 "R:834",
 "R:835",
 "R:836",
@@ -20619,7 +20620,9 @@
 "O14#ingress-escenario-lejos",
 "O14#ingress-escenario-justo"
 ],
-"own": []
+"own": [
+"T:oracle111"
+]
 },
 {
 "i": 1375,
@@ -20629,6 +20632,7 @@
 "cl": "PUNTOS-ACCESO",
 "st": "cubierta",
 "a": [
+"T:oracle111",
 "R:834",
 "R:835",
 "R:836",
@@ -20641,7 +20645,9 @@
 "O14#ingress-escenario-lejos",
 "O14#ingress-escenario-justo"
 ],
-"own": []
+"own": [
+"T:oracle111"
+]
 },
 {
 "i": 1376,
@@ -20673,6 +20679,7 @@
 "cl": "PUNTOS-ACCESO",
 "st": "cubierta",
 "a": [
+"T:oracle111",
 "R:834",
 "R:835",
 "R:836",
@@ -20685,7 +20692,9 @@
 "O14#ingress-escenario-lejos",
 "O14#ingress-escenario-justo"
 ],
-"own": []
+"own": [
+"T:oracle111"
+]
 },
 {
 "i": 1378,
@@ -20695,6 +20704,7 @@
 "cl": "PUNTOS-ACCESO",
 "st": "cubierta",
 "a": [
+"T:oracle111",
 "R:834",
 "R:835",
 "R:836",
@@ -20707,7 +20717,9 @@
 "O14#ingress-escenario-lejos",
 "O14#ingress-escenario-justo"
 ],
-"own": []
+"own": [
+"T:oracle111"
+]
 },
 {
 "i": 1379,
