@@ -681,3 +681,8 @@ Límites: sólo hay efectos de jugador del jugador activo (no hay del rival ni �
 ## Auditoría 112 — MEDICION de movimiento (734, 735)
 - `tools/oracle112.mjs` (70 escenas, 7 tipos de unidad/peana): sólo avance, carrera y trepar en el menú Movimiento; ningún destino supera L+2r (avance 150, carrera/trepar 84,1) y se alcanza la longitud completa; avance > carrera. 0 violaciones, sin cambios de motor; mutaciones 6/6.
 - Límites: longitudes de plantilla vienen de los componentes; 726, 729, 736-738 y 741 describen utensilios físicos y no se anclan (siguen cubiertas por pruebas amplias). Índice 463 con ancla propia, 0 errores, autoprueba 8/8.
+
+## Auditoría 113 — Fin de la activación, paso 4 (984-986)
+- `tools/oracle113.mjs` (48 escenas, activo en jugador 0 y 1; «Forest Dwellers» propio, «Dead or Alive» del rival según rol Primary/Secondary; con y sin Fuerza): no hay efectos de fin mientras se actúa; al terminar la activación el efecto del jugador activo se resuelve antes que el del rival; cada efecto lo decide su dueño; el rival no reordena; sin la unidad/rol no hay efecto; la activación termina tras el paso 4. 0 violaciones, sin cambios de motor; mutaciones 5/5.
+- Falso positivo del oráculo corregido: «Dead or Alive» cuesta 0 de Fuerza.
+- Límites: 987/988 (efectos que no son de ningún jugador) no existen en el motor en ese paso: no anclados; 979/980/982 sin anclar; sólo dos efectos de fin medidos aquí. Índice 465 con ancla propia, 0 errores, 8/8.
