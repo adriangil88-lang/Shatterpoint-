@@ -1249,3 +1249,4 @@ PASO 154: auditoría 77 (oracle77 EFECTOS-GENERAL): 0 fallos, 5 mutaciones detec
 PASO 155: auditoría 78 (oracle78 EQUIPO-ESCUADRAS): 0 fallos en el motor, 8 mutaciones (1 equivalente). Oráculos 75/78 pasan a leer game_data.squad (unit_squad.json desactualizado: faltan 5 unidades). Commit local, sin push.
 PASO 156: auditoría 79 (oracle79 MOV-EMPUJAR): 1 fallo real del motor corregido (push.js: el solape parcial al empujar desde una plataforma se evaluaba al nivel del suelo; y no se impedía terminar solapando un personaje más bajo), 3 dudas registradas, 6 mutaciones detectadas. Motor cambiado en esta auditoría (no está en el artefacto). Commit local, sin push.
 PASO 157: auditoría 80 (oracle80 MEDICION): 0 fallos en el motor, 10 mutaciones detectadas. Sin cambios de motor. Commit local, sin push.
+PASO 158: auditoría 81 (oracle81 MEDIDOR): 0 fallos en el motor, 11 mutaciones detectadas. Sin cambios de motor. Commit local, sin push.

@@ -9876,6 +9876,7 @@
 "cl": "MEDIDOR",
 "st": "cubierta",
 "a": [
+"T:oracle81",
 "R:358",
 "R:366",
 "R:376",
@@ -9886,7 +9887,9 @@
 "O20#victoria-reinicio",
 "O20#medidor-escenario-reset"
 ],
-"own": []
+"own": [
+"T:oracle81"
+]
 },
 {
 "i": 825,
@@ -9896,6 +9899,7 @@
 "cl": "MEDIDOR",
 "st": "cubierta",
 "a": [
+"T:oracle81",
 "R:358",
 "R:366",
 "R:376",
@@ -9906,7 +9910,9 @@
 "O20#victoria-reinicio",
 "O20#medidor-escenario-reset"
 ],
-"own": []
+"own": [
+"T:oracle81"
+]
 },
 {
 "i": 826,
@@ -9916,6 +9922,7 @@
 "cl": "MEDIDOR",
 "st": "cubierta",
 "a": [
+"T:oracle81",
 "R:358",
 "R:366",
 "R:376",
@@ -9926,7 +9933,9 @@
 "O20#victoria-reinicio",
 "O20#medidor-escenario-reset"
 ],
-"own": []
+"own": [
+"T:oracle81"
+]
 },
 {
 "i": 827,
@@ -9936,6 +9945,7 @@
 "cl": "MEDIDOR",
 "st": "cubierta",
 "a": [
+"T:oracle81",
 "R:358",
 "R:366",
 "R:376",
@@ -9946,7 +9956,9 @@
 "O20#victoria-reinicio",
 "O20#medidor-escenario-reset"
 ],
-"own": []
+"own": [
+"T:oracle81"
+]
 },
 {
 "i": 828,
@@ -9956,6 +9968,7 @@
 "cl": "MEDIDOR",
 "st": "cubierta",
 "a": [
+"T:oracle81",
 "R:358",
 "R:366",
 "R:376",
@@ -9966,7 +9979,9 @@
 "O20#victoria-reinicio",
 "O20#medidor-escenario-reset"
 ],
-"own": []
+"own": [
+"T:oracle81"
+]
 },
 {
 "i": 829,
@@ -9985,6 +10000,7 @@
 "cl": "MEDIDOR",
 "st": "cubierta",
 "a": [
+"T:oracle81",
 "R:358",
 "R:366",
 "R:376",
@@ -9995,7 +10011,9 @@
 "O20#victoria-reinicio",
 "O20#medidor-escenario-reset"
 ],
-"own": []
+"own": [
+"T:oracle81"
+]
 },
 {
 "i": 831,
@@ -10005,6 +10023,7 @@
 "cl": "MEDIDOR",
 "st": "cubierta",
 "a": [
+"T:oracle81",
 "R:358",
 "R:366",
 "R:376",
@@ -10015,7 +10034,9 @@
 "O20#victoria-reinicio",
 "O20#medidor-escenario-reset"
 ],
-"own": []
+"own": [
+"T:oracle81"
+]
 },
 {
 "i": 832,
@@ -10025,6 +10046,7 @@
 "cl": "MEDIDOR",
 "st": "cubierta",
 "a": [
+"T:oracle81",
 "R:358",
 "R:366",
 "R:376",
@@ -10035,7 +10057,9 @@
 "O20#victoria-reinicio",
 "O20#medidor-escenario-reset"
 ],
-"own": []
+"own": [
+"T:oracle81"
+]
 },
 {
 "i": 833,
@@ -10085,6 +10109,7 @@
 "cl": "MEDIDOR",
 "st": "cubierta",
 "a": [
+"T:oracle81",
 "R:358",
 "R:366",
 "R:376",
@@ -10095,7 +10120,9 @@
 "O20#victoria-reinicio",
 "O20#medidor-escenario-reset"
 ],
-"own": []
+"own": [
+"T:oracle81"
+]
 },
 {
 "i": 836,
@@ -10105,6 +10132,7 @@
 "cl": "MEDIDOR",
 "st": "cubierta",
 "a": [
+"T:oracle81",
 "R:358",
 "R:366",
 "R:376",
@@ -10115,7 +10143,9 @@
 "O20#victoria-reinicio",
 "O20#medidor-escenario-reset"
 ],
-"own": []
+"own": [
+"T:oracle81"
+]
 },
 {
 "i": 837,
@@ -10125,6 +10155,7 @@
 "cl": "MEDIDOR",
 "st": "cubierta",
 "a": [
+"T:oracle81",
 "R:358",
 "R:366",
 "R:376",
@@ -10135,7 +10166,9 @@
 "O20#victoria-reinicio",
 "O20#medidor-escenario-reset"
 ],
-"own": []
+"own": [
+"T:oracle81"
+]
 },
 {
 "i": 838,
@@ -10145,6 +10178,7 @@
 "cl": "MEDIDOR",
 "st": "cubierta",
 "a": [
+"T:oracle81",
 "R:358",
 "R:366",
 "R:376",
@@ -10155,7 +10189,9 @@
 "O20#victoria-reinicio",
 "O20#medidor-escenario-reset"
 ],
-"own": []
+"own": [
+"T:oracle81"
+]
 },
 {
 "i": 839,
@@ -10225,6 +10261,7 @@
 "cl": "MEDIDOR",
 "st": "cubierta",
 "a": [
+"T:oracle81",
 "R:358",
 "R:366",
 "R:376",
@@ -10235,7 +10272,9 @@
 "O20#victoria-reinicio",
 "O20#medidor-escenario-reset"
 ],
-"own": []
+"own": [
+"T:oracle81"
+]
 },
 {
 "i": 843,

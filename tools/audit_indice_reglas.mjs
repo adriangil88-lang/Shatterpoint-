@@ -13,7 +13,7 @@ const sh=(c,a,o)=>spawnSync(c,a,{cwd:W+'/tools',encoding:'utf8',maxBuffer:1<<26,
 // --- ejecutar las pruebas citadas (R: y S:)
 fs.rmSync('/tmp/ruleres',{recursive:true,force:true});fs.rmSync('/tmp/sentres',{recursive:true,force:true});
 const runs=[];
-const tests=fs.readdirSync(W+'/tools').filter(f=>/^test_rules_.*\.mjs$|^test_sentences\.mjs$|^oracle55\.mjs$|^oracle65\.mjs$|^oracle71\.mjs$|^oracle72\.mjs$|^oracle73\.mjs$|^oracle74\.mjs$|^oracle75\.mjs$|^oracle76\.mjs$|^oracle77\.mjs$|^oracle78\.mjs$|^oracle79\.mjs$|^oracle80\.mjs$|^oracle56\.mjs$|^test_end_order\.mjs$|^test_ops_order\.mjs$|^test_squad_rules\.mjs$|^test_movement_rules\.mjs$/.test(f));
+const tests=fs.readdirSync(W+'/tools').filter(f=>/^test_rules_.*\.mjs$|^test_sentences\.mjs$|^oracle55\.mjs$|^oracle65\.mjs$|^oracle71\.mjs$|^oracle72\.mjs$|^oracle73\.mjs$|^oracle74\.mjs$|^oracle75\.mjs$|^oracle76\.mjs$|^oracle77\.mjs$|^oracle78\.mjs$|^oracle79\.mjs$|^oracle80\.mjs$|^oracle81\.mjs$|^oracle56\.mjs$|^test_end_order\.mjs$|^test_ops_order\.mjs$|^test_squad_rules\.mjs$|^test_movement_rules\.mjs$/.test(f));
 for(const t of tests){const r=sh('node',[t]);runs.push({t,status:r.status});}
 const passR=new Set(),failR=new Set();
 for(const f of fs.existsSync('/tmp/ruleres')?fs.readdirSync('/tmp/ruleres'):[]){const o=JSON.parse(fs.readFileSync('/tmp/ruleres/'+f));o.ok.forEach(i=>passR.add(String(i)));o.fail.forEach(i=>failR.add(String(i)));}
