@@ -19194,6 +19194,7 @@
 "cl": "DANO-HERIDA",
 "st": "cubierta",
 "a": [
+"T:oracle102",
 "R:678",
 "R:679",
 "R:680",
@@ -19205,7 +19206,9 @@
 "O11#herida-momentum",
 "O11#herida-sin-dano"
 ],
-"own": []
+"own": [
+"T:oracle102"
+]
 },
 {
 "i": 1311,
@@ -19215,6 +19218,7 @@
 "cl": "DANO-HERIDA",
 "st": "cubierta",
 "a": [
+"T:oracle102",
 "R:678",
 "R:679",
 "R:680",
@@ -19226,7 +19230,9 @@
 "O11#herida-momentum",
 "O11#herida-sin-dano"
 ],
-"own": []
+"own": [
+"T:oracle102"
+]
 },
 {
 "i": 1312,
@@ -19236,6 +19242,7 @@
 "cl": "DANO-HERIDA",
 "st": "cubierta",
 "a": [
+"T:oracle102",
 "R:678",
 "R:679",
 "R:680",
@@ -19247,7 +19254,9 @@
 "O11#herida-momentum",
 "O11#herida-sin-dano"
 ],
-"own": []
+"own": [
+"T:oracle102"
+]
 },
 {
 "i": 1313,
@@ -19257,6 +19266,7 @@
 "cl": "DANO-HERIDA",
 "st": "cubierta",
 "a": [
+"T:oracle102",
 "R:678",
 "R:679",
 "R:680",
@@ -19268,7 +19278,9 @@
 "O11#herida-momentum",
 "O11#herida-sin-dano"
 ],
-"own": []
+"own": [
+"T:oracle102"
+]
 },
 {
 "i": 1314,
@@ -19278,6 +19290,7 @@
 "cl": "DANO-HERIDA",
 "st": "cubierta",
 "a": [
+"T:oracle102",
 "R:678",
 "R:679",
 "R:680",
@@ -19289,7 +19302,9 @@
 "O11#herida-momentum",
 "O11#herida-sin-dano"
 ],
-"own": []
+"own": [
+"T:oracle102"
+]
 },
 {
 "i": 1315,
@@ -19389,6 +19404,7 @@
 "cl": "DERROTA",
 "st": "cubierta",
 "a": [
+"T:oracle102",
 "R:420",
 "R:777",
 "R:778",
@@ -19399,7 +19415,9 @@
 "O11#derrota-lesiones",
 "O11#derrota-carta"
 ],
-"own": []
+"own": [
+"T:oracle102"
+]
 },
 {
 "i": 1323,
@@ -19409,6 +19427,7 @@
 "cl": "DERROTA",
 "st": "cubierta",
 "a": [
+"T:oracle102",
 "R:420",
 "R:777",
 "R:778",
@@ -19419,7 +19438,9 @@
 "O11#derrota-lesiones",
 "O11#derrota-carta"
 ],
-"own": []
+"own": [
+"T:oracle102"
+]
 },
 {
 "i": 1324,
@@ -19429,6 +19450,7 @@
 "cl": "DERROTA",
 "st": "cubierta",
 "a": [
+"T:oracle102",
 "R:420",
 "R:777",
 "R:778",
@@ -19439,7 +19461,9 @@
 "O11#derrota-lesiones",
 "O11#derrota-carta"
 ],
-"own": []
+"own": [
+"T:oracle102"
+]
 },
 {
 "i": 1325,
@@ -19449,6 +19473,7 @@
 "cl": "DERROTA",
 "st": "cubierta",
 "a": [
+"T:oracle102",
 "R:420",
 "R:777",
 "R:778",
@@ -19459,7 +19484,9 @@
 "O11#derrota-lesiones",
 "O11#derrota-carta"
 ],
-"own": []
+"own": [
+"T:oracle102"
+]
 },
 {
 "i": 1326,
@@ -19469,6 +19496,7 @@
 "cl": "DERROTA",
 "st": "cubierta",
 "a": [
+"T:oracle102",
 "R:420",
 "R:777",
 "R:778",
@@ -19479,7 +19507,9 @@
 "O11#derrota-lesiones",
 "O11#derrota-carta"
 ],
-"own": []
+"own": [
+"T:oracle102"
+]
 },
 {
 "i": 1327,
