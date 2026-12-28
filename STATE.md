@@ -1257,3 +1257,4 @@ PASO 162: auditoría 85 (oracle85 DEF-UNIDADES): 0 fallos en el motor, 3 mutacio
 PASO 163: auditoría 86 (oracle86 ESTADOS): 0 fallos en el motor, 11 mutaciones detectadas. Sin cambios de motor. Commit local, sin push.
 PASO 164: auditoría 87 (oracle87 ATAQUE-TIPOS-TRABAR): 0 fallos en el motor, 15 mutaciones detectadas, 1 duda nueva (1121 «herida»). Sin cambios de motor. Commit local, sin push.
 PASO 165: auditoría 88 (oracle88 ORDEN-MAZO): 0 fallos en el motor, 9 mutaciones detectadas, 1 duda nueva (411 Veers/Hera). Sin cambios de motor. Commit local, sin push.
+PASO 166: auditoría 89 (oracle89 PREPARACION-PARTIDA): 0 fallos en el motor, 10 mutaciones detectadas, 1 duda nueva (861 sin hueco). Sin cambios de motor. Commit local, sin push.

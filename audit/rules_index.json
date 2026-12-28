@@ -10589,6 +10589,7 @@
 "cl": "PREPARACION-PARTIDA",
 "st": "cubierta",
 "a": [
+"T:oracle89",
 "O9#despl-elige-set",
 "O9#despl-elige-lado",
 "O9#despl-alterna",
@@ -10599,7 +10600,9 @@
 "O9#postura-tras-despliegue",
 "O9#despl-4-escuadras"
 ],
-"own": []
+"own": [
+"T:oracle89"
+]
 },
 {
 "i": 857,
@@ -10649,6 +10652,7 @@
 "cl": "PREPARACION-PARTIDA",
 "st": "cubierta",
 "a": [
+"T:oracle89",
 "O9#despl-elige-set",
 "O9#despl-elige-lado",
 "O9#despl-alterna",
@@ -10659,7 +10663,9 @@
 "O9#postura-tras-despliegue",
 "O9#despl-4-escuadras"
 ],
-"own": []
+"own": [
+"T:oracle89"
+]
 },
 {
 "i": 860,
@@ -10669,6 +10675,7 @@
 "cl": "PREPARACION-PARTIDA",
 "st": "cubierta",
 "a": [
+"T:oracle89",
 "O9#despl-elige-set",
 "O9#despl-elige-lado",
 "O9#despl-alterna",
@@ -10679,7 +10686,9 @@
 "O9#postura-tras-despliegue",
 "O9#despl-4-escuadras"
 ],
-"own": []
+"own": [
+"T:oracle89"
+]
 },
 {
 "i": 861,
@@ -10689,6 +10698,7 @@
 "cl": "PREPARACION-PARTIDA",
 "st": "cubierta",
 "a": [
+"T:oracle89",
 "O9#despl-elige-set",
 "O9#despl-elige-lado",
 "O9#despl-alterna",
@@ -10699,7 +10709,9 @@
 "O9#postura-tras-despliegue",
 "O9#despl-4-escuadras"
 ],
-"own": []
+"own": [
+"T:oracle89"
+]
 },
 {
 "i": 862,
@@ -10709,6 +10721,7 @@
 "cl": "PREPARACION-PARTIDA",
 "st": "cubierta",
 "a": [
+"T:oracle89",
 "O9#despl-elige-set",
 "O9#despl-elige-lado",
 "O9#despl-alterna",
@@ -10719,7 +10732,9 @@
 "O9#postura-tras-despliegue",
 "O9#despl-4-escuadras"
 ],
-"own": []
+"own": [
+"T:oracle89"
+]
 },
 {
 "i": 863,
@@ -10729,6 +10744,7 @@
 "cl": "PREPARACION-PARTIDA",
 "st": "cubierta",
 "a": [
+"T:oracle89",
 "O9#despl-elige-set",
 "O9#despl-elige-lado",
 "O9#despl-alterna",
@@ -10739,7 +10755,9 @@
 "O9#postura-tras-despliegue",
 "O9#despl-4-escuadras"
 ],
-"own": []
+"own": [
+"T:oracle89"
+]
 },
 {
 "i": 864,
@@ -10769,6 +10787,7 @@
 "cl": "PREPARACION-PARTIDA",
 "st": "cubierta",
 "a": [
+"T:oracle89",
 "O9#despl-elige-set",
 "O9#despl-elige-lado",
 "O9#despl-alterna",
@@ -10779,7 +10798,9 @@
 "O9#postura-tras-despliegue",
 "O9#despl-4-escuadras"
 ],
-"own": []
+"own": [
+"T:oracle89"
+]
 },
 {
 "i": 866,
