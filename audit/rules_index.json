@@ -2562,13 +2562,16 @@
 "cl": "CARTAS-MISION",
 "st": "cubierta",
 "a": [
+"T:oracle90",
 "O21#mision-cartas-fase",
 "O21#mision-iconos",
 "O21#reveal-carta",
 "O21#reveal-opciones",
 "O21#mision-simetria"
 ],
-"own": []
+"own": [
+"T:oracle90"
+]
 },
 {
 "i": 279,
@@ -2578,13 +2581,16 @@
 "cl": "CARTAS-MISION",
 "st": "cubierta",
 "a": [
+"T:oracle90",
 "O21#mision-cartas-fase",
 "O21#mision-iconos",
 "O21#reveal-carta",
 "O21#reveal-opciones",
 "O21#mision-simetria"
 ],
-"own": []
+"own": [
+"T:oracle90"
+]
 },
 {
 "i": 280,
@@ -2594,13 +2600,16 @@
 "cl": "CARTAS-MISION",
 "st": "cubierta",
 "a": [
+"T:oracle90",
 "O21#mision-cartas-fase",
 "O21#mision-iconos",
 "O21#reveal-carta",
 "O21#reveal-opciones",
 "O21#mision-simetria"
 ],
-"own": []
+"own": [
+"T:oracle90"
+]
 },
 {
 "i": 281,
@@ -2610,13 +2619,16 @@
 "cl": "CARTAS-MISION",
 "st": "cubierta",
 "a": [
+"T:oracle90",
 "O21#mision-cartas-fase",
 "O21#mision-iconos",
 "O21#reveal-carta",
 "O21#reveal-opciones",
 "O21#mision-simetria"
 ],
-"own": []
+"own": [
+"T:oracle90"
+]
 },
 {
 "i": 282,
@@ -2626,13 +2638,16 @@
 "cl": "CARTAS-MISION",
 "st": "cubierta",
 "a": [
+"T:oracle90",
 "O21#mision-cartas-fase",
 "O21#mision-iconos",
 "O21#reveal-carta",
 "O21#reveal-opciones",
 "O21#mision-simetria"
 ],
-"own": []
+"own": [
+"T:oracle90"
+]
 },
 {
 "i": 283,
@@ -2642,13 +2657,16 @@
 "cl": "CARTAS-MISION",
 "st": "cubierta",
 "a": [
+"T:oracle90",
 "O21#mision-cartas-fase",
 "O21#mision-iconos",
 "O21#reveal-carta",
 "O21#reveal-opciones",
 "O21#mision-simetria"
 ],
-"own": []
+"own": [
+"T:oracle90"
+]
 },
 {
 "i": 284,
@@ -2658,13 +2676,16 @@
 "cl": "CARTAS-MISION",
 "st": "cubierta",
 "a": [
+"T:oracle90",
 "O21#mision-cartas-fase",
 "O21#mision-iconos",
 "O21#reveal-carta",
 "O21#reveal-opciones",
 "O21#mision-simetria"
 ],
-"own": []
+"own": [
+"T:oracle90"
+]
 },
 {
 "i": 285,
@@ -2674,13 +2695,16 @@
 "cl": "CARTAS-MISION",
 "st": "cubierta",
 "a": [
+"T:oracle90",
 "O21#mision-cartas-fase",
 "O21#mision-iconos",
 "O21#reveal-carta",
 "O21#reveal-opciones",
 "O21#mision-simetria"
 ],
-"own": []
+"own": [
+"T:oracle90"
+]
 },
 {
 "i": 286,
@@ -2690,13 +2714,16 @@
 "cl": "CARTAS-MISION",
 "st": "cubierta",
 "a": [
+"T:oracle90",
 "O21#mision-cartas-fase",
 "O21#mision-iconos",
 "O21#reveal-carta",
 "O21#reveal-opciones",
 "O21#mision-simetria"
 ],
-"own": []
+"own": [
+"T:oracle90"
+]
 },
 {
 "i": 287,
@@ -2722,13 +2749,16 @@
 "cl": "CARTAS-MISION",
 "st": "cubierta",
 "a": [
+"T:oracle90",
 "O21#mision-cartas-fase",
 "O21#mision-iconos",
 "O21#reveal-carta",
 "O21#reveal-opciones",
 "O21#mision-simetria"
 ],
-"own": []
+"own": [
+"T:oracle90"
+]
 },
 {
 "i": 289,
@@ -2738,13 +2768,16 @@
 "cl": "CARTAS-MISION",
 "st": "cubierta",
 "a": [
+"T:oracle90",
 "O21#mision-cartas-fase",
 "O21#mision-iconos",
 "O21#reveal-carta",
 "O21#reveal-opciones",
 "O21#mision-simetria"
 ],
-"own": []
+"own": [
+"T:oracle90"
+]
 },
 {
 "i": 290,

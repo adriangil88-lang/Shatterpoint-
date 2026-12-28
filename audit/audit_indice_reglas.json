@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-28T18:39:39.048Z",
+ "fecha": "2026-12-28T18:49:24.552Z",
  "frases": 1616,
  "porEstado": {
   "no_normativa": 851,
@@ -27,10 +27,10 @@
  "cubiertas": 764,
  "conAnclaEstrecha": 71,
  "soloAnclasAmplias": 693,
- "conAserciónPuestaAEsaFrase": 306,
- "anclasDistintas": 414,
- "anclasAmplias": 337,
- "pruebasEjecutadas": 42,
+ "conAserciónPuestaAEsaFrase": 317,
+ "anclasDistintas": 415,
+ "anclasAmplias": 338,
+ "pruebasEjecutadas": 43,
  "autoprueba": [
   {
    "corrupcion": "estado vacío",
@@ -103,6 +103,13 @@
    "pregunta": "¿Qué hacer si no cabe ningún personaje dentro de Alcance 1 del principal (p. ej. peanas grandes en el borde)? ¿Alcance 1 estricto con otra colocación del principal, o lo más cerca posible?"
   },
   {
+   "frases": "286",
+   "tema": "Mapa de la primera confrontación cuando la carta tiene dos mapas",
+   "decision": "no hay «confrontación anterior perdida»; el motor hace que elija el Primer Jugador (anuncio «Seize the Initiative»), igual que en la regla de Prioridad de las misiones. Razón: es la única forma de cumplir 286 sin perdedor previo.",
+   "prueba": "T:oracle90",
+   "pregunta": "¿Quién elige el mapa de la primera Confrontación si su carta tiene dos mapas? ¿El Primer Jugador, como hace el motor?"
+  },
+  {
    "frases": "417, 420",
    "tema": "Capacidades activas/reactivas con coste en Fuerza 0 o sin coste en los datos",
    "decision": "se conservan los datos de las cartas tal cual: 5 activas con coste 0, 53 reactivas con coste 0 y 18 reactivas sin coste indicado (p. ej. «Coordinated Fire», «Riposte»); el motor las trata como gratuitas. Razón: el texto del libro dice que SIEMPRE tienen un coste en Fuerza, que puede ser 0 en algunas cartas, pero los datos no permiten distinguir entre un coste 0 real y un coste no leído.",
@@ -146,7 +153,7 @@
   }
  ],
  "limites": [
-  "La cobertura de la mayoría de frases se ancla por CLÚSTER/tema (sección del reglamento), no una aserción por frase: 693 de 764 frases cubiertas dependen solo de anclas citadas por más de 6 frases; 71 tienen algún ancla estrecha y solo 306 tienen una aserción puesta a mano a esa frase (tools/test_sentences.mjs). Esto NO demuestra una aserción por frase.",
+  "La cobertura de la mayoría de frases se ancla por CLÚSTER/tema (sección del reglamento), no una aserción por frase: 693 de 764 frases cubiertas dependen solo de anclas citadas por más de 6 frases; 71 tienen algún ancla estrecha y solo 317 tienen una aserción puesta a mano a esa frase (tools/test_sentences.mjs). Esto NO demuestra una aserción por frase.",
   "La asignación frase→clúster procede de rangos de índice puestos a mano (audit/clusters.py) tras leer todo el reglamento; un error de rango asignaría anclas del tema equivocado y este oráculo no lo detecta.",
   "Las anclas O<nn># leen el último audit_selfplay_std.json; el oráculo del índice no relanza las partidas IA vs IA (se ejecutan en cada auditoría).",
   "Las 851 frases no_normativa se clasifican por heurística (págs. 1-5, pies, arte, ejemplos con personajes concretos, narrativa, fragmentos <18 caracteres y la hoja de referencia p.40 que repite otras secciones); una frase normativa mal marcada como ejemplo quedaría sin vigilar.",
