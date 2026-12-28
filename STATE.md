@@ -1262,3 +1262,4 @@ PASO 167: auditoría 90 (oracle90 CARTAS-MISION): 0 fallos en el motor, 8 mutaci
 PASO 168: auditoría 91 (oracle91 OBJ-CONTROL): 0 fallos en el motor, 10 mutaciones detectadas. Sin cambios de motor. Commit local, sin push.
 PASO 169: auditoría 92 (oracle92 ORDEN-RESERVA): 0 fallos en el motor, 12 mutaciones detectadas. Sin cambios de motor. Commit local, sin push.
 PASO 170: auditoría 93 (oracle93 ACCIONES): FALLO REAL del motor corregido (la acción de Movimiento ofrecía «jump»: Trabado podía subir de nivel; moveKinds sin jump), 12 mutaciones detectadas. Motor cambiado (actions.js), engine y ui/engine idénticos. Commit local, sin push; el artefacto NO incluye esta corrección.
+PASO 171: auditoría 94 (oracle94 DADOS): 0 fallos en el motor, 6 mutaciones detectadas. Sin cambios de motor. Commit local, sin push.

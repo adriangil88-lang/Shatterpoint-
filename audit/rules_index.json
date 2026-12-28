@@ -15794,13 +15794,16 @@
 "cl": "DADOS",
 "st": "cubierta",
 "a": [
+"T:oracle94",
 "O11#dados-caras",
 "O11#dados-distribucion",
 "O18#dados-ataque-exacto",
 "O18#dados-ataque-minimo",
 "O37#d-exacto"
 ],
-"own": []
+"own": [
+"T:oracle94"
+]
 },
 {
 "i": 1136,
@@ -15810,13 +15813,16 @@
 "cl": "DADOS",
 "st": "cubierta",
 "a": [
+"T:oracle94",
 "O11#dados-caras",
 "O11#dados-distribucion",
 "O18#dados-ataque-exacto",
 "O18#dados-ataque-minimo",
 "O37#d-exacto"
 ],
-"own": []
+"own": [
+"T:oracle94"
+]
 },
 {
 "i": 1137,
@@ -15826,13 +15832,16 @@
 "cl": "DADOS",
 "st": "cubierta",
 "a": [
+"T:oracle94",
 "O11#dados-caras",
 "O11#dados-distribucion",
 "O18#dados-ataque-exacto",
 "O18#dados-ataque-minimo",
 "O37#d-exacto"
 ],
-"own": []
+"own": [
+"T:oracle94"
+]
 },
 {
 "i": 1138,
@@ -15842,13 +15851,16 @@
 "cl": "DADOS",
 "st": "cubierta",
 "a": [
+"T:oracle94",
 "O11#dados-caras",
 "O11#dados-distribucion",
 "O18#dados-ataque-exacto",
 "O18#dados-ataque-minimo",
 "O37#d-exacto"
 ],
-"own": []
+"own": [
+"T:oracle94"
+]
 },
 {
 "i": 1139,
@@ -15899,13 +15911,16 @@
 "cl": "DADOS",
 "st": "cubierta",
 "a": [
+"T:oracle94",
 "O11#dados-caras",
 "O11#dados-distribucion",
 "O18#dados-ataque-exacto",
 "O18#dados-ataque-minimo",
 "O37#d-exacto"
 ],
-"own": []
+"own": [
+"T:oracle94"
+]
 },
 {
 "i": 1143,
@@ -15915,13 +15930,16 @@
 "cl": "DADOS",
 "st": "cubierta",
 "a": [
+"T:oracle94",
 "O11#dados-caras",
 "O11#dados-distribucion",
 "O18#dados-ataque-exacto",
 "O18#dados-ataque-minimo",
 "O37#d-exacto"
 ],
-"own": []
+"own": [
+"T:oracle94"
+]
 },
 {
 "i": 1144,
@@ -15931,13 +15949,16 @@
 "cl": "DADOS",
 "st": "cubierta",
 "a": [
+"T:oracle94",
 "O11#dados-caras",
 "O11#dados-distribucion",
 "O18#dados-ataque-exacto",
 "O18#dados-ataque-minimo",
 "O37#d-exacto"
 ],
-"own": []
+"own": [
+"T:oracle94"
+]
 },
 {
 "i": 1145,
@@ -15988,13 +16009,16 @@
 "cl": "DADOS",
 "st": "cubierta",
 "a": [
+"T:oracle94",
 "O11#dados-caras",
 "O11#dados-distribucion",
 "O18#dados-ataque-exacto",
 "O18#dados-ataque-minimo",
 "O37#d-exacto"
 ],
-"own": []
+"own": [
+"T:oracle94"
+]
 },
 {
 "i": 1149,
