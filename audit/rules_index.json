@@ -13576,6 +13576,7 @@
 "cl": "MOV-PLANTILLAS",
 "st": "cubierta",
 "a": [
+"T:oracle74",
 "R:547",
 "R:550",
 "R:555",
@@ -13586,7 +13587,9 @@
 "S:MOV.avance-plantilla",
 "S:MOV.carrera-plantilla"
 ],
-"own": []
+"own": [
+"T:oracle74"
+]
 },
 {
 "i": 1052,
@@ -13596,6 +13599,7 @@
 "cl": "MOV-PLANTILLAS",
 "st": "cubierta",
 "a": [
+"T:oracle74",
 "R:547",
 "R:550",
 "R:555",
@@ -13606,7 +13610,9 @@
 "S:MOV.avance-plantilla",
 "S:MOV.carrera-plantilla"
 ],
-"own": []
+"own": [
+"T:oracle74"
+]
 },
 {
 "i": 1053,
@@ -13616,6 +13622,7 @@
 "cl": "MOV-PLANTILLAS",
 "st": "cubierta",
 "a": [
+"T:oracle74",
 "R:547",
 "R:550",
 "R:555",
@@ -13626,7 +13633,9 @@
 "S:MOV.avance-plantilla",
 "S:MOV.carrera-plantilla"
 ],
-"own": []
+"own": [
+"T:oracle74"
+]
 },
 {
 "i": 1054,
@@ -13636,6 +13645,7 @@
 "cl": "MOV-PLANTILLAS",
 "st": "cubierta",
 "a": [
+"T:oracle74",
 "R:547",
 "R:550",
 "R:555",
@@ -13646,7 +13656,9 @@
 "S:MOV.avance-plantilla",
 "S:MOV.carrera-plantilla"
 ],
-"own": []
+"own": [
+"T:oracle74"
+]
 },
 {
 "i": 1055,
@@ -13656,6 +13668,7 @@
 "cl": "MOV-PLANTILLAS",
 "st": "cubierta",
 "a": [
+"T:oracle74",
 "R:547",
 "R:550",
 "R:555",
@@ -13666,7 +13679,9 @@
 "S:MOV.avance-plantilla",
 "S:MOV.carrera-plantilla"
 ],
-"own": []
+"own": [
+"T:oracle74"
+]
 },
 {
 "i": 1056,
@@ -13676,6 +13691,7 @@
 "cl": "MOV-PLANTILLAS",
 "st": "cubierta",
 "a": [
+"T:oracle74",
 "S:MOV.avance-plantilla",
 "R:547",
 "R:550",
@@ -13688,6 +13704,7 @@
 "S:MOV.carrera-plantilla"
 ],
 "own": [
+"T:oracle74",
 "S:MOV.avance-plantilla"
 ]
 },
@@ -13699,6 +13716,7 @@
 "cl": "MOV-PLANTILLAS",
 "st": "cubierta",
 "a": [
+"T:oracle74",
 "S:MOV.avance-plantilla",
 "R:547",
 "R:550",
@@ -13711,6 +13729,7 @@
 "S:MOV.carrera-plantilla"
 ],
 "own": [
+"T:oracle74",
 "S:MOV.avance-plantilla"
 ]
 },
@@ -13722,6 +13741,7 @@
 "cl": "MOV-PLANTILLAS",
 "st": "cubierta",
 "a": [
+"T:oracle74",
 "R:547",
 "R:550",
 "R:555",
@@ -13732,7 +13752,9 @@
 "S:MOV.avance-plantilla",
 "S:MOV.carrera-plantilla"
 ],
-"own": []
+"own": [
+"T:oracle74"
+]
 },
 {
 "i": 1059,
@@ -13742,6 +13764,7 @@
 "cl": "MOV-PLANTILLAS",
 "st": "cubierta",
 "a": [
+"T:oracle74",
 "R:547",
 "R:550",
 "R:555",
@@ -13752,7 +13775,9 @@
 "S:MOV.avance-plantilla",
 "S:MOV.carrera-plantilla"
 ],
-"own": []
+"own": [
+"T:oracle74"
+]
 },
 {
 "i": 1060,
@@ -13762,6 +13787,7 @@
 "cl": "MOV-PLANTILLAS",
 "st": "cubierta",
 "a": [
+"T:oracle74",
 "R:547",
 "R:550",
 "R:555",
@@ -13772,7 +13798,9 @@
 "S:MOV.avance-plantilla",
 "S:MOV.carrera-plantilla"
 ],
-"own": []
+"own": [
+"T:oracle74"
+]
 },
 {
 "i": 1061,
@@ -13782,6 +13810,7 @@
 "cl": "MOV-PLANTILLAS",
 "st": "cubierta",
 "a": [
+"T:oracle74",
 "R:547",
 "R:550",
 "R:555",
@@ -13792,7 +13821,9 @@
 "S:MOV.avance-plantilla",
 "S:MOV.carrera-plantilla"
 ],
-"own": []
+"own": [
+"T:oracle74"
+]
 },
 {
 "i": 1062,
@@ -13802,6 +13833,7 @@
 "cl": "MOV-PLANTILLAS",
 "st": "cubierta",
 "a": [
+"T:oracle74",
 "S:MOV.carrera-plantilla",
 "R:547",
 "R:550",
@@ -13814,6 +13846,7 @@
 "S:MOV.carrera-plantilla"
 ],
 "own": [
+"T:oracle74",
 "S:MOV.carrera-plantilla"
 ]
 },
@@ -13825,6 +13858,7 @@
 "cl": "MOV-PLANTILLAS",
 "st": "cubierta",
 "a": [
+"T:oracle74",
 "S:MOV.carrera-plantilla",
 "R:547",
 "R:550",
@@ -13837,6 +13871,7 @@
 "S:MOV.carrera-plantilla"
 ],
 "own": [
+"T:oracle74",
 "S:MOV.carrera-plantilla"
 ]
 },
@@ -13848,6 +13883,7 @@
 "cl": "MOV-PLANTILLAS",
 "st": "cubierta",
 "a": [
+"T:oracle74",
 "S:MOV.carrera-plantilla",
 "R:547",
 "R:550",
@@ -13860,6 +13896,7 @@
 "S:MOV.carrera-plantilla"
 ],
 "own": [
+"T:oracle74",
 "S:MOV.carrera-plantilla"
 ]
 },
@@ -13889,6 +13926,7 @@
 "cl": "MOV-PLANTILLAS",
 "st": "cubierta",
 "a": [
+"T:oracle74",
 "R:547",
 "R:550",
 "R:555",
@@ -13899,7 +13937,9 @@
 "S:MOV.avance-plantilla",
 "S:MOV.carrera-plantilla"
 ],
-"own": []
+"own": [
+"T:oracle74"
+]
 },
 {
 "i": 1068,
@@ -13909,6 +13949,7 @@
 "cl": "MOV-PLANTILLAS",
 "st": "cubierta",
 "a": [
+"T:oracle74",
 "R:547",
 "R:550",
 "R:555",
@@ -13919,7 +13960,9 @@
 "S:MOV.avance-plantilla",
 "S:MOV.carrera-plantilla"
 ],
-"own": []
+"own": [
+"T:oracle74"
+]
 },
 {
 "i": 1069,
@@ -13929,6 +13972,7 @@
 "cl": "MOV-PLANTILLAS",
 "st": "cubierta",
 "a": [
+"T:oracle74",
 "R:547",
 "R:550",
 "R:555",
@@ -13939,7 +13983,9 @@
 "S:MOV.avance-plantilla",
 "S:MOV.carrera-plantilla"
 ],
-"own": []
+"own": [
+"T:oracle74"
+]
 },
 {
 "i": 1070,
@@ -13949,6 +13995,7 @@
 "cl": "MOV-PLANTILLAS",
 "st": "cubierta",
 "a": [
+"T:oracle74",
 "R:547",
 "R:550",
 "R:555",
@@ -13959,7 +14006,9 @@
 "S:MOV.avance-plantilla",
 "S:MOV.carrera-plantilla"
 ],
-"own": []
+"own": [
+"T:oracle74"
+]
 },
 {
 "i": 1071,
@@ -13969,6 +14018,7 @@
 "cl": "MOV-PLANTILLAS",
 "st": "cubierta",
 "a": [
+"T:oracle74",
 "R:547",
 "R:550",
 "R:555",
@@ -13979,7 +14029,9 @@
 "S:MOV.avance-plantilla",
 "S:MOV.carrera-plantilla"
 ],
-"own": []
+"own": [
+"T:oracle74"
+]
 },
 {
 "i": 1072,
@@ -13989,6 +14041,7 @@
 "cl": "MOV-PLANTILLAS",
 "st": "cubierta",
 "a": [
+"T:oracle74",
 "R:547",
 "R:550",
 "R:555",
@@ -13999,7 +14052,9 @@
 "S:MOV.avance-plantilla",
 "S:MOV.carrera-plantilla"
 ],
-"own": []
+"own": [
+"T:oracle74"
+]
 },
 {
 "i": 1073,
@@ -14009,6 +14064,7 @@
 "cl": "MOV-PLANTILLAS",
 "st": "cubierta",
 "a": [
+"T:oracle74",
 "R:547",
 "R:550",
 "R:555",
@@ -14019,7 +14075,9 @@
 "S:MOV.avance-plantilla",
 "S:MOV.carrera-plantilla"
 ],
-"own": []
+"own": [
+"T:oracle74"
+]
 },
 {
 "i": 1074,
@@ -14029,6 +14087,7 @@
 "cl": "MOV-PLANTILLAS",
 "st": "cubierta",
 "a": [
+"T:oracle74",
 "R:547",
 "R:550",
 "R:555",
@@ -14039,7 +14098,9 @@
 "S:MOV.avance-plantilla",
 "S:MOV.carrera-plantilla"
 ],
-"own": []
+"own": [
+"T:oracle74"
+]
 },
 {
 "i": 1075,
@@ -14049,6 +14110,7 @@
 "cl": "MOV-PLANTILLAS",
 "st": "cubierta",
 "a": [
+"T:oracle74",
 "R:547",
 "R:550",
 "R:555",
@@ -14059,7 +14121,9 @@
 "S:MOV.avance-plantilla",
 "S:MOV.carrera-plantilla"
 ],
-"own": []
+"own": [
+"T:oracle74"
+]
 },
 {
 "i": 1076,
@@ -14069,6 +14133,7 @@
 "cl": "MOV-PLANTILLAS",
 "st": "cubierta",
 "a": [
+"T:oracle74",
 "R:547",
 "R:550",
 "R:555",
@@ -14079,7 +14144,9 @@
 "S:MOV.avance-plantilla",
 "S:MOV.carrera-plantilla"
 ],
-"own": []
+"own": [
+"T:oracle74"
+]
 },
 {
 "i": 1077,
@@ -14089,6 +14156,7 @@
 "cl": "MOV-PLANTILLAS",
 "st": "cubierta",
 "a": [
+"T:oracle74",
 "R:547",
 "R:550",
 "R:555",
@@ -14099,7 +14167,9 @@
 "S:MOV.avance-plantilla",
 "S:MOV.carrera-plantilla"
 ],
-"own": []
+"own": [
+"T:oracle74"
+]
 },
 {
 "i": 1078,
@@ -14109,6 +14179,7 @@
 "cl": "MOV-PLANTILLAS",
 "st": "cubierta",
 "a": [
+"T:oracle74",
 "R:547",
 "R:550",
 "R:555",
@@ -14119,7 +14190,9 @@
 "S:MOV.avance-plantilla",
 "S:MOV.carrera-plantilla"
 ],
-"own": []
+"own": [
+"T:oracle74"
+]
 },
 {
 "i": 1079,
