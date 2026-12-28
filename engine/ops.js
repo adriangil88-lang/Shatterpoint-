@@ -142,7 +142,7 @@ export function opApply(g,act){const pd=g.pending,p=pd.player;
     const G=g.objectives.find(x=>x.id===act.gen);g.chars[CORE_ID]={id:CORE_ID,owner:1-p,unit:CORE_ID,x:G.x,y:G.y,z:0,r:10,base:20,defeated:true,virtual:true};
     pd.flow=attackFlow(g,{attacker:{owner:p,unit:ch.unit,char:ch.id,stance:AU.stance,extraDice:0,hadFocus:false},defender:{owner:1-p,unit:CORE_ID,char:CORE_ID,stance:defStance(g),armored:true},kind:act.kind});
     pd.stage='flow';return coreStep(g,pd,pd.flow.next());}
-  const val=act.type==='TREE_PICK'||act.type==='REACT_USE'||act.type==='TARGET_PICK'?{id:act.id}:(act.type==='DISPLACE_YES'?{yes:true}:(act.type==='CHANGE_STANCE'?{key:act.key}:null));
+  const val=act.type==='TREE_PICK'||act.type==='REACT_USE'||act.type==='TARGET_PICK'?{id:act.id}:(act.type==='DISPLACE_YES'?{yes:true}:(act.type==='DISPLACE_ANGLE'?{deg:act.deg}:(act.type==='CHANGE_STANCE'?{key:act.key}:null)));
   const sp=act.type==='REACT_USE'?strainOwners(g,pd.request,act.id):null;const rr=pd.flow.next(val);strainFlush(g,sp,rr);return coreStep(g,pd,rr);}
 function coreStep(g,pd,r){
   while(!r.done&&r.value&&r.value.type==='PERSONAL')r=pd.flow.next(null); // sin efectos personales: el objetivo blindado no aplica efectos

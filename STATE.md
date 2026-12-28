@@ -1277,3 +1277,4 @@ PASO 182: auditoría 105 (oracle105 MULTI-PERSONAJE): FALLO REAL corregido: el j
 PASO 183: auditoría 106 (oracle106 MOV-COLOCAR): FALLO REAL corregido: Decoy ya no elige el motor el punto, lo elige el jugador (DECOY_PLACE, 1096-1100). game.js, main.js. Commit local, sin push; el cambio NO está en el artefacto.
 PASO 184: auditoría 107 (oracle107 TERRENO-CUALIDADES 1361-1372): sin fallos del motor, 9/9 mutaciones, índice 443. Commit local, sin push.
 PASO 185: auditoría 108 (oracle108 TERRENO-NIVELES 1346,1347,1353,1357): sin fallos del motor, 5/6 mutaciones (1 equivalente), índice 447. Commit local, sin push.
+PASO 186: auditoría 109 (oracle109 MOV-EMPUJAR 1087-1091): FALLO REAL corregido: el Desplazamiento del árbol de ataque deja elegir la dirección del empujón/atracción en el semiplano (DISPLACE_DIR/DISPLACE_ANGLE; push.js, attack.js, actions.js, le.js, ops.js, main.js). Commit local, sin push; el cambio NO está en el artefacto.

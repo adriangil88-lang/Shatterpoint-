@@ -667,6 +667,7 @@ export function flowOptions(g,s){const rq=s.request;
   if(rq.type==='TREE_OPTION')return[...rq.options.map(o=>({type:'TREE_PICK',id:o.id})),...(rq.canStop?[{type:'TREE_PICK',id:'stop'}]:[])]; // §17: puede dejar de avanzar aunque queden éxitos
   if(rq.type==='MODIFY_ROLLS')return[{type:'MODIFY_PASS'}];
   if(rq.type==='DISPLACE_CHOICE')return[{type:'DISPLACE_YES'},{type:'DISPLACE_NO'}];
+  if(rq.type==='DISPLACE_DIR')return rq.degs.map(o=>({type:'DISPLACE_ANGLE',deg:o.deg,dest:o.dest})); // 1087-1091: el jugador elige la dirección dentro del semiplano
   if(rq.type==='STANCE_CHOICE')return rq.options.map(k=>({type:'CHANGE_STANCE',key:k}));
   if(rq.type==='TARGET_CHOICE')return rq.options.map(o=>({type:'TARGET_PICK',id:o.id}));
   if(rq.type==='REACTION')return[{type:'REACT_SKIP'},...rq.options.map(id=>({type:'REACT_USE',id}))];
@@ -816,7 +817,8 @@ function applyAct0(g,act){
       if(act.fort){if(!fortReady(g,p,ch))throw new Error('Fortified Position no disponible');g.adv[p].used['fort:'+g.turn]=1;announce(g,`${AU.name} («Fortified Position»): en lugar de su ataque, ataque a distancia con el arma emplazada (7 dados, G5, Tabla Emplaced Weapon).`);}
       s.rangeFrom=undefined;s.rxUsed={};s.flow=attackFlow(g,{attacker:{owner:p,unit:AUid,char:ch.id,stance:act.fort?fortStance(AU.stance):AU.stance,extraDice:ex+exBoost,hadFocus,fixedAtk:s.fixedAtk,combatAction:true,exposeIfBlock:exBlk,...(bo&&bo.crit_dmg_primary?{critDmgPrimary:true}:{}),...(((bo&&bo.heal_range)||(act.kind==='melee'&&(AU.abilityImpl||[]).some(x=>x.status==='auto'&&x.impl&&x.impl.type==='innate_heal_range')&&3))?{healRange:(bo&&bo.heal_range)||3}:{}),...(bo&&bo.expose_if_blocks?{exposeIfBlocks:bo.expose_if_blocks}:{})},defender:{owner:tg.owner,unit:tg.unit,char:tg.id,stance:T.stance,extraDice:cov},kind:act.kind});
       s.request=s.flow.next().value;if(!s.request)finish(g,s,next);break;}
-    case'TARGET_PICK':case'CHANGE_STANCE':case'REACT_USE':case'REACT_SKIP':case'TREE_PICK':case'MODIFY_PASS':case'DISPLACE_YES':case'DISPLACE_NO':case'PERSONAL_SKIP':case'PERSONAL_MOVE':case'PERSONAL_HEAL':case'PERSONAL_ACTIVE':{
+    case'TARGET_PICK':case'CHANGE_STANCE':case'REACT_USE':case'REACT_SKIP':case'TREE_PICK':case'MODIFY_PASS':case'DISPLACE_YES':case'DISPLACE_NO':case'DISPLACE_ANGLE':case'PERSONAL_SKIP':case'PERSONAL_MOVE':case'PERSONAL_HEAL':case'PERSONAL_ACTIVE':{
+      if(act.type==='DISPLACE_ANGLE'&&!(s.request&&s.request.type==='DISPLACE_DIR'&&s.request.degs.some(o=>o.deg===act.deg)))throw new Error('dirección de empujón ilegal');
       if(act.type==='PERSONAL_ACTIVE'){pd.freeActive=act.id;announce(g,`${U.name}: efecto ACTIVE del árbol: usará una capacidad Activa sin pagar su Fuerza (tras resolver el ataque).`);}
       if(act.type==='PERSONAL_MOVE'){const c=g.chars[act.char||s.request.char];const r0=Geo.canMoveTo(c,act.dest,act.kind==='advance'||act.kind==='run'?act.kind:'free',chars(g),g.terrain||[]);if(!r0.ok)throw new Error(r0.why);const tk0=s.request&&s.request.token;const UcP=g.players[c.owner].units[c.unit];
         if(UcP.status.PIN){delete UcP.status.PIN;announce(g,`${UcP.name} está Inmovilizado: no se mueve y pierde el estado.`);} // SWP01 799-800: vale para todo avance/carrera/trepada/salto, también el de las Opciones del árbol y de las capacidades
@@ -825,7 +827,7 @@ function applyAct0(g,act){
       if(act.type==='REACT_USE'&&s.request&&s.request.type==='REACTION'){const k0=rxKey(s.request);if(k0&&isRxAb(g,s.request.player,act.id)){s.rxUsed=s.rxUsed||{};s.rxUsed[k0]=true;}}
       // §23 Extenuado (frase 1332): «cuando un personaje de esta Unidad … utilice una capacidad activa o reactiva, tras resolver el efecto, la Unidad sufre 3 de daño»
       if(act.type==='REACT_USE'&&s.request&&s.request.type==='REACTION'){const pq=s.request.player,own=[];for(const Uq of Object.values(g.players[pq].units))if(!Uq.defeated&&Uq.status&&Uq.status.STRAIN&&(Uq.abilityImpl||[]).some(ab=>ab.status==='auto'&&String(ab.id)===String(act.id)))own.push(Uq.id);if(own.length)s.strainPay={p:pq,units:own};}
-      let r=s.flow.next(act.type==='TREE_PICK'||act.type==='REACT_USE'||act.type==='TARGET_PICK'?{id:act.id}:(act.type==='DISPLACE_YES'?{yes:true}:(act.type==='CHANGE_STANCE'?{key:act.key}:null)));
+      let r=s.flow.next(act.type==='TREE_PICK'||act.type==='REACT_USE'||act.type==='TARGET_PICK'?{id:act.id}:(act.type==='DISPLACE_YES'?{yes:true}:(act.type==='DISPLACE_ANGLE'?{deg:act.deg}:(act.type==='CHANGE_STANCE'?{key:act.key}:null))));
       // reglas 122/134: cada jugador sólo puede usar UNA Reactiva (I) en respuesta a un mismo evento desencadenante → se omiten las demás ofertas del mismo evento
       while(!r.done&&r.value&&r.value.type==='REACTION'&&s.rxUsed&&s.rxUsed[rxKey(r.value)||'-']&&(r.value.options||[]).length&&r.value.options.every(id=>isRxAb(g,r.value.player,id))){announce(g,`Jugador ${r.value.player+1}: ya usó una Reactiva en respuesta a este evento; no puede usar otra.`);r=s.flow.next(null);}
       if(s.strainPay&&(r.done||(r.value&&r.value.type==='REACTION'))){const sp=s.strainPay;s.strainPay=null;for(const uid of sp.units)payStrain(g,sp.p,uid);}

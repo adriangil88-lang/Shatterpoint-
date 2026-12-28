@@ -279,7 +279,7 @@ export function leApply(g,act){const pd=g.pending;
       g.chars[GEN_ID]={id:GEN_ID,owner:1,unit:GEN_ID,x:Gm.x,y:Gm.y,z:0,r:10,base:20,defeated:true,virtual:true};
       pd.flow=attackFlow(g,{attacker:{owner:0,unit:ch.unit,char:ch.id,stance:AU.stance,extraDice:0,hadFocus:false},defender:{owner:1,unit:GEN_ID,char:GEN_ID,stance:GEN_STANCE,armored:true},kind:act.kind});
       pd.stage='flow';genStep(g,pd,pd.flow.next());return g;}
-    const val=act.type==='TREE_PICK'||act.type==='REACT_USE'||act.type==='TARGET_PICK'?{id:act.id}:(act.type==='DISPLACE_YES'?{yes:true}:(act.type==='CHANGE_STANCE'?{key:act.key}:null));
+    const val=act.type==='TREE_PICK'||act.type==='REACT_USE'||act.type==='TARGET_PICK'?{id:act.id}:(act.type==='DISPLACE_YES'?{yes:true}:(act.type==='DISPLACE_ANGLE'?{deg:act.deg}:(act.type==='CHANGE_STANCE'?{key:act.key}:null)));
     const sp=act.type==='REACT_USE'?strainOwners(g,pd.request,act.id):null;const rr=pd.flow.next(val);strainFlush(g,sp,rr);genStep(g,pd,rr);return g;}
   throw new Error('Acción LE desconocida');}
 LEH.defeated=(g,owner,u)=>{if(owner===0||!(u.durability==='-'||u.minionDef))angerOnWound(g);}; // Impatient and Unorthodox: también al Derrotar (los Minions ya contaron al quedar Heridos)

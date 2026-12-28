@@ -1,7 +1,7 @@
 import {removeMomentum,addMomentum,addDominance,moveConf,koQueue} from './meter.js';
 import {rollAttack,rollDefense} from './dice.js';
 import {RNG} from './rng.js';
-import {pushChar} from './push.js';
+import {pushChar,pushDirOpts} from './push.js';
 import {LEH,applyDamage,giveStatus,STATUS,isImmune} from './effects.js';
 const announce=(g,t)=>g.log.push({t:'announce',text:t});
 function rngOf(g){const r=new RNG(1);r.s=g.rngState;return r;}
@@ -857,9 +857,9 @@ export function* attackFlow(g,{attacker,defender,kind}){
     if(condImmune(g,defender.owner,D,defender.char,'DISPLACE')){announce(g,`${D.name} es inmune a Desplazamiento.`);continue;}
     if(!e.fromTable&&condKw(g,defender.owner,D,defender.char,'Steadfast')&&!tenazUsed){tenazUsed=true;announce(g,`${D.name} (Tenaz) no es movido por el primer desplazamiento.`);continue;}
     const c1=yield{type:'DISPLACE_CHOICE',player:attacker.owner,step:'push'};
-    if(c1&&c1.yes){pushChar(g,dc,ac,1,'away');announce(g,`${D.name} es empujado.`);
+    if(c1&&c1.yes){const o1=pushDirOpts(g,dc,ac,1,'away'),d1=o1.length>1?yield{type:'DISPLACE_DIR',player:attacker.owner,step:'push',degs:o1}:null;pushChar(g,dc,ac,1,'away',d1&&d1.deg||0);announce(g,`${D.name} es empujado.`);
       const c2=yield{type:'DISPLACE_CHOICE',player:attacker.owner,step:'pull'};
-      if(c2&&c2.yes){pushChar(g,ac,dc,1,'toward');announce(g,`${A.name} es atraído hacia ${D.name}.`);}}
+      if(c2&&c2.yes){const o2=pushDirOpts(g,ac,dc,1,'toward'),d2=o2.length>1?yield{type:'DISPLACE_DIR',player:attacker.owner,step:'pull',degs:o2}:null;pushChar(g,ac,dc,1,'toward',d2&&d2.deg||0);announce(g,`${A.name} es atraído hacia ${D.name}.`);}}
   }
   // Efectos personales (después de dirigidos y daño): movimiento/curación/activa; el jugador atacante decide cada uno
   for(const e of result.effects.filter(e=>PERSONAL.has(e.token))){
@@ -957,9 +957,9 @@ export function* attackFlow(g,{attacker,defender,kind}){
        else{const near=mine.slice().sort((p,q)=>Math.hypot(p.x-tgtC.x,p.y-tgtC.y)-Math.hypot(q.x-tgtC.x,q.y-tgtC.y))[0],TD=g.players[tgtC.owner].units[tgtC.unit]; // icono = Shove (Desplazamiento): empuja al defensor G1 y el personaje puede ser atraído G1
        if(condImmune(g,tgtC.owner,TD,tgtC.id,'DISPLACE')){announce(g,`${TD.name} es inmune a Desplazamiento.`);continue;}
        const c1=yield{type:'DISPLACE_CHOICE',player:own,step:'push'};
-       if(c1&&c1.yes){pushChar(g,tgtC,near,1,'away');announce(g,`${TD.name} es empujado por ${U2.name}.`);
+       if(c1&&c1.yes){const o1=pushDirOpts(g,tgtC,near,1,'away'),d1=o1.length>1?yield{type:'DISPLACE_DIR',player:own,step:'push',degs:o1}:null;pushChar(g,tgtC,near,1,'away',d1&&d1.deg||0);announce(g,`${TD.name} es empujado por ${U2.name}.`);
          const c2=yield{type:'DISPLACE_CHOICE',player:own,step:'pull'};
-         if(c2&&c2.yes){pushChar(g,near,tgtC,1,'toward');announce(g,`${near.name||U2.name} es atraído hacia ${TD.name}.`);}}}}}}
+         if(c2&&c2.yes){const o2=pushDirOpts(g,near,tgtC,1,'toward'),d2=o2.length>1?yield{type:'DISPLACE_DIR',player:own,step:'pull',degs:o2}:null;pushChar(g,near,tgtC,1,'toward',d2&&d2.deg||0);announce(g,`${near.name||U2.name} es atraído hacia ${TD.name}.`);}}}}}}
   // Estados Desarmado/Expuesto se pierden tras determinar resultados
   // (Desarmado/Expuesto ya retirados tras el paso 7)
   // Extenuado: tras atacar la unidad sufre 3 y pierde el estado (§23)

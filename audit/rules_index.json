@@ -13882,6 +13882,7 @@
 "cl": "MOV-EMPUJAR",
 "st": "cubierta",
 "a": [
+"T:oracle106",
 "R:512",
 "R:513",
 "R:578",
@@ -13893,7 +13894,9 @@
 "O12#empuja-atraviesa",
 "O12#empuja-parada-injustificada"
 ],
-"own": []
+"own": [
+"T:oracle106"
+]
 },
 {
 "i": 1021,
@@ -13924,6 +13927,7 @@
 "cl": "MOV-EMPUJAR",
 "st": "cubierta",
 "a": [
+"T:oracle106",
 "R:512",
 "R:513",
 "R:578",
@@ -13935,7 +13939,9 @@
 "O12#empuja-atraviesa",
 "O12#empuja-parada-injustificada"
 ],
-"own": []
+"own": [
+"T:oracle106"
+]
 },
 {
 "i": 1023,
@@ -13945,6 +13951,7 @@
 "cl": "MOV-EMPUJAR",
 "st": "cubierta",
 "a": [
+"T:oracle106",
 "R:512",
 "R:513",
 "R:578",
@@ -13956,7 +13963,9 @@
 "O12#empuja-atraviesa",
 "O12#empuja-parada-injustificada"
 ],
-"own": []
+"own": [
+"T:oracle106"
+]
 },
 {
 "i": 1024,
@@ -15061,6 +15070,7 @@
 "cl": "MOV-EMPUJAR",
 "st": "cubierta",
 "a": [
+"T:oracle109",
 "R:512",
 "R:513",
 "R:578",
@@ -15072,7 +15082,9 @@
 "O12#empuja-atraviesa",
 "O12#empuja-parada-injustificada"
 ],
-"own": []
+"own": [
+"T:oracle109"
+]
 },
 {
 "i": 1088,
@@ -15082,6 +15094,7 @@
 "cl": "MOV-EMPUJAR",
 "st": "cubierta",
 "a": [
+"T:oracle109",
 "R:512",
 "R:513",
 "R:578",
@@ -15093,7 +15106,9 @@
 "O12#empuja-atraviesa",
 "O12#empuja-parada-injustificada"
 ],
-"own": []
+"own": [
+"T:oracle109"
+]
 },
 {
 "i": 1089,
@@ -15103,6 +15118,7 @@
 "cl": "MOV-EMPUJAR",
 "st": "cubierta",
 "a": [
+"T:oracle109",
 "R:512",
 "R:513",
 "R:578",
@@ -15114,7 +15130,9 @@
 "O12#empuja-atraviesa",
 "O12#empuja-parada-injustificada"
 ],
-"own": []
+"own": [
+"T:oracle109"
+]
 },
 {
 "i": 1090,
@@ -15124,6 +15142,7 @@
 "cl": "MOV-EMPUJAR",
 "st": "cubierta",
 "a": [
+"T:oracle109",
 "R:512",
 "R:513",
 "R:578",
@@ -15135,7 +15154,9 @@
 "O12#empuja-atraviesa",
 "O12#empuja-parada-injustificada"
 ],
-"own": []
+"own": [
+"T:oracle109"
+]
 },
 {
 "i": 1091,
@@ -15145,6 +15166,7 @@
 "cl": "MOV-EMPUJAR",
 "st": "cubierta",
 "a": [
+"T:oracle109",
 "R:512",
 "R:513",
 "R:578",
@@ -15156,7 +15178,9 @@
 "O12#empuja-atraviesa",
 "O12#empuja-parada-injustificada"
 ],
-"own": []
+"own": [
+"T:oracle109"
+]
 },
 {
 "i": 1092,

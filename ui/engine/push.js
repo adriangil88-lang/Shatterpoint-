@@ -1,10 +1,17 @@
 import * as Geo from './geometry.js';
 // Empujar/atraer (§16): el objeto se mueve TODA la longitud de la plantilla (n alcances) en línea recta alejándose/acercándose al origen;
 // se detiene al tocar terreno de nivel ≥, otro objeto de nivel ≥ o el borde del campo (último punto permitido).
-export function pushChar(g,ch,origin,n,mode){const pre={x:ch.x,y:ch.y,z:ch.z};const r=pushChar0(g,ch,origin,n,mode);if(globalThis.__ORPUSH)globalThis.__ORPUSH(g,ch,origin,n,mode,pre,r);return r;}
-function pushChar0(g,ch,origin,n,mode){ // mode 'away'|'toward'
+export function pushChar(g,ch,origin,n,mode,deg=0){const pre={x:ch.x,y:ch.y,z:ch.z};const r=pushChar0(g,ch,origin,n,mode,deg);if(globalThis.__ORPUSH)globalThis.__ORPUSH(g,ch,origin,n,mode,pre,r);return r;}
+// 1087-1091 (MOV-EMPUJAR): el objeto puede ser movido «en cualquier dirección que no atraviese ninguno de los brazos de la plantilla»: la plantilla girada 90° deja un semiplano hacia delante (alejándose del origen en un empujón, hacia él en una atracción); el jugador que resuelve el efecto elige la dirección dentro de ±90° de la línea recta (0° = línea recta por los centros).
+export const PUSH_DEGS=[0,-15,15,-30,30,-45,45,-60,60,-75,75,-90,90];
+const rotDir=(dx,dy,deg)=>{const a=deg*Math.PI/180,c=Math.cos(a),s=Math.sin(a);return[dx*c-dy*s,dx*s+dy*c];};
+export function pushDirOpts(g,ch,origin,n,mode){if(ch.frozen)return[];let dx=ch.x-origin.x,dy=ch.y-origin.y;const m=Math.hypot(dx,dy)||1;dx/=m;dy/=m;if(mode==='toward'){dx=-dx;dy=-dy;}
+  const out=[],seen=new Set();for(const deg of PUSH_DEGS){const [rx,ry]=rotDir(dx,dy,deg),d=pushDest(g,ch,rx,ry,n),k=Math.round(d.x*10)+','+Math.round(d.y*10);if(seen.has(k)||Math.hypot(d.x-ch.x,d.y-ch.y)<1e-6&&deg!==0)continue;seen.add(k);out.push({deg,dest:{x:Math.round(d.x*10)/10,y:Math.round(d.y*10)/10}});}
+  return out;}
+function pushChar0(g,ch,origin,n,mode,deg=0){ // mode 'away'|'toward'
   if(ch.frozen)return{x:ch.x,y:ch.y}; // Captured / Off Duty: no pueden ser movidos
   let dx=ch.x-origin.x,dy=ch.y-origin.y;const m=Math.hypot(dx,dy)||1;dx/=m;dy/=m;if(mode==='toward'){dx=-dx;dy=-dy;}
+  if(deg){if(Math.abs(deg)>90+1e-9)throw new Error('dirección de empujón fuera del semiplano');[dx,dy]=rotDir(dx,dy,deg);}
   const last=pushDest(g,ch,dx,dy,n);ch.x=last.x;ch.y=last.y;if((g.terrain||[]).length)ch.z=Geo.groundZ(ch,g.terrain||[],ch);return last;
 }
 // Destino de un Empujón de Alcance n en la dirección (dx,dy) (vector unitario) SIN mover al personaje: se detiene al tocar terreno de nivel ≥, otro objeto de nivel ≥ o el borde del campo.
