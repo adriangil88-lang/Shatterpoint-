@@ -12385,6 +12385,7 @@
 "cl": "ACCIONES",
 "st": "cubierta",
 "a": [
+"T:oracle93",
 "O13#acciones-max",
 "O13#accion-repetida",
 "O13#accion-habilidad-ledger",
@@ -12396,7 +12397,9 @@
 "R:461",
 "R:469"
 ],
-"own": []
+"own": [
+"T:oracle93"
+]
 },
 {
 "i": 947,
@@ -12406,6 +12409,7 @@
 "cl": "ACCIONES",
 "st": "cubierta",
 "a": [
+"T:oracle93",
 "O13#acciones-max",
 "O13#accion-repetida",
 "O13#accion-habilidad-ledger",
@@ -12417,7 +12421,9 @@
 "R:461",
 "R:469"
 ],
-"own": []
+"own": [
+"T:oracle93"
+]
 },
 {
 "i": 948,
@@ -12436,6 +12442,7 @@
 "cl": "ACCIONES",
 "st": "cubierta",
 "a": [
+"T:oracle93",
 "O13#acciones-max",
 "O13#accion-repetida",
 "O13#accion-habilidad-ledger",
@@ -12447,7 +12454,9 @@
 "R:461",
 "R:469"
 ],
-"own": []
+"own": [
+"T:oracle93"
+]
 },
 {
 "i": 950,
@@ -12457,6 +12466,7 @@
 "cl": "ACCIONES",
 "st": "cubierta",
 "a": [
+"T:oracle93",
 "O13#acciones-max",
 "O13#accion-repetida",
 "O13#accion-habilidad-ledger",
@@ -12468,7 +12478,9 @@
 "R:461",
 "R:469"
 ],
-"own": []
+"own": [
+"T:oracle93"
+]
 },
 {
 "i": 951,
@@ -12508,6 +12520,7 @@
 "cl": "ACCIONES",
 "st": "cubierta",
 "a": [
+"T:oracle93",
 "O13#acciones-max",
 "O13#accion-repetida",
 "O13#accion-habilidad-ledger",
@@ -12519,7 +12532,9 @@
 "R:461",
 "R:469"
 ],
-"own": []
+"own": [
+"T:oracle93"
+]
 },
 {
 "i": 954,
@@ -12538,6 +12553,7 @@
 "cl": "ACCIONES",
 "st": "cubierta",
 "a": [
+"T:oracle93",
 "O13#acciones-max",
 "O13#accion-repetida",
 "O13#accion-habilidad-ledger",
@@ -12549,7 +12565,9 @@
 "R:461",
 "R:469"
 ],
-"own": []
+"own": [
+"T:oracle93"
+]
 },
 {
 "i": 956,
@@ -12577,6 +12595,7 @@
 "cl": "ACCIONES",
 "st": "cubierta",
 "a": [
+"T:oracle93",
 "O13#acciones-max",
 "O13#accion-repetida",
 "O13#accion-habilidad-ledger",
@@ -12588,7 +12607,9 @@
 "R:461",
 "R:469"
 ],
-"own": []
+"own": [
+"T:oracle93"
+]
 },
 {
 "i": 959,
@@ -12598,6 +12619,7 @@
 "cl": "ACCIONES",
 "st": "cubierta",
 "a": [
+"T:oracle93",
 "O13#acciones-max",
 "O13#accion-repetida",
 "O13#accion-habilidad-ledger",
@@ -12609,7 +12631,9 @@
 "R:461",
 "R:469"
 ],
-"own": []
+"own": [
+"T:oracle93"
+]
 },
 {
 "i": 960,
@@ -12640,6 +12664,7 @@
 "cl": "ACCIONES",
 "st": "cubierta",
 "a": [
+"T:oracle93",
 "O13#acciones-max",
 "O13#accion-repetida",
 "O13#accion-habilidad-ledger",
@@ -12651,7 +12676,9 @@
 "R:461",
 "R:469"
 ],
-"own": []
+"own": [
+"T:oracle93"
+]
 },
 {
 "i": 962,
@@ -12661,6 +12688,7 @@
 "cl": "ACCIONES",
 "st": "cubierta",
 "a": [
+"T:oracle93",
 "O13#acciones-max",
 "O13#accion-repetida",
 "O13#accion-habilidad-ledger",
@@ -12672,7 +12700,9 @@
 "R:461",
 "R:469"
 ],
-"own": []
+"own": [
+"T:oracle93"
+]
 },
 {
 "i": 963,
