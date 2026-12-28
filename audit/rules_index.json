@@ -13070,6 +13070,7 @@
 "cl": "ACTIVACION",
 "st": "cubierta",
 "a": [
+"T:oracle110",
 "O10#activ-herida",
 "O10#activ-acciones",
 "R:769",
@@ -13080,7 +13081,9 @@
 "R:928",
 "O11#herida-termina-activacion"
 ],
-"own": []
+"own": [
+"T:oracle110"
+]
 },
 {
 "i": 977,
@@ -13090,6 +13093,7 @@
 "cl": "ACTIVACION",
 "st": "cubierta",
 "a": [
+"T:oracle110",
 "O10#activ-herida",
 "O10#activ-acciones",
 "R:769",
@@ -13100,7 +13104,9 @@
 "R:928",
 "O11#herida-termina-activacion"
 ],
-"own": []
+"own": [
+"T:oracle110"
+]
 },
 {
 "i": 978,

@@ -319,7 +319,12 @@ H.igBlast=igBlast;
 function gambitTry(g){const q=g.gambitQ;if(!q||!g.pending||g.pending.type!=='ACTIVATION'||g.pending.sub)return;
   g.gambitQ=null;const gen=gambitFlow(g,q.owner,q.unit),rq=gen.next().value;
   if(rq){g.pending.sub={action:'RES_REACT',queue:['r'],flow:gen,request:rq};g.pending.activePlayer=g.pending.player;g.pending.player=rq.player;}}
-export function apply(g,act){if(g.igIdx===undefined&&g.log)g.igIdx=g.log.length;
+// 967-980 (ACTIVACION, paso 2): al empezar la activación se resuelve A) Herida→Lesión, B) fichas de Resguardo, C) capacidades tácticas, D) efectos de jugador (empezando por el jugador activo) y E) los que no son de ningún jugador; los efectos «cuando una Unidad empieza su activación» (D) se ponen en cola DESPUÉS de A, B y C, no al revelar la carta.
+function startFxHook(g){const pd=g.pending;if(!pd||pd.type!=='ACTIVATION'||pd.startFx||pd.sub||(pd.tactics&&pd.tactics.length)||(pd.actionsUsed&&pd.actionsUsed.length))return;
+  const P=g.players[pd.player];if(!P||P.startFxFor!==g.turn+':'+pd.unit)return;P.startFxFor=null;pd.startFx=true;
+  const q=startActEffects(g,pd.player);if(q.length){g.resume=g.pending;g.pending={type:'EFFECT_OPT',player:pd.player,queue:q};announce(g,'Efectos de jugador al inicio de la activación (tras Herida/Lesión, Resguardo y capacidades tácticas).');}}
+export function apply(g,act){const r=applyCore(g,act);startFxHook(g);return r;}
+function applyCore(g,act){if(g.igIdx===undefined&&g.log)g.igIdx=g.log.length;
   const mb=g.meter&&g.meter.dom?[g.meter.dom[0].length,g.meter.dom[1].length]:null;
   const r=apply0(g,act);
   if(mb){for(const q of [0,1]){if(g.meter.dom[q].length>mb[q]){const o=1-q;
@@ -466,7 +471,8 @@ function apply0(g,act){
     case'PICK_STATUS':{const u=P.units[g.pending.unit];delete u.status[act.status];announce(g,`Se retira el estado ${act.status}.`);coverStep(g,g.pending.unit);break;}
     case'END_ACTIVATION':endActivation(g);break;
   }
-  if(revealedNow&&g.pending&&g.pending.type!=='EFFECT_OPT'){const q=[...(g.jumpQ?[{p:g.jumpQ.p,unit:g.jumpQ.unit,id:g.jumpQ.id,kind:'reserve_jump'}]:[]),...revealEffects(g,p),...startActEffects(g,p)];g.jumpQ=null;if(q.length){g.resume=g.pending;g.pending={type:'EFFECT_OPT',player:p,queue:q};announce(g,'Has revelado una carta de Orden: efectos de las unidades.');}}
+  if(revealedNow&&P.revealed&&P.revealed.kind==='unit')P.startFxFor=g.turn+':'+P.revealed.unit;
+  if(revealedNow&&g.pending&&g.pending.type!=='EFFECT_OPT'){const q=[...(g.jumpQ?[{p:g.jumpQ.p,unit:g.jumpQ.unit,id:g.jumpQ.id,kind:'reserve_jump'}]:[]),...revealEffects(g,p)];g.jumpQ=null;if(q.length){g.resume=g.pending;g.pending={type:'EFFECT_OPT',player:p,queue:q};announce(g,'Has revelado una carta de Orden: efectos de las unidades.');}}
   // El libro no cubre el caso: sin unidades en pie no hay a quién activar → el turno pasa (con aviso) y el rival sigue.
   if(g.pending&&g.pending.type==='SHATTERPOINT'&&!Object.values(g.players[g.pending.player].units).some(u=>!u.defeated)){
     announce(g,`Jugador ${g.pending.player+1} no tiene unidades que activar: su turno pasa.`);g.current=null;endActivation(g);}
