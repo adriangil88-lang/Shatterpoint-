@@ -9883,13 +9883,16 @@
 "cl": "CAMPO-TERRENO",
 "st": "cubierta",
 "a": [
+"T:oracle121",
 "S:CAMPO.90cm",
 "O17#escenario-campo",
 "O17#escenario-solape-peanas",
 "O17#escenario-sobre-infranqueable",
 "O17#campo"
 ],
-"own": []
+"own": [
+"T:oracle121"
+]
 },
 {
 "i": 805,
