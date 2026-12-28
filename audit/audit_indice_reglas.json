@@ -1,10 +1,10 @@
 {
- "fecha": "2026-12-28T06:42:31.538Z",
+ "fecha": "2026-12-28T11:16:31.062Z",
  "frases": 1616,
  "porEstado": {
   "no_normativa": 851,
-  "cubierta": 763,
-  "hueco": 2
+  "cubierta": 764,
+  "hueco": 1
  },
  "noNormativaPorMotivo": {
   "créditos/componentes (págs. 1-5)": 260,
@@ -17,27 +17,20 @@
  },
  "huecos": [
   {
-   "i": 1394,
-   "pg": 38,
-   "w": "ORDEN DE EFECTOS Si los jugadores",
-   "cl": "ORDEN-EFECTOS",
-   "why": "orden de resolución de efectos simultáneos entre jugadores/reactivas (1394, 1396): sin prueba; vigiladas 1395 (activo primero), 1397 (atacante primero) y 1398 (orden propio)"
-  },
-  {
    "i": 1396,
    "pg": 38,
    "w": "Después de que todos los efectos",
    "cl": "ORDEN-EFECTOS",
-   "why": "orden de resolución de efectos simultáneos entre jugadores/reactivas (1394, 1396): sin prueba; vigiladas 1395 (activo primero), 1397 (atacante primero) y 1398 (orden propio)"
+   "why": "efectos que no son de ningún jugador (1396): el motor no tiene efectos de escenario/misión simultáneos que ordenar fuera de lo ya vigilado; sin prueba propia. Vigiladas 1394 (oracle65: reactivas simultáneas, activo primero), 1395, 1397 y 1398"
   }
  ],
- "cubiertas": 763,
- "conAnclaEstrecha": 64,
+ "cubiertas": 764,
+ "conAnclaEstrecha": 65,
  "soloAnclasAmplias": 699,
- "conAserciónPuestaAEsaFrase": 39,
- "anclasDistintas": 394,
+ "conAserciónPuestaAEsaFrase": 40,
+ "anclasDistintas": 395,
  "anclasAmplias": 319,
- "pruebasEjecutadas": 22,
+ "pruebasEjecutadas": 23,
  "autoprueba": [
   {
    "corrupcion": "estado vacío",
@@ -97,7 +90,7 @@
   }
  ],
  "limites": [
-  "La cobertura de la mayoría de frases se ancla por CLÚSTER/tema (sección del reglamento), no una aserción por frase: 699 de 763 frases cubiertas dependen solo de anclas citadas por más de 6 frases; 64 tienen algún ancla estrecha y solo 39 tienen una aserción puesta a mano a esa frase (tools/test_sentences.mjs). Esto NO demuestra una aserción por frase.",
+  "La cobertura de la mayoría de frases se ancla por CLÚSTER/tema (sección del reglamento), no una aserción por frase: 699 de 764 frases cubiertas dependen solo de anclas citadas por más de 6 frases; 65 tienen algún ancla estrecha y solo 40 tienen una aserción puesta a mano a esa frase (tools/test_sentences.mjs). Esto NO demuestra una aserción por frase.",
   "La asignación frase→clúster procede de rangos de índice puestos a mano (audit/clusters.py) tras leer todo el reglamento; un error de rango asignaría anclas del tema equivocado y este oráculo no lo detecta.",
   "Las anclas O<nn># leen el último audit_selfplay_std.json; el oráculo del índice no relanza las partidas IA vs IA (se ejecutan en cada auditoría).",
   "Las 851 frases no_normativa se clasifican por heurística (págs. 1-5, pies, arte, ejemplos con personajes concretos, narrativa, fragmentos <18 caracteres y la hoja de referencia p.40 que repite otras secciones); una frase normativa mal marcada como ejemplo quedaría sin vigilar.",

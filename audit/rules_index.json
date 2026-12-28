@@ -19806,8 +19806,13 @@
 "h": "e289909042e1",
 "w": "ORDEN DE EFECTOS Si los jugadores",
 "cl": "ORDEN-EFECTOS",
-"st": "hueco",
-"why": "orden de resolución de efectos simultáneos entre jugadores/reactivas (1394, 1396): sin prueba; vigiladas 1395 (activo primero), 1397 (atacante primero) y 1398 (orden propio)"
+"st": "cubierta",
+"a": [
+"T:oracle65"
+],
+"own": [
+"T:oracle65"
+]
 },
 {
 "i": 1395,
@@ -19830,7 +19835,7 @@
 "w": "Después de que todos los efectos",
 "cl": "ORDEN-EFECTOS",
 "st": "hueco",
-"why": "orden de resolución de efectos simultáneos entre jugadores/reactivas (1394, 1396): sin prueba; vigiladas 1395 (activo primero), 1397 (atacante primero) y 1398 (orden propio)"
+"why": "efectos que no son de ningún jugador (1396): el motor no tiene efectos de escenario/misión simultáneos que ordenar fuera de lo ya vigilado; sin prueba propia. Vigiladas 1394 (oracle65: reactivas simultáneas, activo primero), 1395, 1397 y 1398"
 },
 {
 "i": 1397,
