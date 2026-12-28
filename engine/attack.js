@@ -812,6 +812,8 @@ export function* attackFlow(g,{attacker,defender,kind}){
   hits=Math.max(0,hits-blocks);let successes=crits+hits;
   const fails=atk.filter(f=>f==='MISS').length;   // «resultados de fallo (D) en la tirada de ataque» (glifo verificado en las cartas: Riposte/Deflect/…)
   const result={atk,def,blocks,fails,crits,hits,successes,chosen:[],dmg:0,post,effects:[]};
+  // Frases 1336/1339: «Tras determinar los resultados» (paso 7) la Unidad pierde Desarmado/Expuesto: antes de elegir opciones (paso 8) y de aplicar efectos del paso 10
+  if(disarmed)delete A.status.DISARM;if(exposed)delete D.status.EXPOSE;
   g.atkTrace.push('tree');  // Paso 8: árbol de combate
   let tree=attacker.stance.tree;
   if(successes>0&&tree){
@@ -959,7 +961,7 @@ export function* attackFlow(g,{attacker,defender,kind}){
          const c2=yield{type:'DISPLACE_CHOICE',player:own,step:'pull'};
          if(c2&&c2.yes){pushChar(g,near,tgtC,1,'toward');announce(g,`${near.name||U2.name} es atraído hacia ${TD.name}.`);}}}}}}
   // Estados Desarmado/Expuesto se pierden tras determinar resultados
-  if(disarmed)delete A.status.DISARM;if(exposed)delete D.status.EXPOSE;
+  // (Desarmado/Expuesto ya retirados tras el paso 7)
   // Extenuado: tras atacar la unidad sufre 3 y pierde el estado (§23)
   if(A.status.STRAIN){delete A.status.STRAIN;announce(g,`${A.name} (Extenuado) sufre 3 de daño.`);applyDamage(g,attacker.owner,attacker.unit,3);}
   if(globalThis.__ORACLE)globalThis.__ORACLE(g,result,{attacker,defender,kind,tree:(typeof tree!=='undefined'?tree:attacker.stance&&attacker.stance.tree)});

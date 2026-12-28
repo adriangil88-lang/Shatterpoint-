@@ -15664,6 +15664,7 @@
 "cl": "ICONOS-EFECTOS",
 "st": "cubierta",
 "a": [
+"T:oracle73",
 "R:670",
 "R:671",
 "R:672",
@@ -15675,7 +15676,9 @@
 "O24#efecto-personal-falta",
 "O24#estatico-dirigidos-exactos"
 ],
-"own": []
+"own": [
+"T:oracle73"
+]
 },
 {
 "i": 1167,
@@ -15685,6 +15688,7 @@
 "cl": "ICONOS-EFECTOS",
 "st": "cubierta",
 "a": [
+"T:oracle73",
 "R:670",
 "R:671",
 "R:672",
@@ -15696,7 +15700,9 @@
 "O24#efecto-personal-falta",
 "O24#estatico-dirigidos-exactos"
 ],
-"own": []
+"own": [
+"T:oracle73"
+]
 },
 {
 "i": 1168,
@@ -15706,6 +15712,7 @@
 "cl": "ICONOS-EFECTOS",
 "st": "cubierta",
 "a": [
+"T:oracle73",
 "R:670",
 "R:671",
 "R:672",
@@ -15717,7 +15724,9 @@
 "O24#efecto-personal-falta",
 "O24#estatico-dirigidos-exactos"
 ],
-"own": []
+"own": [
+"T:oracle73"
+]
 },
 {
 "i": 1169,
@@ -15727,6 +15736,7 @@
 "cl": "ICONOS-EFECTOS",
 "st": "cubierta",
 "a": [
+"T:oracle73",
 "R:670",
 "R:671",
 "R:672",
@@ -15738,7 +15748,9 @@
 "O24#efecto-personal-falta",
 "O24#estatico-dirigidos-exactos"
 ],
-"own": []
+"own": [
+"T:oracle73"
+]
 },
 {
 "i": 1170,
@@ -15748,6 +15760,7 @@
 "cl": "ICONOS-EFECTOS",
 "st": "cubierta",
 "a": [
+"T:oracle73",
 "R:670",
 "R:671",
 "R:672",
@@ -15759,7 +15772,9 @@
 "O24#efecto-personal-falta",
 "O24#estatico-dirigidos-exactos"
 ],
-"own": []
+"own": [
+"T:oracle73"
+]
 },
 {
 "i": 1171,
@@ -15769,6 +15784,7 @@
 "cl": "ICONOS-EFECTOS",
 "st": "cubierta",
 "a": [
+"T:oracle73",
 "R:670",
 "R:671",
 "R:672",
@@ -15780,7 +15796,9 @@
 "O24#efecto-personal-falta",
 "O24#estatico-dirigidos-exactos"
 ],
-"own": []
+"own": [
+"T:oracle73"
+]
 },
 {
 "i": 1172,
@@ -15790,6 +15808,7 @@
 "cl": "ICONOS-EFECTOS",
 "st": "cubierta",
 "a": [
+"T:oracle73",
 "R:670",
 "R:671",
 "R:672",
@@ -15801,7 +15820,9 @@
 "O24#efecto-personal-falta",
 "O24#estatico-dirigidos-exactos"
 ],
-"own": []
+"own": [
+"T:oracle73"
+]
 },
 {
 "i": 1173,
@@ -15811,6 +15832,7 @@
 "cl": "ICONOS-EFECTOS",
 "st": "cubierta",
 "a": [
+"T:oracle73",
 "R:670",
 "R:671",
 "R:672",
@@ -15822,7 +15844,9 @@
 "O24#efecto-personal-falta",
 "O24#estatico-dirigidos-exactos"
 ],
-"own": []
+"own": [
+"T:oracle73"
+]
 },
 {
 "i": 1174,
@@ -15832,6 +15856,7 @@
 "cl": "ICONOS-EFECTOS",
 "st": "cubierta",
 "a": [
+"T:oracle73",
 "R:670",
 "R:671",
 "R:672",
@@ -15843,7 +15868,9 @@
 "O24#efecto-personal-falta",
 "O24#estatico-dirigidos-exactos"
 ],
-"own": []
+"own": [
+"T:oracle73"
+]
 },
 {
 "i": 1175,
@@ -15853,6 +15880,7 @@
 "cl": "ICONOS-EFECTOS",
 "st": "cubierta",
 "a": [
+"T:oracle73",
 "R:670",
 "R:671",
 "R:672",
@@ -15864,7 +15892,9 @@
 "O24#efecto-personal-falta",
 "O24#estatico-dirigidos-exactos"
 ],
-"own": []
+"own": [
+"T:oracle73"
+]
 },
 {
 "i": 1176,
@@ -15874,6 +15904,7 @@
 "cl": "ICONOS-EFECTOS",
 "st": "cubierta",
 "a": [
+"T:oracle73",
 "R:670",
 "R:671",
 "R:672",
@@ -15885,7 +15916,9 @@
 "O24#efecto-personal-falta",
 "O24#estatico-dirigidos-exactos"
 ],
-"own": []
+"own": [
+"T:oracle73"
+]
 },
 {
 "i": 1177,
@@ -15895,6 +15928,7 @@
 "cl": "ICONOS-EFECTOS",
 "st": "cubierta",
 "a": [
+"T:oracle73",
 "R:670",
 "R:671",
 "R:672",
@@ -15906,7 +15940,9 @@
 "O24#efecto-personal-falta",
 "O24#estatico-dirigidos-exactos"
 ],
-"own": []
+"own": [
+"T:oracle73"
+]
 },
 {
 "i": 1178,
@@ -15916,6 +15952,7 @@
 "cl": "ICONOS-EFECTOS",
 "st": "cubierta",
 "a": [
+"T:oracle73",
 "R:670",
 "R:671",
 "R:672",
@@ -15927,7 +15964,9 @@
 "O24#efecto-personal-falta",
 "O24#estatico-dirigidos-exactos"
 ],
-"own": []
+"own": [
+"T:oracle73"
+]
 },
 {
 "i": 1179,
@@ -15937,6 +15976,7 @@
 "cl": "ICONOS-EFECTOS",
 "st": "cubierta",
 "a": [
+"T:oracle73",
 "R:670",
 "R:671",
 "R:672",
@@ -15948,7 +15988,9 @@
 "O24#efecto-personal-falta",
 "O24#estatico-dirigidos-exactos"
 ],
-"own": []
+"own": [
+"T:oracle73"
+]
 },
 {
 "i": 1180,
@@ -15967,6 +16009,7 @@
 "cl": "ICONOS-EFECTOS",
 "st": "cubierta",
 "a": [
+"T:oracle73",
 "R:670",
 "R:671",
 "R:672",
@@ -15978,7 +16021,9 @@
 "O24#efecto-personal-falta",
 "O24#estatico-dirigidos-exactos"
 ],
-"own": []
+"own": [
+"T:oracle73"
+]
 },
 {
 "i": 1182,
@@ -15997,6 +16042,7 @@
 "cl": "ICONOS-EFECTOS",
 "st": "cubierta",
 "a": [
+"T:oracle73",
 "R:670",
 "R:671",
 "R:672",
@@ -16008,7 +16054,9 @@
 "O24#efecto-personal-falta",
 "O24#estatico-dirigidos-exactos"
 ],
-"own": []
+"own": [
+"T:oracle73"
+]
 },
 {
 "i": 1184,
@@ -16018,6 +16066,7 @@
 "cl": "ICONOS-EFECTOS",
 "st": "cubierta",
 "a": [
+"T:oracle73",
 "R:670",
 "R:671",
 "R:672",
@@ -16029,7 +16078,9 @@
 "O24#efecto-personal-falta",
 "O24#estatico-dirigidos-exactos"
 ],
-"own": []
+"own": [
+"T:oracle73"
+]
 },
 {
 "i": 1185,
@@ -16048,6 +16099,7 @@
 "cl": "ICONOS-EFECTOS",
 "st": "cubierta",
 "a": [
+"T:oracle73",
 "R:670",
 "R:671",
 "R:672",
@@ -16059,7 +16111,9 @@
 "O24#efecto-personal-falta",
 "O24#estatico-dirigidos-exactos"
 ],
-"own": []
+"own": [
+"T:oracle73"
+]
 },
 {
 "i": 1187,
@@ -16078,6 +16132,7 @@
 "cl": "ICONOS-EFECTOS",
 "st": "cubierta",
 "a": [
+"T:oracle73",
 "R:670",
 "R:671",
 "R:672",
@@ -16089,7 +16144,9 @@
 "O24#efecto-personal-falta",
 "O24#estatico-dirigidos-exactos"
 ],
-"own": []
+"own": [
+"T:oracle73"
+]
 },
 {
 "i": 1189,
@@ -16099,6 +16156,7 @@
 "cl": "ICONOS-EFECTOS",
 "st": "cubierta",
 "a": [
+"T:oracle73",
 "R:670",
 "R:671",
 "R:672",
@@ -16110,7 +16168,9 @@
 "O24#efecto-personal-falta",
 "O24#estatico-dirigidos-exactos"
 ],
-"own": []
+"own": [
+"T:oracle73"
+]
 },
 {
 "i": 1190,
@@ -16120,6 +16180,7 @@
 "cl": "ICONOS-EFECTOS",
 "st": "cubierta",
 "a": [
+"T:oracle73",
 "R:670",
 "R:671",
 "R:672",
@@ -16131,7 +16192,9 @@
 "O24#efecto-personal-falta",
 "O24#estatico-dirigidos-exactos"
 ],
-"own": []
+"own": [
+"T:oracle73"
+]
 },
 {
 "i": 1191,
@@ -16141,6 +16204,7 @@
 "cl": "ICONOS-EFECTOS",
 "st": "cubierta",
 "a": [
+"T:oracle73",
 "R:670",
 "R:671",
 "R:672",
@@ -16152,7 +16216,9 @@
 "O24#efecto-personal-falta",
 "O24#estatico-dirigidos-exactos"
 ],
-"own": []
+"own": [
+"T:oracle73"
+]
 },
 {
 "i": 1192,
@@ -16162,6 +16228,7 @@
 "cl": "ICONOS-EFECTOS",
 "st": "cubierta",
 "a": [
+"T:oracle73",
 "R:670",
 "R:671",
 "R:672",
@@ -16173,7 +16240,9 @@
 "O24#efecto-personal-falta",
 "O24#estatico-dirigidos-exactos"
 ],
-"own": []
+"own": [
+"T:oracle73"
+]
 },
 {
 "i": 1193,
@@ -16192,6 +16261,7 @@
 "cl": "ICONOS-EFECTOS",
 "st": "cubierta",
 "a": [
+"T:oracle73",
 "R:670",
 "R:671",
 "R:672",
@@ -16203,7 +16273,9 @@
 "O24#efecto-personal-falta",
 "O24#estatico-dirigidos-exactos"
 ],
-"own": []
+"own": [
+"T:oracle73"
+]
 },
 {
 "i": 1195,
@@ -16213,6 +16285,7 @@
 "cl": "ICONOS-EFECTOS",
 "st": "cubierta",
 "a": [
+"T:oracle73",
 "R:670",
 "R:671",
 "R:672",
@@ -16224,7 +16297,9 @@
 "O24#efecto-personal-falta",
 "O24#estatico-dirigidos-exactos"
 ],
-"own": []
+"own": [
+"T:oracle73"
+]
 },
 {
 "i": 1196,
@@ -16234,6 +16309,7 @@
 "cl": "ICONOS-EFECTOS",
 "st": "cubierta",
 "a": [
+"T:oracle73",
 "R:670",
 "R:671",
 "R:672",
@@ -16245,7 +16321,9 @@
 "O24#efecto-personal-falta",
 "O24#estatico-dirigidos-exactos"
 ],
-"own": []
+"own": [
+"T:oracle73"
+]
 },
 {
 "i": 1197,
@@ -16255,6 +16333,7 @@
 "cl": "ICONOS-EFECTOS",
 "st": "cubierta",
 "a": [
+"T:oracle73",
 "R:670",
 "R:671",
 "R:672",
@@ -16266,7 +16345,9 @@
 "O24#efecto-personal-falta",
 "O24#estatico-dirigidos-exactos"
 ],
-"own": []
+"own": [
+"T:oracle73"
+]
 },
 {
 "i": 1198,
@@ -16276,6 +16357,7 @@
 "cl": "ICONOS-EFECTOS",
 "st": "cubierta",
 "a": [
+"T:oracle73",
 "R:670",
 "R:671",
 "R:672",
@@ -16287,7 +16369,9 @@
 "O24#efecto-personal-falta",
 "O24#estatico-dirigidos-exactos"
 ],
-"own": []
+"own": [
+"T:oracle73"
+]
 },
 {
 "i": 1199,
