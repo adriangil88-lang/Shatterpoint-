@@ -1260,3 +1260,4 @@ PASO 165: auditoría 88 (oracle88 ORDEN-MAZO): 0 fallos en el motor, 9 mutacione
 PASO 166: auditoría 89 (oracle89 PREPARACION-PARTIDA): 0 fallos en el motor, 10 mutaciones detectadas, 1 duda nueva (861 sin hueco). Sin cambios de motor. Commit local, sin push.
 PASO 167: auditoría 90 (oracle90 CARTAS-MISION): 0 fallos en el motor, 8 mutaciones detectadas, 1 duda nueva (286 primera confrontación). Sin cambios de motor. Commit local, sin push.
 PASO 168: auditoría 91 (oracle91 OBJ-CONTROL): 0 fallos en el motor, 10 mutaciones detectadas. Sin cambios de motor. Commit local, sin push.
+PASO 169: auditoría 92 (oracle92 ORDEN-RESERVA): 0 fallos en el motor, 12 mutaciones detectadas. Sin cambios de motor. Commit local, sin push.

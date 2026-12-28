@@ -11803,6 +11803,7 @@
 "cl": "ORDEN-RESERVA",
 "st": "cubierta",
 "a": [
+"T:oracle92",
 "O10#reserva-condiciones",
 "O10#reserva-guarda",
 "O10#reserva-coste",
@@ -11817,7 +11818,9 @@
 "R:444",
 "R:449"
 ],
-"own": []
+"own": [
+"T:oracle92"
+]
 },
 {
 "i": 919,
@@ -11827,6 +11830,7 @@
 "cl": "ORDEN-RESERVA",
 "st": "cubierta",
 "a": [
+"T:oracle92",
 "O10#reserva-condiciones",
 "O10#reserva-guarda",
 "O10#reserva-coste",
@@ -11841,7 +11845,9 @@
 "R:444",
 "R:449"
 ],
-"own": []
+"own": [
+"T:oracle92"
+]
 },
 {
 "i": 920,
@@ -11851,6 +11857,7 @@
 "cl": "ORDEN-RESERVA",
 "st": "cubierta",
 "a": [
+"T:oracle92",
 "O10#reserva-condiciones",
 "O10#reserva-guarda",
 "O10#reserva-coste",
@@ -11865,7 +11872,9 @@
 "R:444",
 "R:449"
 ],
-"own": []
+"own": [
+"T:oracle92"
+]
 },
 {
 "i": 921,
@@ -11875,6 +11884,7 @@
 "cl": "ORDEN-RESERVA",
 "st": "cubierta",
 "a": [
+"T:oracle92",
 "O10#reserva-condiciones",
 "O10#reserva-guarda",
 "O10#reserva-coste",
@@ -11889,7 +11899,9 @@
 "R:444",
 "R:449"
 ],
-"own": []
+"own": [
+"T:oracle92"
+]
 },
 {
 "i": 922,
@@ -11899,6 +11911,7 @@
 "cl": "ORDEN-RESERVA",
 "st": "cubierta",
 "a": [
+"T:oracle92",
 "O10#reserva-condiciones",
 "O10#reserva-guarda",
 "O10#reserva-coste",
@@ -11913,7 +11926,9 @@
 "R:444",
 "R:449"
 ],
-"own": []
+"own": [
+"T:oracle92"
+]
 },
 {
 "i": 923,
@@ -11923,6 +11938,7 @@
 "cl": "ORDEN-RESERVA",
 "st": "cubierta",
 "a": [
+"T:oracle92",
 "O10#reserva-condiciones",
 "O10#reserva-guarda",
 "O10#reserva-coste",
@@ -11937,7 +11953,9 @@
 "R:444",
 "R:449"
 ],
-"own": []
+"own": [
+"T:oracle92"
+]
 },
 {
 "i": 924,
@@ -11947,6 +11965,7 @@
 "cl": "ORDEN-RESERVA",
 "st": "cubierta",
 "a": [
+"T:oracle92",
 "O10#reserva-condiciones",
 "O10#reserva-guarda",
 "O10#reserva-coste",
@@ -11961,7 +11980,9 @@
 "R:444",
 "R:449"
 ],
-"own": []
+"own": [
+"T:oracle92"
+]
 },
 {
 "i": 925,
@@ -11971,6 +11992,7 @@
 "cl": "ORDEN-RESERVA",
 "st": "cubierta",
 "a": [
+"T:oracle92",
 "O10#reserva-condiciones",
 "O10#reserva-guarda",
 "O10#reserva-coste",
@@ -11985,7 +12007,9 @@
 "R:444",
 "R:449"
 ],
-"own": []
+"own": [
+"T:oracle92"
+]
 },
 {
 "i": 926,
@@ -11995,6 +12019,7 @@
 "cl": "ORDEN-RESERVA",
 "st": "cubierta",
 "a": [
+"T:oracle92",
 "O10#reserva-condiciones",
 "O10#reserva-guarda",
 "O10#reserva-coste",
@@ -12009,7 +12034,9 @@
 "R:444",
 "R:449"
 ],
-"own": []
+"own": [
+"T:oracle92"
+]
 },
 {
 "i": 927,
@@ -12019,6 +12046,7 @@
 "cl": "ORDEN-RESERVA",
 "st": "cubierta",
 "a": [
+"T:oracle92",
 "O10#reserva-condiciones",
 "O10#reserva-guarda",
 "O10#reserva-coste",
@@ -12033,7 +12061,9 @@
 "R:444",
 "R:449"
 ],
-"own": []
+"own": [
+"T:oracle92"
+]
 },
 {
 "i": 928,
