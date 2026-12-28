@@ -8689,6 +8689,7 @@
 "cl": "MEDICION",
 "st": "cubierta",
 "a": [
+"T:oracle112",
 "S:MED.vertical-ignorada",
 "S:MED.desde-peana",
 "S:MED.alcance1-grosor",
@@ -8700,7 +8701,9 @@
 "R:285",
 "O12#datos-cinco-alcances"
 ],
-"own": []
+"own": [
+"T:oracle112"
+]
 },
 {
 "i": 735,
@@ -8710,6 +8713,7 @@
 "cl": "MEDICION",
 "st": "cubierta",
 "a": [
+"T:oracle112",
 "S:MED.vertical-ignorada",
 "S:MED.desde-peana",
 "S:MED.alcance1-grosor",
@@ -8721,7 +8725,9 @@
 "R:285",
 "O12#datos-cinco-alcances"
 ],
-"own": []
+"own": [
+"T:oracle112"
+]
 },
 {
 "i": 736,

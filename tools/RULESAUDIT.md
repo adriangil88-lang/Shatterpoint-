@@ -677,3 +677,7 @@ Límites: sólo hay efectos de jugador del jugador activo (no hay del rival ni �
 - `tools/oracle111.mjs` (300 escenas, movimientos reales Avanzar/Correr/Trepar; grupos de 2 y 3 puntos, punto de otro grupo como distractor): se ofrece usar el punto sólo al terminar a Alcance 1 de él; también se puede no usarlo; destinos = cualquier otro punto conectado de otro nivel, a Alcance 1 y a su nivel; tras usarlo el movimiento termina.
 - Resultado: 0 violaciones, sin cambios de motor. Mutaciones 8/9 detectadas; 1 equivalente (quitar «to===from»: el filtro de nivel ya excluye el mismo punto).
 - Límites: 1373 (ejemplos) y 1376 (acuerdo previo) no comprobables; Saltar/Reposicionar no se miden; la exigencia de otra Elevación viene de p.37 (834-842), no de 1378. Índice 461 con ancla propia, 0 errores, autoprueba 8/8.
+
+## Auditoría 112 — MEDICION de movimiento (734, 735)
+- `tools/oracle112.mjs` (70 escenas, 7 tipos de unidad/peana): sólo avance, carrera y trepar en el menú Movimiento; ningún destino supera L+2r (avance 150, carrera/trepar 84,1) y se alcanza la longitud completa; avance > carrera. 0 violaciones, sin cambios de motor; mutaciones 6/6.
+- Límites: longitudes de plantilla vienen de los componentes; 726, 729, 736-738 y 741 describen utensilios físicos y no se anclan (siguen cubiertas por pruebas amplias). Índice 463 con ancla propia, 0 errores, autoprueba 8/8.
