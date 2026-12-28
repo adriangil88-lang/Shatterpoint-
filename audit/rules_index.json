@@ -6445,13 +6445,16 @@
 "cl": "POSTURA-DATOS",
 "st": "cubierta",
 "a": [
+"T:oracle82",
 "O22#postura-datos-motor",
 "O22#postura-estatico-caras",
 "O22#postura-estatico-alcance",
 "O22#postura-estatico-arbol",
 "O22#postura-estatico-puntuacion"
 ],
-"own": []
+"own": [
+"T:oracle82"
+]
 },
 {
 "i": 604,
@@ -6461,13 +6464,16 @@
 "cl": "POSTURA-DATOS",
 "st": "cubierta",
 "a": [
+"T:oracle82",
 "O22#postura-datos-motor",
 "O22#postura-estatico-caras",
 "O22#postura-estatico-alcance",
 "O22#postura-estatico-arbol",
 "O22#postura-estatico-puntuacion"
 ],
-"own": []
+"own": [
+"T:oracle82"
+]
 },
 {
 "i": 605,
@@ -6493,13 +6499,16 @@
 "cl": "POSTURA-DATOS",
 "st": "cubierta",
 "a": [
+"T:oracle82",
 "O22#postura-datos-motor",
 "O22#postura-estatico-caras",
 "O22#postura-estatico-alcance",
 "O22#postura-estatico-arbol",
 "O22#postura-estatico-puntuacion"
 ],
-"own": []
+"own": [
+"T:oracle82"
+]
 },
 {
 "i": 607,
@@ -6509,13 +6518,16 @@
 "cl": "POSTURA-DATOS",
 "st": "cubierta",
 "a": [
+"T:oracle82",
 "O22#postura-datos-motor",
 "O22#postura-estatico-caras",
 "O22#postura-estatico-alcance",
 "O22#postura-estatico-arbol",
 "O22#postura-estatico-puntuacion"
 ],
-"own": []
+"own": [
+"T:oracle82"
+]
 },
 {
 "i": 608,
@@ -6801,13 +6813,16 @@
 "cl": "POSTURA-DATOS",
 "st": "cubierta",
 "a": [
+"T:oracle82",
 "O22#postura-datos-motor",
 "O22#postura-estatico-caras",
 "O22#postura-estatico-alcance",
 "O22#postura-estatico-arbol",
 "O22#postura-estatico-puntuacion"
 ],
-"own": []
+"own": [
+"T:oracle82"
+]
 },
 {
 "i": 635,
@@ -6817,13 +6832,16 @@
 "cl": "POSTURA-DATOS",
 "st": "cubierta",
 "a": [
+"T:oracle82",
 "O22#postura-datos-motor",
 "O22#postura-estatico-caras",
 "O22#postura-estatico-alcance",
 "O22#postura-estatico-arbol",
 "O22#postura-estatico-puntuacion"
 ],
-"own": []
+"own": [
+"T:oracle82"
+]
 },
 {
 "i": 636,
