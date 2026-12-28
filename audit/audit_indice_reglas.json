@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-28T18:08:22.108Z",
+ "fecha": "2026-12-28T18:19:53.067Z",
  "frases": 1616,
  "porEstado": {
   "no_normativa": 851,
@@ -27,10 +27,10 @@
  "cubiertas": 764,
  "conAnclaEstrecha": 71,
  "soloAnclasAmplias": 693,
- "conAserciónPuestaAEsaFrase": 277,
- "anclasDistintas": 411,
- "anclasAmplias": 334,
- "pruebasEjecutadas": 39,
+ "conAserciónPuestaAEsaFrase": 288,
+ "anclasDistintas": 412,
+ "anclasAmplias": 335,
+ "pruebasEjecutadas": 40,
  "autoprueba": [
   {
    "corrupcion": "estado vacío",
@@ -82,6 +82,13 @@
    "pregunta": "Un personaje sobre una plataforma es empujado por encima del borde y pasaría por encima de otro personaje que está abajo: ¿se detiene en el borde o puede sobrevolarlo y caer más allá?"
   },
   {
+   "frases": "1121",
+   "tema": "Trepar estando trabado: el libro dice «unidad que está herida»",
+   "decision": "se aplica igual que en 1120 y 1122: trabado con un enemigo de una unidad NO herida no puede trepar (una unidad herida no traba, 1115/1120/1122); leer 1121 al pie de la letra contradiría esas dos frases y la definición de trabado (1119). Se supone una errata de la traducción.",
+   "prueba": "T:oracle87",
+   "pregunta": "¿En el libro original (inglés) la restricción de trepar es con un enemigo de una unidad NO herida? Hace falta confirmarlo con la edición en inglés o con Atomic Mass."
+  },
+  {
    "frases": "417, 420",
    "tema": "Capacidades activas/reactivas con coste en Fuerza 0 o sin coste en los datos",
    "decision": "se conservan los datos de las cartas tal cual: 5 activas con coste 0, 53 reactivas con coste 0 y 18 reactivas sin coste indicado (p. ej. «Coordinated Fire», «Riposte»); el motor las trata como gratuitas. Razón: el texto del libro dice que SIEMPRE tienen un coste en Fuerza, que puede ser 0 en algunas cartas, pero los datos no permiten distinguir entre un coste 0 real y un coste no leído.",
@@ -125,7 +132,7 @@
   }
  ],
  "limites": [
-  "La cobertura de la mayoría de frases se ancla por CLÚSTER/tema (sección del reglamento), no una aserción por frase: 693 de 764 frases cubiertas dependen solo de anclas citadas por más de 6 frases; 71 tienen algún ancla estrecha y solo 277 tienen una aserción puesta a mano a esa frase (tools/test_sentences.mjs). Esto NO demuestra una aserción por frase.",
+  "La cobertura de la mayoría de frases se ancla por CLÚSTER/tema (sección del reglamento), no una aserción por frase: 693 de 764 frases cubiertas dependen solo de anclas citadas por más de 6 frases; 71 tienen algún ancla estrecha y solo 288 tienen una aserción puesta a mano a esa frase (tools/test_sentences.mjs). Esto NO demuestra una aserción por frase.",
   "La asignación frase→clúster procede de rangos de índice puestos a mano (audit/clusters.py) tras leer todo el reglamento; un error de rango asignaría anclas del tema equivocado y este oráculo no lo detecta.",
   "Las anclas O<nn># leen el último audit_selfplay_std.json; el oráculo del índice no relanza las partidas IA vs IA (se ejecutan en cada auditoría).",
   "Las 851 frases no_normativa se clasifican por heurística (págs. 1-5, pies, arte, ejemplos con personajes concretos, narrativa, fragmentos <18 caracteres y la hoja de referencia p.40 que repite otras secciones); una frase normativa mal marcada como ejemplo quedaría sin vigilar.",
