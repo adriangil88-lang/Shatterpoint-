@@ -8324,6 +8324,7 @@
 "cl": "MEDICION",
 "st": "cubierta",
 "a": [
+"T:oracle80",
 "S:MED.vertical-ignorada",
 "S:MED.vertical-ignorada",
 "S:MED.desde-peana",
@@ -8337,6 +8338,7 @@
 "O12#datos-cinco-alcances"
 ],
 "own": [
+"T:oracle80",
 "S:MED.vertical-ignorada"
 ]
 },
@@ -8348,6 +8350,7 @@
 "cl": "MEDICION",
 "st": "cubierta",
 "a": [
+"T:oracle80",
 "S:MED.vertical-ignorada",
 "S:MED.vertical-ignorada",
 "S:MED.desde-peana",
@@ -8361,6 +8364,7 @@
 "O12#datos-cinco-alcances"
 ],
 "own": [
+"T:oracle80",
 "S:MED.vertical-ignorada"
 ]
 },
@@ -8443,6 +8447,7 @@
 "cl": "MEDICION",
 "st": "cubierta",
 "a": [
+"T:oracle80",
 "S:MED.alcance1-grosor",
 "S:MED.alcances-2-5",
 "S:MED.vertical-ignorada",
@@ -8457,6 +8462,7 @@
 "O12#datos-cinco-alcances"
 ],
 "own": [
+"T:oracle80",
 "S:MED.alcance1-grosor",
 "S:MED.alcances-2-5"
 ]
@@ -8469,6 +8475,7 @@
 "cl": "MEDICION",
 "st": "cubierta",
 "a": [
+"T:oracle80",
 "S:MED.alcance1-grosor",
 "S:MED.alcances-2-5",
 "S:MED.vertical-ignorada",
@@ -8483,6 +8490,7 @@
 "O12#datos-cinco-alcances"
 ],
 "own": [
+"T:oracle80",
 "S:MED.alcance1-grosor",
 "S:MED.alcances-2-5"
 ]
@@ -8624,6 +8632,7 @@
 "cl": "MEDICION",
 "st": "cubierta",
 "a": [
+"T:oracle80",
 "S:MED.desde-peana",
 "S:MED.vertical-ignorada",
 "S:MED.desde-peana",
@@ -8637,6 +8646,7 @@
 "O12#datos-cinco-alcances"
 ],
 "own": [
+"T:oracle80",
 "S:MED.desde-peana"
 ]
 },
@@ -8669,6 +8679,7 @@
 "cl": "MEDICION",
 "st": "cubierta",
 "a": [
+"T:oracle80",
 "S:MED.dentro-de-si-mismo",
 "S:MED.contacto-cuenta",
 "S:MED.vertical-ignorada",
@@ -8683,6 +8694,7 @@
 "O12#datos-cinco-alcances"
 ],
 "own": [
+"T:oracle80",
 "S:MED.dentro-de-si-mismo",
 "S:MED.contacto-cuenta"
 ]
@@ -8695,6 +8707,7 @@
 "cl": "MEDICION",
 "st": "cubierta",
 "a": [
+"T:oracle80",
 "S:MED.dentro-de-si-mismo",
 "S:MED.contacto-cuenta",
 "S:MED.vertical-ignorada",
@@ -8709,6 +8722,7 @@
 "O12#datos-cinco-alcances"
 ],
 "own": [
+"T:oracle80",
 "S:MED.dentro-de-si-mismo",
 "S:MED.contacto-cuenta"
 ]
@@ -8721,6 +8735,7 @@
 "cl": "MEDICION",
 "st": "cubierta",
 "a": [
+"T:oracle80",
 "S:MED.vertical-ignorada",
 "S:MED.desde-peana",
 "S:MED.alcance1-grosor",
@@ -8732,7 +8747,9 @@
 "R:285",
 "O12#datos-cinco-alcances"
 ],
-"own": []
+"own": [
+"T:oracle80"
+]
 },
 {
 "i": 745,
