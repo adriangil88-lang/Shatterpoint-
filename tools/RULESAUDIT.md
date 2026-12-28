@@ -584,3 +584,11 @@ Triage: 3 falsos positivos del oráculo (no fallos del motor): «She is Fearless
 Resultado: 0 violaciones; fallo real del motor: ninguno. Mutaciones detectadas 7/7 (más 1 equivalente, ver límites): sin Herida, sin Lesiones, Herida doble, Lesión doble, se paga 1 menos, se ofrece con 1 menos (capa doble: usableAbilities y menú), sin límite de uso (capa doble: por activación y por turno).
 Índice: 435-437, 439 con ancla T:oracle96.
 Límites: la capa «una vez por turno» (usedT) queda tapada por la «una vez por activación» (pd.abilUsed) y se considera equivalente mientras una unidad se active una sola vez por turno; no se audita el coste de capacidades reactivas (R), ni 433-434 (coste cero/no negativo) ni 438 (Fuerza variable), ni 440; unidades con descuentos o pagos alternativos (Impatience, Sustained By Rage, Jyn Erso, Reckless, Mandalorianos sin coste extra…) excluidas.
+
+## Auditoría 97 — FUERZA-RESERVA (frases 720-721, 724-725) — oracle97.mjs
+Modelo independiente: 40 partidas completas con política aleatoria (10 400 acciones; 305 subidas y 777 bajadas de Fuerza) con las invariantes: reserva inicial toda preparada, 0 ≤ preparadas ≤ fichas totales tras cada acción, el total de fichas de la reserva no cambia durante la partida (renovar de más no añade fichas), al renovar el mazo (274 casos) toda la Fuerza queda preparada; prueba directa de pago (49 combinaciones coste/Fuerza): sólo se puede pagar con Fuerza preparada suficiente y se gasta exactamente el coste; 48 refrescos dirigidos con la reserva casi llena.
+Resultado: 0 violaciones; fallo real del motor: ninguno. Mutaciones detectadas 4/6: Jedi Master sin tope, renovación que añade una ficha, inicio con una ficha gastada, pago con 1 menos.
+Mutaciones NO detectadas (límite): `refresh_force` sin tope (attack.js) y «Ploy» de refresco sin tope (game.js): el modelo no alcanza esas capacidades en partidas aleatorias.
+Observación (no es regla del libro): 77 gastos de Fuerza (p. ej. SPEND_FORCE_REROLL del Punto de fractura) no dejan línea en el registro de la partida.
+Índice: 720-721, 724-725 con ancla T:oracle97 (715-717 ya en la auditoría 89; 722-723 sólo en la parte de renovar del mazo).
+Límites: ~14 puntos del motor que recuperan Fuerza con su propio tope sólo se vigilan por las partidas aleatorias; no se audita el efecto concreto de cada refresco (cantidad) ni el modo en red.

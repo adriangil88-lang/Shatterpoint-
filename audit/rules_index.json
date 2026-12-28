@@ -8342,6 +8342,7 @@
 "cl": "FUERZA-RESERVA",
 "st": "cubierta",
 "a": [
+"T:oracle97",
 "R:260",
 "R:261",
 "R:263",
@@ -8350,7 +8351,9 @@
 "O13#fuerza-reserva-constante",
 "O13#fuerza-libro-cuentas"
 ],
-"own": []
+"own": [
+"T:oracle97"
+]
 },
 {
 "i": 721,
@@ -8360,6 +8363,7 @@
 "cl": "FUERZA-RESERVA",
 "st": "cubierta",
 "a": [
+"T:oracle97",
 "R:260",
 "R:261",
 "R:263",
@@ -8368,7 +8372,9 @@
 "O13#fuerza-reserva-constante",
 "O13#fuerza-libro-cuentas"
 ],
-"own": []
+"own": [
+"T:oracle97"
+]
 },
 {
 "i": 722,
@@ -8414,6 +8420,7 @@
 "cl": "FUERZA-RESERVA",
 "st": "cubierta",
 "a": [
+"T:oracle97",
 "R:260",
 "R:261",
 "R:263",
@@ -8422,7 +8429,9 @@
 "O13#fuerza-reserva-constante",
 "O13#fuerza-libro-cuentas"
 ],
-"own": []
+"own": [
+"T:oracle97"
+]
 },
 {
 "i": 725,
@@ -8432,6 +8441,7 @@
 "cl": "FUERZA-RESERVA",
 "st": "cubierta",
 "a": [
+"T:oracle97",
 "R:260",
 "R:261",
 "R:263",
@@ -8440,7 +8450,9 @@
 "O13#fuerza-reserva-constante",
 "O13#fuerza-libro-cuentas"
 ],
-"own": []
+"own": [
+"T:oracle97"
+]
 },
 {
 "i": 726,

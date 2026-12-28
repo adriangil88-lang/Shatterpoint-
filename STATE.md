@@ -1265,3 +1265,4 @@ PASO 170: auditoría 93 (oracle93 ACCIONES): FALLO REAL del motor corregido (la 
 PASO 171: auditoría 94 (oracle94 DADOS): 0 fallos en el motor, 6 mutaciones detectadas. Sin cambios de motor. Commit local, sin push.
 PASO 172: auditoría 95 (oracle95 ORDEN-RENOVAR): 0 fallos en el motor, 9 mutaciones detectadas. Sin cambios de motor. Commit local, sin push.
 PASO 173: auditoría 96 (oracle96 FUERZA-COSTE): 0 fallos en el motor, 7 mutaciones detectadas, 3 falsos positivos del oráculo resueltos. Sin cambios de motor. Commit local, sin push.
+PASO 174: auditoría 97 (oracle97 FUERZA-RESERVA): 0 fallos en el motor, 4 de 6 mutaciones detectadas (2 sin alcance, documentadas). Sin cambios de motor. Commit local, sin push.
