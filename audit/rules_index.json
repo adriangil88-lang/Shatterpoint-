@@ -7679,6 +7679,7 @@
 "cl": "EFECTOS-GENERAL",
 "st": "cubierta",
 "a": [
+"T:oracle77",
 "R:233",
 "R:236",
 "R:237",
@@ -7692,7 +7693,9 @@
 "O24#efecto-personal-orden",
 "O24#efecto-estado-duplicado"
 ],
-"own": []
+"own": [
+"T:oracle77"
+]
 },
 {
 "i": 689,
@@ -7702,6 +7705,7 @@
 "cl": "EFECTOS-GENERAL",
 "st": "cubierta",
 "a": [
+"T:oracle77",
 "R:233",
 "R:236",
 "R:237",
@@ -7715,7 +7719,9 @@
 "O24#efecto-personal-orden",
 "O24#efecto-estado-duplicado"
 ],
-"own": []
+"own": [
+"T:oracle77"
+]
 },
 {
 "i": 690,
@@ -7797,6 +7803,7 @@
 "cl": "EFECTOS-GENERAL",
 "st": "cubierta",
 "a": [
+"T:oracle77",
 "R:233",
 "R:236",
 "R:237",
@@ -7810,7 +7817,9 @@
 "O24#efecto-personal-orden",
 "O24#efecto-estado-duplicado"
 ],
-"own": []
+"own": [
+"T:oracle77"
+]
 },
 {
 "i": 699,
@@ -7820,6 +7829,7 @@
 "cl": "EFECTOS-GENERAL",
 "st": "cubierta",
 "a": [
+"T:oracle77",
 "R:233",
 "R:236",
 "R:237",
@@ -7833,7 +7843,9 @@
 "O24#efecto-personal-orden",
 "O24#efecto-estado-duplicado"
 ],
-"own": []
+"own": [
+"T:oracle77"
+]
 },
 {
 "i": 700,
@@ -7843,6 +7855,7 @@
 "cl": "EFECTOS-GENERAL",
 "st": "cubierta",
 "a": [
+"T:oracle77",
 "R:233",
 "R:236",
 "R:237",
@@ -7856,7 +7869,9 @@
 "O24#efecto-personal-orden",
 "O24#efecto-estado-duplicado"
 ],
-"own": []
+"own": [
+"T:oracle77"
+]
 },
 {
 "i": 701,
@@ -7866,6 +7881,7 @@
 "cl": "EFECTOS-GENERAL",
 "st": "cubierta",
 "a": [
+"T:oracle77",
 "R:233",
 "R:236",
 "R:237",
@@ -7879,7 +7895,9 @@
 "O24#efecto-personal-orden",
 "O24#efecto-estado-duplicado"
 ],
-"own": []
+"own": [
+"T:oracle77"
+]
 },
 {
 "i": 702,
@@ -7889,6 +7907,7 @@
 "cl": "EFECTOS-GENERAL",
 "st": "cubierta",
 "a": [
+"T:oracle77",
 "R:233",
 "R:236",
 "R:237",
@@ -7902,7 +7921,9 @@
 "O24#efecto-personal-orden",
 "O24#efecto-estado-duplicado"
 ],
-"own": []
+"own": [
+"T:oracle77"
+]
 },
 {
 "i": 703,
@@ -7912,6 +7933,7 @@
 "cl": "EFECTOS-GENERAL",
 "st": "cubierta",
 "a": [
+"T:oracle77",
 "R:233",
 "R:236",
 "R:237",
@@ -7925,7 +7947,9 @@
 "O24#efecto-personal-orden",
 "O24#efecto-estado-duplicado"
 ],
-"own": []
+"own": [
+"T:oracle77"
+]
 },
 {
 "i": 704,
@@ -7935,6 +7959,7 @@
 "cl": "EFECTOS-GENERAL",
 "st": "cubierta",
 "a": [
+"T:oracle77",
 "R:233",
 "R:236",
 "R:237",
@@ -7948,7 +7973,9 @@
 "O24#efecto-personal-orden",
 "O24#efecto-estado-duplicado"
 ],
-"own": []
+"own": [
+"T:oracle77"
+]
 },
 {
 "i": 705,
@@ -7958,6 +7985,7 @@
 "cl": "EFECTOS-GENERAL",
 "st": "cubierta",
 "a": [
+"T:oracle77",
 "R:233",
 "R:236",
 "R:237",
@@ -7971,7 +7999,9 @@
 "O24#efecto-personal-orden",
 "O24#efecto-estado-duplicado"
 ],
-"own": []
+"own": [
+"T:oracle77"
+]
 },
 {
 "i": 706,
@@ -7981,6 +8011,7 @@
 "cl": "EFECTOS-GENERAL",
 "st": "cubierta",
 "a": [
+"T:oracle77",
 "R:233",
 "R:236",
 "R:237",
@@ -7994,7 +8025,9 @@
 "O24#efecto-personal-orden",
 "O24#efecto-estado-duplicado"
 ],
-"own": []
+"own": [
+"T:oracle77"
+]
 },
 {
 "i": 707,
