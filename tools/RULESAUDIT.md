@@ -505,3 +505,10 @@ Resultado: 0 violaciones. Fallo real del motor: ninguno.
 Mutaciones detectadas (3/3): «aliado» incluye enemigos, «enemigo» incluye aliados, filtro invertido.
 Índice: 317-319, 321-322 y 324-329 con ancla T:oracle85.
 Límites: sólo se prueba la elección de objetivo del primer paso de capacidades activas (27 de las que tienen «elige un aliado/enemigo» y están disponibles en la escena); los efectos aliados/enemigos de reactivas, auras y condiciones no se recorren aquí; 310-312, 320 y 323 son definiciones sin consecuencia mecánica propia.
+
+## Auditoría 86 — ESTADOS (frases 1327-1341) — oracle86
+Modelo independiente: P1 (1328-1329, 1340-1341) Inmovilizado: el próximo movimiento (avanzar, correr, trepar o saltar; 15 de cada) no se realiza y la unidad pierde el estado; el siguiente movimiento sí; P2 (1332-1333) Extenuado: tras mover, FOCUS, COMBAT (ataque), usar una capacidad activa, RECOVER y COVER la unidad sufre exactamente 3 de daño y pierde el estado, sólo una vez (70 casos); P3 (1330) recibir un estado repetido = 1 de daño y el estado se mantiene, uno nuevo se pone sin daño (los 4 estados); P4 (1334-1339) Desarmado/Expuesto con tirada real (200 ataques): se retiran todos los dados de pericia de la tirada correspondiente y se pierde el estado tras el ataque/defensa; Desarmado no se pierde al defender ni Expuesto al atacar.
+Resultado: 0 violaciones. Fallo real del motor: ninguno.
+Mutaciones detectadas (11/11): Inmovilizado no se pierde, no aplica a trepar/saltar, Extenuado 2 de daño o no se pierde (movimiento y ataque), estado repetido 2 de daño, Desarmado/Expuesto sin quitar pericia, Expuesto no se pierde, Expuesto se pierde al atacar. (Una rama de Extenuado en el movimiento de reacciones, actions.js, no se alcanza con estas escenas: queda como límite.)
+Índice: 1328-1330 y 1332-1341 con ancla T:oracle86.
+Límites: sólo se usan unidades sin capacidades que interactúen con los estados (Obi-Wan para movimiento/acciones, B1/B2 para tiradas); inmunidades, Ventaja «Stalwart» y capacidades que dan o quitan estados no se recorren aquí; el momento exacto en que se pierden Desarmado/Expuesto sigue en las dudas ya listadas.
