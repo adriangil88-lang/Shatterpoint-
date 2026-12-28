@@ -47,8 +47,15 @@ export function hasLOS(a,b,terrain=[]){
   const ring=o=>Array.from({length:72},(_,i)=>({x:o.x+o.r*Math.cos(i*Math.PI/36),y:o.y+o.r*Math.sin(i*Math.PI/36)}));
   const RA=ring(a),RB=ring(b);
   for(const p of RA)for(const q of RB)if(!blockers.some(t=>segHitsShape(p,q,t)))return true;
-  return false;
+  // Tercera pasada (auditoría 56, oráculo 56): con 72 puntos se perdía alguna línea libre rozando una esquina (el punto libre de una peana caía entre dos muestras de 5°). Solo se llega aquí si hay terreno obstruido y las dos pasadas anteriores fallan: se refina a 360 puntos por peana, caché por escena.
+  const key=[a.x,a.y,a.r,b.x,b.y,b.r,blockers.map(t=>JSON.stringify([t.shape,t.x,t.y,t.w,t.h,t.r,t.top,t.pts])).join(';')].map(v=>typeof v==='number'?Math.round(v*100):v).join('|');
+  if(LOSCACHE.has(key))return LOSCACHE.get(key);
+  const fine=o=>Array.from({length:360},(_,i)=>({x:o.x+o.r*Math.cos(i*Math.PI/180),y:o.y+o.r*Math.sin(i*Math.PI/180)}));
+  const FA=fine(a),FB=fine(b);let res=false;
+  outer:for(const p of FA)for(const q of FB)if(!blockers.some(t=>segHitsShape(p,q,t))){res=true;break outer;}
+  if(LOSCACHE.size>4000)LOSCACHE.clear();LOSCACHE.set(key,res);return res;
 }
+const LOSCACHE=new Map();
 // Trabado (§16 Trabarse): enemigo a alcance 2, mismo nivel y con LOS.
 export const engagedWith=(a,b,terrain)=>inRange(a,b,2)&&sameLevel(a,b)&&hasLOS(a,b,terrain);
 // Cobertura [1] (§25): defensor a alcance 1 de terreno de nivel ≥ atacante y línea atacante→defensor atraviesa esa parte.

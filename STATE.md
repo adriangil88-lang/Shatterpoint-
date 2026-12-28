@@ -1224,3 +1224,4 @@ PASO 129: auditoría 52 (oráculo de objetivos choose_obj/contesting/near_own); 
 PASO 130: auditoría 53 FRASE A FRASE (índice de 1616 frases del PDF español; oráculo audit_indice_reglas.mjs, autoprueba 8/8, test_sentences.mjs 22 aserciones, mutaciones 13/13). Fallo real: caché `_alts` de selAlts alteraba el estado hasheado (test_undo 9/44 divergencias) → WeakMap; fallo de UI: menú cortado en horizontal 844×390 corregido. Commit local, sin push, sin publicar.
 PASO 131: auditoría 54 (orden de efectos 1394-1398): fallo real, reactivas del atacante antes que las del defensor (attack.js); índice 763 cubiertas/2 huecos. Commit local, sin push.
 PASO 132: auditoría 55 (oracle55: orden atacante/defensor, 20/30 parejas, 0 violaciones, mutación detectada). Commit local, sin push.
+PASO 133: auditoría 56 (oracle56 LOS): fallo real, muestreo 72 puntos perdía líneas libres → 3ª pasada 360 + caché (geometry.js). Commit local, sin push.
