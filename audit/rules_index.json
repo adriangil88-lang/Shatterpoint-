@@ -9789,11 +9789,14 @@
 "cl": "OBJ-CONTROL",
 "st": "cubierta",
 "a": [
+"T:oracle91",
 "OC#control-objetivo",
 "R:767",
 "O21#ploy-obj-control"
 ],
-"own": []
+"own": [
+"T:oracle91"
+]
 },
 {
 "i": 807,
@@ -9803,11 +9806,14 @@
 "cl": "OBJ-CONTROL",
 "st": "cubierta",
 "a": [
+"T:oracle91",
 "OC#control-objetivo",
 "R:767",
 "O21#ploy-obj-control"
 ],
-"own": []
+"own": [
+"T:oracle91"
+]
 },
 {
 "i": 808,
@@ -9859,11 +9865,14 @@
 "cl": "OBJ-CONTROL",
 "st": "cubierta",
 "a": [
+"T:oracle91",
 "OC#control-objetivo",
 "R:767",
 "O21#ploy-obj-control"
 ],
-"own": []
+"own": [
+"T:oracle91"
+]
 },
 {
 "i": 812,
@@ -9873,11 +9882,14 @@
 "cl": "OBJ-CONTROL",
 "st": "cubierta",
 "a": [
+"T:oracle91",
 "OC#control-objetivo",
 "R:767",
 "O21#ploy-obj-control"
 ],
-"own": []
+"own": [
+"T:oracle91"
+]
 },
 {
 "i": 813,
@@ -9887,11 +9899,14 @@
 "cl": "OBJ-CONTROL",
 "st": "cubierta",
 "a": [
+"T:oracle91",
 "OC#control-objetivo",
 "R:767",
 "O21#ploy-obj-control"
 ],
-"own": []
+"own": [
+"T:oracle91"
+]
 },
 {
 "i": 814,
@@ -9901,11 +9916,14 @@
 "cl": "OBJ-CONTROL",
 "st": "cubierta",
 "a": [
+"T:oracle91",
 "OC#control-objetivo",
 "R:767",
 "O21#ploy-obj-control"
 ],
-"own": []
+"own": [
+"T:oracle91"
+]
 },
 {
 "i": 815,
@@ -9915,11 +9933,14 @@
 "cl": "OBJ-CONTROL",
 "st": "cubierta",
 "a": [
+"T:oracle91",
 "OC#control-objetivo",
 "R:767",
 "O21#ploy-obj-control"
 ],
-"own": []
+"own": [
+"T:oracle91"
+]
 },
 {
 "i": 816,
@@ -9929,11 +9950,14 @@
 "cl": "OBJ-CONTROL",
 "st": "cubierta",
 "a": [
+"T:oracle91",
 "OC#control-objetivo",
 "R:767",
 "O21#ploy-obj-control"
 ],
-"own": []
+"own": [
+"T:oracle91"
+]
 },
 {
 "i": 817,
@@ -9943,11 +9967,14 @@
 "cl": "OBJ-CONTROL",
 "st": "cubierta",
 "a": [
+"T:oracle91",
 "OC#control-objetivo",
 "R:767",
 "O21#ploy-obj-control"
 ],
-"own": []
+"own": [
+"T:oracle91"
+]
 },
 {
 "i": 818,
