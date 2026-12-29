@@ -1302,3 +1302,4 @@ PASO 199: Auditoría 122 (preparación de misión 789-795): oracle122, 0 violaci
 PASO 200: Auditoría 123 (escuadras paso a paso 754/756/760/766/768): oracle123, 0 violaciones, mutaciones 5/8 + 3 equivalentes, smoke 3, índice 0 errores 8/8; solo local.
 PASO 201: Auditoría 124 (reactivas 419/421): oracle124, 0 violaciones, mutaciones 6/6, smoke 3, índice 0 errores 8/8; solo local. Duda: 420 vs datos con Fuerza 0.
 PASO 202: Auditoría 125 (Herida/Lesión coste Fuerza 1315/1317/1318): oracle125, 0 violaciones, mutaciones 6/6, smoke 3, índice 0 errores 8/8; solo local.
+PASO 203: Auditoría 126 (pericia 1139/1140/1145/1146): oracle126, 0 violaciones, mutaciones 8/8, smoke 3, índice 0 errores 8/8; solo local.

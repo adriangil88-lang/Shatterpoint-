@@ -16210,13 +16210,16 @@
 "cl": "DADOS",
 "st": "cubierta",
 "a": [
+"T:oracle126",
 "O11#dados-caras",
 "O11#dados-distribucion",
 "O18#dados-ataque-exacto",
 "O18#dados-ataque-minimo",
 "O37#d-exacto"
 ],
-"own": []
+"own": [
+"T:oracle126"
+]
 },
 {
 "i": 1140,
@@ -16226,13 +16229,16 @@
 "cl": "DADOS",
 "st": "cubierta",
 "a": [
+"T:oracle126",
 "O11#dados-caras",
 "O11#dados-distribucion",
 "O18#dados-ataque-exacto",
 "O18#dados-ataque-minimo",
 "O37#d-exacto"
 ],
-"own": []
+"own": [
+"T:oracle126"
+]
 },
 {
 "i": 1141,
@@ -16308,13 +16314,16 @@
 "cl": "DADOS",
 "st": "cubierta",
 "a": [
+"T:oracle126",
 "O11#dados-caras",
 "O11#dados-distribucion",
 "O18#dados-ataque-exacto",
 "O18#dados-ataque-minimo",
 "O37#d-exacto"
 ],
-"own": []
+"own": [
+"T:oracle126"
+]
 },
 {
 "i": 1146,
@@ -16324,13 +16333,16 @@
 "cl": "DADOS",
 "st": "cubierta",
 "a": [
+"T:oracle126",
 "O11#dados-caras",
 "O11#dados-distribucion",
 "O18#dados-ataque-exacto",
 "O18#dados-ataque-minimo",
 "O37#d-exacto"
 ],
-"own": []
+"own": [
+"T:oracle126"
+]
 },
 {
 "i": 1147,
