@@ -1337,3 +1337,4 @@ PASO 236: auditoría 159 (Veers We Are The Storm).
 PASO 237: auditoría 160 (Forest Dwellers y K-2SO Goodbye).
 PASO 238: auditoría 161 (K-2SO Goodbye reactivo).
 PASO 239: auditoría 162 (iconos de tablas de pericia).
+PASO 240: auditoría 163 (Tenaz vs tabla). Cierre de la serie 151-163.
