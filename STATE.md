@@ -1315,3 +1315,4 @@ PASO 212: auditoría 135 (Punto de fractura 928-929). Sin cambios de motor. Loca
 PASO 213: auditoría 136 (coste variable de Fuerza 438). Sin cambios de motor. Local, sin push.
 PASO 214: auditoría 137 (oracle137, lado del campo 787): 0 violaciones, mutaciones 5/5, índice 564/0 errores/8/8, smoke 3.
 PASO 215: auditoría 138 (oracle138, Resguardo 1390): 0 violaciones, mutaciones 5/5, índice 565/0/8-8, smoke 3.
+PASO 216: auditoría 139 (oracle139, capacidad-acción 952): 0 violaciones, mutaciones 4/5 (1 equivalente), índice 566/0/8-8, smoke 3.

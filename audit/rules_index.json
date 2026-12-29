@@ -12778,6 +12778,7 @@
 "cl": "ACCIONES",
 "st": "cubierta",
 "a": [
+"T:oracle139",
 "O13#acciones-max",
 "O13#accion-repetida",
 "O13#accion-habilidad-ledger",
@@ -12789,7 +12790,9 @@
 "R:461",
 "R:469"
 ],
-"own": []
+"own": [
+"T:oracle139"
+]
 },
 {
 "i": 953,
