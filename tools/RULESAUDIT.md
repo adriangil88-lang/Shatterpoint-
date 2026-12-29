@@ -829,3 +829,9 @@ No testables o sin datos: 870-874/904-908/873/887/895/901 (no hay efectos de tur
 ## Auditoría 154 — cambio de Postura por reactiva (471, Gran Inquisidor)
 - `oracle154.mjs`: 1600 escenas (1137 con la reactiva usada, 463 sin usar; 398 con atacante Usuario de la Fuerza): la reactiva se ofrece antes de la tirada, cambia a la otra cara, la defensa usa la puntuación de la cara NUEVA (+2 dados si el atacante es Usuario de la Fuerza), coste 1 de Fuerza sólo si se usa; 0 violaciones; mutaciones 4/4 (ds sin actualizar, +2 incondicional, sin pagar, sin cambio).
 - Límite: el cambio de Postura de General Anakin (tras acción de combate) y Mace Windu no se mide aquí.
+
+## Auditoría 155 — parte posterior de las reactivas de aliado (Count Dooku 475, Paz Vizsla 14)
+- `oracle155.mjs` (30 000 escenas, 7 961 con la reactiva usada): el movimiento pedido es DASH (Dooku) / JUMP (Paz) y sólo se ofrecen movimientos de ese tipo; el ataque posterior se ofrece sii el personaje puede atacar al atacante (Dooku: enzarzado; Paz: no enzarzado, en alcance y con línea de visión), es opcional, tira exactamente 5 dados y añade una sola tirada; 0 violaciones tras la corrección.
+- **FALLO REAL corregido** (attack.js, allyTargetedReact): el ataque a distancia de Paz Vizsla («puede hacer un ataque») se hacía SIEMPRE sin preguntar; ahora se ofrece como decisión del jugador (REACTION ally_wounded_atk), igual que el de Dooku. El oráculo lo detecta si se quita (mutante).
+- Mutaciones 4/5 detectadas (sin pregunta, 6 dados, Dooku sin comprobar enzarce, …); sobrevive «Paz ataca aunque enzarzado con el atacante» = EQUIVALENTE (la comprobación de «enzarzado con cualquiera» ya lo cubre).
+- Límites: no se mide el resultado del ataque posterior; la geometría de enzarce/alcance/LOS es la del motor (medida en otros oráculos).

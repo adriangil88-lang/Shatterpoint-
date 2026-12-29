@@ -269,6 +269,7 @@ function* allyTargetedReact(g,attacker,defender,akind,aresult){
         const q9=yield{type:'REACTION',player:defender.owner,options:[ab.id],kind:'ally_wounded_atk'};if(!(q9&&q9.id===ab.id)){announce(g,`${U2.name}: no hace el ataque.`);continue;}
         const sv=g.lastAtkTarget;yield* attackFlow(g,{attacker:{owner:defender.owner,unit:U2.id,char:mover.id,stance:st,extraDice:0,hadFocus:false,fixedAtk:i.dice},defender:{owner:attacker.owner,unit:attacker.unit,char:attacker.char,stance:A.stance,extraDice:0},kind:'melee'});g.lastAtkTarget=sv;continue;}
       if(!st.ranged||GeoB.engagedWith(mover,ac,g.terrain||[])||Object.values(g.chars).some(o=>o.owner!==defender.owner&&!o.defeated&&!g.players[o.owner].units[o.unit].wounded&&GeoB.engagedWith(mover,o,g.terrain||[]))||!GeoB.inRange(mover,ac,st.ranged.range)||!GeoB.hasLOS(mover,ac,g.terrain||[])){announce(g,`${U2.name}: el personaje no puede atacar a distancia al atacante.`);continue;}
+      const q8=yield{type:'REACTION',player:defender.owner,options:[ab.id],kind:'ally_wounded_atk'};if(!(q8&&q8.id===ab.id)){announce(g,`${U2.name}: no hace el ataque.`);continue;}
       const save=g.lastAtkTarget;
       yield* attackFlow(g,{attacker:{owner:defender.owner,unit:U2.id,char:mover.id,stance:st,extraDice:0,hadFocus:false,fixedAtk:i.dice},defender:{owner:attacker.owner,unit:attacker.unit,char:attacker.char,stance:A.stance,extraDice:0},kind:'ranged'});
       g.lastAtkTarget=save;}}
