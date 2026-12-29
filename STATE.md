@@ -1305,3 +1305,4 @@ PASO 202: Auditoría 125 (Herida/Lesión coste Fuerza 1315/1317/1318): oracle125
 PASO 203: Auditoría 126 (pericia 1139/1140/1145/1146): oracle126, 0 violaciones, mutaciones 8/8, smoke 3, índice 0 errores 8/8; solo local.
 PASO 204: Auditoría 127 (turno/activación 866-868,882,884,890,898,1471,1487,1507,1515,1524): oracle127, 0 violaciones, mutaciones 5/5, smoke 3, índice 0 errores 8/8; solo local.
 PASO 205: auditoría 128 (ataque: tipo/blancos válidos). Corregido apply: ATTACK exige kind/target/fort legales. Local, sin push.
+PASO 206: auditoría 129 (reservas de dados y tirada inicial 1212-1229). Sin cambios de motor. Local, sin push.
