@@ -7739,6 +7739,7 @@
 "cl": "EFECTOS-GENERAL",
 "st": "cubierta",
 "a": [
+"T:oracle150",
 "R:233",
 "R:236",
 "R:237",
@@ -7752,7 +7753,9 @@
 "O24#efecto-personal-orden",
 "O24#efecto-estado-duplicado"
 ],
-"own": []
+"own": [
+"T:oracle150"
+]
 },
 {
 "i": 678,
@@ -7762,6 +7765,7 @@
 "cl": "EFECTOS-GENERAL",
 "st": "cubierta",
 "a": [
+"T:oracle150",
 "R:233",
 "R:236",
 "R:237",
@@ -7775,7 +7779,9 @@
 "O24#efecto-personal-orden",
 "O24#efecto-estado-duplicado"
 ],
-"own": []
+"own": [
+"T:oracle150"
+]
 },
 {
 "i": 679,
