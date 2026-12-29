@@ -11092,6 +11092,7 @@
 "cl": "TURNO",
 "st": "cubierta",
 "a": [
+"T:oracle127",
 "O10#turno-alterna",
 "O10#activar-descarte",
 "O10#revelar-top",
@@ -11103,7 +11104,9 @@
 "R:425",
 "R:426"
 ],
-"own": []
+"own": [
+"T:oracle127"
+]
 },
 {
 "i": 867,
@@ -11113,6 +11116,7 @@
 "cl": "TURNO",
 "st": "cubierta",
 "a": [
+"T:oracle127",
 "O10#turno-alterna",
 "O10#activar-descarte",
 "O10#revelar-top",
@@ -11124,7 +11128,9 @@
 "R:425",
 "R:426"
 ],
-"own": []
+"own": [
+"T:oracle127"
+]
 },
 {
 "i": 868,
@@ -11134,6 +11140,7 @@
 "cl": "TURNO",
 "st": "cubierta",
 "a": [
+"T:oracle127",
 "O10#turno-alterna",
 "O10#activar-descarte",
 "O10#revelar-top",
@@ -11145,7 +11152,9 @@
 "R:425",
 "R:426"
 ],
-"own": []
+"own": [
+"T:oracle127"
+]
 },
 {
 "i": 869,
@@ -11395,6 +11404,7 @@
 "cl": "TURNO",
 "st": "cubierta",
 "a": [
+"T:oracle127",
 "O10#turno-alterna",
 "O10#activar-descarte",
 "O10#revelar-top",
@@ -11406,7 +11416,9 @@
 "R:425",
 "R:426"
 ],
-"own": []
+"own": [
+"T:oracle127"
+]
 },
 {
 "i": 883,
@@ -11425,6 +11437,7 @@
 "cl": "TURNO",
 "st": "cubierta",
 "a": [
+"T:oracle127",
 "O10#turno-alterna",
 "O10#activar-descarte",
 "O10#revelar-top",
@@ -11436,7 +11449,9 @@
 "R:425",
 "R:426"
 ],
-"own": []
+"own": [
+"T:oracle127"
+]
 },
 {
 "i": 885,
@@ -11527,6 +11542,7 @@
 "cl": "TURNO",
 "st": "cubierta",
 "a": [
+"T:oracle127",
 "O10#turno-alterna",
 "O10#activar-descarte",
 "O10#revelar-top",
@@ -11538,7 +11554,9 @@
 "R:425",
 "R:426"
 ],
-"own": []
+"own": [
+"T:oracle127"
+]
 },
 {
 "i": 891,
@@ -11659,6 +11677,7 @@
 "cl": "TURNO",
 "st": "cubierta",
 "a": [
+"T:oracle127",
 "O10#turno-alterna",
 "O10#activar-descarte",
 "O10#revelar-top",
@@ -11670,7 +11689,9 @@
 "R:425",
 "R:426"
 ],
-"own": []
+"own": [
+"T:oracle127"
+]
 },
 {
 "i": 899,
@@ -22899,6 +22920,7 @@
 "cl": "TURNO",
 "st": "cubierta",
 "a": [
+"T:oracle127",
 "O10#turno-alterna",
 "O10#activar-descarte",
 "O10#revelar-top",
@@ -22910,7 +22932,9 @@
 "R:425",
 "R:426"
 ],
-"own": []
+"own": [
+"T:oracle127"
+]
 },
 {
 "i": 1472,
@@ -23211,6 +23235,7 @@
 "cl": "TURNO",
 "st": "cubierta",
 "a": [
+"T:oracle127",
 "O10#turno-alterna",
 "O10#activar-descarte",
 "O10#revelar-top",
@@ -23222,7 +23247,9 @@
 "R:425",
 "R:426"
 ],
-"own": []
+"own": [
+"T:oracle127"
+]
 },
 {
 "i": 1488,
@@ -23574,6 +23601,7 @@
 "cl": "TURNO",
 "st": "cubierta",
 "a": [
+"T:oracle127",
 "O10#turno-alterna",
 "O10#activar-descarte",
 "O10#revelar-top",
@@ -23585,7 +23613,9 @@
 "R:425",
 "R:426"
 ],
-"own": []
+"own": [
+"T:oracle127"
+]
 },
 {
 "i": 1508,
@@ -23706,6 +23736,7 @@
 "cl": "TURNO",
 "st": "cubierta",
 "a": [
+"T:oracle127",
 "O10#turno-alterna",
 "O10#activar-descarte",
 "O10#revelar-top",
@@ -23717,7 +23748,9 @@
 "R:425",
 "R:426"
 ],
-"own": []
+"own": [
+"T:oracle127"
+]
 },
 {
 "i": 1516,
@@ -23847,6 +23880,7 @@
 "cl": "TURNO",
 "st": "cubierta",
 "a": [
+"T:oracle127",
 "O10#turno-alterna",
 "O10#activar-descarte",
 "O10#revelar-top",
@@ -23858,7 +23892,9 @@
 "R:425",
 "R:426"
 ],
-"own": []
+"own": [
+"T:oracle127"
+]
 },
 {
 "i": 1525,
