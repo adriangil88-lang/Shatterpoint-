@@ -1308,3 +1308,4 @@ PASO 205: auditoría 128 (ataque: tipo/blancos válidos). Corregido apply: ATTAC
 PASO 206: auditoría 129 (reservas de dados y tirada inicial 1212-1229). Sin cambios de motor. Local, sin push.
 PASO 207: auditoría 130 (efectos que añaden dados 1216). Sin cambios de motor. Local, sin push.
 PASO 208: auditoría 131 (dados de defensa por efectos, repetición del defensor 1223/1243-1244). Sin cambios de motor. Local, sin push.
+PASO 209: auditoría 132 (repetición del atacante IG-88B 1236). Sin cambios de motor. Local, sin push.
