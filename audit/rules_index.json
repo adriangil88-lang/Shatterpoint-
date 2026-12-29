@@ -9670,6 +9670,7 @@
 "cl": "INICIAL",
 "st": "cubierta",
 "a": [
+"T:oracle137",
 "R:312",
 "R:313",
 "R:314",
@@ -9681,7 +9682,9 @@
 "O9#ini-momentum",
 "O9#ini-reclamadas"
 ],
-"own": []
+"own": [
+"T:oracle137"
+]
 },
 {
 "i": 788,
