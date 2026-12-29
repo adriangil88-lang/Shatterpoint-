@@ -905,3 +905,4 @@ No testables o sin datos: 870-874/904-908/873/887/895/901 (no hay efectos de tur
 - **Corrección de texto 2:** Lobot «Lockdown» ahora dice «remove or replace» (DOC50 v1.3); el motor ya impedía ambas cosas (`objectives.js`, «ni retirar ni reemplazar»).
 - `oracle170.mjs`: 0 violaciones; mutaciones 7/7 (quitar Countless, 2 Lesiones, texto de Lobot, palabra de Padmé, nombre de habilidad de Sabé y dos del motor: no retirar Herida / no sumar Lesión).
 - Límite: comparación por palabras (no por frase ni iconos); sólo las 56 cartas con texto en DOC50; páginas de listas y Posturas (13-15, 39-48) quedan para la 171.
+- Efecto colateral: el oráculo 72 (modelo independiente del ataque) rechazaba siempre la reacción nueva; ahora elige «no usar» (REACT_SKIP) porque su modelo no incluye reacciones. 0 violaciones; índice 665/8/8/0.

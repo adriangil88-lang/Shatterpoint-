@@ -19,7 +19,7 @@ for(const [a,b] of ROSTER)for(const dist of [45,70,120,160,200])for(let seed=1;s
   cur={calls:[]};act(g,'REVEAL');skipFx(g);act(g,'ACTIVATE');let w=0;while(!legalActions(g).some(x=>x.type==='ACTION'&&x.action==='COMBAT')&&w++<8){const l=legalActions(g);apply(g,l.find(x=>x.type==='TACTIC')||l.find(x=>x.type==='TACTIC_CHOOSE')||l.find(x=>x.type==='SKIP_CHAR')||l[0]);}
   const ca=legalActions(g).find(x=>x.type==='ACTION'&&x.action==='COMBAT');if(!ca)continue;apply(g,ca);
   let k=0;while(g.pending&&k++<80){const la=legalActions(g);if(!la.length)break;if(g.pending.type==='ACTIVATION'&&!g.pending.sub&&la.some(x=>x.type==='END_ACTIVATION'))break;
-   const tp=la.filter(x=>x.type==='TREE_PICK'&&x.id!=='stop');const pick=(tp.length?tp[(seed+k)%tp.length]:null)||la.find(x=>/TARGET_PICK|ATTACK_KIND|ATTACK_TARGET|ROLL/.test(x.type))||la.find(x=>!/SKIP|PASS|NO|stop/.test(x.type))||la[0];apply(g,pick);}
+   const tp=la.filter(x=>x.type==='TREE_PICK'&&x.id!=='stop');const pick=la.find(x=>x.type==='REACT_SKIP')||(tp.length?tp[(seed+k)%tp.length]:null)||la.find(x=>/TARGET_PICK|ATTACK_KIND|ATTACK_TARGET|ROLL/.test(x.type))||la.find(x=>!/SKIP|PASS|NO|stop/.test(x.type))||la[0];apply(g,pick);}
   for(const c of cur.calls){const r=c.res,tr=c.tree;cnt.ataques++;cnt[c.kind]=(cnt[c.kind]||0)+1;
    // P7
    const H=r.atk.filter(f=>f==='HIT').length,C=r.atk.filter(f=>f==='CRIT').length,B=r.def.filter(f=>f==='BLOCK').length,exp=C+Math.max(0,H-B);
