@@ -1,0 +1,1553 @@
+{
+ "verificado": "2026-12-29 comparación visual carta a carta (45 cartas, 73 mapas) de las imágenes data/mission_cards y data/confrontation con los datos; montajes con tools/mission_montage.py",
+ "sets": {
+  "ntmto": {
+   "pos": {
+    "A": [
+     0.2,
+     0.26
+    ],
+    "B": [
+     0.49,
+     0.37
+    ],
+    "C": [
+     0.79,
+     0.26
+    ],
+    "D": [
+     0.13,
+     0.5
+    ],
+    "E": [
+     0.49,
+     0.5
+    ],
+    "F": [
+     0.86,
+     0.5
+    ],
+    "G": [
+     0.49,
+     0.61
+    ],
+    "H": [
+     0.2,
+     0.75
+    ],
+    "I": [
+     0.79,
+     0.75
+    ]
+   },
+   "phases": [
+    [
+     {
+      "name": "Questionable Heroics",
+      "challenging": "Supporting",
+      "ss": null,
+      "ploy": null,
+      "ta": null,
+      "seize": false,
+      "maps": [
+       {
+        "active": [
+         "A",
+         "C",
+         "E",
+         "H",
+         "I"
+        ],
+        "icons": null
+       }
+      ]
+     },
+     {
+      "name": "Daring Gamble",
+      "challenging": "Secondary",
+      "ss": null,
+      "ploy": null,
+      "ta": null,
+      "seize": false,
+      "maps": [
+       {
+        "active": [
+         "B",
+         "C",
+         "D",
+         "H",
+         "I"
+        ],
+        "icons": null
+       }
+      ]
+     },
+     {
+      "name": "Desperate Measures",
+      "challenging": "Secondary",
+      "ss": null,
+      "ploy": null,
+      "ta": null,
+      "seize": false,
+      "maps": [
+       {
+        "active": [
+         "A",
+         "C",
+         "F",
+         "G",
+         "H"
+        ],
+        "icons": null
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "name": "I Have a Bad Feeling About This",
+      "challenging": "Supporting",
+      "ss": null,
+      "ploy": null,
+      "ta": null,
+      "seize": false,
+      "maps": [
+       {
+        "active": [
+         "C",
+         "D",
+         "I"
+        ],
+        "icons": {
+         "MISS": "C",
+         "BLOCK": "D",
+         "XP": "I"
+        }
+       },
+       {
+        "active": [
+         "A",
+         "F",
+         "H"
+        ],
+        "icons": {
+         "MISS": "A",
+         "BLOCK": "F",
+         "XP": "H"
+        }
+       }
+      ]
+     },
+     {
+      "name": "It Could Be Worse",
+      "challenging": "Secondary",
+      "ss": null,
+      "ploy": null,
+      "ta": null,
+      "seize": false,
+      "maps": [
+       {
+        "active": [
+         "A",
+         "C",
+         "G"
+        ],
+        "icons": {
+         "MISS": "A",
+         "XP": "C",
+         "BLOCK": "G"
+        }
+       },
+       {
+        "active": [
+         "B",
+         "H",
+         "I"
+        ],
+        "icons": {
+         "BLOCK": "B",
+         "MISS": "H",
+         "XP": "I"
+        }
+       }
+      ]
+     },
+     {
+      "name": "It's Worse",
+      "challenging": "Supporting",
+      "ss": null,
+      "ploy": null,
+      "ta": null,
+      "seize": false,
+      "maps": [
+       {
+        "active": [
+         "B",
+         "F",
+         "G"
+        ],
+        "icons": {
+         "MISS": "B",
+         "BLOCK": "F",
+         "XP": "G"
+        }
+       },
+       {
+        "active": [
+         "B",
+         "D",
+         "G"
+        ],
+        "icons": {
+         "MISS": "B",
+         "BLOCK": "D",
+         "XP": "G"
+        }
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "name": "One in a Million",
+      "challenging": "Primary",
+      "ss": null,
+      "ploy": null,
+      "ta": null,
+      "seize": false,
+      "maps": [
+       {
+        "active": [
+         "C",
+         "E",
+         "H"
+        ],
+        "icons": {
+         "XP": "C",
+         "BLOCK": "E",
+         "MISS": "H"
+        }
+       },
+       {
+        "active": [
+         "B",
+         "F",
+         "H"
+        ],
+        "icons": {
+         "BLOCK": "B",
+         "XP": "F",
+         "MISS": "H"
+        }
+       }
+      ]
+     },
+     {
+      "name": "Noble Sacrifice",
+      "challenging": "Primary",
+      "ss": null,
+      "ploy": null,
+      "ta": null,
+      "seize": false,
+      "maps": [
+       {
+        "active": [
+         "A",
+         "E",
+         "I"
+        ],
+        "icons": {
+         "MISS": "A",
+         "BLOCK": "E",
+         "XP": "I"
+        }
+       },
+       {
+        "active": [
+         "A",
+         "F",
+         "G"
+        ],
+        "icons": {
+         "MISS": "A",
+         "BLOCK": "F",
+         "XP": "G"
+        }
+       }
+      ]
+     },
+     {
+      "name": "No Such Thing as Luck",
+      "challenging": "Secondary",
+      "ss": null,
+      "ploy": null,
+      "ta": null,
+      "seize": false,
+      "maps": [
+       {
+        "active": [
+         "C",
+         "D",
+         "F"
+        ],
+        "icons": {
+         "BLOCK": "C",
+         "MISS": "D",
+         "XP": "F"
+        }
+       },
+       {
+        "active": [
+         "D",
+         "F",
+         "H"
+        ],
+        "icons": {
+         "MISS": "D",
+         "XP": "F",
+         "BLOCK": "H"
+        }
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  "ss": {
+   "pos": {
+    "A": [
+     0.3611,
+     0.2778
+    ],
+    "B": [
+     0.6389,
+     0.2778
+    ],
+    "C": [
+     0.2222,
+     0.5
+    ],
+    "D": [
+     0.5,
+     0.5
+    ],
+    "E": [
+     0.7778,
+     0.5
+    ],
+    "F": [
+     0.3611,
+     0.7222
+    ],
+    "G": [
+     0.6389,
+     0.7222
+    ]
+   },
+   "phases": [
+    [
+     {
+      "name": "Secure the Exits",
+      "challenging": null,
+      "ss": "Regroup",
+      "ploy": null,
+      "ta": null,
+      "seize": false,
+      "maps": [
+       {
+        "active": [
+         "A",
+         "B",
+         "C",
+         "E",
+         "F",
+         "G"
+        ],
+        "icons": null
+       }
+      ]
+     },
+     {
+      "name": "Set the Charges",
+      "challenging": null,
+      "ss": "Press Forward",
+      "ploy": null,
+      "ta": null,
+      "seize": false,
+      "maps": [
+       {
+        "active": [
+         "A",
+         "B",
+         "C",
+         "E",
+         "F",
+         "G"
+        ],
+        "icons": null
+       }
+      ]
+     },
+     {
+      "name": "Shut Down the Alarms",
+      "challenging": null,
+      "ss": "Stick to the Plan",
+      "ploy": null,
+      "ta": null,
+      "seize": false,
+      "maps": [
+       {
+        "active": [
+         "A",
+         "B",
+         "C",
+         "E",
+         "F",
+         "G"
+        ],
+        "icons": null
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "name": "Didn't Expect a Welcome Party",
+      "challenging": null,
+      "ss": "Stick to the Plan",
+      "ploy": null,
+      "ta": null,
+      "seize": false,
+      "maps": [
+       {
+        "active": [
+         "A",
+         "D",
+         "G"
+        ],
+        "icons": {
+         "BLOCK": "A",
+         "XP": "D",
+         "MISS": "G"
+        }
+       },
+       {
+        "active": [
+         "B",
+         "D",
+         "F"
+        ],
+        "icons": {
+         "BLOCK": "B",
+         "XP": "D",
+         "MISS": "F"
+        }
+       }
+      ]
+     },
+     {
+      "name": "They're Jamming Our Comms",
+      "challenging": null,
+      "ss": "Regroup",
+      "ploy": null,
+      "ta": null,
+      "seize": false,
+      "maps": [
+       {
+        "active": [
+         "A",
+         "E",
+         "G"
+        ],
+        "icons": {
+         "BLOCK": "A",
+         "XP": "E",
+         "MISS": "G"
+        }
+       },
+       {
+        "active": [
+         "B",
+         "C",
+         "F"
+        ],
+        "icons": {
+         "BLOCK": "B",
+         "XP": "C",
+         "MISS": "F"
+        }
+       }
+      ]
+     },
+     {
+      "name": "We Need More Time",
+      "challenging": null,
+      "ss": "Press Forward",
+      "ploy": null,
+      "ta": null,
+      "seize": false,
+      "maps": [
+       {
+        "active": [
+         "B",
+         "D",
+         "G"
+        ],
+        "icons": {
+         "BLOCK": "B",
+         "XP": "D",
+         "MISS": "G"
+        }
+       },
+       {
+        "active": [
+         "A",
+         "D",
+         "F"
+        ],
+        "icons": {
+         "BLOCK": "A",
+         "XP": "D",
+         "MISS": "F"
+        }
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "name": "Find the Escape Tunnel",
+      "challenging": null,
+      "ss": "Stick to the Plan",
+      "ploy": null,
+      "ta": null,
+      "seize": false,
+      "maps": [
+       {
+        "active": [
+         "B",
+         "C",
+         "G"
+        ],
+        "icons": {
+         "BLOCK": "B",
+         "XP": "C",
+         "MISS": "G"
+        }
+       }
+      ]
+     },
+     {
+      "name": "Get to the Hangar Bay",
+      "challenging": null,
+      "ss": "Press Forward",
+      "ploy": null,
+      "ta": null,
+      "seize": false,
+      "maps": [
+       {
+        "active": [
+         "C",
+         "D",
+         "E"
+        ],
+        "icons": {
+         "BLOCK": "C",
+         "XP": "D",
+         "MISS": "E"
+        }
+       }
+      ]
+     },
+     {
+      "name": "Signal the Transport",
+      "challenging": null,
+      "ss": "Regroup",
+      "ploy": null,
+      "ta": null,
+      "seize": false,
+      "maps": [
+       {
+        "active": [
+         "A",
+         "E",
+         "F"
+        ],
+        "icons": {
+         "BLOCK": "A",
+         "XP": "E",
+         "MISS": "F"
+        }
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  "fc": {
+   "pos": {
+    "C": [
+     0.5,
+     0.5
+    ],
+    "N": [
+     0.5,
+     0.16666666666666666
+    ],
+    "n": [
+     0.5,
+     0.3333333333333333
+    ],
+    "s": [
+     0.5,
+     0.6666666666666666
+    ],
+    "S": [
+     0.5,
+     0.8333333333333334
+    ],
+    "W": [
+     0.08333333333333333,
+     0.5
+    ],
+    "w": [
+     0.25,
+     0.5
+    ],
+    "e": [
+     0.75,
+     0.5
+    ],
+    "E": [
+     0.9166666666666666,
+     0.5
+    ],
+    "NW": [
+     0.16666666666666666,
+     0.25
+    ],
+    "NE": [
+     0.8333333333333334,
+     0.25
+    ],
+    "SW": [
+     0.16666666666666666,
+     0.75
+    ],
+    "SE": [
+     0.8333333333333334,
+     0.75
+    ]
+   },
+   "phases": [
+    [
+     {
+      "name": "Surprise Assault",
+      "challenging": null,
+      "ss": null,
+      "ploy": {
+       "kind": "c3",
+       "role": null
+      },
+      "ta": null,
+      "seize": false,
+      "maps": [
+       {
+        "active": [
+         "NE",
+         "SE",
+         "W",
+         "n",
+         "s"
+        ],
+        "icons": null
+       }
+      ]
+     },
+     {
+      "name": "We Get One Chance",
+      "challenging": null,
+      "ss": null,
+      "ploy": {
+       "kind": "c3",
+       "role": null
+      },
+      "ta": null,
+      "seize": false,
+      "maps": [
+       {
+        "active": [
+         "E",
+         "NW",
+         "SW",
+         "n",
+         "s"
+        ],
+        "icons": null
+       }
+      ]
+     },
+     {
+      "name": "What Could Go Wrong?",
+      "challenging": null,
+      "ss": null,
+      "ploy": {
+       "kind": "c3",
+       "role": null
+      },
+      "ta": null,
+      "seize": false,
+      "maps": [
+       {
+        "active": [
+         "C",
+         "NE",
+         "NW",
+         "SE",
+         "SW"
+        ],
+        "icons": null
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "name": "They Were Expecting Us",
+      "challenging": null,
+      "ss": null,
+      "ploy": {
+       "kind": "move",
+       "role": "Supporting"
+      },
+      "ta": null,
+      "seize": false,
+      "maps": [
+       {
+        "active": [
+         "E",
+         "NE",
+         "SE",
+         "W"
+        ],
+        "icons": null
+       },
+       {
+        "active": [
+         "E",
+         "NW",
+         "SW",
+         "W"
+        ],
+        "icons": null
+       }
+      ]
+     },
+     {
+      "name": "This Wasn't the Plan",
+      "challenging": null,
+      "ss": null,
+      "ploy": {
+       "kind": "heal3",
+       "role": null
+      },
+      "ta": null,
+      "seize": false,
+      "maps": [
+       {
+        "active": [
+         "E",
+         "W",
+         "n",
+         "s"
+        ],
+        "icons": null
+       },
+       {
+        "active": [
+         "N",
+         "S",
+         "e",
+         "w"
+        ],
+        "icons": null
+       }
+      ]
+     },
+     {
+      "name": "We May Have Miscalculated",
+      "challenging": null,
+      "ss": null,
+      "ploy": {
+       "kind": "obj",
+       "role": null
+      },
+      "ta": null,
+      "seize": false,
+      "maps": [
+       {
+        "active": [
+         "C",
+         "NE",
+         "SE",
+         "W"
+        ],
+        "icons": null
+       },
+       {
+        "active": [
+         "C",
+         "E",
+         "NW",
+         "SW"
+        ],
+        "icons": null
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "name": "Bring It Home",
+      "challenging": null,
+      "ss": null,
+      "ploy": {
+       "kind": "inj",
+       "role": null
+      },
+      "ta": null,
+      "seize": false,
+      "maps": [
+       {
+        "active": [
+         "NE",
+         "NW",
+         "SE",
+         "SW"
+        ],
+        "icons": null
+       },
+       {
+        "active": [
+         "e",
+         "n",
+         "s",
+         "w"
+        ],
+        "icons": null
+       }
+      ]
+     },
+     {
+      "name": "It's Now or Never",
+      "challenging": null,
+      "ss": null,
+      "ploy": {
+       "kind": "move",
+       "role": "Primary"
+      },
+      "ta": null,
+      "seize": false,
+      "maps": [
+       {
+        "active": [
+         "C",
+         "E",
+         "N",
+         "S"
+        ],
+        "icons": null
+       },
+       {
+        "active": [
+         "C",
+         "N",
+         "S",
+         "W"
+        ],
+        "icons": null
+       }
+      ]
+     },
+     {
+      "name": "Let's Finish This",
+      "challenging": null,
+      "ss": null,
+      "ploy": {
+       "kind": "move",
+       "role": "Secondary"
+      },
+      "ta": null,
+      "seize": false,
+      "maps": [
+       {
+        "active": [
+         "NE",
+         "NW",
+         "S",
+         "n"
+        ],
+        "icons": null
+       },
+       {
+        "active": [
+         "N",
+         "SE",
+         "SW",
+         "s"
+        ],
+        "icons": null
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  "sp": {
+   "pos": {
+    "A": [
+     0.2222,
+     0.2222
+    ],
+    "B": [
+     0.5,
+     0.2222
+    ],
+    "C": [
+     0.7778,
+     0.2222
+    ],
+    "D": [
+     0.2222,
+     0.5
+    ],
+    "E": [
+     0.5,
+     0.5
+    ],
+    "F": [
+     0.7778,
+     0.5
+    ],
+    "G": [
+     0.2222,
+     0.7778
+    ],
+    "H": [
+     0.5,
+     0.7778
+    ],
+    "I": [
+     0.7778,
+     0.7778
+    ]
+   },
+   "phases": [
+    [
+     {
+      "name": "Locate the Asset",
+      "challenging": null,
+      "ss": null,
+      "ploy": null,
+      "ta": null,
+      "seize": false,
+      "maps": [
+       {
+        "active": [
+         "C",
+         "D",
+         "E",
+         "F",
+         "G"
+        ],
+        "icons": null
+       }
+      ]
+     },
+     {
+      "name": "Recon Enemy Positions",
+      "challenging": null,
+      "ss": null,
+      "ploy": null,
+      "ta": null,
+      "seize": false,
+      "maps": [
+       {
+        "active": [
+         "A",
+         "D",
+         "E",
+         "F",
+         "I"
+        ],
+        "icons": null
+       }
+      ]
+     },
+     {
+      "name": "Steal the Secret Plans",
+      "challenging": null,
+      "ss": null,
+      "ploy": null,
+      "ta": null,
+      "seize": false,
+      "maps": [
+       {
+        "active": [
+         "B",
+         "D",
+         "E",
+         "F",
+         "H"
+        ],
+        "icons": null
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "name": "So Much for the Element of Surprise",
+      "challenging": null,
+      "ss": null,
+      "ploy": null,
+      "ta": null,
+      "seize": false,
+      "maps": [
+       {
+        "active": [
+         "A",
+         "F",
+         "G"
+        ],
+        "icons": {
+         "XP": "A",
+         "BLOCK": "F",
+         "MISS": "G"
+        }
+       },
+       {
+        "active": [
+         "C",
+         "D",
+         "I"
+        ],
+        "icons": {
+         "XP": "I",
+         "BLOCK": "D",
+         "MISS": "C"
+        }
+       }
+      ]
+     },
+     {
+      "name": "We're Going to Need a New Exit",
+      "challenging": null,
+      "ss": null,
+      "ploy": null,
+      "ta": null,
+      "seize": false,
+      "maps": [
+       {
+        "active": [
+         "A",
+         "C",
+         "H"
+        ],
+        "icons": {
+         "XP": "C",
+         "BLOCK": "H",
+         "MISS": "A"
+        }
+       },
+       {
+        "active": [
+         "B",
+         "G",
+         "I"
+        ],
+        "icons": {
+         "XP": "G",
+         "BLOCK": "B",
+         "MISS": "I"
+        }
+       }
+      ]
+     },
+     {
+      "name": "We've Been Double Crossed",
+      "challenging": null,
+      "ss": null,
+      "ploy": null,
+      "ta": null,
+      "seize": false,
+      "maps": [
+       {
+        "active": [
+         "A",
+         "D",
+         "H"
+        ],
+        "icons": {
+         "XP": "A",
+         "BLOCK": "D",
+         "MISS": "H"
+        }
+       },
+       {
+        "active": [
+         "B",
+         "F",
+         "I"
+        ],
+        "icons": {
+         "XP": "I",
+         "BLOCK": "F",
+         "MISS": "B"
+        }
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "name": "Blast Our Way Out",
+      "challenging": null,
+      "ss": null,
+      "ploy": null,
+      "ta": null,
+      "seize": false,
+      "maps": [
+       {
+        "active": [
+         "A",
+         "F",
+         "H"
+        ],
+        "icons": {
+         "XP": "A",
+         "BLOCK": "F",
+         "MISS": "H"
+        }
+       },
+       {
+        "active": [
+         "B",
+         "D",
+         "I"
+        ],
+        "icons": {
+         "XP": "I",
+         "BLOCK": "D",
+         "MISS": "B"
+        }
+       }
+      ]
+     },
+     {
+      "name": "Commandeer a New Ride",
+      "challenging": null,
+      "ss": null,
+      "ploy": null,
+      "ta": null,
+      "seize": false,
+      "maps": [
+       {
+        "active": [
+         "A",
+         "E",
+         "H"
+        ],
+        "icons": {
+         "XP": "A",
+         "BLOCK": "E",
+         "MISS": "H"
+        }
+       },
+       {
+        "active": [
+         "B",
+         "E",
+         "I"
+        ],
+        "icons": {
+         "XP": "I",
+         "BLOCK": "E",
+         "MISS": "B"
+        }
+       }
+      ]
+     },
+     {
+      "name": "Hack the Security Network",
+      "challenging": null,
+      "ss": null,
+      "ploy": null,
+      "ta": null,
+      "seize": false,
+      "maps": [
+       {
+        "active": [
+         "D",
+         "E",
+         "F"
+        ],
+        "icons": {
+         "XP": "D",
+         "BLOCK": "F",
+         "MISS": "E"
+        }
+       },
+       {
+        "active": [
+         "B",
+         "E",
+         "H"
+        ],
+        "icons": {
+         "XP": "B",
+         "BLOCK": "H",
+         "MISS": "E"
+        }
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  "stp": {
+   "pos": {
+    "A": [
+     0.16666666666666669,
+     0.25
+    ],
+    "B": [
+     0.5,
+     0.2222222222222222
+    ],
+    "C": [
+     0.8333333333333333,
+     0.25
+    ],
+    "D": [
+     0.3055555555555555,
+     0.5
+    ],
+    "E": [
+     0.5,
+     0.5
+    ],
+    "F": [
+     0.7777777777777779,
+     0.5
+    ],
+    "G": [
+     0.16666666666666669,
+     0.75
+    ],
+    "H": [
+     0.5,
+     0.6944444444444444
+    ],
+    "I": [
+     0.8333333333333333,
+     0.75
+    ]
+   },
+   "phases": [
+    [
+     {
+      "name": "Establish a Perimeter",
+      "challenging": null,
+      "ss": null,
+      "ploy": null,
+      "ta": "cover",
+      "seize": false,
+      "maps": [
+       {
+        "active": [
+         "B",
+         "C",
+         "D",
+         "G",
+         "H"
+        ],
+        "icons": null
+       }
+      ]
+     },
+     {
+      "name": "Establish a Perimeter",
+      "challenging": null,
+      "ss": null,
+      "ploy": null,
+      "ta": "cover",
+      "seize": false,
+      "maps": [
+       {
+        "active": [
+         "A",
+         "B",
+         "D",
+         "H",
+         "I"
+        ],
+        "icons": null
+       }
+      ]
+     },
+     {
+      "name": "Rapid Assault",
+      "challenging": null,
+      "ss": null,
+      "ploy": null,
+      "ta": "cover",
+      "seize": true,
+      "maps": [
+       {
+        "active": [
+         "A",
+         "B",
+         "F",
+         "H",
+         "I"
+        ],
+        "icons": null
+       },
+       {
+        "active": [
+         "B",
+         "C",
+         "F",
+         "G",
+         "H"
+        ],
+        "icons": null
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "name": "Retreat and Regroup!",
+      "challenging": null,
+      "ss": null,
+      "ploy": null,
+      "ta": "strike",
+      "seize": false,
+      "maps": [
+       {
+        "active": [
+         "A",
+         "C",
+         "D",
+         "F"
+        ],
+        "icons": {
+         "BLOCK": "D",
+         "XP": "F",
+         "MISS": "C"
+        }
+       },
+       {
+        "active": [
+         "D",
+         "F",
+         "G",
+         "I"
+        ],
+        "icons": {
+         "BLOCK": "G",
+         "XP": "D",
+         "MISS": "F"
+        }
+       }
+      ]
+     },
+     {
+      "name": "Take the Flank!",
+      "challenging": null,
+      "ss": null,
+      "ploy": null,
+      "ta": "strike",
+      "seize": false,
+      "maps": [
+       {
+        "active": [
+         "A",
+         "D",
+         "F",
+         "G"
+        ],
+        "icons": {
+         "BLOCK": "A",
+         "XP": "F",
+         "MISS": "G"
+        }
+       },
+       {
+        "active": [
+         "C",
+         "D",
+         "F",
+         "I"
+        ],
+        "icons": {
+         "BLOCK": "C",
+         "XP": "D",
+         "MISS": "I"
+        }
+       }
+      ]
+     },
+     {
+      "name": "Dig In!",
+      "challenging": null,
+      "ss": null,
+      "ploy": null,
+      "ta": "strike",
+      "seize": false,
+      "maps": [
+       {
+        "active": [
+         "A",
+         "C",
+         "E",
+         "G"
+        ],
+        "icons": {
+         "BLOCK": "A",
+         "XP": "C",
+         "MISS": "G"
+        }
+       },
+       {
+        "active": [
+         "C",
+         "E",
+         "G",
+         "I"
+        ],
+        "icons": {
+         "BLOCK": "G",
+         "XP": "C",
+         "MISS": "I"
+        }
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "name": "Overwhelm Them",
+      "challenging": null,
+      "ss": null,
+      "ploy": null,
+      "ta": "refresh",
+      "seize": false,
+      "maps": [
+       {
+        "active": [
+         "A",
+         "B",
+         "C",
+         "H"
+        ],
+        "icons": {
+         "BLOCK": "A",
+         "XP": "H",
+         "MISS": "C"
+        }
+       },
+       {
+        "active": [
+         "B",
+         "G",
+         "H",
+         "I"
+        ],
+        "icons": {
+         "BLOCK": "G",
+         "XP": "B",
+         "MISS": "I"
+        }
+       }
+      ]
+     },
+     {
+      "name": "Control the High Ground",
+      "challenging": null,
+      "ss": null,
+      "ploy": null,
+      "ta": "refresh",
+      "seize": false,
+      "maps": [
+       {
+        "active": [
+         "C",
+         "D",
+         "G",
+         "H"
+        ],
+        "icons": {
+         "BLOCK": "G",
+         "XP": "D",
+         "MISS": "C"
+        }
+       },
+       {
+        "active": [
+         "B",
+         "C",
+         "F",
+         "G"
+        ],
+        "icons": {
+         "BLOCK": "G",
+         "XP": "B",
+         "MISS": "C"
+        }
+       }
+      ]
+     },
+     {
+      "name": "Desperate Gamble",
+      "challenging": null,
+      "ss": null,
+      "ploy": null,
+      "ta": "refresh",
+      "seize": false,
+      "maps": [
+       {
+        "active": [
+         "A",
+         "B",
+         "H",
+         "I"
+        ],
+        "icons": {
+         "BLOCK": "A",
+         "XP": "H",
+         "MISS": "I"
+        }
+       },
+       {
+        "active": [
+         "B",
+         "C",
+         "G",
+         "H"
+        ],
+        "icons": {
+         "BLOCK": "G",
+         "XP": "H",
+         "MISS": "C"
+        }
+       }
+      ]
+     }
+    ]
+   ]
+  }
+ }
+}
