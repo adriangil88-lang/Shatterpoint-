@@ -885,6 +885,12 @@ No testables o sin datos: 870-874/904-908/873/887/895/901 (no hay efectos de tur
 
 ## Auditoría 167 — Stamina y Durability de las 136 cartas de Unidad frente a las IMÁGENES
 - Montajes (esquina inferior derecha de cada carta de `ui/assets/cards`, `tools/unit_montage.py`) comparados a ojo con `game_data.json`. Los valores leídos de la carta quedan en `audit/unit_cards_verified.json`.
-- **3 fallos reales de datos corregidos en `ui/data/game_data.json`** (el motor usaba los valores equivocados; `data/game_units.json` ya tenía los de la carta): **B1 Battle Droids** 8/3 → **9/2**; **Padawan Learners** Stamina 8 → **7**; **Queen Padmé Amidala** Stamina 10 → **9**. Los otros 133 coinciden. Cambio de datos, no está en el artefacto publicado.
-- `oracle167.mjs`: compara datos, game_units y motor (al crear la partida) con la carta; 0 violaciones tras la corrección; mutaciones 5/5 (B1, Padmé, Padawan, Durability de Chewie, Stamina de Vader).
+- **Sin fallos de datos.** Tres unidades difieren de la imagen impresa de `ui/assets/cards` (B1 Battle Droids 8/3 frente a 9/2, Padawan Learners Stamina 8 frente a 7, Queen Padmé Stamina 10 frente a 9), pero las cartas actualizadas DOC50 v1.4 (19/05/2026) dan exactamente 8/3, 8/2 y 10/3: `game_data.json` ya era correcto (el más reciente manda). Mi primera corrección (commit cd4b13c) era errónea y se revirtió. `data/game_units.json` tiene los valores antiguos de esas 3 (no se usa en el motor).
+- `oracle167.mjs`: compara datos, game_units y motor (al crear la partida) con la carta; 0 violaciones (referencia: carta impresa o DOC50 si está actualizada); mutaciones 5/5 (B1, Padmé, Padawan, Durability de Chewie, Stamina de Vader).
 - Límite: sólo Stamina/Durability; rol, nº de personajes, etiquetas y tablas de dados de cada Postura quedan para la auditoría 168.
+
+## Auditoría 168 — Etiquetas de las 136 cartas de Unidad frente a la línea inferior de cada carta
+- Montajes de la línea de etiquetas comparados a ojo con `game_data.json`; transcripción en `audit/unit_tags_verified.json`. 5 unidades llevan una etiqueta más que la imagen impresa (Imperial Special Forces y Snowtrooper Lieutenant +Trooper; Naboo Royal Handmaidens, Queen Padmé y Sabé +Naboo): **todas confirmadas en las cartas actualizadas DOC50 v1.4**, el dato era correcto. Kallus, Boba Fett y Lando eligen etiquetas al final de la preparación (mecanismo `choose_tags`).
+- **Sin fallos reales.** `oracle168.mjs`: datos y motor (al crear la partida) frente a la referencia; 0 violaciones; mutaciones 5/5.
+- **Corrección de la 167:** el cambio de datos de B1/Padawan/Padmé era erróneo (DOC50 v1.4 da 8/3, 8/2 y 10/3) y se revirtió.
+- Límite: nº de personajes y tablas de dados de las Posturas siguen sin compararse con la imagen.

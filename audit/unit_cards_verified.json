@@ -54,8 +54,9 @@
    "durability": 2
   },
   "B1 Battle Droids": {
-   "stamina": 9,
-   "durability": 2
+   "stamina": 8,
+   "durability": 3,
+   "fuente": "DOC50 v1.4 (19/05/2026) — carta actualizada; la imagen impresa de ui/assets/cards es anterior"
   },
   "B2 Battle Droids": {
    "stamina": 8,
@@ -438,8 +439,9 @@
    "durability": 2
   },
   "Padawan Learners": {
-   "stamina": 7,
-   "durability": 2
+   "stamina": 8,
+   "durability": 2,
+   "fuente": "DOC50 v1.4 (19/05/2026) — carta actualizada; la imagen impresa de ui/assets/cards es anterior"
   },
   "Paploo, Curious Creature": {
    "stamina": 9,
@@ -454,8 +456,9 @@
    "durability": 3
   },
   "Queen Padmé Amidala": {
-   "stamina": 9,
-   "durability": 3
+   "stamina": 10,
+   "durability": 3,
+   "fuente": "DOC50 v1.4 (19/05/2026) — carta actualizada; la imagen impresa de ui/assets/cards es anterior"
   },
   "RC-1138 \"Boss\"": {
    "stamina": 10,

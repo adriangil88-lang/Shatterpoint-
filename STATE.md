@@ -1341,4 +1341,5 @@ PASO 240: auditoría 163 (Tenaz vs tabla). Cierre de la serie 151-163.
 PASO 241: auditoría 164 (Campañas KO, progresión y desbloqueo).
 PASO 242: auditoría 165 (pago de Fuerza por Momentum).
 PASO 243: auditoría 166 (cartas de Misión vs imágenes).
-PASO 244: auditoría 167 (Stamina/Durability vs cartas; 3 errores de datos corregidos).
+PASO 244: auditoría 167 (Stamina/Durability vs cartas; sin errores: las 3 diferencias eran DOC50 v1.4; corrección inicial revertida).
+PASO 245: auditoría 168 (etiquetas vs cartas; sin errores, 5 extras = DOC50 v1.4; revertida la corrección errónea de la 167).

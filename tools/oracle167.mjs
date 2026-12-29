@@ -1,6 +1,6 @@
 // Oráculo 167 — Stamina y Durability de las 136 cartas de Unidad frente a las IMÁGENES de las cartas (verificación visual 2026-12-29).
 // audit/unit_cards_verified.json = valores leídos a ojo de cada carta (ui/assets/cards/*.jpg: icono rojo = Stamina, icono azul = Durability).
-// Fallos reales hallados al hacerlo: game_data.json tenía B1 Battle Droids 8/3 (carta: 9/2), Padawan Learners Stamina 8 (carta: 7) y Queen Padmé Amidala Stamina 10 (carta: 9).
+// Referencia = carta impresa, salvo 3 unidades con carta ACTUALIZADA en DOC50 v1.4 (B1 8/3, Padawan Learners 8/2, Queen Padmé 10/3): el dato más reciente manda. Sin fallos reales de datos (una primera lectura sólo con la imagen impresa los dio por erróneos y se revirtió).
 import fs from 'fs';
 import {mkg,D} from './rt.mjs';
 const V=[];const viol=(id,m)=>{if(V.length<40)V.push(id+' '+m);};const cnt={};const c=k=>{cnt[k]=(cnt[k]||0)+1;};
@@ -11,7 +11,7 @@ if(names.length!==136||Object.keys(ref).length!==136)viol('n',`unidades ${names.
 for(const n of names){const r=ref[n];if(!r){viol('sin-ref',n);continue;}
   if(+D[n].stamina!==r.stamina)viol('stamina',`${n}: datos ${D[n].stamina} carta ${r.stamina}`);
   if(+D[n].durability!==r.durability)viol('durability',`${n}: datos ${D[n].durability} carta ${r.durability}`);
-  if(U2[n]&&(+U2[n].stamina!==r.stamina||+U2[n].durability!==r.durability))viol('game_units',`${n}: ${U2[n].stamina}/${U2[n].durability} vs carta ${r.stamina}/${r.durability}`);
+  if(!r.fuente&&U2[n]&&(+U2[n].stamina!==r.stamina||+U2[n].durability!==r.durability))viol('game_units',`${n}: ${U2[n].stamina}/${U2[n].durability} vs carta ${r.stamina}/${r.durability}`);
   if(!fs.existsSync(new URL('../ui/'+D[n].img,import.meta.url)))viol('imagen',n);
   if(![2,3].includes(r.durability)||r.stamina<7||r.stamina>12)viol('rango',n);
   c('unidad');}
