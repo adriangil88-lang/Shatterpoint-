@@ -1323,3 +1323,4 @@ PASO 220: auditoría 143 (oracle143, tablas de pericia 1260-1263): 0 violaciones
 PASO 221: auditoría 144 (oracle144, el ataque 1102-1104): 0 violaciones, mutaciones 5/5, índice 578/0/8-8, smoke 3.
 PASO 222: auditoría 145 (1042 tipo de movimiento→plantilla). Índice 579, smoke 3.
 PASO 223: auditoría 146 (533/601 posturas de dos caras). Índice 581, smoke 3.
+PASO 224: auditoría 147 (892 final de activación Vader; 884 tácticas antes de acciones). Índice 582, smoke 3.
