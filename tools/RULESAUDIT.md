@@ -894,3 +894,7 @@ No testables o sin datos: 870-874/904-908/873/887/895/901 (no hay efectos de tur
 - **Sin fallos reales.** `oracle168.mjs`: datos y motor (al crear la partida) frente a la referencia; 0 violaciones; mutaciones 5/5.
 - **Corrección de la 167:** el cambio de datos de B1/Padawan/Padmé era erróneo (DOC50 v1.4 da 8/3, 8/2 y 10/3) y se revirtió.
 - Límite: nº de personajes y tablas de dados de las Posturas siguen sin compararse con la imagen.
+
+## Auditoría 169 — Rol, nº de personajes y tablas de dados de las Posturas
+- `oracle169.mjs`: (1) 5 unidades con carta de lista visible en DOC50 (Bo-Katan Secondary 1, Clan Kryze Supporting 2, Hondo Primary 1, Bounty Hunters Supporting 2, ES-04 Secondary 1) comparadas con los datos; (2) coherencia de las 136 unidades (Primary/Secondary = 1 personaje, Supporting = 1 o 2); (3) las 506 tablas de dados de 191 Posturas cubren 1..∞ sin huecos ni solapes, última fila abierta; (4) el motor crea el rol y el nº de personajes de la carta. 0 violaciones; mutaciones 6/6; **sin fallos reales**.
+- Límite: los valores de dados de las Posturas y el rol de las demás 131 unidades NO se pudieron comparar con la imagen: las cartas de peana (`card`/`cardBack`) son URLs remotas del mod y no están en el repositorio; las cartas impresas de `ui/assets/cards` no muestran rol ni nº de personajes.
