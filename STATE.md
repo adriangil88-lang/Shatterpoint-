@@ -1318,3 +1318,4 @@ PASO 215: auditoría 138 (oracle138, Resguardo 1390): 0 violaciones, mutaciones 
 PASO 216: auditoría 139 (oracle139, capacidad-acción 952): 0 violaciones, mutaciones 4/5 (1 equivalente), índice 566/0/8-8, smoke 3.
 PASO 217: auditoría 140 (oracle140, coste de Fuerza 433): 0 violaciones, mutaciones 5/5, índice 567/0/8-8, smoke 3.
 PASO 218: auditoría 141 (oracle141, una reactiva por evento 440): 0 violaciones, mutaciones 2/3 (1 equivalente), índice 568/0/8-8, smoke 3.
+PASO 219: auditoría 142 (oracle142, reservas 715 y fichas de objetivo 303-304): 0 violaciones, mutaciones 5/5, índice 571/0/8-8, smoke 3.

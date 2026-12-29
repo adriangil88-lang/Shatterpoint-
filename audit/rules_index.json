@@ -2922,12 +2922,15 @@
 "cl": "OBJ-FICHAS",
 "st": "cubierta",
 "a": [
+"T:oracle142",
 "O21#reveal-ficha",
 "O21#reveal-control",
 "O21#ploy-obj-control",
 "R:346"
 ],
-"own": []
+"own": [
+"T:oracle142"
+]
 },
 {
 "i": 304,
@@ -2937,12 +2940,15 @@
 "cl": "OBJ-FICHAS",
 "st": "cubierta",
 "a": [
+"T:oracle142",
 "O21#reveal-ficha",
 "O21#reveal-control",
 "O21#ploy-obj-control",
 "R:346"
 ],
-"own": []
+"own": [
+"T:oracle142"
+]
 },
 {
 "i": 305,
@@ -8354,6 +8360,7 @@
 "cl": "FUERZA-RESERVA",
 "st": "cubierta",
 "a": [
+"T:oracle142",
 "R:260",
 "R:261",
 "R:263",
@@ -8362,7 +8369,9 @@
 "O13#fuerza-reserva-constante",
 "O13#fuerza-libro-cuentas"
 ],
-"own": []
+"own": [
+"T:oracle142"
+]
 },
 {
 "i": 716,
