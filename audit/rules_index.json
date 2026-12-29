@@ -5931,6 +5931,7 @@
 "cl": "POSTURA",
 "st": "cubierta",
 "a": [
+"T:oracle146",
 "O22#postura-inicial-opciones",
 "O22#postura-flip-una-vez",
 "O22#postura-flip-oferta",
@@ -5938,7 +5939,9 @@
 "O25#flip-cara",
 "O25#flip-no-accion-ni-fuerza"
 ],
-"own": []
+"own": [
+"T:oracle146"
+]
 },
 {
 "i": 534,
@@ -6614,13 +6617,16 @@
 "cl": "POSTURA-DATOS",
 "st": "cubierta",
 "a": [
+"T:oracle146",
 "O22#postura-datos-motor",
 "O22#postura-estatico-caras",
 "O22#postura-estatico-alcance",
 "O22#postura-estatico-arbol",
 "O22#postura-estatico-puntuacion"
 ],
-"own": []
+"own": [
+"T:oracle146"
+]
 },
 {
 "i": 602,
