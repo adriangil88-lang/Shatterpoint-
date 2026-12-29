@@ -1,0 +1,549 @@
+{
+ "verificado": "2026-12-29 comparación visual de los números de Stamina y Durability de las 136 cartas de Unidad (ui/assets/cards) con los datos; montajes con tools/unit_montage.py",
+ "unidades": {
+  "\"Chopper\" (C1-10P), Spectre-3": {
+   "stamina": 8,
+   "durability": 2
+  },
+  "\"Sev\" and \"Scorch\"": {
+   "stamina": 8,
+   "durability": 2
+  },
+  "\"Zeb\" Orrelios, Spectre-4": {
+   "stamina": 9,
+   "durability": 3
+  },
+  "104th Wolfpack Troopers": {
+   "stamina": 8,
+   "durability": 2
+  },
+  "212th Clone Troopers": {
+   "stamina": 8,
+   "durability": 2
+  },
+  "501st Clone Troopers": {
+   "stamina": 8,
+   "durability": 2
+  },
+  "ARF Clone Troopers": {
+   "stamina": 8,
+   "durability": 2
+  },
+  "Agent Kallus, Inside Man": {
+   "stamina": 9,
+   "durability": 2
+  },
+  "Ahsoka Tano, Fulcrum": {
+   "stamina": 9,
+   "durability": 3
+  },
+  "Ahsoka Tano, Jedi No More": {
+   "stamina": 9,
+   "durability": 3
+  },
+  "Aqua Droids": {
+   "stamina": 8,
+   "durability": 2
+  },
+  "Asajj Ventress, Sith Assassin": {
+   "stamina": 9,
+   "durability": 3
+  },
+  "Aurra Sing": {
+   "stamina": 8,
+   "durability": 2
+  },
+  "B1 Battle Droids": {
+   "stamina": 9,
+   "durability": 2
+  },
+  "B2 Battle Droids": {
+   "stamina": 8,
+   "durability": 2
+  },
+  "Barriss Offee, Jedi Padawan": {
+   "stamina": 8,
+   "durability": 2
+  },
+  "Baylan Skoll": {
+   "stamina": 10,
+   "durability": 3
+  },
+  "Baze Malbus and Chirrut Imwe": {
+   "stamina": 9,
+   "durability": 2
+  },
+  "Bo-Katan Kryze": {
+   "stamina": 8,
+   "durability": 2
+  },
+  "Boba Fett, On Contract": {
+   "stamina": 9,
+   "durability": 2
+  },
+  "Bodhi Rook": {
+   "stamina": 8,
+   "durability": 2
+  },
+  "Bossk, Single-Minded Slayer": {
+   "stamina": 8,
+   "durability": 2
+  },
+  "Bounty Hunters": {
+   "stamina": 8,
+   "durability": 2
+  },
+  "Boushh (Leia Organa)": {
+   "stamina": 9,
+   "durability": 2
+  },
+  "C-3PO and R2-D2": {
+   "stamina": 8,
+   "durability": 2
+  },
+  "CC-2224 Clone Commander Cody": {
+   "stamina": 9,
+   "durability": 2
+  },
+  "CC-3636 Commander Wolffe": {
+   "stamina": 9,
+   "durability": 2
+  },
+  "CC-3714 Clone Commander Fil": {
+   "stamina": 8,
+   "durability": 2
+  },
+  "CC-7567 Captain Rex": {
+   "stamina": 9,
+   "durability": 2
+  },
+  "CT-411 Commander Ponds": {
+   "stamina": 7,
+   "durability": 2
+  },
+  "CT-9904, Elite Squad Leader": {
+   "stamina": 9,
+   "durability": 3
+  },
+  "Cad Bane, Notorious Hunter": {
+   "stamina": 9,
+   "durability": 3
+  },
+  "Captain Cassian Andor": {
+   "stamina": 10,
+   "durability": 3
+  },
+  "Chewie": {
+   "stamina": 12,
+   "durability": 2
+  },
+  "Chief Chirpa": {
+   "stamina": 10,
+   "durability": 2
+  },
+  "Clan Kryze Mandalorians": {
+   "stamina": 7,
+   "durability": 2
+  },
+  "Clone Sergeant Hunter": {
+   "stamina": 9,
+   "durability": 3
+  },
+  "Commander Iden Versio": {
+   "stamina": 9,
+   "durability": 3
+  },
+  "Count Dooku, Separatist Leader": {
+   "stamina": 10,
+   "durability": 3
+  },
+  "Covert Mandalorians": {
+   "stamina": 7,
+   "durability": 2
+  },
+  "Crosshair": {
+   "stamina": 9,
+   "durability": 2
+  },
+  "Dark Troopers": {
+   "stamina": 7,
+   "durability": 2
+  },
+  "Darth Vader, Fallen Master": {
+   "stamina": 9,
+   "durability": 2
+  },
+  "Darth Vader, Jedi Hunter": {
+   "stamina": 12,
+   "durability": 3
+  },
+  "Darth Vader, The Emperor's Servant": {
+   "stamina": 12,
+   "durability": 3
+  },
+  "Death Trooper Escort": {
+   "stamina": 9,
+   "durability": 2
+  },
+  "Death Troopers": {
+   "stamina": 7,
+   "durability": 2
+  },
+  "Deathtrooper Specialist": {
+   "stamina": 8,
+   "durability": 2
+  },
+  "Del Meeko, Inferno Squad": {
+   "stamina": 8,
+   "durability": 2
+  },
+  "Dengar, the Demolisher": {
+   "stamina": 9,
+   "durability": 2
+  },
+  "Director Krennic": {
+   "stamina": 9,
+   "durability": 3
+  },
+  "ES-04, Firebrand": {
+   "stamina": 8,
+   "durability": 2
+  },
+  "Echo and Tech": {
+   "stamina": 7,
+   "durability": 2
+  },
+  "Elite Squad Troopers": {
+   "stamina": 8,
+   "durability": 2
+  },
+  "Ewok Hunters": {
+   "stamina": 8,
+   "durability": 2
+  },
+  "Ewok Trappers": {
+   "stamina": 7,
+   "durability": 2
+  },
+  "Ezra Bridger, Spectre-6": {
+   "stamina": 8,
+   "durability": 2
+  },
+  "Fifth Brother": {
+   "stamina": 9,
+   "durability": 2
+  },
+  "Fil's Clones": {
+   "stamina": 8,
+   "durability": 2
+  },
+  "Fourth Sister": {
+   "stamina": 8,
+   "durability": 2
+  },
+  "Gar Saxon, Merciless Commander": {
+   "stamina": 9,
+   "durability": 2
+  },
+  "General Anakin Skywalker": {
+   "stamina": 11,
+   "durability": 3
+  },
+  "General Grievous": {
+   "stamina": 11,
+   "durability": 3
+  },
+  "General Obi-Wan Kenobi": {
+   "stamina": 10,
+   "durability": 3
+  },
+  "General Solo": {
+   "stamina": 9,
+   "durability": 3
+  },
+  "General Veers, Tactical Genius": {
+   "stamina": 9,
+   "durability": 3
+  },
+  "Gideon Hask, Inferno Squad": {
+   "stamina": 8,
+   "durability": 2
+  },
+  "Grand Admiral Thrawn": {
+   "stamina": 9,
+   "durability": 3
+  },
+  "Grand Inquisitor, Fallen Jedi": {
+   "stamina": 9,
+   "durability": 3
+  },
+  "Greef Karga": {
+   "stamina": 8,
+   "durability": 2
+  },
+  "Gwarm": {
+   "stamina": 8,
+   "durability": 2
+  },
+  "HK-87 Assassin Droids": {
+   "stamina": 7,
+   "durability": 2
+  },
+  "Han and Chewie, In It for the Money": {
+   "stamina": 10,
+   "durability": 2
+  },
+  "Hera Syndulla, Spectre-2": {
+   "stamina": 9,
+   "durability": 3
+  },
+  "Hondo, Honest Businessman": {
+   "stamina": 9,
+   "durability": 3
+  },
+  "IG-11, Assassin Droid": {
+   "stamina": 9,
+   "durability": 3
+  },
+  "IG-88B, Created to Succeed": {
+   "stamina": 9,
+   "durability": 2
+  },
+  "ISB Agents": {
+   "stamina": 8,
+   "durability": 2
+  },
+  "Imperial Special Forces": {
+   "stamina": 8,
+   "durability": 2
+  },
+  "Jango Fett, Bounty Hunter": {
+   "stamina": 9,
+   "durability": 2
+  },
+  "Jedi Knight Luke Skywalker": {
+   "stamina": 11,
+   "durability": 3
+  },
+  "Jedi Master Ki-Adi-Mundi": {
+   "stamina": 10,
+   "durability": 3
+  },
+  "Jedi Master Kit Fisto": {
+   "stamina": 10,
+   "durability": 3
+  },
+  "Jedi Master Luminara Unduli": {
+   "stamina": 9,
+   "durability": 3
+  },
+  "Jedi Master Mace Windu": {
+   "stamina": 11,
+   "durability": 3
+  },
+  "Jedi Master Plo Koon": {
+   "stamina": 10,
+   "durability": 3
+  },
+  "Jedi Master Shaak Ti": {
+   "stamina": 8,
+   "durability": 2
+  },
+  "Jyn Erso, Stardust": {
+   "stamina": 9,
+   "durability": 3
+  },
+  "K-2SO, Outspoken Enforcer": {
+   "stamina": 9,
+   "durability": 2
+  },
+  "Kalani, Super Tactical Droid": {
+   "stamina": 10,
+   "durability": 2
+  },
+  "Kanan Jarrus, Spectre-1": {
+   "stamina": 10,
+   "durability": 3
+  },
+  "Kraken, Super Tactical Droid": {
+   "stamina": 10,
+   "durability": 2
+  },
+  "Lando Calrissian, Galactic Entrepreneur": {
+   "stamina": 9,
+   "durability": 3
+  },
+  "Lando and R2-D2, Inside Job": {
+   "stamina": 7,
+   "durability": 2
+  },
+  "Leia Organa, Freedom Fighter": {
+   "stamina": 10,
+   "durability": 3
+  },
+  "Lobot, Computer Liaison Officer": {
+   "stamina": 8,
+   "durability": 2
+  },
+  "Logray, Bright Tree Shaman": {
+   "stamina": 9,
+   "durability": 2
+  },
+  "Lord Maul": {
+   "stamina": 11,
+   "durability": 2
+  },
+  "Luke Skywalker, Daring Hero": {
+   "stamina": 7,
+   "durability": 2
+  },
+  "MagnaGuard": {
+   "stamina": 9,
+   "durability": 2
+  },
+  "Mandalorian Super Commandos": {
+   "stamina": 8,
+   "durability": 2
+  },
+  "Moff Gideon": {
+   "stamina": 10,
+   "durability": 3
+  },
+  "Mother Talzin": {
+   "stamina": 10,
+   "durability": 3
+  },
+  "Naboo Royal Handmaidens": {
+   "stamina": 8,
+   "durability": 2
+  },
+  "Nahdar Vebb, Jedi Knight": {
+   "stamina": 8,
+   "durability": 2
+  },
+  "Nightsister Acolytes": {
+   "stamina": 7,
+   "durability": 2
+  },
+  "Nossor Ri": {
+   "stamina": 7,
+   "durability": 2
+  },
+  "Obi-Wan Kenobi, Out of Hiding": {
+   "stamina": 8,
+   "durability": 2
+  },
+  "Padawan Ahsoka Tano": {
+   "stamina": 8,
+   "durability": 2
+  },
+  "Padawan Learners": {
+   "stamina": 7,
+   "durability": 2
+  },
+  "Paploo, Curious Creature": {
+   "stamina": 9,
+   "durability": 2
+  },
+  "Paz Vizsla": {
+   "stamina": 8,
+   "durability": 3
+  },
+  "Princess Leia, Charming to the Last": {
+   "stamina": 9,
+   "durability": 3
+  },
+  "Queen Padmé Amidala": {
+   "stamina": 9,
+   "durability": 3
+  },
+  "RC-1138 \"Boss\"": {
+   "stamina": 10,
+   "durability": 3
+  },
+  "RC-1140 \"Fixer\"": {
+   "stamina": 8,
+   "durability": 2
+  },
+  "Rebel Commandos": {
+   "stamina": 8,
+   "durability": 2
+  },
+  "Rebel Pathfinders": {
+   "stamina": 8,
+   "durability": 2
+  },
+  "Republic Clone Commandos": {
+   "stamina": 7,
+   "durability": 2
+  },
+  "Riff Tamson": {
+   "stamina": 9,
+   "durability": 3
+  },
+  "Sabine Wren, Spectre-5": {
+   "stamina": 8,
+   "durability": 2
+  },
+  "Sabé, Royal Bodyguard": {
+   "stamina": 9,
+   "durability": 2
+  },
+  "Savage Opress": {
+   "stamina": 10,
+   "durability": 2
+  },
+  "Shin Hati, Eager Apprentice": {
+   "stamina": 8,
+   "durability": 2
+  },
+  "Shoretroopers": {
+   "stamina": 8,
+   "durability": 2
+  },
+  "Snowtrooper Lieutenant": {
+   "stamina": 9,
+   "durability": 2
+  },
+  "Snowtroopers": {
+   "stamina": 8,
+   "durability": 2
+  },
+  "Stormtrooper Sergeant": {
+   "stamina": 9,
+   "durability": 2
+  },
+  "Stormtroopers": {
+   "stamina": 9,
+   "durability": 2
+  },
+  "The Armorer": {
+   "stamina": 10,
+   "durability": 3
+  },
+  "The Mandalorian": {
+   "stamina": 11,
+   "durability": 3
+  },
+  "Third Sister": {
+   "stamina": 9,
+   "durability": 2
+  },
+  "Weequay Pirates": {
+   "stamina": 9,
+   "durability": 2
+  },
+  "Wicket, Intrepid Warrior": {
+   "stamina": 9,
+   "durability": 2
+  },
+  "Wing Guard": {
+   "stamina": 8,
+   "durability": 2
+  },
+  "Wrecker and Omega": {
+   "stamina": 10,
+   "durability": 2
+  }
+ }
+}
