@@ -21227,6 +21227,7 @@
 "cl": "COBERTURA",
 "st": "cubierta",
 "a": [
+"T:oracle138",
 "R:904",
 "O12#cobertura-fichas",
 "O12#resguardo-no-negativo",
@@ -21237,7 +21238,9 @@
 "O41#c-exacto-dados",
 "O41#c-melee-sin-cover"
 ],
-"own": []
+"own": [
+"T:oracle138"
+]
 },
 {
 "i": 1391,

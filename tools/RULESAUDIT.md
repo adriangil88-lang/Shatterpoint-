@@ -777,3 +777,6 @@ Límites (dentro del oráculo): sólo una capacidad de coste variable; 433 como 
 
 ## Auditoría 137 (oracle137): jugador inicial elige lado del campo (787)
 Modelo desde el texto: el jugador inicial (g.first) elige el lado; se ofrecen exactamente 2 lados; el elegido queda para él y el opuesto para el rival; el inicial despliega primero junto a su borde y el rival junto al contrario. 300 semillas, ambos lados: 0 violaciones. Mutaciones 5/5 detectadas (lado invertido, rival mismo lado, un solo lado, elige el rival, borde invertido). Ancla: 787. Límites: sólo una escuadra por jugador; elección de Set (788) es decisión de interfaz; quién es el inicial lo mide oracle104.
+
+## Auditoría 138 (oracle138): fichas de Resguardo como cobertura (1390)
+Modelo: contra ataque a distancia (sin terreno) dados de defensa = Defensa + nº de fichas de Resguardo; cuerpo a cuerpo no suma. 228 ataques (122 a distancia, k=0..3): 0 violaciones. Mutaciones 5/5 (sin fichas, doble, también melee, máx. 1, sólo melee). Ancla: 1390. Límites: sin terreno ni efectos que alteren dados; terreno lo cubre oracle12.
