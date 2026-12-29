@@ -917,3 +917,8 @@ No testables o sin datos: 870-874/904-908/873/887/895/901 (no hay efectos de tur
 - Las 12 cartas de lista de DOC50 (Veers, ES-04, CT-9904, Elite Squad Troopers, Mace Windu, Bo-Katan, Clan Kryze, Cad Bane, Hondo, Bounty Hunters, Gwarm, Weequay Pirates) transcritas a `audit/doc50_list_cards.json` y comparadas con `squad.points`, `squad.force`, `role`, `chars` y con el motor: **12/12 coinciden, sin fallos**. Coherencia de las 136 (tipo PE/CP según rol, puntos 2–12, Fuerza 0–6 y ≤2 en no Primarias): sin violaciones.
 - `oracle172.mjs`: 0 violaciones; mutaciones 6/6.
 - Límite: coste/Fuerza/era de las demás 124 Unidades vienen de shatterpoint-miniatures.eu y no se compararon con imagen; árbol de combate (nodos) sin comparar (sin lectura fiable).
+
+## Auditoría 173 — árboles de combate de las 37 Posturas actualizadas (DOC50)
+- Los 37 árboles de DOC50 pp.13-15 y 39-48 se leyeron icono a icono en renders ampliados (130–400 dpi) y se compararon con `stanceData[].tree` (nodos, columna/fila, iconos, nº de explosiones D, aristas, inicio): **37/37 coinciden, sin fallos**. Mis dudas iniciales (D<n>, PIN vs DISPLACE) eran lecturas mías y se resolvieron ampliando. Transcripción fijada en `audit/doc50_trees.json`.
+- `oracle173.mjs`: 274 nodos, vocabulario de iconos, rejilla 0..2×0..5, alcanzables desde el inicio, aristas nunca hacia la izquierda (§19) y `treeNeighbors` del motor = aristas de la carta. 0 violaciones; mutaciones 7/7 (icono D, arista, posición, inicio, Vaapad sin D1, Fourth Sister PIN, vecinos del motor no dirigidos).
+- Límite: sólo las 37 Posturas actualizadas; el resto de árboles viene de las imágenes de carta y no se transcribió; la transcripción es lectura visual mía.
