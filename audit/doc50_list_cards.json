@@ -1,0 +1,15 @@
+{"_nota":"Cartas de lista (mitad inferior) de DOC50 v1.3/v1.4 transcritas a ojo: coste (SP en Primarias, PC en el resto), rol, nº de personajes (iconos) y Fuerza (número junto a la estrella).",
+"cartas":[
+{"unidad":"General Veers, Tactical Genius","pagina":2,"coste":8,"tipo":"SP","rol":"Primary","chars":1,"fuerza":3},
+{"unidad":"ES-04, Firebrand","pagina":4,"coste":4,"tipo":"PC","rol":"Secondary","chars":1,"fuerza":0},
+{"unidad":"CT-9904, Elite Squad Leader","pagina":5,"coste":8,"tipo":"SP","rol":"Primary","chars":1,"fuerza":2},
+{"unidad":"Elite Squad Troopers","pagina":6,"coste":4,"tipo":"PC","rol":"Supporting","chars":2,"fuerza":0},
+{"unidad":"Jedi Master Mace Windu","pagina":19,"coste":7,"tipo":"SP","rol":"Primary","chars":1,"fuerza":4},
+{"unidad":"Bo-Katan Kryze","pagina":21,"coste":4,"tipo":"PC","rol":"Secondary","chars":1,"fuerza":0},
+{"unidad":"Clan Kryze Mandalorians","pagina":21,"coste":4,"tipo":"PC","rol":"Supporting","chars":2,"fuerza":0},
+{"unidad":"Cad Bane, Notorious Hunter","pagina":25,"coste":9,"tipo":"SP","rol":"Primary","chars":1,"fuerza":2},
+{"unidad":"Hondo, Honest Businessman","pagina":26,"coste":7,"tipo":"SP","rol":"Primary","chars":1,"fuerza":2},
+{"unidad":"Bounty Hunters","pagina":26,"coste":4,"tipo":"PC","rol":"Supporting","chars":2,"fuerza":0},
+{"unidad":"Gwarm","pagina":27,"coste":3,"tipo":"PC","rol":"Secondary","chars":1,"fuerza":0},
+{"unidad":"Weequay Pirates","pagina":28,"coste":4,"tipo":"PC","rol":"Supporting","chars":2,"fuerza":0}
+]}

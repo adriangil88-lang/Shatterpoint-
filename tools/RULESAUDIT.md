@@ -912,3 +912,8 @@ No testables o sin datos: 870-874/904-908/873/887/895/901 (no hay efectos de tur
 - **37/37 coinciden con los datos: el motor ya sigue las Posturas actualizadas.** Sin cambios de datos ni de motor. `oracle171.mjs`: 0 violaciones; mutaciones 7/7.
 - Duda nueva (dentro del índice, `dudas`): **501st Clone Troopers tiene dos Posturas con el mismo nombre «Advanced Combat Training»**: la A es la de DOC50 y la B es una versión anterior con otras tablas; sin imagen local de la carta de Postura no se puede decidir si la B existe de verdad.
 - Límite: árbol de combate (nodos) no comparado; las demás Posturas no tienen imagen local.
+
+## Auditoría 172 — Cartas de lista de DOC50 (coste, rol, personajes, Fuerza)
+- Las 12 cartas de lista de DOC50 (Veers, ES-04, CT-9904, Elite Squad Troopers, Mace Windu, Bo-Katan, Clan Kryze, Cad Bane, Hondo, Bounty Hunters, Gwarm, Weequay Pirates) transcritas a `audit/doc50_list_cards.json` y comparadas con `squad.points`, `squad.force`, `role`, `chars` y con el motor: **12/12 coinciden, sin fallos**. Coherencia de las 136 (tipo PE/CP según rol, puntos 2–12, Fuerza 0–6 y ≤2 en no Primarias): sin violaciones.
+- `oracle172.mjs`: 0 violaciones; mutaciones 6/6.
+- Límite: coste/Fuerza/era de las demás 124 Unidades vienen de shatterpoint-miniatures.eu y no se compararon con imagen; árbol de combate (nodos) sin comparar (sin lectura fiable).

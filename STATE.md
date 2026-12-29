@@ -1346,3 +1346,4 @@ PASO 245: auditoría 168 (etiquetas vs cartas; sin errores, 5 extras = DOC50 v1.
 PASO 246: auditoría 169 (rol/chars/tablas de Posturas; sin fallos; límite: sin imágenes locales de peana).
 PASO 247: auditoría 170 (texto de habilidades vs DOC50): fallo real B1 sin «Countless» corregido; Lobot Lockdown texto.
 PASO 248: auditoría 171 (37 Posturas DOC50 vs stanceData): 37/37 coinciden; duda nueva 501st con dos Posturas del mismo nombre.
+PASO 249: auditoría 172 (12 cartas de lista DOC50 vs squad/role/chars): 12/12; sin fallos.
