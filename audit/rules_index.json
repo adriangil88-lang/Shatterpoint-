@@ -19572,6 +19572,7 @@
 "cl": "DANO-HERIDA",
 "st": "cubierta",
 "a": [
+"T:oracle125",
 "R:678",
 "R:679",
 "R:680",
@@ -19583,7 +19584,9 @@
 "O11#herida-momentum",
 "O11#herida-sin-dano"
 ],
-"own": []
+"own": [
+"T:oracle125"
+]
 },
 {
 "i": 1316,
@@ -19610,11 +19613,14 @@
 "cl": "LESION",
 "st": "cubierta",
 "a": [
+"T:oracle125",
 "R:774",
 "O11#herida-aguante",
 "O10#activ-herida"
 ],
-"own": []
+"own": [
+"T:oracle125"
+]
 },
 {
 "i": 1318,
@@ -19624,11 +19630,14 @@
 "cl": "LESION",
 "st": "cubierta",
 "a": [
+"T:oracle125",
 "R:774",
 "O11#herida-aguante",
 "O10#activ-herida"
 ],
-"own": []
+"own": [
+"T:oracle125"
+]
 },
 {
 "i": 1319,
