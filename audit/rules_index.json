@@ -18923,6 +18923,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle143",
 "R:684",
 "R:685",
 "R:689",
@@ -18941,7 +18942,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle143"
+]
 },
 {
 "i": 1261,
@@ -18951,6 +18954,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle143",
 "R:684",
 "R:685",
 "R:689",
@@ -18969,7 +18973,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle143"
+]
 },
 {
 "i": 1262,
@@ -18979,6 +18985,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle143",
 "R:684",
 "R:685",
 "R:689",
@@ -18997,7 +19004,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle143"
+]
 },
 {
 "i": 1263,
@@ -19007,6 +19016,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle143",
 "R:684",
 "R:685",
 "R:689",
@@ -19025,7 +19035,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle143"
+]
 },
 {
 "i": 1264,
