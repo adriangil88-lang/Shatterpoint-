@@ -4550,6 +4550,7 @@
 "cl": "CAPACIDADES",
 "st": "cubierta",
 "a": [
+"T:oracle124",
 "R:118",
 "R:119",
 "R:120",
@@ -4562,7 +4563,9 @@
 "O15#datos-activas-reactivas",
 "O15#tactica-tipo"
 ],
-"own": []
+"own": [
+"T:oracle124"
+]
 },
 {
 "i": 420,
@@ -4594,6 +4597,7 @@
 "cl": "CAPACIDADES",
 "st": "cubierta",
 "a": [
+"T:oracle124",
 "R:118",
 "R:119",
 "R:120",
@@ -4606,7 +4610,9 @@
 "O15#datos-activas-reactivas",
 "O15#tactica-tipo"
 ],
-"own": []
+"own": [
+"T:oracle124"
+]
 },
 {
 "i": 422,

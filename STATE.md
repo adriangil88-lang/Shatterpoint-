@@ -1300,3 +1300,4 @@ PASO 197: Auditoría 120 (árbol: 1161, 1164, 1165): oracle120, 0 violaciones, m
 PASO 198: Auditoría 121 (terreno bajo fichas 804): oracle121, 0 violaciones, mutaciones 6/6, smoke 3, índice 0 errores 8/8; solo local.
 PASO 199: Auditoría 122 (preparación de misión 789-795): oracle122, 0 violaciones, mutaciones 7/7, smoke 3, índice 0 errores 8/8; solo local.
 PASO 200: Auditoría 123 (escuadras paso a paso 754/756/760/766/768): oracle123, 0 violaciones, mutaciones 5/8 + 3 equivalentes, smoke 3, índice 0 errores 8/8; solo local.
+PASO 201: Auditoría 124 (reactivas 419/421): oracle124, 0 violaciones, mutaciones 6/6, smoke 3, índice 0 errores 8/8; solo local. Duda: 420 vs datos con Fuerza 0.
