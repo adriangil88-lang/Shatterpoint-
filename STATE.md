@@ -1333,3 +1333,4 @@ PASO 232: auditoría 155 (reactivas de aliado: movimiento + ataque posterior; co
 PASO 233: auditoría 156 (General Anakin 117: cambio de Postura + ataque posterior).
 PASO 234: auditoría 157 (Krennic y Vader Fallen Master: efectos de final de activación).
 PASO 235: auditoría 158 (Boba Fett Dead or Alive; duda lockTurn Krennic).
+PASO 236: auditoría 159 (Veers We Are The Storm).
