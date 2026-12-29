@@ -1321,3 +1321,4 @@ PASO 218: auditoría 141 (oracle141, una reactiva por evento 440): 0 violaciones
 PASO 219: auditoría 142 (oracle142, reservas 715 y fichas de objetivo 303-304): 0 violaciones, mutaciones 5/5, índice 571/0/8-8, smoke 3.
 PASO 220: auditoría 143 (oracle143, tablas de pericia 1260-1263): 0 violaciones, mutaciones 6/6, índice 575/0/8-8, smoke 3.
 PASO 221: auditoría 144 (oracle144, el ataque 1102-1104): 0 violaciones, mutaciones 5/5, índice 578/0/8-8, smoke 3.
+PASO 222: auditoría 145 (1042 tipo de movimiento→plantilla). Índice 579, smoke 3.

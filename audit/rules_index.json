@@ -14349,12 +14349,15 @@
 "cl": "MOV-GENERAL",
 "st": "cubierta",
 "a": [
+"T:oracle145",
 "R:527",
 "R:539",
 "S:MOV.dentro-campo",
 "O12#empuja-escenario-vivo"
 ],
-"own": []
+"own": [
+"T:oracle145"
+]
 },
 {
 "i": 1043,
