@@ -15514,12 +15514,15 @@
 "cl": "ATAQUE-GENERAL",
 "st": "cubierta",
 "a": [
+"T:oracle144",
 "R:603",
 "R:606",
 "R:607",
 "R:618"
 ],
-"own": []
+"own": [
+"T:oracle144"
+]
 },
 {
 "i": 1103,
@@ -15529,12 +15532,15 @@
 "cl": "ATAQUE-GENERAL",
 "st": "cubierta",
 "a": [
+"T:oracle144",
 "R:603",
 "R:606",
 "R:607",
 "R:618"
 ],
-"own": []
+"own": [
+"T:oracle144"
+]
 },
 {
 "i": 1104,
@@ -15544,12 +15550,15 @@
 "cl": "ATAQUE-GENERAL",
 "st": "cubierta",
 "a": [
+"T:oracle144",
 "R:603",
 "R:606",
 "R:607",
 "R:618"
 ],
-"own": []
+"own": [
+"T:oracle144"
+]
 },
 {
 "i": 1105,
