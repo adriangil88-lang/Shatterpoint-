@@ -1330,3 +1330,4 @@ PASO 227: auditoría 150 (677-678 reactivas de aliado). Índice 588, smoke 3. Se
 PASO 228-230: auditorías 151-153 (cierre de límites en el oráculo: misiones/victoria/guardas, orden de modificación de tiradas, Tenaz). Índice 665 con ancla propia, 99 sin ancla declaradas, smoke 3.
 PASO 231: auditoría 154 (cambio de Postura 471).
 PASO 232: auditoría 155 (reactivas de aliado: movimiento + ataque posterior; corrige que el ataque de Paz Vizsla era obligatorio). Motor cambiado (attack.js), no en el artefacto.
+PASO 233: auditoría 156 (General Anakin 117: cambio de Postura + ataque posterior).

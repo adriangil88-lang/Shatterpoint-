@@ -835,3 +835,7 @@ No testables o sin datos: 870-874/904-908/873/887/895/901 (no hay efectos de tur
 - **FALLO REAL corregido** (attack.js, allyTargetedReact): el ataque a distancia de Paz Vizsla («puede hacer un ataque») se hacía SIEMPRE sin preguntar; ahora se ofrece como decisión del jugador (REACTION ally_wounded_atk), igual que el de Dooku. El oráculo lo detecta si se quita (mutante).
 - Mutaciones 4/5 detectadas (sin pregunta, 6 dados, Dooku sin comprobar enzarce, …); sobrevive «Paz ataca aunque enzarzado con el atacante» = EQUIVALENTE (la comprobación de «enzarzado con cualquiera» ya lo cubre).
 - Límites: no se mide el resultado del ataque posterior; la geometría de enzarce/alcance/LOS es la del motor (medida en otros oráculos).
+
+## Auditoría 156 — General Anakin Skywalker, «I'm Going to End This» (117)
+- `oracle156.mjs` (3 000 escenas; 1 995 con Fuerza ≥ 2; 1 353 usadas; 953 con cambio de Postura, 400 sin cambio; 1 019 con ataque posterior): se ofrece sólo con Fuerza ≥ 2, cuesta 2, el cambio de Postura es opcional, el ataque posterior es opcional y usa los dados de la cara ACTIVA tras el cambio (8 o 7), y no se vuelve a ofrecer tras usarla. 0 violaciones; mutaciones 2/3 (cobra 0; no cambia la postura); sobrevive «no filtrar la opción tras usarla» = EQUIVALENTE (markT ya impide repetirla).
+- Límite: no se mide el resultado del ataque posterior.
