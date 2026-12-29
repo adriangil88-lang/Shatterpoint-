@@ -1335,3 +1335,4 @@ PASO 234: auditoría 157 (Krennic y Vader Fallen Master: efectos de final de act
 PASO 235: auditoría 158 (Boba Fett Dead or Alive; duda lockTurn Krennic).
 PASO 236: auditoría 159 (Veers We Are The Storm).
 PASO 237: auditoría 160 (Forest Dwellers y K-2SO Goodbye).
+PASO 238: auditoría 161 (K-2SO Goodbye reactivo).
