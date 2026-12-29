@@ -1312,3 +1312,4 @@ PASO 209: auditoría 132 (repetición del atacante IG-88B 1236). Sin cambios de 
 PASO 210: auditoría 133 (reactivas después de resolver el ataque 1259/1266-1267). Sin cambios de motor. Local, sin push.
 PASO 211: auditoría 134 (árbol de combate 1105-1108). Sin cambios de motor. Local, sin push.
 PASO 212: auditoría 135 (Punto de fractura 928-929). Sin cambios de motor. Local, sin push.
+PASO 213: auditoría 136 (coste variable de Fuerza 438). Sin cambios de motor. Local, sin push.
