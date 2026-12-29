@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-29T03:58:53.589Z",
+ "fecha": "2026-12-29T05:36:24.546Z",
  "frases": 1616,
  "porEstado": {
   "no_normativa": 851,
@@ -25,12 +25,12 @@
   }
  ],
  "cubiertas": 764,
- "conAnclaEstrecha": 166,
- "soloAnclasAmplias": 598,
- "conAserciónPuestaAEsaFrase": 588,
- "anclasDistintas": 475,
- "anclasAmplias": 356,
- "pruebasEjecutadas": 103,
+ "conAnclaEstrecha": 175,
+ "soloAnclasAmplias": 589,
+ "conAserciónPuestaAEsaFrase": 665,
+ "anclasDistintas": 478,
+ "anclasAmplias": 360,
+ "pruebasEjecutadas": 106,
  "autoprueba": [
   {
    "corrupcion": "estado vacío",
@@ -152,8 +152,152 @@
    "pregunta": "¿Hay algún caso real de LOS rozando una esquina que el motor resuelva distinto de la mesa?"
   }
  ],
+ "sinAnclaPropia": [
+  {
+   "categoria": "descriptiva",
+   "motivo": "encabezado, definición o enumeración sin comportamiento medible de forma independiente (los comportamientos que anuncian están anclados en sus frases normativas)",
+   "frases": [
+    274,
+    287,
+    302,
+    307,
+    309,
+    310,
+    311,
+    320,
+    430,
+    431,
+    442,
+    531,
+    669,
+    670,
+    671,
+    685,
+    686,
+    713,
+    726,
+    729,
+    737,
+    738,
+    741,
+    750,
+    751,
+    759,
+    781,
+    853,
+    930,
+    934,
+    982,
+    998,
+    1044,
+    1199,
+    1309,
+    1327,
+    1331,
+    1373,
+    1399,
+    1557
+   ]
+  },
+  {
+   "categoria": "no-reglas",
+   "motivo": "créditos, título de tabla o nombre de bando que la extracción del PDF cuenta como frase",
+   "frases": [
+    408,
+    409,
+    617,
+    626
+   ]
+  },
+  {
+   "categoria": "física/mesa",
+   "motivo": "colocación de terreno, orientación de cartas o pacto entre jugadores: no hay comportamiento del motor que medir (la línea de visión 1381-1383 se mide por muestreo en los oráculos de LOS, con límite declarado)",
+   "frases": [
+    796,
+    803,
+    805,
+    843,
+    1376,
+    1381,
+    1383
+   ]
+  },
+  {
+   "categoria": "misión",
+   "motivo": "dependen de las reglas especiales de cada Set de Misión (cada set define su ficha de Objetivo prioritario y sus reglas): no hay comportamiento fijo común; los 5 sets se comprueban en estructura (oracle151)",
+   "frases": [
+    305,
+    808,
+    809,
+    810,
+    833,
+    834,
+    864
+   ]
+  },
+  {
+   "categoria": "sin datos",
+   "motivo": "efectos «que no son de ningún jugador» o dos efectos simultáneos de jugadores distintos o pares «puede/no puede» en conflicto: no existe ningún caso en los datos; la ausencia de efectos de turno y de quitar dados se vigila en oracle151 (guardas)",
+   "frases": [
+    687,
+    885,
+    887,
+    888,
+    893,
+    895,
+    896,
+    899,
+    901,
+    902,
+    979,
+    980,
+    987,
+    988,
+    1268,
+    1269,
+    1468,
+    1469,
+    1482,
+    1484,
+    1485,
+    1492,
+    1493,
+    1498,
+    1499,
+    1512,
+    1513,
+    1521,
+    1522,
+    1525,
+    1527,
+    1528,
+    1533,
+    1534
+   ]
+  },
+  {
+   "categoria": "duda/cubierta-amplia",
+   "motivo": "420: 18 reactivas con coste indicado «false» (duda para una persona, tratadas con coste 0); 679/1021: alcance medido desde el objeto que usa/es colocado: lo ejercitan todas las capacidades con alcance y oracle106 (excepción), sin prueba dedicada del caso por defecto",
+   "frases": [
+    420,
+    679,
+    1021
+   ]
+  },
+  {
+   "categoria": "decisión del jugador/interfaz",
+   "motivo": "788 elección del Set de Misión (decisión de interfaz declarada), 847 enumeración de formas de recibir Predominio, 960 reglas que otorgan acciones (parcial en oracle139), 1159 orden libre de los efectos dentro de una opción del árbol (lo elige el jugador)",
+   "frases": [
+    788,
+    847,
+    960,
+    1159
+   ]
+  }
+ ],
  "limites": [
-  "La cobertura de la mayoría de frases se ancla por CLÚSTER/tema (sección del reglamento), no una aserción por frase: 598 de 764 frases cubiertas dependen solo de anclas citadas por más de 6 frases; 166 tienen algún ancla estrecha y solo 588 tienen una aserción puesta a mano a esa frase (tools/test_sentences.mjs). Esto NO demuestra una aserción por frase.",
+  "FRASES SIN ANCLA PROPIA (99 de 764 cubiertas): TODAS están declaradas en sinAnclaPropia con categoría y motivo; el oráculo falla si aparece una sin declarar o si una declarada ya tiene ancla.",
+  "La cobertura de la mayoría de frases se ancla por CLÚSTER/tema (sección del reglamento), no una aserción por frase: 589 de 764 frases cubiertas dependen solo de anclas citadas por más de 6 frases; 175 tienen algún ancla estrecha y solo 665 tienen una aserción puesta a mano a esa frase (tools/test_sentences.mjs). Esto NO demuestra una aserción por frase.",
   "La asignación frase→clúster procede de rangos de índice puestos a mano (audit/clusters.py) tras leer todo el reglamento; un error de rango asignaría anclas del tema equivocado y este oráculo no lo detecta.",
   "Las anclas O<nn># leen el último audit_selfplay_std.json; el oráculo del índice no relanza las partidas IA vs IA (se ejecutan en cada auditoría).",
   "Las 851 frases no_normativa se clasifican por heurística (págs. 1-5, pies, arte, ejemplos con personajes concretos, narrativa, fragmentos <18 caracteres y la hoja de referencia p.40 que repite otras secciones); una frase normativa mal marcada como ejemplo quedaría sin vigilar.",

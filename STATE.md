@@ -1327,3 +1327,4 @@ PASO 224: auditoría 147 (892 final de activación Vader; 884 tácticas antes de
 PASO 225: auditoría 148 (1264-1265 orden atacante→defensor en reactivas). Índice 584, smoke 3.
 PASO 226: auditoría 149 (1209-1210 reactivas al ser blanco). Índice 586, smoke 3.
 PASO 227: auditoría 150 (677-678 reactivas de aliado). Índice 588, smoke 3. Serie cerrada: sólo quedan frases descriptivas/no testables.
+PASO 228-230: auditorías 151-153 (cierre de límites en el oráculo: misiones/victoria/guardas, orden de modificación de tiradas, Tenaz). Índice 665 con ancla propia, 99 sin ancla declaradas, smoke 3.

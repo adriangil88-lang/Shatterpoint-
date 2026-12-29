@@ -2410,11 +2410,14 @@
 "cl": "MISION-SET",
 "st": "cubierta",
 "a": [
+"T:oracle151",
 "O21#mision-fases",
 "O21#mision-ids",
 "O21#mision-tamano"
 ],
-"own": []
+"own": [
+"T:oracle151"
+]
 },
 {
 "i": 268,
@@ -2424,11 +2427,14 @@
 "cl": "MISION-SET",
 "st": "cubierta",
 "a": [
+"T:oracle151",
 "O21#mision-fases",
 "O21#mision-ids",
 "O21#mision-tamano"
 ],
-"own": []
+"own": [
+"T:oracle151"
+]
 },
 {
 "i": 269,
@@ -2438,11 +2444,14 @@
 "cl": "VICTORIA",
 "st": "cubierta",
 "a": [
+"T:oracle151",
 "O20#victoria-cuenta",
 "O20#victoria-partida",
 "O20#victoria-uno"
 ],
-"own": []
+"own": [
+"T:oracle151"
+]
 },
 {
 "i": 270,
@@ -2470,11 +2479,14 @@
 "cl": "VICTORIA",
 "st": "cubierta",
 "a": [
+"T:oracle151",
 "O20#victoria-cuenta",
 "O20#victoria-partida",
 "O20#victoria-uno"
 ],
-"own": []
+"own": [
+"T:oracle151"
+]
 },
 {
 "i": 273,
@@ -4662,6 +4674,7 @@
 "cl": "CAPACIDADES",
 "st": "cubierta",
 "a": [
+"T:oracle151",
 "R:118",
 "R:119",
 "R:120",
@@ -4674,7 +4687,9 @@
 "O15#datos-activas-reactivas",
 "O15#tactica-tipo"
 ],
-"own": []
+"own": [
+"T:oracle151"
+]
 },
 {
 "i": 425,
@@ -4752,6 +4767,7 @@
 "cl": "CAPACIDADES",
 "st": "cubierta",
 "a": [
+"T:oracle151",
 "R:118",
 "R:119",
 "R:120",
@@ -4764,7 +4780,9 @@
 "O15#datos-activas-reactivas",
 "O15#tactica-tipo"
 ],
-"own": []
+"own": [
+"T:oracle151"
+]
 },
 {
 "i": 430,
@@ -8827,6 +8845,7 @@
 "cl": "MEDICION",
 "st": "cubierta",
 "a": [
+"T:oracle145",
 "S:MED.vertical-ignorada",
 "S:MED.desde-peana",
 "S:MED.alcance1-grosor",
@@ -8838,7 +8857,9 @@
 "R:285",
 "O12#datos-cinco-alcances"
 ],
-"own": []
+"own": [
+"T:oracle145"
+]
 },
 {
 "i": 737,
@@ -11206,6 +11227,7 @@
 "cl": "TURNO",
 "st": "cubierta",
 "a": [
+"T:oracle151",
 "O10#turno-alterna",
 "O10#activar-descarte",
 "O10#revelar-top",
@@ -11217,7 +11239,9 @@
 "R:425",
 "R:426"
 ],
-"own": []
+"own": [
+"T:oracle151"
+]
 },
 {
 "i": 871,
@@ -11227,6 +11251,7 @@
 "cl": "TURNO",
 "st": "cubierta",
 "a": [
+"T:oracle151",
 "O10#turno-alterna",
 "O10#activar-descarte",
 "O10#revelar-top",
@@ -11238,7 +11263,9 @@
 "R:425",
 "R:426"
 ],
-"own": []
+"own": [
+"T:oracle151"
+]
 },
 {
 "i": 872,
@@ -11257,6 +11284,7 @@
 "cl": "TURNO",
 "st": "cubierta",
 "a": [
+"T:oracle151",
 "O10#turno-alterna",
 "O10#activar-descarte",
 "O10#revelar-top",
@@ -11268,7 +11296,9 @@
 "R:425",
 "R:426"
 ],
-"own": []
+"own": [
+"T:oracle151"
+]
 },
 {
 "i": 874,
@@ -11278,6 +11308,7 @@
 "cl": "TURNO",
 "st": "cubierta",
 "a": [
+"T:oracle151",
 "O10#turno-alterna",
 "O10#activar-descarte",
 "O10#revelar-top",
@@ -11289,7 +11320,9 @@
 "R:425",
 "R:426"
 ],
-"own": []
+"own": [
+"T:oracle151"
+]
 },
 {
 "i": 875,
@@ -11818,6 +11851,7 @@
 "cl": "TURNO",
 "st": "cubierta",
 "a": [
+"T:oracle151",
 "O10#turno-alterna",
 "O10#activar-descarte",
 "O10#revelar-top",
@@ -11829,7 +11863,9 @@
 "R:425",
 "R:426"
 ],
-"own": []
+"own": [
+"T:oracle151"
+]
 },
 {
 "i": 905,
@@ -11839,6 +11875,7 @@
 "cl": "TURNO",
 "st": "cubierta",
 "a": [
+"T:oracle151",
 "O10#turno-alterna",
 "O10#activar-descarte",
 "O10#revelar-top",
@@ -11850,7 +11887,9 @@
 "R:425",
 "R:426"
 ],
-"own": []
+"own": [
+"T:oracle151"
+]
 },
 {
 "i": 906,
@@ -11869,6 +11908,7 @@
 "cl": "TURNO",
 "st": "cubierta",
 "a": [
+"T:oracle151",
 "O10#turno-alterna",
 "O10#activar-descarte",
 "O10#revelar-top",
@@ -11880,7 +11920,9 @@
 "R:425",
 "R:426"
 ],
-"own": []
+"own": [
+"T:oracle151"
+]
 },
 {
 "i": 908,
@@ -11890,6 +11932,7 @@
 "cl": "TURNO",
 "st": "cubierta",
 "a": [
+"T:oracle151",
 "O10#turno-alterna",
 "O10#activar-descarte",
 "O10#revelar-top",
@@ -11901,7 +11944,9 @@
 "R:425",
 "R:426"
 ],
-"own": []
+"own": [
+"T:oracle151"
+]
 },
 {
 "i": 909,
@@ -14382,12 +14427,17 @@
 "cl": "MOV-GENERAL",
 "st": "cubierta",
 "a": [
+"T:oracle79",
+"T:oracle106",
 "R:527",
 "R:539",
 "S:MOV.dentro-campo",
 "O12#empuja-escenario-vivo"
 ],
-"own": []
+"own": [
+"T:oracle79",
+"T:oracle106"
+]
 },
 {
 "i": 1044,
@@ -15823,6 +15873,8 @@
 "cl": "ATAQUE-TIPOS-TRABAR",
 "st": "cubierta",
 "a": [
+"T:oracle146",
+"T:oracle144",
 "R:609",
 "R:610",
 "R:612",
@@ -15843,7 +15895,10 @@
 "S:TRAB.alcance2-nivel-los",
 "S:TRAB.sin-los-no-trabado"
 ],
-"own": []
+"own": [
+"T:oracle146",
+"T:oracle144"
+]
 },
 {
 "i": 1115,
@@ -15952,6 +16007,8 @@
 "cl": "ATAQUE-TIPOS-TRABAR",
 "st": "cubierta",
 "a": [
+"T:oracle146",
+"T:oracle144",
 "R:609",
 "R:610",
 "R:612",
@@ -15972,7 +16029,10 @@
 "S:TRAB.alcance2-nivel-los",
 "S:TRAB.sin-los-no-trabado"
 ],
-"own": []
+"own": [
+"T:oracle146",
+"T:oracle144"
+]
 },
 {
 "i": 1119,
@@ -16470,6 +16530,7 @@
 "cl": "PUNTUACIONES",
 "st": "cubierta",
 "a": [
+"T:oracle146",
 "O16#exitos-suma",
 "O16#bloqueos-cuenta",
 "O16#criticos-cuenta",
@@ -16479,7 +16540,9 @@
 "R:711",
 "R:712"
 ],
-"own": []
+"own": [
+"T:oracle146"
+]
 },
 {
 "i": 1150,
@@ -17976,6 +18039,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle151",
 "R:684",
 "R:685",
 "R:689",
@@ -17994,7 +18058,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle151"
+]
 },
 {
 "i": 1219,
@@ -18004,6 +18070,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle151",
 "R:684",
 "R:685",
 "R:689",
@@ -18022,7 +18089,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle151"
+]
 },
 {
 "i": 1220,
@@ -18121,6 +18190,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle151",
 "R:684",
 "R:685",
 "R:689",
@@ -18139,7 +18209,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle151"
+]
 },
 {
 "i": 1226,
@@ -18149,6 +18221,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle151",
 "R:684",
 "R:685",
 "R:689",
@@ -18167,7 +18240,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle151"
+]
 },
 {
 "i": 1227,
@@ -18266,6 +18341,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle152",
 "R:684",
 "R:685",
 "R:689",
@@ -18284,7 +18360,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle152"
+]
 },
 {
 "i": 1233,
@@ -18294,6 +18372,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle152",
 "R:684",
 "R:685",
 "R:689",
@@ -18312,7 +18391,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle152"
+]
 },
 {
 "i": 1234,
@@ -18331,6 +18412,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle152",
 "R:684",
 "R:685",
 "R:689",
@@ -18349,7 +18431,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle152"
+]
 },
 {
 "i": 1236,
@@ -18390,6 +18474,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle152",
 "R:684",
 "R:685",
 "R:689",
@@ -18408,7 +18493,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle152"
+]
 },
 {
 "i": 1238,
@@ -18418,6 +18505,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle152",
 "R:684",
 "R:685",
 "R:689",
@@ -18436,7 +18524,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle152"
+]
 },
 {
 "i": 1239,
@@ -18446,6 +18536,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle152",
 "R:684",
 "R:685",
 "R:689",
@@ -18464,7 +18555,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle152"
+]
 },
 {
 "i": 1240,
@@ -18483,6 +18576,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle152",
 "R:684",
 "R:685",
 "R:689",
@@ -18501,7 +18595,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle152"
+]
 },
 {
 "i": 1242,
@@ -18511,6 +18607,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle152",
 "R:684",
 "R:685",
 "R:689",
@@ -18529,7 +18626,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle152"
+]
 },
 {
 "i": 1243,
@@ -21633,6 +21732,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle128",
 "R:684",
 "R:685",
 "R:689",
@@ -21651,7 +21751,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle128"
+]
 },
 {
 "i": 1409,
@@ -21661,6 +21763,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle149",
 "R:684",
 "R:685",
 "R:689",
@@ -21679,7 +21782,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle149"
+]
 },
 {
 "i": 1410,
@@ -21689,6 +21794,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle149",
 "R:684",
 "R:685",
 "R:689",
@@ -21707,7 +21813,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle149"
+]
 },
 {
 "i": 1411,
@@ -21726,6 +21834,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle129",
 "R:684",
 "R:685",
 "R:689",
@@ -21744,7 +21853,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle129"
+]
 },
 {
 "i": 1413,
@@ -21754,6 +21865,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle129",
 "R:684",
 "R:685",
 "R:689",
@@ -21772,7 +21884,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle129"
+]
 },
 {
 "i": 1414,
@@ -21800,6 +21914,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle130",
 "R:684",
 "R:685",
 "R:689",
@@ -21818,7 +21933,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle130"
+]
 },
 {
 "i": 1417,
@@ -21837,6 +21954,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle151",
 "R:684",
 "R:685",
 "R:689",
@@ -21855,7 +21973,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle151"
+]
 },
 {
 "i": 1419,
@@ -21865,6 +21985,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle151",
 "R:684",
 "R:685",
 "R:689",
@@ -21883,7 +22004,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle151"
+]
 },
 {
 "i": 1420,
@@ -21893,6 +22016,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle129",
 "R:684",
 "R:685",
 "R:689",
@@ -21911,7 +22035,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle129"
+]
 },
 {
 "i": 1421,
@@ -21939,6 +22065,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle131",
 "R:684",
 "R:685",
 "R:689",
@@ -21957,7 +22084,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle131"
+]
 },
 {
 "i": 1424,
@@ -21976,6 +22105,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle151",
 "R:684",
 "R:685",
 "R:689",
@@ -21994,7 +22124,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle151"
+]
 },
 {
 "i": 1426,
@@ -22004,6 +22136,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle151",
 "R:684",
 "R:685",
 "R:689",
@@ -22022,7 +22155,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle151"
+]
 },
 {
 "i": 1427,
@@ -22032,6 +22167,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle129",
 "R:684",
 "R:685",
 "R:689",
@@ -22050,7 +22186,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle129"
+]
 },
 {
 "i": 1428,
@@ -22060,6 +22198,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle129",
 "R:684",
 "R:685",
 "R:689",
@@ -22078,7 +22217,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle129"
+]
 },
 {
 "i": 1429,
@@ -22106,6 +22247,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle152",
 "R:684",
 "R:685",
 "R:689",
@@ -22124,7 +22266,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle152"
+]
 },
 {
 "i": 1432,
@@ -22134,6 +22278,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle152",
 "R:684",
 "R:685",
 "R:689",
@@ -22152,7 +22297,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle152"
+]
 },
 {
 "i": 1433,
@@ -22171,6 +22318,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle152",
 "R:684",
 "R:685",
 "R:689",
@@ -22189,7 +22337,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle152"
+]
 },
 {
 "i": 1435,
@@ -22199,6 +22349,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle152",
 "R:684",
 "R:685",
 "R:689",
@@ -22217,7 +22368,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle152"
+]
 },
 {
 "i": 1436,
@@ -22227,6 +22380,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle152",
 "R:684",
 "R:685",
 "R:689",
@@ -22245,7 +22399,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle152"
+]
 },
 {
 "i": 1437,
@@ -22255,6 +22411,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle152",
 "R:684",
 "R:685",
 "R:689",
@@ -22273,7 +22430,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle152"
+]
 },
 {
 "i": 1438,
@@ -22283,6 +22442,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle152",
 "R:684",
 "R:685",
 "R:689",
@@ -22301,7 +22461,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle152"
+]
 },
 {
 "i": 1439,
@@ -22320,6 +22482,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle152",
 "R:684",
 "R:685",
 "R:689",
@@ -22338,7 +22501,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle152"
+]
 },
 {
 "i": 1441,
@@ -22348,6 +22513,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle152",
 "R:684",
 "R:685",
 "R:689",
@@ -22366,7 +22532,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle152"
+]
 },
 {
 "i": 1442,
@@ -22376,6 +22544,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle152",
 "R:684",
 "R:685",
 "R:689",
@@ -22394,7 +22563,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle152"
+]
 },
 {
 "i": 1443,
@@ -22404,6 +22575,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle152",
 "R:684",
 "R:685",
 "R:689",
@@ -22422,7 +22594,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle152"
+]
 },
 {
 "i": 1444,
@@ -22756,6 +22930,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle133",
 "R:684",
 "R:685",
 "R:689",
@@ -22774,7 +22949,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle133"
+]
 },
 {
 "i": 1459,
@@ -22784,6 +22961,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle143",
 "R:684",
 "R:685",
 "R:689",
@@ -22802,7 +22980,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle143"
+]
 },
 {
 "i": 1460,
@@ -22812,6 +22992,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle143",
 "R:684",
 "R:685",
 "R:689",
@@ -22830,7 +23011,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle143"
+]
 },
 {
 "i": 1461,
@@ -22840,6 +23023,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle143",
 "R:684",
 "R:685",
 "R:689",
@@ -22858,7 +23042,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle143"
+]
 },
 {
 "i": 1462,
@@ -22868,6 +23054,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle143",
 "R:684",
 "R:685",
 "R:689",
@@ -22886,7 +23073,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle143"
+]
 },
 {
 "i": 1463,
@@ -22896,6 +23085,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle148",
 "R:684",
 "R:685",
 "R:689",
@@ -22914,7 +23104,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle148"
+]
 },
 {
 "i": 1464,
@@ -22924,6 +23116,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle148",
 "R:684",
 "R:685",
 "R:689",
@@ -22942,7 +23135,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle148"
+]
 },
 {
 "i": 1465,
@@ -22952,6 +23147,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle133",
 "R:684",
 "R:685",
 "R:689",
@@ -22970,7 +23166,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle133"
+]
 },
 {
 "i": 1466,
@@ -22980,6 +23178,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle133",
 "R:684",
 "R:685",
 "R:689",
@@ -22998,7 +23197,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle133"
+]
 },
 {
 "i": 1467,
@@ -23430,6 +23631,7 @@
 "cl": "TURNO",
 "st": "cubierta",
 "a": [
+"T:oracle147",
 "O10#turno-alterna",
 "O10#activar-descarte",
 "O10#revelar-top",
@@ -23441,7 +23643,9 @@
 "R:425",
 "R:426"
 ],
-"own": []
+"own": [
+"T:oracle147"
+]
 },
 {
 "i": 1490,
@@ -23451,6 +23655,7 @@
 "cl": "TURNO",
 "st": "cubierta",
 "a": [
+"T:oracle147",
 "O10#turno-alterna",
 "O10#activar-descarte",
 "O10#revelar-top",
@@ -23462,7 +23667,9 @@
 "R:425",
 "R:426"
 ],
-"own": []
+"own": [
+"T:oracle147"
+]
 },
 {
 "i": 1491,
@@ -23532,6 +23739,7 @@
 "cl": "TURNO",
 "st": "cubierta",
 "a": [
+"T:oracle151",
 "O10#turno-alterna",
 "O10#activar-descarte",
 "O10#revelar-top",
@@ -23543,7 +23751,9 @@
 "R:425",
 "R:426"
 ],
-"own": []
+"own": [
+"T:oracle151"
+]
 },
 {
 "i": 1496,
@@ -23553,6 +23763,7 @@
 "cl": "TURNO",
 "st": "cubierta",
 "a": [
+"T:oracle151",
 "O10#turno-alterna",
 "O10#activar-descarte",
 "O10#revelar-top",
@@ -23564,7 +23775,9 @@
 "R:425",
 "R:426"
 ],
-"own": []
+"own": [
+"T:oracle151"
+]
 },
 {
 "i": 1497,
@@ -23796,6 +24009,7 @@
 "cl": "TURNO",
 "st": "cubierta",
 "a": [
+"T:oracle127",
 "O10#turno-alterna",
 "O10#activar-descarte",
 "O10#revelar-top",
@@ -23807,7 +24021,9 @@
 "R:425",
 "R:426"
 ],
-"own": []
+"own": [
+"T:oracle127"
+]
 },
 {
 "i": 1510,
@@ -23817,6 +24033,7 @@
 "cl": "TURNO",
 "st": "cubierta",
 "a": [
+"T:oracle127",
 "O10#turno-alterna",
 "O10#activar-descarte",
 "O10#revelar-top",
@@ -23828,7 +24045,9 @@
 "R:425",
 "R:426"
 ],
-"own": []
+"own": [
+"T:oracle127"
+]
 },
 {
 "i": 1511,
@@ -23931,6 +24150,7 @@
 "cl": "TURNO",
 "st": "cubierta",
 "a": [
+"T:oracle147",
 "O10#turno-alterna",
 "O10#activar-descarte",
 "O10#revelar-top",
@@ -23942,7 +24162,9 @@
 "R:425",
 "R:426"
 ],
-"own": []
+"own": [
+"T:oracle147"
+]
 },
 {
 "i": 1518,
@@ -23952,6 +24174,7 @@
 "cl": "TURNO",
 "st": "cubierta",
 "a": [
+"T:oracle147",
 "O10#turno-alterna",
 "O10#activar-descarte",
 "O10#revelar-top",
@@ -23963,7 +24186,9 @@
 "R:425",
 "R:426"
 ],
-"own": []
+"own": [
+"T:oracle147"
+]
 },
 {
 "i": 1519,
@@ -24147,6 +24372,7 @@
 "cl": "TURNO",
 "st": "cubierta",
 "a": [
+"T:oracle151",
 "O10#turno-alterna",
 "O10#activar-descarte",
 "O10#revelar-top",
@@ -24158,7 +24384,9 @@
 "R:425",
 "R:426"
 ],
-"own": []
+"own": [
+"T:oracle151"
+]
 },
 {
 "i": 1531,
@@ -24168,6 +24396,7 @@
 "cl": "TURNO",
 "st": "cubierta",
 "a": [
+"T:oracle151",
 "O10#turno-alterna",
 "O10#activar-descarte",
 "O10#revelar-top",
@@ -24179,7 +24408,9 @@
 "R:425",
 "R:426"
 ],
-"own": []
+"own": [
+"T:oracle151"
+]
 },
 {
 "i": 1532,
@@ -24471,6 +24702,7 @@
 "cl": "PALABRAS-CLAVE",
 "st": "cubierta",
 "a": [
+"T:oracle145",
 "R:941",
 "R:942",
 "R:944",
@@ -24482,7 +24714,9 @@
 "O43#t-tenaz-total",
 "O44#i-estado-inmune"
 ],
-"own": []
+"own": [
+"T:oracle145"
+]
 },
 {
 "i": 1550,
@@ -24591,6 +24825,7 @@
 "cl": "PALABRAS-CLAVE",
 "st": "cubierta",
 "a": [
+"T:oracle153",
 "R:941",
 "R:942",
 "R:944",
@@ -24602,7 +24837,9 @@
 "O43#t-tenaz-total",
 "O44#i-estado-inmune"
 ],
-"own": []
+"own": [
+"T:oracle153"
+]
 },
 {
 "i": 1557,
