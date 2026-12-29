@@ -906,3 +906,9 @@ No testables o sin datos: 870-874/904-908/873/887/895/901 (no hay efectos de tur
 - `oracle170.mjs`: 0 violaciones; mutaciones 7/7 (quitar Countless, 2 Lesiones, texto de Lobot, palabra de Padmé, nombre de habilidad de Sabé y dos del motor: no retirar Herida / no sumar Lesión).
 - Límite: comparación por palabras (no por frase ni iconos); sólo las 56 cartas con texto en DOC50; páginas de listas y Posturas (13-15, 39-48) quedan para la 171.
 - Efecto colateral: el oráculo 72 (modelo independiente del ataque) rechazaba siempre la reacción nueva; ahora elige «no usar» (REACT_SKIP) porque su modelo no incluye reacciones. 0 violaciones; índice 665/8/8/0.
+
+## Auditoría 171 — Posturas actualizadas de DOC50 (págs. 13-15 y 39-48) frente a `stanceData`
+- 37 Posturas (de 13 páginas) transcritas a ojo a `audit/doc50_stances.json`: alcance, ataque/defensa de distancia y cuerpo a cuerpo, y las filas de las tres tablas (etiqueta + conteo de golpe/crítico/bloqueo/otros iconos). Dos desacuerdos iniciales eran lecturas mías (Anakin «Djem So» fila 1 = crítico; Cody armadura «1-2»), resueltos ampliando la imagen a 260 dpi.
+- **37/37 coinciden con los datos: el motor ya sigue las Posturas actualizadas.** Sin cambios de datos ni de motor. `oracle171.mjs`: 0 violaciones; mutaciones 7/7.
+- Duda nueva (dentro del índice, `dudas`): **501st Clone Troopers tiene dos Posturas con el mismo nombre «Advanced Combat Training»**: la A es la de DOC50 y la B es una versión anterior con otras tablas; sin imagen local de la carta de Postura no se puede decidir si la B existe de verdad.
+- Límite: árbol de combate (nodos) no comparado; las demás Posturas no tienen imagen local.
