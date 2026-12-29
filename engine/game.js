@@ -396,7 +396,7 @@ function apply0(g,act){
     if(found){const T=P.units[found.unit];T.priority=true;announce(g,`${T.name} recibe una ficha de Objetivo Prioritario y el Mazo de Órdenes se baraja.`);}
     else announce(g,'No hay Unidad en el Mazo de Órdenes: no se coloca ficha y se baraja el Mazo.');
     g.pending=null;toOrderChoice(g);return g;}
-  const ok=legalActions(g).some(a=>a.type===act.type&&(a.unit===undefined||a.unit===act.unit)&&(act.type!=='ACTION'||a.action===act.action));
+  const ok=legalActions(g).some(a=>a.type===act.type&&(a.unit===undefined||a.unit===act.unit)&&(act.type!=='ACTION'||a.action===act.action)&&(act.type!=='ATTACK'||(a.kind===act.kind&&a.target===act.target&&!!a.fort===!!act.fort)));
   if(!ok)throw new Error('Acción ilegal '+JSON.stringify(act));
   if(g.pending&&g.pending.type==='ACTIVATION'&&act.type!=='END_ACTIVATION'){applyAct(g,act);return g;}
   const p=g.active,P=g.players[p];let revealedNow=false;

@@ -17534,6 +17534,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle128",
 "R:684",
 "R:685",
 "R:689",
@@ -17552,7 +17553,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle128"
+]
 },
 {
 "i": 1202,
@@ -17571,6 +17574,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle128",
 "R:684",
 "R:685",
 "R:689",
@@ -17589,7 +17593,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle128"
+]
 },
 {
 "i": 1204,
@@ -17608,6 +17614,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle128",
 "R:684",
 "R:685",
 "R:689",
@@ -17626,7 +17633,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle128"
+]
 },
 {
 "i": 1206,
@@ -17636,6 +17645,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle128",
 "R:684",
 "R:685",
 "R:689",
@@ -17654,7 +17664,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle128"
+]
 },
 {
 "i": 1207,
@@ -17673,6 +17685,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle128",
 "R:684",
 "R:685",
 "R:689",
@@ -17691,7 +17704,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle128"
+]
 },
 {
 "i": 1209,
@@ -21332,6 +21347,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle128",
 "R:684",
 "R:685",
 "R:689",
@@ -21350,7 +21366,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle128"
+]
 },
 {
 "i": 1402,
@@ -21369,6 +21387,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle128",
 "R:684",
 "R:685",
 "R:689",
@@ -21387,7 +21406,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle128"
+]
 },
 {
 "i": 1404,
@@ -21406,6 +21427,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle128",
 "R:684",
 "R:685",
 "R:689",
@@ -21424,7 +21446,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle128"
+]
 },
 {
 "i": 1406,
@@ -21434,6 +21458,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle128",
 "R:684",
 "R:685",
 "R:689",
@@ -21452,7 +21477,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle128"
+]
 },
 {
 "i": 1407,
