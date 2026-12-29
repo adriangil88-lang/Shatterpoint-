@@ -4954,13 +4954,16 @@
 "cl": "FUERZA-COSTE",
 "st": "cubierta",
 "a": [
+"T:oracle141",
 "O13#coste-capacidad",
 "O13#coste-variable-extra",
 "O13#fuerza-rango",
 "O15#uso-limite-turno",
 "O15#reactiva-una-por-evento"
 ],
-"own": []
+"own": [
+"T:oracle141"
+]
 },
 {
 "i": 441,
