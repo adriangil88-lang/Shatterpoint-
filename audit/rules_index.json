@@ -17861,6 +17861,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle130",
 "R:684",
 "R:685",
 "R:689",
@@ -17879,7 +17880,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle130"
+]
 },
 {
 "i": 1217,

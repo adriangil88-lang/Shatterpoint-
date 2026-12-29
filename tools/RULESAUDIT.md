@@ -745,3 +745,7 @@ Límites: sólo hay efectos de jugador del jugador activo (no hay del rival ni �
 ## Auditoría 129 — ATAQUE-SECUENCIA: reservas iniciales y tirada (1212, 1213, 1220, 1228, 1229)
 `tools/oracle129.mjs`: 180 ataques (36 a distancia, 144 cuerpo a cuerpo) de unidades sin efectos sobre dados; dados de ataque = puntuación de ataque del arma, dados de defensa = puntuación de defensa, una sola tirada inicial, caras válidas, tipo/atacante/blanco en el registro. 0 violaciones; mutaciones 6/6 (una, "tipo erróneo", sobrevivió al principio → añadida la comprobación de `kind`).
 Límites: 1216-1226 (efectos que añaden/retiran dados) y 1232-1244 (modificar tiradas) NO se anclan: el pool sin efectos sólo produce una petición MODIFY_ROLLS 6A y no ejercita añadir/retirar/cambiar/repetir ni el orden atacante/defensor; 1259-1269 pendientes.
+
+## Auditoría 130 — ATAQUE-SECUENCIA: efectos que añaden dados al ataque (1216)
+`tools/oracle130.mjs`: 432 ataques con The Mandalorian/Paploo (+2 por enemigo no Herido, distinto del blanco, trabado con la Unidad; reactiva usada o rechazada), Savage Opress (+2 inherente contra Primary) y CC-3714 Fil (+2 reactiva contra Primary); dados totales = arma + aportaciones. 0 violaciones; mutaciones 6/6.
+Límites (dentro del oráculo): 1218/1225 (retirar dados), 1223 (añadir dados de defensa), orden entre varios efectos y 1232-1244 (modificar tiradas) siguen sin anclar; la condición de rol de la reactiva de Fil no tiene mutante propio.
