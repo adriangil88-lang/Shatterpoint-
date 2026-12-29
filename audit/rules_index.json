@@ -17779,6 +17779,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle149",
 "R:684",
 "R:685",
 "R:689",
@@ -17797,7 +17798,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle149"
+]
 },
 {
 "i": 1210,
@@ -17807,6 +17810,7 @@
 "cl": "ATAQUE-SECUENCIA",
 "st": "cubierta",
 "a": [
+"T:oracle149",
 "R:684",
 "R:685",
 "R:689",
@@ -17825,7 +17829,9 @@
 "O#paso7-exitos",
 "O#paso7-bloqueos"
 ],
-"own": []
+"own": [
+"T:oracle149"
+]
 },
 {
 "i": 1211,
