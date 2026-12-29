@@ -1344,3 +1344,4 @@ PASO 243: auditoría 166 (cartas de Misión vs imágenes).
 PASO 244: auditoría 167 (Stamina/Durability vs cartas; sin errores: las 3 diferencias eran DOC50 v1.4; corrección inicial revertida).
 PASO 245: auditoría 168 (etiquetas vs cartas; sin errores, 5 extras = DOC50 v1.4; revertida la corrección errónea de la 167).
 PASO 246: auditoría 169 (rol/chars/tablas de Posturas; sin fallos; límite: sin imágenes locales de peana).
+PASO 247: auditoría 170 (texto de habilidades vs DOC50): fallo real B1 sin «Countless» corregido; Lobot Lockdown texto.
