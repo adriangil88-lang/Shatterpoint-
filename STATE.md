@@ -1307,3 +1307,4 @@ PASO 204: Auditoría 127 (turno/activación 866-868,882,884,890,898,1471,1487,15
 PASO 205: auditoría 128 (ataque: tipo/blancos válidos). Corregido apply: ATTACK exige kind/target/fort legales. Local, sin push.
 PASO 206: auditoría 129 (reservas de dados y tirada inicial 1212-1229). Sin cambios de motor. Local, sin push.
 PASO 207: auditoría 130 (efectos que añaden dados 1216). Sin cambios de motor. Local, sin push.
+PASO 208: auditoría 131 (dados de defensa por efectos, repetición del defensor 1223/1243-1244). Sin cambios de motor. Local, sin push.
