@@ -1311,3 +1311,4 @@ PASO 208: auditoría 131 (dados de defensa por efectos, repetición del defensor
 PASO 209: auditoría 132 (repetición del atacante IG-88B 1236). Sin cambios de motor. Local, sin push.
 PASO 210: auditoría 133 (reactivas después de resolver el ataque 1259/1266-1267). Sin cambios de motor. Local, sin push.
 PASO 211: auditoría 134 (árbol de combate 1105-1108). Sin cambios de motor. Local, sin push.
+PASO 212: auditoría 135 (Punto de fractura 928-929). Sin cambios de motor. Local, sin push.

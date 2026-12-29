@@ -12316,6 +12316,7 @@
 "cl": "ORDEN-RESERVA",
 "st": "cubierta",
 "a": [
+"T:oracle135",
 "O10#reserva-condiciones",
 "O10#reserva-guarda",
 "O10#reserva-coste",
@@ -12330,7 +12331,9 @@
 "R:444",
 "R:449"
 ],
-"own": []
+"own": [
+"T:oracle135"
+]
 },
 {
 "i": 929,
@@ -12340,6 +12343,7 @@
 "cl": "ORDEN-RESERVA",
 "st": "cubierta",
 "a": [
+"T:oracle135",
 "O10#reserva-condiciones",
 "O10#reserva-guarda",
 "O10#reserva-coste",
@@ -12354,7 +12358,9 @@
 "R:444",
 "R:449"
 ],
-"own": []
+"own": [
+"T:oracle135"
+]
 },
 {
 "i": 930,
