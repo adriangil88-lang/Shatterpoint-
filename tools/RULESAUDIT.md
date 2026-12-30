@@ -944,3 +944,7 @@ Las cartas de Postura del mod (FaceURL/BackURL del JSON, descargables) se compar
 Fallos reales corregidos (datos): defensa a distancia (`ranged_def`) de Asajj A/B, Barriss A, Fifth Brother A, General Obi-Wan B, Luminara A, Third Sister A (el motor usaba la defensa CaC); Echo and Tech A defensa CaC 5→4; General Solo A defensa CaC 6→5; Hera Syndulla B defensa dist. 6→4; Moff Gideon B ataque dist. 6→7; Rebel Commandos A defensa dist. 6→5.
 `tools/oracle176.mjs` fija 153 Posturas en `audit/stance_img_verified.json` (+ comprobaciones directas de los arreglos DOC50 y mutaciones: 146/146 cifras y 4/4 ranged_def).
 Límites: revisión visual a ojo (posible fallo humano en tablas); cifras fijadas partidas del motor ya revisado; tarjetas de unidad (resistencia/durabilidad/PC/Fuerza/era) aún no comparadas.
+
+## Oráculo 177 — cartas de unidad frente a las imágenes del mod (auditoría 177)
+126 cartas (delante: Resistencia/Durabilidad; dorso: coste PC/SP, Fuerza, rol, nº de personajes) revisadas a ojo en 13 hojas (`tools/card_sheets.py`). **Sin fallos nuevos.** Diferencias esperadas por prioridad de fuente (DOC50 v1.4 manda): B1 Battle Droids 8/3, Padawan Learners 8, Queen Padmé 10.
+Dorsos del mod mal emparejados (no verificables): Fil's Clones, Kit Fisto, Nahdar Vebb, Darth Vader Fallen Master. `tools/oracle177.mjs` fija 136 unidades (`audit/unit_cards_back_verified.json`), 544/544 mutaciones detectadas.

@@ -1354,3 +1354,6 @@ PASO 252: auditoría 175 (exactitud 100 %): Krennic «another» (fallo de motor)
 
 ## PASO 253 (auditoría 176)
 Revisión de las cartas de Postura del mod contra el motor: 10 fallos de datos corregidos (ver tools/RULESAUDIT.md, oráculo 176). Nuevo tools/oracle176.mjs + audit/stance_img_verified.json. Pendiente: tarjetas de unidad (resistencia, durabilidad, PC, Fuerza, era), dudas carta 420/lockTurn Krennic.
+
+## PASO 254 (auditoría 177)
+Cartas de unidad del mod vs motor: sin fallos nuevos; oracle177 + audit/unit_cards_back_verified.json. Pendiente: dudas carta 420 / lockTurn de Krennic, partidas reales y rendimiento táctil/3D.
