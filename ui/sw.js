@@ -1,6 +1,6 @@
 // Service worker: juego sin conexión. Estrategia: cache primero y actualización en segundo plano (stale-while-revalidate) para todo lo del mismo origen.
 // Mensajes: {t:'precache',urls:[...]} → descarga y guarda cada URL y responde con progreso a todos los clientes.
-const V='sp-20261228131053',RT='sp-run'; // V: la sube tools/bump_sw.sh en CADA publicación (sin cambio en sw.js el navegador no detecta versión nueva)
+const V='sp-20261230200034',RT='sp-run'; // V: la sube tools/bump_sw.sh en CADA publicación (sin cambio en sw.js el navegador no detecta versión nueva)
 const isCode=u=>{const p=new URL(u).pathname;return !/\/assets(_hq)?\//.test(p)&&/(\.js|\.html|\.json|\.webmanifest|\/)$/.test(p);};
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(['./','./index.html','./main.js','./scene.js','./fx.js','./settings.js','./extras.js','./i18n.js','./manifest.webmanifest']).catch(()=>{})).then(()=>self.skipWaiting()));});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==V&&k!==RT).map(k=>caches.delete(k)))).then(async()=>{const c=await caches.open(RT);for(const q of await c.keys())if(isCode(q.url))await c.delete(q);}).then(()=>self.clients.claim()));});
