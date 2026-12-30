@@ -36,4 +36,4 @@ for(let i=0;i<2500;i++){
  else{apply(g,legalActions(g).find(x=>x.type==='END_SKIP')||legalActions(g)[0]);cnt.sinMover++;}
 }
 if(cnt.prim<300||cnt.noPrim<300||cnt.salta<200||cnt.declina<50)bad('muestra suficiente',{cnt});
-console.log(JSON.stringify({cnt,violaciones:V.length,V,limites:['Sólo Boba Fett «Dead or Alive»; la restricción «No puedes perder el control hasta el próximo Turno» de Krennic (lockTurn) se mide en oracle.mjs y su lectura (¿sólo este Turno o también el del rival?) queda como DUDA para una persona.','Alcance del salto = plantilla de JUMP del motor (medida en oracle145).']}));
+console.log(JSON.stringify({cnt,violaciones:V.length,V,limites:['Sólo Boba Fett «Dead or Alive»; la restricción «No puedes perder el control hasta el próximo Turno» de Krennic (lockTurn) se mide en oracle.mjs y su lectura queda RESUELTA por fuentes en la auditoría 178 (el bloqueo cubre la determinación de control al final del Turno en curso: el control se determina al final de cada Turno justo tras los efectos de fin de activación; sin entrada en la FAQ; coincide con la reseña de Goonhammer).','Alcance del salto = plantilla de JUMP del motor (medida en oracle145).']}));

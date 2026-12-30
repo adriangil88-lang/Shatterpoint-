@@ -9,3 +9,4 @@
 
 ## Auditoría 176
 Corregido en game_data.json (ver oráculo 176): ranged_def de 7 Posturas CaC; Echo and Tech|A melee.def 4; General Solo|A melee.def 5; Hera Syndulla Spectre-2|B ranged.def 4; Moff Gideon|B ranged.atk 7; Rebel Commandos|A ranged.def 5.
+- 2026-12-30 aud178: sin cambios de datos; verificación externa shatterpointdb (audit/shatterpointdb_units.json, unit_eras.json).

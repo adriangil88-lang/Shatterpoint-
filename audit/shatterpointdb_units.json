@@ -1,0 +1,954 @@
+{
+"\"Chopper\" (C1-10P), Spectre-3": [
+"Support",
+4,
+0,
+8,
+2
+],
+"\"Sev\" and \"Scorch\"": [
+"Support",
+5,
+0,
+8,
+2
+],
+"\"Zeb\" Orrelios, Spectre-4": [
+"Support",
+4,
+0,
+9,
+3
+],
+"104th Wolfpack Troopers": [
+"Support",
+4,
+0,
+8,
+2
+],
+"212th Clone Troopers": [
+"Support",
+4,
+0,
+8,
+2
+],
+"501st Clone Troopers": [
+"Support",
+3,
+0,
+8,
+2
+],
+"ARF Clone Troopers": [
+"Support",
+3,
+0,
+8,
+2
+],
+"Agent Kallus, Inside Man": [
+"Secondary",
+4,
+0,
+9,
+2
+],
+"Ahsoka Tano, Fulcrum": [
+"Primary",
+8,
+4,
+9,
+3
+],
+"Ahsoka Tano, Jedi No More": [
+"Primary",
+8,
+3,
+9,
+3
+],
+"Aqua Droids": [
+"Support",
+5,
+0,
+8,
+2
+],
+"Asajj Ventress, Sith Assassin": [
+"Primary",
+8,
+3,
+9,
+3
+],
+"B1 Battle Droids": [
+"Support",
+3,
+0,
+8,
+3
+],
+"B2 Battle Droids": [
+"Support",
+4,
+0,
+8,
+2
+],
+"Barriss Offee, Jedi Padawan": [
+"Secondary",
+4,
+0,
+8,
+2
+],
+"Baze Malbus and Chirrut Imwe": [
+"Support",
+5,
+0,
+9,
+2
+],
+"Bo-Katan Kryze": [
+"Secondary",
+4,
+0,
+8,
+2
+],
+"Bodhi Rook": [
+"Secondary",
+3,
+0,
+8,
+2
+],
+"Bounty Hunters": [
+"Support",
+4,
+0,
+8,
+2
+],
+"Boushh (Leia Organa)": [
+"Secondary",
+4,
+0,
+9,
+2
+],
+"CC-2224 Clone Commander Cody": [
+"Secondary",
+4,
+0,
+9,
+2
+],
+"CC-3636 Commander Wolffe": [
+"Secondary",
+4,
+0,
+9,
+2
+],
+"CC-3714 Clone Commander Fil": [
+"Secondary",
+3,
+0,
+8,
+2
+],
+"CC-7567 Captain Rex": [
+"Secondary",
+4,
+0,
+9,
+2
+],
+"CT-411 Commander Ponds": [
+"Secondary",
+3,
+0,
+7,
+2
+],
+"CT-9904, Elite Squad Leader": [
+"Primary",
+8,
+2,
+9,
+3
+],
+"Cad Bane, Notorious Hunter": [
+"Primary",
+9,
+2,
+9,
+3
+],
+"Chewie": [
+"Secondary",
+4,
+0,
+12,
+2
+],
+"Chief Chirpa": [
+"Primary",
+7,
+3,
+10,
+2
+],
+"Clan Kryze Mandalorians": [
+"Support",
+4,
+0,
+7,
+2
+],
+"Clone Sergeant Hunter": [
+"Primary",
+8,
+3,
+9,
+3
+],
+"Commander Iden Versio": [
+"Primary",
+8,
+3,
+9,
+3
+],
+"Count Dooku, Separatist Leader": [
+"Primary",
+7,
+4,
+10,
+3
+],
+"Covert Mandalorians": [
+"Support",
+4,
+0,
+7,
+2
+],
+"Crosshair": [
+"Secondary",
+4,
+0,
+9,
+2
+],
+"Dark Troopers": [
+"Support",
+4,
+0,
+7,
+2
+],
+"Darth Vader, Jedi Hunter": [
+"Primary",
+7,
+4,
+12,
+3
+],
+"Darth Vader, The Emperor's Servant": [
+"Primary",
+7,
+3,
+12,
+3
+],
+"Death Trooper Escort": [
+"Secondary",
+4,
+0,
+9,
+2
+],
+"Death Troopers": [
+"Support",
+4,
+0,
+7,
+2
+],
+"Deathtrooper Specialist": [
+"Secondary",
+5,
+0,
+8,
+2
+],
+"Del Meeko, Inferno Squad": [
+"Support",
+4,
+0,
+8,
+2
+],
+"Director Krennic": [
+"Primary",
+9,
+2,
+9,
+3
+],
+"ES-04, Firebrand": [
+"Secondary",
+4,
+0,
+8,
+2
+],
+"Echo and Tech": [
+"Support",
+4,
+0,
+7,
+2
+],
+"Elite Squad Troopers": [
+"Support",
+4,
+0,
+8,
+2
+],
+"Ewok Hunters": [
+"Support",
+3,
+0,
+8,
+2
+],
+"Ewok Trappers": [
+"Support",
+4,
+0,
+7,
+2
+],
+"Ezra Bridger, Spectre-6": [
+"Secondary",
+4,
+0,
+8,
+2
+],
+"Fifth Brother": [
+"Support",
+4,
+0,
+9,
+2
+],
+"Fourth Sister": [
+"Support",
+4,
+0,
+8,
+2
+],
+"General Anakin Skywalker": [
+"Primary",
+7,
+4,
+11,
+3
+],
+"General Grievous": [
+"Primary",
+8,
+3,
+11,
+3
+],
+"General Obi-Wan Kenobi": [
+"Primary",
+8,
+3,
+10,
+3
+],
+"General Solo": [
+"Primary",
+8,
+3,
+9,
+3
+],
+"General Veers, Tactical Genius": [
+"Primary",
+8,
+3,
+9,
+3
+],
+"Gideon Hask, Inferno Squad": [
+"Secondary",
+4,
+0,
+8,
+2
+],
+"Grand Admiral Thrawn": [
+"Primary",
+7,
+2,
+9,
+3
+],
+"Grand Inquisitor, Fallen Jedi": [
+"Primary",
+8,
+3,
+9,
+3
+],
+"Greef Karga": [
+"Secondary",
+3,
+0,
+8,
+2
+],
+"Gwarm": [
+"Secondary",
+3,
+0,
+8,
+2
+],
+"HK-87 Assassin Droids": [
+"Support",
+3,
+0,
+7,
+2
+],
+"Han and Chewie, In It for the Money": [
+"Support",
+5,
+0,
+10,
+2
+],
+"Hera Syndulla, Spectre-2": [
+"Primary",
+8,
+3,
+9,
+3
+],
+"Hondo, Honest Businessman": [
+"Primary",
+7,
+2,
+9,
+3
+],
+"IG-11, Assassin Droid": [
+"Support",
+5,
+0,
+9,
+3
+],
+"ISB Agents": [
+"Support",
+3,
+0,
+8,
+2
+],
+"Imperial Special Forces": [
+"Support",
+4,
+0,
+8,
+2
+],
+"Jango Fett, Bounty Hunter": [
+"Secondary",
+4,
+0,
+9,
+2
+],
+"Jedi Knight Luke Skywalker": [
+"Primary",
+7,
+3,
+11,
+3
+],
+"Jedi Master Luminara Unduli": [
+"Primary",
+8,
+3,
+9,
+3
+],
+"Jedi Master Mace Windu": [
+"Primary",
+7,
+4,
+11,
+3
+],
+"Jedi Master Plo Koon": [
+"Primary",
+8,
+3,
+10,
+3
+],
+"Jedi Master Shaak Ti": [
+"Secondary",
+5,
+1,
+8,
+2
+],
+"Jyn Erso, Stardust": [
+"Primary",
+8,
+3,
+9,
+3
+],
+"K-2SO, Outspoken Enforcer": [
+"Secondary",
+5,
+0,
+9,
+2
+],
+"Kalani, Super Tactical Droid": [
+"Secondary",
+5,
+0,
+10,
+2
+],
+"Kanan Jarrus, Spectre-1": [
+"Primary",
+8,
+3,
+10,
+3
+],
+"Kraken, Super Tactical Droid": [
+"Secondary",
+4,
+0,
+10,
+2
+],
+"Lando and R2-D2, Inside Job": [
+"Support",
+3,
+0,
+7,
+2
+],
+"Leia Organa, Freedom Fighter": [
+"Primary",
+7,
+3,
+10,
+3
+],
+"Logray, Bright Tree Shaman": [
+"Primary",
+8,
+3,
+9,
+2
+],
+"Luke Skywalker, Daring Hero": [
+"Secondary",
+3,
+0,
+7,
+2
+],
+"MagnaGuard": [
+"Support",
+3,
+0,
+9,
+2
+],
+"Mandalorian Super Commandos": [
+"Support",
+4,
+0,
+8,
+2
+],
+"Moff Gideon": [
+"Primary",
+8,
+3,
+10,
+3
+],
+"Mother Talzin": [
+"Primary",
+8,
+3,
+10,
+3
+],
+"Naboo Royal Handmaidens": [
+"Support",
+4,
+0,
+8,
+2
+],
+"Nightsister Acolytes": [
+"Support",
+4,
+0,
+7,
+2
+],
+"Nossor Ri": [
+"Secondary",
+3,
+0,
+7,
+2
+],
+"Obi-Wan Kenobi, Out of Hiding": [
+"Secondary",
+4,
+0,
+8,
+2
+],
+"Padawan Ahsoka Tano": [
+"Secondary",
+4,
+0,
+8,
+2
+],
+"Paploo, Curious Creature": [
+"Secondary",
+4,
+0,
+9,
+2
+],
+"Paz Vizsla": [
+"Secondary",
+5,
+0,
+8,
+3
+],
+"Princess Leia, Charming to the Last": [
+"Primary",
+8,
+3,
+9,
+3
+],
+"Queen Padmé Amidala": [
+"Primary",
+8,
+3,
+10,
+3
+],
+"RC-1138 \"Boss\"": [
+"Primary",
+9,
+2,
+10,
+3
+],
+"RC-1140 \"Fixer\"": [
+"Secondary",
+4,
+0,
+8,
+2
+],
+"Rebel Commandos": [
+"Support",
+4,
+0,
+8,
+2
+],
+"Rebel Pathfinders": [
+"Support",
+4,
+0,
+8,
+2
+],
+"Republic Clone Commandos": [
+"Support",
+4,
+0,
+7,
+2
+],
+"Riff Tamson": [
+"Primary",
+8,
+2,
+9,
+3
+],
+"Sabine Wren, Spectre-5": [
+"Secondary",
+4,
+0,
+8,
+2
+],
+"Sabé, Royal Bodyguard": [
+"Secondary",
+4,
+0,
+9,
+2
+],
+"Savage Opress": [
+"Secondary",
+4,
+0,
+10,
+2
+],
+"Shin Hati, Eager Apprentice": [
+"Secondary",
+4,
+0,
+8,
+2
+],
+"Shoretroopers": [
+"Support",
+4,
+0,
+8,
+2
+],
+"Snowtrooper Lieutenant": [
+"Secondary",
+4,
+0,
+9,
+2
+],
+"Snowtroopers": [
+"Support",
+3,
+0,
+8,
+2
+],
+"Stormtrooper Sergeant": [
+"Secondary",
+3,
+0,
+9,
+2
+],
+"Stormtroopers": [
+"Support",
+4,
+0,
+9,
+2
+],
+"The Armorer": [
+"Primary",
+9,
+2,
+10,
+3
+],
+"The Mandalorian": [
+"Primary",
+8,
+3,
+11,
+3
+],
+"Third Sister": [
+"Secondary",
+4,
+0,
+9,
+2
+],
+"Weequay Pirates": [
+"Support",
+4,
+0,
+9,
+2
+],
+"Wicket, Intrepid Warrior": [
+"Secondary",
+4,
+0,
+9,
+2
+],
+"Wrecker and Omega": [
+"Secondary",
+4,
+0,
+10,
+2
+],
+"Jedi Master Kit Fisto": [
+"Primary",
+8,
+3,
+10,
+3
+],
+"Fil's Clones": [
+"Support",
+3,
+0,
+8,
+2
+],
+"Nahdar Vebb, Jedi Knight": [
+"Secondary",
+5,
+0,
+8,
+2
+],
+"Darth Vader, Fallen Master": [
+"Secondary",
+5,
+0,
+9,
+2
+],
+"Boba Fett, On Contract": [
+"Secondary",
+4,
+0,
+9,
+2
+],
+"Bossk, Single-Minded Slayer": [
+"Secondary",
+3,
+0,
+8,
+2
+],
+"Dengar, the Demolisher": [
+"Secondary",
+4,
+0,
+9,
+2
+],
+"IG-88B, Created to Succeed": [
+"Secondary",
+5,
+0,
+9,
+2
+],
+"Jedi Master Ki-Adi-Mundi": [
+"Primary",
+8,
+3,
+10,
+3
+],
+"Lando Calrissian, Galactic Entrepreneur": [
+"Primary",
+8,
+2,
+9,
+3
+],
+"Lobot, Computer Liaison Officer": [
+"Secondary",
+5,
+0,
+8,
+2
+],
+"Padawan Learners": [
+"Support",
+3,
+0,
+8,
+2
+],
+"Wing Guard": [
+"Support",
+3,
+0,
+8,
+2
+],
+"Captain Cassian Andor": [
+"Primary",
+9,
+2,
+10,
+3
+],
+"Aurra Sing": [
+"Secondary",
+5,
+0,
+8,
+2
+],
+"Baylan Skoll": [
+"Primary",
+7,
+3,
+10,
+3
+],
+"C-3PO and R2-D2": [
+"Secondary",
+3,
+0,
+8,
+2
+],
+"Lord Maul": [
+"Primary",
+8,
+3,
+11,
+2
+],
+"Gar Saxon, Merciless Commander": [
+"Secondary",
+4,
+0,
+9,
+2
+]
+}
