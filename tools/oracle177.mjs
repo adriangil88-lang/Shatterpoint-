@@ -8,7 +8,7 @@ const vec=v=>[v.stamina,v.durability,v.chars,v.role,v.squad&&v.squad.points,v.sq
 const cmp=(Pm,Dm)=>{const o=[];for(const u in Pm){if(!Dm[u]){o.push({u,falta:'ausente'});continue;}const a=JSON.stringify(vec(Dm[u])),b=JSON.stringify(Pm[u]);if(a!==b)o.push({u,motor:a,fijado:b});}
  for(const u in Dm)if(Dm[u].stamina!==undefined&&!(u in Pm))o.push({u,falta:'no fijada'});return o;};
 cmp(P,D).forEach(x=>bad('carta de unidad = fijada',x));
-const DOC={'B1 Battle Droids':[8,3],'Padawan Learners':[8,2],'Queen Padmé Amidala':[10,3]};
+const DOC={'Ewok Trappers':[8,2],'B1 Battle Droids':[8,3],'Padawan Learners':[8,2],'Queen Padmé Amidala':[10,3]};
 for(const u in DOC)if(!D[u]||D[u].stamina!==DOC[u][0]||D[u].durability!==DOC[u][1])bad('DOC50 v1.4 manda',{u,got:D[u]&&[D[u].stamina,D[u].durability],want:DOC[u]});
 const clone=JSON.parse(JSON.stringify(D));let mut=0,det=0;
 for(const u of Object.keys(P)){for(const f of ['stamina','durability','chars']){const old=clone[u][f];clone[u][f]=old+1;mut++;if(cmp(P,clone).length)det++;clone[u][f]=old;}

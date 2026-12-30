@@ -932,7 +932,7 @@
  },
  "Ewok Trappers": {
   "name": "Ewok Trappers",
-  "stamina": 7,
+  "stamina": 8,
   "durability": 2,
   "tags": [
    "Endor",

@@ -1361,3 +1361,5 @@ Cartas de unidad del mod vs motor: sin fallos nuevos; oracle177 + audit/unit_car
 PASO 255 (auditoría 178): datos de unidad (rol/coste/Fuerza/Resistencia/Durabilidad) y eras de las 136 unidades verificados contra shatterpointdb, 0 diferencias; etiquetas releídas, 5 extra confirmadas; dudas 420 y Krennic lockTurn resueltas por fuentes (oracle151, oracle158 actualizados); oracle178 (685/685 mutaciones). Sin cambios en motor ni datos.
 
 PASO 256 (auditoría 179): etiquetas de las 136 unidades contrastadas una a una con shatterpointdb (0 diferencias); oracle179. Sin cambios en motor ni datos.
+
+PASO 257 (auditoría 180): DOC50 v1.4 hoja de unidades (20) frente al motor: Ewok Trappers Resistencia 7→8 (fallo real corregido); oracle180. Reglamento: índice 1616 frases (764 cubiertas, 1 hueco declarado, 0 errores). Sin subir ni publicar.

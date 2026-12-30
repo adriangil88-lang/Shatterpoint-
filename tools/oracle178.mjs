@@ -9,6 +9,7 @@ const role={Primary:'Primary',Secondary:'Secondary',Supporting:'Support',Support
 const vec=v=>[role[v.role]||v.role,v.squad.points,v.squad.force,v.stamina,v.durability];
 const cmp=(Dm)=>{const o=[];for(const u in DB){if(!Dm[u]){o.push({u,falta:'ausente'});continue;}const a=JSON.stringify(vec(Dm[u])),b=JSON.stringify(DB[u]);if(a!==b)o.push({u,motor:a,db:b});}return o;};
 const cmpE=(Dm)=>{const o=[];for(const u in ER){if(!Dm[u]){o.push({u,falta:'ausente'});continue;}if(JSON.stringify([...Dm[u].squad.eras].sort())!==JSON.stringify(ER[u]))o.push({u,motor:Dm[u].squad.eras,fijado:ER[u]});}return o;};
+DB['Ewok Trappers'][3]=8; // shatterpointdb aún muestra 7; DOC50 v1.4 (19/05/2026) imprime 8/2 y manda (auditoría 180)
 cmp(D).forEach(x=>bad('rol/coste/Fuerza/Resistencia/Durabilidad = shatterpointdb',x));
 cmpE(D).forEach(x=>bad('eras = fijadas (shatterpointdb)',x));
 if(Object.keys(DB).length!==136||Object.keys(ER).length!==136)bad('cobertura',{db:Object.keys(DB).length,eras:Object.keys(ER).length});

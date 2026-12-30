@@ -1,6 +1,6 @@
 // Oráculo 167 — Stamina y Durability de las 136 cartas de Unidad frente a las IMÁGENES de las cartas (verificación visual 2026-12-29).
 // audit/unit_cards_verified.json = valores leídos a ojo de cada carta (ui/assets/cards/*.jpg: icono rojo = Stamina, icono azul = Durability).
-// Referencia = carta impresa, salvo 3 unidades con carta ACTUALIZADA en DOC50 v1.4 (B1 8/3, Padawan Learners 8/2, Queen Padmé 10/3): el dato más reciente manda. Sin fallos reales de datos (una primera lectura sólo con la imagen impresa los dio por erróneos y se revirtió).
+// Referencia = carta impresa, salvo 4 unidades con carta ACTUALIZADA en DOC50 v1.4 (B1 8/3, Padawan Learners 8/2, Queen Padmé 10/3, Ewok Trappers 8/2 [auditoría 180]): el dato más reciente manda. Sin fallos reales de datos (una primera lectura sólo con la imagen impresa los dio por erróneos y se revirtió).
 import fs from 'fs';
 import {mkg,D} from './rt.mjs';
 const V=[];const viol=(id,m)=>{if(V.length<40)V.push(id+' '+m);};const cnt={};const c=k=>{cnt[k]=(cnt[k]||0)+1;};

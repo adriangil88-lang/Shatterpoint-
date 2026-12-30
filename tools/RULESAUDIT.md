@@ -958,3 +958,9 @@ Dorsos del mod mal emparejados (no verificables): Fil's Clones, Kit Fisto, Nahda
 - **Sin fallos de datos.** `audit/shatterpointdb_tags.json`: 136/136 coinciden con `game_data.json`. Se leyó la página de cada personaje (136 páginas; Lando mediante búsqueda por ser un enlace con errata «entrepeneur»; Kallus, Boba Fett y Lando listan la unión de sus opciones de preparación, que el motor retira hasta elegir).
 - `oracle179.mjs`: 0 violaciones; mutaciones detectadas todas. Cierra el límite «etiquetas sin cotejo web» de la 178.
 - Límites: shatterpointdb es una base comunitaria; Baylan Skoll|B; partidas reales/táctil/3D no medibles.
+
+## Auditoría 180 — Actualización oficial de unidades 2026 (DOC50 v1.4, 19/05/2026) hoja a hoja frente al motor
+- Motivo: una búsqueda web halló la actualización de unidades de mayo de 2026 (Infiltración ⊕3→⊕2, correcciones de era, Veers 7→8 PS, varias Resistencias). Se leyó la hoja «UNIT UPDATES» (20 unidades) y se comparó con `game_data.json`.
+- **1 fallo real de datos corregido:** Ewok Trappers tenía Resistencia 7; DOC50 v1.4 imprime 8/2 (shatterpointdb aún muestra 7; el dato más reciente manda). Corregido en `ui/data/game_data.json` y `data/game_units.json`; referencias de oracle167/177/178 actualizadas. Las otras 19 unidades, Veers (8 PS, Fuerza 3, era Age of Rebellion), CT-9904 (8 PS, Fuerza 2) e Infiltración ⊕2 ya eran correctos.
+- `oracle180.mjs`: 0 violaciones; mutaciones 40/40. Duda 420 del índice: texto actualizado a «resuelta» (auditoría 178).
+- Límites: lectura visual; partidas reales/táctil/3D no medibles; Baylan Skoll|B.
