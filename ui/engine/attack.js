@@ -203,7 +203,7 @@ function* allyWoundsReact(g,attacker,defender,wasWounded){
     else if(g.meter){const rr=moveConf(g.meter,attacker.owner,1,g.log);if(rr&&rr.win!==undefined)g.pendingWin=rr.win;}}
   for(const U2 of Object.values(P.units)){if(U2.defeated)continue;
     for(const ab of (U2.abilityImpl||[])){const i=ab.status!=='auto'||!ab.impl?null:(ab.impl.type==='reactive'&&ab.impl.event==='ally_wounds'?ab.impl:(ab.impl.type==='multi'?ab.impl.parts.find(q=>q.type==='reactive'&&q.event==='ally_wounds')||null:null));
-      if(!i||(i.ally_tag&&!(A.tags||[]).includes(i.ally_tag))||(i.ally_roles&&!i.ally_roles.includes(A.role)))continue;
+      if(!i||(i.ally_tag&&!(A.tags||[]).includes(i.ally_tag))||(i.ally_roles&&!i.ally_roles.includes(A.role))||(i.other&&U2.id===A.id))continue;
       if(i.optional){const cst0=(ab.kind==='R'?(ab.force?+ab.force:0):0)+xcA(ab,U2);if(!fok(g,P,U2,cst0))continue;const mine0=Object.values(g.chars).filter(x=>x.owner===attacker.owner&&x.unit===U2.id&&!x.defeated);if(!mine0.length)continue;
         const ch0=yield{type:'REACTION',player:attacker.owner,options:[ab.id],kind:'ally_wounds'};if(!(ch0&&ch0.id===ab.id))continue;fpay(g,P,U2,cst0);if(ab.kind==='R')announce(g,`${U2.name} usa la reactiva «${ab.name}» (coste ${cst0} de Fuerza).`);}
       announce(g,`${U2.name}: «${ab.name}» se activa.`);
@@ -261,6 +261,7 @@ function* allyTargetedReact(g,attacker,defender,akind,aresult){
       const ch=yield{type:'REACTION',player:defender.owner,options:[ab.id],kind:'ally_targeted'};
       if(!(ch&&ch.id===ab.id))continue;
       fpay(g,P,U2,cost);markT(g,defender.owner,U2.id,ab);announce(g,`${U2.name} usa la reactiva «${ab.name}» (coste ${cost} de Fuerza): ${ab.text}`);
+      if(i.effect_stance_name&&!(U2.stance&&U2.stance.stance===i.effect_stance_name)){announce(g,`${U2.name}: su Postura activa no es ${i.effect_stance_name}; la habilidad se usa sin efecto.`);continue;}
       const before=Object.fromEntries(mine.map(x=>[x.id,x.x+','+x.y]));
       yield{type:'PERSONAL',player:defender.owner,token:i.move,char:mine[0].id,chars:mine.map(x=>x.id)};
       const mover=mine.find(x=>before[x.id]!==x.x+','+x.y)||mine[0];

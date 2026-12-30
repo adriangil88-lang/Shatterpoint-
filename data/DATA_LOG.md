@@ -3,3 +3,6 @@
 - 2026-12-09 · IA · vector de características 86 → 118 (bloque de identidad + coordenadas con signo) · fuente: auditoría de decisiones indistinguibles (tools/audit_selfplay.mjs).
 - 2026-12-29 · B1 Battle Droids · añadida la habilidad reactiva «Countless» (faltaba; id 9485; mismo mecanismo que «Lasan Honor Guard» de Zeb con 1 Lesión) · fuente: AMG DOC50 v1.4 (19/05/2026), página 1. ui/data/game_data.json.
 - 2026-12-29 · Lobot, Computer Liaison Officer · texto de «Lockdown»: «remove or replace» (el motor ya impedía ambas cosas) · fuente: AMG DOC50 v1.3 (25/09/2025). ui/data/game_data.json.
+- 2026-12-30 · Director Krennic · «We Stand Here Amidst My Achievement»: «When another allied Primary or Secondary character Wounds…» (+impl other:true; engine/attack.js allyWoundsReact) · fuente: carta impresa. ui/data/game_data.json.
+- 2026-12-30 · Paz Vizsla · «I'll Cover the Rear»: reactiva sin puerta de Postura; la Postura Heavy Firepower sólo para el efecto (impl effect_stance_name) · fuente: carta impresa.
+- 2026-12-30 · RC-1140 «Fixer» · «each allied Delta Squad Unit» (texto) · fuente: carta impresa.

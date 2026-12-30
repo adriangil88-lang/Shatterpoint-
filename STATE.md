@@ -1349,3 +1349,4 @@ PASO 248: auditoría 171 (37 Posturas DOC50 vs stanceData): 37/37 coinciden; dud
 PASO 249: auditoría 172 (12 cartas de lista DOC50 vs squad/role/chars): 12/12; sin fallos.
 PASO 250: auditoría 173 (árboles de combate de las 37 Posturas DOC50): 37/37 coinciden; sin fallos.
 PASO 251: auditoría 174 (texto de habilidades de las 136 cartas impresas, OCR): sin fallos; nombres y dados coinciden.
+PASO 252: auditoría 175 (exactitud 100 %): Krennic «another» (fallo de motor), Paz Vizsla exacta a la carta, RC-1140 «allied»; oracle175 1800 escenas, 0 violaciones, mutaciones detectadas.

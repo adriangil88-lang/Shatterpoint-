@@ -30,20 +30,21 @@ for(let i=0;i<1600;i++){
  let res=null;const prev=globalThis.__ORACLE;globalThis.__ORACLE=(g2,r)=>{if(prev)prev(g2,r);if(!res)res=r;};
  const l0=g.log.length;apply(g,at);let k=0,req=null,rolled=false,f0=null,f1=null;
  while(k++<80){const rq=g.pending&&g.pending.sub&&g.pending.sub.request;if(!rq)break;const la=legalActions(g);
-  if(rq.type==='REACTION'){if(rq.kind==='ally_targeted'&&!req){req={player:rq.player,rolled:g.log.slice(l0).some(e=>e&&e.t==='roll')};f0=g.players[rq.player].force.cur;apply(g,la.find(x=>x.type==='REACT_USE'));f1=g.players[rq.player].force.cur;}else apply(g,la.find(x=>x.type==='REACT_SKIP'));continue;}
+  if(rq.type==='REACTION'){if(rq.kind==='ally_targeted'&&!req){req={player:rq.player,rolled:g.log.slice(l0).some(e=>e&&e.t==='roll'),rolls0:g.log.slice(l0).filter(e=>e&&e.t==='roll').length};f0=g.players[rq.player].force.cur;apply(g,la.find(x=>x.type==='REACT_USE'));f1=g.players[rq.player].force.cur;}else apply(g,la.find(x=>x.type==='REACT_SKIP'));continue;}
   apply(g,la.find(x=>x.type==='MODIFY_PASS')||la.find(x=>x.type==='TREE_PICK'&&x.id==='stop')||la.find(x=>x.type==='TARGET_PICK'&&x.id==='stop')||la.find(x=>x.type==='DISPLACE_NO')||la[0]);}
  globalThis.__ORACLE=prev;if(!res)continue;cnt.esc++;
  const coste=ab.force||0,enRango=gapK<=76.2-4,fueraRango=gapK>=76.2+4;if(!enRango&&!fueraRango)continue;
  const tipoOK=kn.startsWith('Count Dooku')?kind==='melee':true;
  const golpesOK=kn.startsWith('Count Dooku')?!res.atk.includes('HIT'):true;
- const posturaOK=kn==='Paz Vizsla'?sk.stance==='Heavy Firepower':true;
+ const posturaOK=true; // Paz Vizsla (carta impresa): la Postura sólo condiciona el EFECTO, no el uso (auditoría 175)
  const esperada=enRango&&tipoOK&&fD>=coste&&golpesOK&&posturaOK;
  if(!!req!==esperada){bad('673-678 la reactiva de aliado se ofrece sii: rango 2, tipo de ataque, Fuerza, ausencia de golpes (Dooku) y postura (Paz)',{kn,kind,gapK,fD,golpes:res.atk.includes('HIT'),stance:sk.stance,ofrecida:!!req,esperada});continue;}
  if(!esperada){if(!enRango)cnt.noRango++;else if(!tipoOK)cnt.noTipo++;else if(fD<coste)cnt.noFuerza++;else if(!golpesOK)cnt.noGolpes++;else cnt.noPostura++;continue;}
  cnt.ofrecida++;
+ if(kn==='Paz Vizsla'&&sk.stance!=='Heavy Firepower'){cnt.pazSinPostura=(cnt.pazSinPostura||0)+1;const rolls1=g.log.slice(l0).filter(e=>e&&e.t==='roll').length;if(rolls1!==req.rolls0)bad('Paz sin Heavy Firepower: se usa sin efecto (no hay ataque ni tirada)',{kn,rolls0:req.rolls0,rolls1});}
  if(req.player!==1)bad('673 la reactiva la decide su jugador',{kn,player:req.player});
  if(!req.rolled)bad('677-678 la reactiva ocurre DESPUÉS de resolverse el ataque (tras la tirada)',{kn,kind});else cnt.despuesTirada++;
  if(f0-f1===coste)cnt.pago++;else bad('673 al usarla se paga su coste de Fuerza',{kn,f0,f1,coste});
 }
-if(cnt.ofrecida<100||cnt.noRango<100||cnt.noTipo<30||cnt.noFuerza<50||cnt.noGolpes<30||cnt.noPostura<30)bad('muestra suficiente',{cnt});
+if(cnt.ofrecida<100||cnt.noRango<100||cnt.noTipo<30||cnt.noFuerza<50||cnt.noGolpes<30||(cnt.pazSinPostura||0)<10)bad('muestra suficiente',{cnt});
 console.log(JSON.stringify({cnt,atacantes:ATT.length,violaciones:V.length,V,limites:['Sólo el momento y las condiciones de OFERTA de la reactiva; el movimiento (DASH/JUMP) y el ataque posterior no se miden aquí.','Alcance 2 = 76,2 mm entre bordes de peana (componentes), con holgura de 4 mm.','«Aliado» = unidad distinta de la que reacciona (blanco B2 Battle Droids); Dooku/Paz como blanco de sí mismos no medido.']}));

@@ -38,11 +38,10 @@ for(let i=0;i<400;i++){
  // tras USAR una, no se oferta la otra en el mismo evento
  if(usadas.length===1){const ix=ofrecidas.indexOf(usadas[0]);const otra=[ID.dk,ID.pz].filter(x=>x!==usadas[0]);if(ofrecidas.slice(ix+1).some(o=>otra.includes(o)))bad('421 tras usar una reactiva no se ofrece otra del mismo evento',{usadas,ofrecidas});}
  // si nadie usó y ambas eran elegibles, ambas se ofrecieron (Paz siempre; Dooku sin HIT)
- if(usadas.length===0){if(pzOk&&!ofrecidas.includes(ID.pz))bad('419 Paz es elegible para el evento y debe ofrecerse',{ofrecidas,hit});
+ if(usadas.length===0){if(!ofrecidas.includes(ID.pz))bad('419 Paz es elegible (con cualquier Postura; sólo el efecto exige Heavy Firepower) para el evento y debe ofrecerse',{ofrecidas,hit});
    if(hit===false&&!ofrecidas.includes(ID.dk))bad('419 Dooku es elegible (ataque sin HIT) y debe ofrecerse',{ofrecidas,hit});
    if(hit===true&&ofrecidas.includes(ID.dk))bad('419 Dooku no es elegible si el ataque logra HIT (if_no_hit)',{ofrecidas,hit});
    if(ofrecidas.length>=2)cnt.rechazoLuego++;}
- if(!pzOk&&ofrecidas.includes(ID.pz))bad('419 Paz sólo puede reaccionar en postura Heavy Firepower',{ofrecidas});
  if(ofrecidas.length>=2)cnt.dosOfertas++;
  // 420: gasto de Fuerza = 1 por reactiva usada
  const gasto=f0-g.players[1].force.cur;cnt.fuerza++;if(gasto!==usadas.length)bad('420 cada reactiva usada cuesta 1 de Fuerza',{gasto,usos:usadas.length,usadas});
