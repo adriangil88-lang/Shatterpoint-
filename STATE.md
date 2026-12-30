@@ -1359,3 +1359,5 @@ Revisión de las cartas de Postura del mod contra el motor: 10 fallos de datos c
 Cartas de unidad del mod vs motor: sin fallos nuevos; oracle177 + audit/unit_cards_back_verified.json. Pendiente: dudas carta 420 / lockTurn de Krennic, partidas reales y rendimiento táctil/3D.
 
 PASO 255 (auditoría 178): datos de unidad (rol/coste/Fuerza/Resistencia/Durabilidad) y eras de las 136 unidades verificados contra shatterpointdb, 0 diferencias; etiquetas releídas, 5 extra confirmadas; dudas 420 y Krennic lockTurn resueltas por fuentes (oracle151, oracle158 actualizados); oracle178 (685/685 mutaciones). Sin cambios en motor ni datos.
+
+PASO 256 (auditoría 179): etiquetas de las 136 unidades contrastadas una a una con shatterpointdb (0 diferencias); oracle179. Sin cambios en motor ni datos.
