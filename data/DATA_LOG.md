@@ -6,3 +6,6 @@
 - 2026-12-30 · Director Krennic · «We Stand Here Amidst My Achievement»: «When another allied Primary or Secondary character Wounds…» (+impl other:true; engine/attack.js allyWoundsReact) · fuente: carta impresa. ui/data/game_data.json.
 - 2026-12-30 · Paz Vizsla · «I'll Cover the Rear»: reactiva sin puerta de Postura; la Postura Heavy Firepower sólo para el efecto (impl effect_stance_name) · fuente: carta impresa.
 - 2026-12-30 · RC-1140 «Fixer» · «each allied Delta Squad Unit» (texto) · fuente: carta impresa.
+
+## Auditoría 176
+Corregido en game_data.json (ver oráculo 176): ranged_def de 7 Posturas CaC; Echo and Tech|A melee.def 4; General Solo|A melee.def 5; Hera Syndulla Spectre-2|B ranged.def 4; Moff Gideon|B ranged.atk 7; Rebel Commandos|A ranged.def 5.

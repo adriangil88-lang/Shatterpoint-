@@ -1350,3 +1350,7 @@ PASO 249: auditoría 172 (12 cartas de lista DOC50 vs squad/role/chars): 12/12; 
 PASO 250: auditoría 173 (árboles de combate de las 37 Posturas DOC50): 37/37 coinciden; sin fallos.
 PASO 251: auditoría 174 (texto de habilidades de las 136 cartas impresas, OCR): sin fallos; nombres y dados coinciden.
 PASO 252: auditoría 175 (exactitud 100 %): Krennic «another» (fallo de motor), Paz Vizsla exacta a la carta, RC-1140 «allied»; oracle175 1800 escenas, 0 violaciones, mutaciones detectadas.
+
+
+## PASO 253 (auditoría 176)
+Revisión de las cartas de Postura del mod contra el motor: 10 fallos de datos corregidos (ver tools/RULESAUDIT.md, oráculo 176). Nuevo tools/oracle176.mjs + audit/stance_img_verified.json. Pendiente: tarjetas de unidad (resistencia, durabilidad, PC, Fuerza, era), dudas carta 420/lockTurn Krennic.
